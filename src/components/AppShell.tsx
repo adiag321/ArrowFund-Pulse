@@ -1,10 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import type { Article } from "@/types/article";
+import type { Company } from "@/types/company";
 import { NewsFeed } from "./NewsFeed";
-import { MarketSignalFeed } from "./MarketSignalFeed";
+import { CompanyDirectory } from "./CompanyDirectory";
 import { ThemeToggle } from "./ThemeToggle";
+import { COMPANIES_AS_OF } from "@/lib/companies";
+import { formatDate } from "@/lib/pricing";
 
 const SECTIONS = [
   { id: "news", label: "News" },
@@ -13,8 +16,17 @@ const SECTIONS = [
 
 type SectionId = (typeof SECTIONS)[number]["id"];
 
-export function AppShell({ articles }: { articles: Article[] }) {
-  const [activeSection, setActiveSection] = useState<SectionId>("news");
+export function AppShell({ articles, companies }: { articles: Article[]; companies: Company[] }) {
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  // The active tab lives in the URL (?section=market-signal), not component state — so
+  // following a Link back from a company detail page (which sets this query param) lands
+  // on the tab the user actually came from, instead of always resetting to News.
+  const activeSection: SectionId = searchParams.get("section") === "market-signal" ? "market-signal" : "news";
+
+  const selectSection = (id: SectionId) => {
+    router.replace(id === "news" ? "/" : `/?section=${id}`, { scroll: false });
+  };
 
   return (
     <div className="min-h-screen bg-background">
@@ -34,8 +46,8 @@ export function AppShell({ articles }: { articles: Article[] }) {
           <div className="flex flex-col items-end gap-2.5">
             <div className="flex items-center gap-3">
               <span className="hidden items-center gap-1.5 rounded-full border border-zinc-300 px-3 py-1 font-mono text-[11px] uppercase tracking-wide text-zinc-500 sm:inline-flex dark:border-zinc-700 dark:text-zinc-400">
-                <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-                Live · Updated Hourly
+                <span className={`h-1.5 w-1.5 rounded-full ${activeSection === "news" ? "bg-accent" : "bg-zinc-400 dark:bg-zinc-600"}`} />
+                {activeSection === "news" ? "Live · Updated Hourly" : `Static Snapshot · ${formatDate(COMPANIES_AS_OF)}`}
               </span>
               <ThemeToggle />
             </div>
@@ -43,7 +55,7 @@ export function AppShell({ articles }: { articles: Article[] }) {
               {SECTIONS.map((section) => (
                 <button
                   key={section.id}
-                  onClick={() => setActiveSection(section.id)}
+                  onClick={() => selectSection(section.id)}
                   className={`cursor-pointer border-b-2 pb-0.5 text-sm transition-colors ${
                     activeSection === section.id
                       ? "border-foreground font-semibold text-foreground"
@@ -58,7 +70,7 @@ export function AppShell({ articles }: { articles: Article[] }) {
         </div>
       </header>
       <main className="bg-background">
-        {activeSection === "news" ? <NewsFeed articles={articles} /> : <MarketSignalFeed articles={articles} />}
+        {activeSection === "news" ? <NewsFeed articles={articles} /> : <CompanyDirectory companies={companies} />}
       </main>
     </div>
   );

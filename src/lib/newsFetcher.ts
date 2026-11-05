@@ -7,7 +7,7 @@ const MAX_AGE_DAYS = 31;
 const keywordRegex = new RegExp(sourcesConfig.keywordFilters.join("|"), "i");
 const rssParser = new Parser();
 
-const escapeRegex = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export const escapeRegex = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const firmRegexes = sourcesConfig.firms.map((firm) => ({
   name: firm,
   regex: new RegExp(`\\b${escapeRegex(firm)}\\b`, "i"),
@@ -63,7 +63,7 @@ function classifyCategory(text: string): Article["category"] {
   return "Private Equity";
 }
 
-function toArticle(input: {
+export function toArticle(input: {
   title: string;
   url: string;
   summary?: string | null;
@@ -212,14 +212,15 @@ async function fetchFromNYT(apiKey: string | undefined, failures: FetchFailure[]
   return results;
 }
 
-async function fetchFromRss(failures: FetchFailure[]): Promise<Article[]> {
+async function fetchFromRss(failures: FetchFailure[], options?: { applyKeywordFilter?: boolean }): Promise<Article[]> {
+  const applyKeywordFilter = options?.applyKeywordFilter ?? true;
   const results: Article[] = [];
   for (const feed of sourcesConfig.rssFeeds) {
     try {
       const parsed = await rssParser.parseURL(feed.url);
       for (const item of parsed.items || []) {
         const haystack = `${item.title || ""} ${item.contentSnippet || item.content || ""}`;
-        if (!feed.skipKeywordFilter && !keywordRegex.test(haystack)) continue;
+        if (applyKeywordFilter && !feed.skipKeywordFilter && !keywordRegex.test(haystack)) continue;
         if (!item.link || !item.title) continue;
         results.push(
           toArticle({
@@ -236,6 +237,12 @@ async function fetchFromRss(failures: FetchFailure[]): Promise<Article[]> {
     }
   }
   return results;
+}
+
+// Unfiltered variant for company-name matching — returns every item from every feed
+// regardless of PE/VC topic relevance, so callers can filter by company name instead.
+export async function fetchAllRssItems(failures: FetchFailure[]): Promise<Article[]> {
+  return fetchFromRss(failures, { applyKeywordFilter: false });
 }
 
 function dedupe(existing: Article[], incoming: Article[]): Article[] {

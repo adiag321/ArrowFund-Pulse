@@ -67,6 +67,8 @@
     "Buyout": "buyout|\\bLBO\\b|leveraged buyout",
     "Take-Private": "take[- ]private|going private",
     "Add-On": "add-on acquisition|bolt-on",
+    "Acquisition": "\\bacqui(?:res?|ring|sition)\\b|\\bM&A\\b",
+    "Merger": "\\bmerger\\b|\\bmerges?\\s+with\\b",
     "Exit": "\\bexit\\b|divests?|sells? its stake|sale of its stake",
     "Recapitalization": "recapitali[sz]ation|\\brecap\\b"
   },
@@ -77,7 +79,8 @@
     "Series B": "series b\\b",
     "Series C": "series c\\b",
     "Series D+": "series [d-h]\\b",
-    "Down Round": "down round"
+    "Down Round": "down round",
+    "Acquisition": "\\bacqui(?:res?|ring|sition)\\b|acqui-hire"
   },
   "firms": [
     "KKR",

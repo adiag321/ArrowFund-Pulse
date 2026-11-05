@@ -1,0 +1,17 @@
+name: Fetch Company News
+
+on:
+  schedule:
+    # Once daily (not hourly, like the general news job) — keeps this batch job's GNews
+    # usage from competing with the hourly job for the shared free-tier daily request cap.
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger fetch-company-news cron endpoint
+        run: |
+          curl -sf -X GET "${{ secrets.DEPLOYMENT_URL }}/api/cron/fetch-company-news" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"

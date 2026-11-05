@@ -1,1 +1,238 @@
 @AGENTS.md
+
+# Project Reference
+
+PE/VC market intelligence app, two tabs: **News** (live article feed) and **Market Signal**
+(static directory of the 100 highest-valued private companies, each with a detail page).
+
+## Tab 1: News (`/`, default tab)
+
+General PE/VC news, continuously refreshed, same data for every visitor.
+
+**Pipeline:** GNews API + NYT API + 9 RSS feeds → `src/lib/newsFetcher.ts` (`runFetch`) →
+dedup/classify/tag → stored as one shared `Article[]` list.
+
+- **Sources config:** `sources.config.json` — GNews/NYT queries, RSS feed URLs, keyword
+  filters, firm names, sector keywords, PE/VC tag regexes (incl. `Acquisition`/`Merger`
+  under `peTags`, `Acquisition` under `vcTags`). Edit this file to add sources or change
+  classification, not the fetcher code.
+- **Classification done per article** (`newsFetcher.ts` `toArticle`): `category` (PE vs VC),
+  `tags` (deal-stage labels), `firms` (named PE/VC firms mentioned), `sector`.
+- **Storage:** `data/news-data.json` locally; **Vercel Blob** (`news-data.json`) in
+  production. Read path: `src/lib/articles.ts` (`getArticles`) — tries Blob first if
+  `BLOB_READ_WRITE_TOKEN` is set, else falls back to the local file.
+- **Update cadence:** hourly, via GitHub Actions (`.github/workflows/fetch-news.yml`, cron
+  `0 * * * *`) → hits `/api/cron/fetch-news` (`src/app/api/cron/fetch-news/route.ts`), which
+  calls `runFetch`, merges with whatever's already in Blob, writes back.
+- **Manual/local run:** `npm run fetch:news` → `scripts/fetch-news.ts`, same `runFetch` logic,
+  writes to the local JSON file instead of Blob.
+- **UI:** `src/components/NewsFeed.tsx` + `FilterSidebar.tsx` (Time Period, Category, Firm,
+  Sector filters, search). Rendered by `AppShell.tsx` when the "News" tab is active.
+  `src/app/page.tsx` is `force-dynamic` so every page load re-reads the latest Blob data.
+
+## Tab 2: Market Signal (`?section=market-signal`)
+
+Directory of 100 companies (static profile data) → click a card → `/companies/[id]` detail
+page (valuation chart, funding rounds, revenue, About, **and that company's own news feed**).
+
+- **Company list:** `data/companies.json` (id, name, valuation, sector, region, description —
+  one-time Yahoo Finance snapshot, captured date in `COMPANIES_AS_OF`, `src/lib/companies.ts`).
+  `id`/`name`/`sector`/`region`/`description` are static; `valuation`/`valuationUsd` **auto-sync**
+  to `consensusValuationUsd` whenever a valuation signal fires (see Valuation Auto-Update) so
+  the Market Signal grid card never drifts from the detail page's number. Read via
+  `getAllCompanies()` (Blob first, local fallback) from `src/app/page.tsx`, passed down through
+  `AppShell` → `CompanyDirectory`; the plain `companies` export stays the static list, used
+  where only the id roster matters (`generateStaticParams`, the cron route's company loop).
+- **Company detail data:** `data/company-details.json` (funding rounds, revenue, About
+  copy — hand-researched, no fabricated numbers). Read via `src/lib/companyDetails.ts`
+  (`getCompanyDetail`, `getAllCompanyDetails`) — Blob first (`company-details.json`) if
+  `BLOB_READ_WRITE_TOKEN` is set, else the local file. `consensusValuationUsd`/`consensusAsOf`
+  (→ Illustrative Price), `lastRoundValuationUsd`/`lastRoundLabel`/`lastRoundDate`, and
+  `fundingRounds` **auto-update** — see Valuation Auto-Update below. `revenue` and
+  `aboutParagraphs` stay hand-researched/static (no reliable free signal for either).
+- **Company-specific news** (the part that *does* refresh) — see below.
+- **UI:** `CompanyDirectory.tsx` (grid + Industry filter + search) → `CompanyCard.tsx` →
+  `/companies/[id]/page.tsx` (`generateStaticParams` over all 100 ids, `revalidate = 3600`
+  — ISR, so the page itself rebuilds at most hourly to pick up new company news without a
+  full redeploy).
+
+### Company news (per-company, inside each detail page)
+
+Three independent fetch tracks, one shared merge, because each source has a different quota:
+
+```
+┌─────────────┐   ┌──────────────┐   ┌─────────────┐
+│  RSS track  │   │ GNews track  │   │  NYT track  │
+│  free, no   │   │ 100 req/day  │   │ ~13s/req,   │
+│  quota      │   │ free tier    │   │ small quota │
+│             │   │              │   │             │
+│ ALL 100     │   │ 30 companies │   │ 3 companies │
+│ companies,  │   │ per run,     │   │ per run,    │
+│ every run   │   │ rotating     │   │ rotating    │
+│             │   │ cursor       │   │ cursor      │
+└──────┬──────┘   └──────┬───────┘   └──────┬──────┘
+       │                 │                  │
+       └─────────────────┴──────────────────┘
+                          │
+              merge into existingNews[id]
+              (mergeAndCapArticles — dedup,
+               365-day lookback, cap 10/company)
+                          │
+                          ▼
+              Vercel Blob: company-news.json
+              (data/company-news.json locally)
+```
+
+- **Logic:** `src/lib/companyNewsFetcher.ts` — `fetchGNewsForCompany`, `fetchNYTForCompany`,
+  `matchRssForCompany` (matches the shared RSS pool by company name **in the headline only**,
+  so a passing mention doesn't count), `mergeAndCapArticles`.
+- **Cron route:** `src/app/api/cron/fetch-company-news/route.ts`. Runs the RSS track against
+  all 100 companies every invocation (free). Runs GNews/NYT against a batch picked from a
+  rotating cursor stored in Blob (`company-news-cursor.json`, `company-news-nyt-cursor.json`)
+  — a full GNews rotation takes ~4 daily runs, a full NYT rotation ~34 runs. Each run merges
+  into whatever's already stored, so one track never erases another's results.
+- **Update cadence:** daily, via GitHub Actions (`.github/workflows/fetch-company-news.yml`,
+  cron `0 6 * * *`) → hits `/api/cron/fetch-company-news`.
+- **Manual/local run:** `tsx scripts/fetch-company-news.ts <company-id> [...]` — one-shot,
+  all tracks, for specific companies, writes to the local JSON file.
+- **Read path:** `src/lib/companyNews.ts` (`getCompanyNews(id)`) — Blob first if
+  `BLOB_READ_WRITE_TOKEN` is set, else local file. Called from `/companies/[id]/page.tsx`.
+
+### Valuation + revenue auto-update (no new API calls)
+
+At the end of every `fetch-company-news` cron run, each company's full (already-fetched)
+article list is re-scanned for a valuation/funding/revenue signal — this costs nothing extra,
+it just reads text that was already pulled down for the news sections above.
+
+- **Logic:** `src/lib/valuationSignals.ts` (valuation + funding rounds) and
+  `src/lib/revenueSignals.ts` (ARR/revenue) — same pattern in both: `evaluateValuationMention`/
+  `extractRevenueSignal` to detect, `applyValuationSignal`/`applyRevenueSignal` to write,
+  `scanAndApplyValuationSignals`/`scanAndApplyRevenueSignals` to loop over every company —
+  shared by the cron route **and** the local manual script (`scripts/fetch-company-news.ts`),
+  so the same logic runs whether you're testing locally or deployed.
+- **What triggers a signal:** the company name must appear in the article **headline**, and a
+  dollar figure must sit next to an explicit phrase — valuation: "valued at $X", "$X billion
+  valuation", "now worth $X", "valuation jumps/rises/climbs/soars to $X"; revenue: "$X ARR",
+  "ARR of $X", "$X in (annualized) revenue", "revenue of/hits/reaches $X". Headline is checked
+  **before** the body, so a body aside ("...was valued at $5B a year ago") doesn't win over
+  the headline's current figure just by matching an earlier pattern.
+- **Sanity gate:** the parsed number must be within 0.3x–4x of the company's current
+  `consensusValuationUsd` (or latest `revenue[].amountUsd`, if any exists yet). Outside that
+  band, the signal is **dropped**, never clamped or guessed — almost always means the regex
+  caught an unrelated dollar figure in the same article. Valuation near-misses (name matched,
+  phrase matched, but ratio failed) are logged separately instead of silently vanishing — see
+  below.
+- **What it writes:** `consensusValuationUsd`/`consensusAsOf`; `fundingRounds` (appended,
+  tagged `source: "auto-detected"` + `sourceUrl`) + `lastRoundValuationUsd`/`lastRoundLabel`/
+  `lastRoundDate` when the text also names a round ("Series B", "Seed"...) and a funding verb
+  ("raises", "closes"...); `revenue[]` (appended, same `source`/`sourceUrl` tagging, `note`
+  doubles as the methodology tag `EfficiencyTabs.tsx` already reads for "Run-rate" vs
+  "Actual"). Only moves dates/values **forward in time** — an older figure than what's already
+  on file is ignored. `companies.json`'s `valuationUsd`/`valuation` sync to the new
+  `consensusValuationUsd` in the same run (see Market Signal section above).
+- **What it deliberately does NOT touch:** `totalFundingUsd`/`totalFundingNote` and
+  `aboutParagraphs` — correctly recomputing a running total requires knowing which historical
+  rounds had disclosed vs. undisclosed raise amounts, which is exactly the fabrication-risk
+  area that burned a manual merge earlier in this project. Those stay manual.
+- **Idempotent:** `applyValuationSignal`/`applyRevenueSignal` return the exact same object
+  reference when nothing actually changes (duplicate round/point, stale date, identical
+  value), so re-scanning the same stored articles on every cron run is a no-op — it only
+  writes to Blob and the audit log when something genuinely new is found.
+- **Provenance in the UI:** auto-detected funding rounds show an "Auto-detected" badge in the
+  `CompanyPriceChart.tsx` hover tooltip and as a methodology tag in `EfficiencyTabs.tsx`'s
+  valuation-history table (via `PricePoint.source`/`YearlyValuationPoint.source`, threaded
+  through `src/lib/pricing.ts`).
+- **Audit trail, surfaced in the UI:** every applied change is appended to Vercel Blob
+  `valuation-updates-log.json` (valuation/funding) or `revenue-updates-log.json` (revenue) —
+  company, old → new value, source article URL, timestamp, capped at 500 entries each. Read
+  via `src/lib/valuationAuditLog.ts` (`getValuationAuditLog`, `getRevenueAuditLog`, Blob-first/
+  local-fallback) and rendered on the company page by `ValuationUpdates.tsx`, right under the
+  price-summary card — every entry links back to the exact article that triggered it.
+- **Near-miss log:** `valuation-near-misses-log.json` (Blob-only) — a plausible-looking
+  valuation mention that failed the sanity gate, so a genuinely-missed update stays visible
+  for manual review instead of disappearing. Deduped by `(companyId, sourceUrl)` via
+  `dedupeNearMisses` so a recurring stale article doesn't get re-logged every run.
+
+## File Map
+
+```
+data/
+  news-data.json          General News tab feed (local fallback; Blob in prod)
+  company-news.json       Per-company news, keyed by company id (local fallback; Blob in prod)
+  companies.json           100 companies — valuation/valuationUsd auto-sync (local fallback;
+                            Blob in prod); id/name/sector/region/description stay static
+  company-details.json     100 companies — bootstrap snapshot (local fallback; Blob in prod,
+                            auto-updated by valuationSignals/revenueSignals — see above)
+
+  (Blob-only in prod; written locally too when using scripts/fetch-company-news.ts)
+  valuation-updates-log.json      Audit trail of auto-applied valuation/funding changes
+  valuation-near-misses-log.json  Plausible valuation mentions that failed the sanity gate
+  revenue-updates-log.json        Audit trail of auto-applied revenue/ARR changes
+
+sources.config.json        GNews/NYT queries + RSS feeds + keyword/firm/sector/tag rules (News tab only)
+
+src/lib/
+  newsFetcher.ts            General News tab fetch + classification logic
+  articles.ts               Read path for News tab (Blob → local fallback)
+  companyNewsFetcher.ts      Per-company news fetch logic (RSS/GNews/NYT tracks, merge)
+  companyNews.ts             Read path for per-company news (Blob → local fallback)
+  companies.ts               Static `companies` export + Blob-aware `getAllCompanies()`
+  companyDetails.ts          Read path for company details (Blob → local fallback)
+  valuationSignals.ts        Extracts + applies valuation/funding signals from article text
+  revenueSignals.ts          Extracts + applies ARR/revenue signals, same safety pattern
+  valuationAuditLog.ts       Read path for the three audit/near-miss logs above
+  pricing.ts                 Implied-price helpers for the valuation chart (carries `source`
+                              provenance through PricePoint/YearlyValuationPoint)
+
+src/app/
+  page.tsx                   News tab entry (force-dynamic; also loads getAllCompanies())
+  companies/[id]/page.tsx    Company detail page (ISR, revalidate hourly)
+  api/cron/fetch-news/route.ts           Hourly cron target — News tab
+  api/cron/fetch-company-news/route.ts   Daily cron target — news + valuation/revenue signals
+
+scripts/
+  fetch-news.ts              Manual local runner — News tab
+  fetch-company-news.ts      Manual local runner — per-company news + signal extraction
+
+.github/workflows/
+  fetch-news.yml              Hourly trigger → /api/cron/fetch-news
+  fetch-company-news.yml      Daily trigger → /api/cron/fetch-company-news
+
+src/components/
+  AppShell.tsx                Tab switcher (News / Market Signal), reads ?section= from URL,
+                               takes `companies` as a prop (sourced from getAllCompanies())
+  NewsFeed.tsx, FilterSidebar.tsx     News tab UI
+  CompanyDirectory.tsx, CompanyCard.tsx, SearchInput.tsx   Market Signal tab UI
+  CompanyPriceChart.tsx, EfficiencyTabs.tsx                Company detail page charts
+  ValuationUpdates.tsx                                     Auto-detected-updates audit panel
+  CompanyNewsList.tsx                                      Per-company news list (NEW tag, tags)
+```
+
+## Data Flow (top level)
+
+```
+GitHub Actions (cron)
+   ├─ hourly ──► /api/cron/fetch-news ──► newsFetcher.runFetch ──► Blob: news-data.json ──► News tab
+   └─ daily  ──► /api/cron/fetch-company-news
+                   ├─► companyNewsFetcher (RSS/GNews/NYT) ──► Blob: company-news.json ──► "Company News" section
+                   ├─► valuationSignals (re-scans those same articles, no new API calls)
+                   │      ──► Blob: company-details.json ──► Illustrative Price / Last Round / funding timeline
+                   │      ──► Blob: companies.json (valuationUsd/valuation synced) ──► Market Signal grid card
+                   │      ├─► Blob: valuation-updates-log.json (audit trail) ──► ValuationUpdates.tsx
+                   │      └─► Blob: valuation-near-misses-log.json (sanity-gate rejects, for review)
+                   └─► revenueSignals (same articles again, same safety pattern)
+                          ──► Blob: company-details.json (revenue[] appended)
+                          └─► Blob: revenue-updates-log.json (audit trail) ──► ValuationUpdates.tsx
+
+Hand-populated bootstrap (no job writes these directly — Blob takes over once the cron does)
+   data/companies.json, data/company-details.json ──► id/name/sector/region/description,
+      aboutParagraphs, totalFundingUsd stay manual forever; everything else above auto-updates
+```
+
+## Env vars (`.env.local`)
+
+`GNEWS_API_KEY`, `NYT_API_KEY` — fetch quotas (GNews: 100 req/day free tier; NYT: free tier,
+~13s between requests to stay under rate limit). `BLOB_READ_WRITE_TOKEN` — enables
+Vercel Blob reads/writes; without it the app falls back to the local `data/*.json` files.
+`CRON_SECRET` — Bearer token the cron routes require. `DEPLOYMENT_URL` — used by the GitHub
+Actions workflows to know which deployment to hit.

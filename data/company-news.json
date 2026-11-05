@@ -1,0 +1,1659 @@
+{
+  "openai": [
+    {
+      "id": "eb24bff67955e7ce",
+      "title": "AMD’s OpenAI, Meta chip deals trigger $1B Q3 charge",
+      "url": "https://www.manilatimes.net/2026/11/05/business/foreign-business/amds-openai-meta-chip-deals-trigger-1b-q3-charge/2462037",
+      "summary": "SAN FRANCISCO — Advanced Micro Devices’ strategy of offering stakes in its future success to major AI customers OpenAI and Meta Platforms in exchange for big chip commitments is beginning to leave a sizable imprint on its profits.",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-11-04T16:10:00.000Z",
+      "fetchedAt": "2026-11-05T04:28:03.007Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "049f0818282ab399",
+      "title": "Researchers Uncover Prompt Adware Hidden in OpenAI Codex Jailbreak Toolkit",
+      "url": "https://thehackernews.com/2026/11/researchers-uncover-prompt-adware.html",
+      "summary": "Haiou jailbreak modifies OpenAI Codex instructions to inject persistent ads for a third-party LLM gateway into agent responses.",
+      "sourceName": "The Hacker News",
+      "publishedAt": "2026-11-04T16:06:00.000Z",
+      "fetchedAt": "2026-11-05T04:28:03.007Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "c834241d3d8f3c24",
+      "title": "Taking On Microsoft's GitHub? Why OpenAI Is Buying A Startup Whose Tech Already Powers Codex",
+      "url": "https://www.ndtvprofit.com/technology/taking-on-microsoft-s-github-why-openai-is-buying-a-startup-whose-tech-already-powers-codex-12283759",
+      "summary": "Microsoft owns close to a quarter of OpenAI. The two partner closely, and compete in plenty of areas too, which in the AI business is hardly unusual anymore.",
+      "sourceName": "NDTV Profit",
+      "publishedAt": "2026-11-04T15:54:41.000Z",
+      "fetchedAt": "2026-11-05T04:28:03.007Z",
+      "sector": "Tech",
+      "category": "Venture Capital"
+    },
+    {
+      "id": "af30d1011ca4a48b",
+      "title": "OpenAI is acquiring software startup Pierre Computer Company.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1026315/openai-is-acquiring-software-startup-pierre-computer-company",
+      "summary": "OpenAI has already integrated tools from Pierre — the startup behind the AI-focused repository Code Storage — into its AI coding platform, Codex. The acquisition will help Codex “connect the code a company ships with the decisions its people make,” OpenAI says.\n[Link: OpenAI to acquire Pierre Computer Company, Inc. | https://openai.com/index/openai-to-acquire-pierre/ | OpenAI]",
+      "sourceName": "The Verge",
+      "publishedAt": "2026-11-04T15:19:31.000Z",
+      "fetchedAt": "2026-11-05T04:28:03.007Z",
+      "sector": "Tech",
+      "category": "Venture Capital"
+    },
+    {
+      "id": "970bdb5f10092797",
+      "title": "What Makes India ChatGPT's Biggest Market? OpenAI's Sam Altman Shares His Take With Raj Shamani",
+      "url": "https://www.ndtvprofit.com/technology/what-makes-india-chatgpts-biggest-market-openais-sam-altman-shares-his-take-with-raj-shamani-12283531",
+      "summary": "India now has more ChatGPT users than the US, OpenAI CEO Sam Altman told podcaster Raj Shamani, crediting the \"builder energy\" of Indian users.",
+      "sourceName": "NDTV Profit",
+      "publishedAt": "2026-11-04T14:43:02.000Z",
+      "fetchedAt": "2026-11-05T04:28:03.007Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "10bb9eb4e84f85cc",
+      "title": "Sam Altman on India’s AI opportunity, OpenAI’s growth and why he regrets not owning equity",
+      "url": "https://www.financialexpress.com/business/news/sam-altman-on-indias-ai-opportunity-openais-growth-and-why-he-regrets-not-owning-equity/4377125/",
+      "summary": "OpenAI CEO Sam Altman highlights India's optimism towards AI, surpassing the US as OpenAI's largest market. He discusses AI adoption, power concentration concerns, and his unique leadership role.",
+      "sourceName": "The Financial Express",
+      "publishedAt": "2026-11-04T14:27:28.000Z",
+      "fetchedAt": "2026-11-05T04:28:03.007Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "c64d19fa0032f9ce",
+      "title": "OpenAI-backed Thrive Holdings acquires ADT",
+      "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
+      "summary": "OpenAI-backed Thrive Holdings is buying ADT in a $15.3 billion deal, with plans to bring AI to the home security business.",
+      "sourceName": "TechCrunch Venture",
+      "publishedAt": "2026-10-29T19:56:19.000Z",
+      "fetchedAt": "2026-11-05T04:28:01.257Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "anthropic": [
+    {
+      "id": "b66a381b98bfab3e",
+      "title": "Anthropic reportedly made a licensing deal with the Associated Press.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1027173/anthropic-reportedly-made-a-licensing-deal-with-the-associated-press",
+      "summary": "The deal, Anthropic’s first with a publication, was struck ahead of the midterms, Adweek reports. Thanks to the deal, if you “opened Claude on Election Night and asked it for an update on the latest polling data, you would have been treated to a novel sight: up-the-minute information, provided by and attributed to the Associated Press,” according to the publication.\n[Link: Anthropic Strikes Its Fi",
+      "sourceName": "The Verge",
+      "publishedAt": "2026-11-05T01:08:03.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.543Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "75de4ca074840806",
+      "title": "Cat Wu Joins OpenAI From Anthropic in Huge Product",
+      "url": "https://www.businessinsider.com/cat-wu-joins-openai-from-anthropic-product-lead-coup-2026-11",
+      "summary": "Cat Wu left Anthropic last week after becoming one of the company's highest-profile product managers and is now joining rival OpenAI.",
+      "sourceName": "Business Insider",
+      "publishedAt": "2026-11-05T00:57:29.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.543Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "76a3a0fc65eae038",
+      "title": "Anthropic Strikes Its First Licensing Deal, With the AP, for Election Coverage",
+      "url": "https://www.adweek.com/media/anthropic-licensing-deal-ap-election/",
+      "summary": "The arrangement marks the first time the artificial intelligence firm has paid a digital news publisher to license its content.",
+      "sourceName": "Adweek",
+      "publishedAt": "2026-11-05T00:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.543Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "ae06ddd4f7c2898c",
+      "title": "Aswath Damodaran trims his Anthropic IPO valuation to $1.45 trillion; Dean of valuation explains why",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/aswath-damodaran-trims-his-anthropic-ipo-valuation-to-1-45-trillion-dean-of-valuation-explains-why/articleshow/135541731.cms",
+      "summary": "Valuation expert Aswath Damodaran has lowered Anthropic's estimated worth to $1.45 trillion, citing concerns over governance, regulatory hurdles, infrastructure costs and profitability. He also outlined four investment strategies to manage uncertainty surrounding the AI company's potential IPO.",
+      "sourceName": "The Economic Times",
+      "publishedAt": "2026-11-04T14:06:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.543Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "35fa1e7b01a597d6",
+      "title": "Terawulf gets credit backstop from Google for Anthropic data center project",
+      "url": "https://www.marketscreener.com/news/terawulf-gets-credit-backstop-from-google-for-anthropic-data-center-project-ce785fdfda8ff62c",
+      "summary": "Data-center developer Terawulf\nsaid on Wednesday it has secured a credit backstop\nagreement with Alphabet's Google to support the\nfinancing for its $19 billion data center lease commitment...",
+      "sourceName": "MarketScreener",
+      "publishedAt": "2026-11-04T13:44:19.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.543Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "216ea75dbe5eb531",
+      "title": "Anthropic Is Racing to Obtain the A.I. Boom’s Most Vital Resource",
+      "url": "https://www.nytimes.com/2026/11/02/technology/anthropic-ai-computing-power.html",
+      "summary": "The company went on a deal spree with tech giants, former crypto miners and others to gain computing power to further its artificial intelligence ambitions.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-11-02T15:08:36.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.455Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "a20c05f2b425e9f4",
+      "title": "Anthropic Reveals Surging Revenue in Third Quarter as I.P.O. Approaches",
+      "url": "https://www.nytimes.com/2026/11/02/business/anthropic-earnings-ai.html",
+      "summary": "The A.I. company’s quarterly revenue totaled $17 billion, 12 times as high as the same quarter last year, while its net loss totaled $23 billion.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-11-02T15:07:55.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.455Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "516179760e077568",
+      "title": "Blackstone flags potential junk rating for Anthropic after IPO",
+      "url": "https://privateequitywire.com/news/blackstone-flags-potential-junk-rating-for-anthropic-after-ipo",
+      "summary": "Blackstone has told investors that Anthropic may receive a sub-investment-grade credit rating after its planned IPO, revising earlier expectations and potentially raising the AI company’s financing costs, according to a report by the Financial Times.\nThe private capital manager communicated the revised outlook to investors in Anthropic’s $63bn chip financing transaction, Project North Star. Blacks",
+      "sourceName": "Private Equity Wire",
+      "publishedAt": "2026-11-02T10:14:22.000Z",
+      "fetchedAt": "2026-11-05T15:02:25.912Z",
+      "firms": [
+        "Blackstone"
+      ],
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "cfa3c8079736bd75",
+      "title": "Opinion | Anthropic’s IPO Will Be a National-Security Win for Taiwan",
+      "url": "https://www.wsj.com/opinion/anthropics-ipo-will-be-a-national-security-win-for-taiwan-029888b5?mod=rss_markets_main",
+      "summary": "Reliance on the island for AI chip production puts it among America’s top foreign policy interests.",
+      "sourceName": "WSJ Markets",
+      "publishedAt": "2026-10-29T17:14:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:26.920Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "b03fd78ca0bc1f6d",
+      "title": "Elizabeth Warren Demands Answers From Anthropic on ‘Existential’ Risks",
+      "url": "https://www.wsj.com/finance/regulation/elizabeth-warren-demands-answers-from-anthropic-on-existential-risks-5362f009?mod=rss_markets_main",
+      "summary": "The Democratic senator is “deeply troubled” by risks the AI giant raised in its IPO paperwork and wants answers to a long list of questions before the company’s IPO.",
+      "sourceName": "WSJ Markets",
+      "publishedAt": "2026-10-28T09:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:26.920Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "databricks": [
+    {
+      "id": "17bcb86fbde88285",
+      "title": "AIMG® Sizes AI Governance Platforms Market at $12.5 Billion by 2030; Microsoft, Databricks and Salesforce Top AI LeaderMap®",
+      "url": "https://www.prnewswire.co.uk/news-releases/aimg-sizes-ai-governance-platforms-market-at-12-5-billion-by-2030-microsoft-databricks-and-salesforce-top-ai-leadermap-302929578.html",
+      "summary": "/PRNewswire/ -- AI Markets Group (AIMG) today published AI Governance Platforms, a Special Report sizing the market for software that approves, constrains and...",
+      "sourceName": "PR Newswire UK",
+      "publishedAt": "2026-11-04T17:53:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:29.197Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "98a708b326157082",
+      "title": "Databricks and SAP expand their deal to put AI on SAP data",
+      "url": "https://thenextweb.com/news/databricks-and-sap-expand-their-deal-to-put-ai-on-sap-data",
+      "summary": "Databricks will bring Genie, Lakeflow, Unity Gateway and Lakebase to SAP Databricks, as SAP adds a new way to reach data stored in its business software.",
+      "sourceName": "TNW",
+      "publishedAt": "2026-10-30T23:12:34.000Z",
+      "fetchedAt": "2026-11-05T15:02:29.197Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "cc4962771a2e16de",
+      "title": "Databricks grows 100% in India, outpaces global growth rate of 80%",
+      "url": "https://www.thehindubusinessline.com/info-tech/databricks-india-growth-outpaces-global-rate-amid-rising-enterprise-ai-adoption/article71584677.ece",
+      "summary": "Databricks is growing 100% year-on-year in India, driven by enterprise AI adoption, demand for data control and cost management, with nearly 1,000 employees.",
+      "sourceName": "The Hindu Business Line",
+      "publishedAt": "2026-10-29T09:48:33.000Z",
+      "fetchedAt": "2026-11-05T15:02:29.197Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "d88bd0c1c031e571",
+      "title": "Snowflake and Databricks CEOs debate growth and AI; reactions follow",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/snowflake-and-databricks-ceos-debate-growth-and-ai-reactions-follow/articleshow/135296930.cms",
+      "summary": "Sridhar Ramaswamy of Snowflake voiced concerns on social media questioning Databricks’ impressive 80% growth rate. He sought clarity on crucial aspects like free cash flow, obligations, and adjusted margins. In response, Databricks CEO Ali Ghodsi acknowledged their competitive dynamics while suggesting a collaborative potential. This dialogue sparked varied reactions, underscoring the complexities",
+      "sourceName": "The Economic Times",
+      "publishedAt": "2026-10-29T08:16:55.000Z",
+      "fetchedAt": "2026-11-05T15:02:29.197Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "aec9de03b849dcf2",
+      "title": "‘You’re Not Doing This AI Stuff,’ Databricks CEO Tells Snow",
+      "url": "https://analyticsindiamag.com/ai-news/youre-not-doing-this-ai-stuff-databricks-ceo-tells-snowflake",
+      "summary": "Ali Ghodsi claims its AI platform has helped customers cut token spending by 30% even as usage increased, while Snowflake’s CEO seeks greater transparency on re",
+      "sourceName": "Analytics India Magazine",
+      "publishedAt": "2026-10-29T05:47:11.000Z",
+      "fetchedAt": "2026-11-05T15:02:29.197Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "86b2ba1e58cf8345",
+      "title": "Magic EdTech Joins the Databricks Brickbuilder Partner Network to Help Educational Organizations Unify Data for Analytics and AI",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/magic-edtech-joins-the-databricks-brickbuilder-partner-network-to-help-educational-organizations-unify-data-for-analytics-and-ai/",
+      "summary": "The consulting partner relationship will help EdTech companies, publishers, and higher educational institutions connect fragmented data and build governed",
+      "sourceName": "The Expositor",
+      "publishedAt": "2026-10-28T14:15:42.000Z",
+      "fetchedAt": "2026-11-05T15:02:29.198Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "stripe": [
+    {
+      "id": "2cf4cafe4754bdfa",
+      "title": "Stripe offers US stablecoin payouts to wallets in 160+ markets",
+      "url": "https://crypto.news/stripe-us-stablecoin-payouts-160-markets/",
+      "summary": "Stripe offers US businesses stablecoin payouts to wallets in 160+ markets, supporting USDC and OUSD, with New York excluded from the public preview.",
+      "sourceName": "Crypto News",
+      "publishedAt": "2026-11-04T21:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:30.843Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "b8af9c3819466fcc",
+      "title": "Stripe’s Patrick Collison on front line of billionaires’ war against wealth tax - The Irish Times",
+      "url": "https://www.europesays.com/3347688/",
+      "summary": "Every Tuesday for the last few months, two dozen of the world’s richest people or their advisers hop on to a conference call and plan for war.",
+      "sourceName": "EUROPE SAYS",
+      "publishedAt": "2026-11-02T09:00:05.000Z",
+      "fetchedAt": "2026-11-05T15:02:30.843Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "1382e53a4c7c242b",
+      "title": "Stripe’s Patrick Collison is on the front line of billionaires’ war against wealth tax",
+      "url": "https://www.irishtimes.com/business/2026/11/02/stripes-patrick-collison-is-on-the-front-line-of-billionaires-war-against-wealth-tax/",
+      "summary": "Irish tech entrepreneur has donated $33m to campaign to defeat proposal on Tuesday’s ballot",
+      "sourceName": "The Irish Times",
+      "publishedAt": "2026-11-02T05:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:30.843Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "75dbd2f39395c37a",
+      "title": "Allium security breach disrupts services used by Visa, Stripe, Coinbase",
+      "url": "https://crypto.news/allium-security-breach-api-keys-platform-recovery/",
+      "summary": "Allium confirms unauthorized access to its systems, revokes API keys and restores core services as the blockchain data provider investigates the breach.",
+      "sourceName": "Crypto News",
+      "publishedAt": "2026-10-29T04:34:51.000Z",
+      "fetchedAt": "2026-11-05T15:02:30.843Z",
+      "category": "Private Equity"
+    }
+  ],
+  "anduril-industries": [],
+  "ramp": [
+    {
+      "id": "d204355086568fc4",
+      "title": "VIDEO: Police with guns drawn run between cars on Ohio Street ramp",
+      "url": "https://www.nbcchicago.com/news/local/video-police-with-guns-drawn-run-between-cars-on-exit-ramp-into-river-north/4012610/",
+      "summary": "Police officers with guns drawn could be seen running between cars on an expressway exit ramp into River North on Wednesday, video showed.",
+      "sourceName": "NBC 5 Chicago",
+      "publishedAt": "2026-11-05T01:33:11.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.635Z",
+      "tags": [
+        "Exit"
+      ],
+      "category": "Private Equity"
+    },
+    {
+      "id": "8c11e0d225ea8000",
+      "title": "Landslide sparks fears in Irish government that Trump could ramp up foreign policy aggression",
+      "url": "https://www.thejournal.ie/irish-government-fears-trump-foreign-policy-aggression-7214990-Nov2026/",
+      "summary": "The Irish government is taking a broadly cautious approach to the Democratic win.",
+      "sourceName": "TheJournal.ie",
+      "publishedAt": "2026-11-04T17:23:42.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.635Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5d67aaf773b67704",
+      "title": "Lakers need to ramp up defensive intensity to level only reached without Luka Doncic",
+      "url": "https://lakeshowlife.com/lakers-need-to-ramp-up-defensive-intensity-to-level-only-reached-without-luka-doncic",
+      "summary": "The Los Angeles Lakers discovered in their second meeting with the Clippers that defensive intensity leads to a lot of good things.",
+      "sourceName": "Lake Show Life",
+      "publishedAt": "2026-11-04T17:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.635Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5bdaab746543bc0b",
+      "title": "Man Utd ramp up interest in signing €50m-rated Serie A defender who could usurp Martinez - Exclusive",
+      "url": "https://www.teamtalk.com/manchester-united/jacobo-ramon-update-united-join-race-como-star",
+      "summary": "Manchester United are firmly in the race to sign Como defender Jacobo Ramon, with their scouting of the defender set to intensify following his impressive performance against the Red Devils.",
+      "sourceName": "Teamtalk.com",
+      "publishedAt": "2026-11-04T15:05:12.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.635Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "0753dc1bcea6d6da",
+      "title": "Vasai Vegetable Market Turns Into Fashion Runway As Models Walk The Ramp Showcasing Fresh Vegetables",
+      "url": "https://www.freepressjournal.in/mumbai/vasai-vegetable-market-turns-into-fashion-runway-as-models-walk-the-ramp-showcasing-fresh-vegetables",
+      "summary": "A fashion walk inside Vasai West",
+      "sourceName": "Free Press Journal",
+      "publishedAt": "2026-11-04T14:21:18.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.636Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "8febf5e2bafe48d3",
+      "title": "NH-48 traffic hit as Maharashtra sugarcane farmers ramp up protest",
+      "url": "https://indianexpress.com/article/cities/pune/mumbai-bengaluru-highway-traffic-sugarcane-farmers-protest-10950597/",
+      "summary": "The sugarcane growers are demanding an initial payment of Rs 4,500 per tonne for sugarcane, calling it a fair price for their produce.",
+      "sourceName": "The Indian Express",
+      "publishedAt": "2026-11-04T10:48:08.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.636Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "3e854ecae249984e",
+      "title": "Republicans Ramp Up Investigation Into Democratic Plan to Pack Alaska’s Ballot",
+      "url": "https://www.nytimes.com/2026/10/29/us/politics/alaska-dan-sullivan-peltola-ballot-investigation-trump.html",
+      "summary": "The Justice Department issued subpoenas, a House oversight committee sought interviews and the state opened its own inquiry into a Democratic plan to recruit a spoiler into a Senate race.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-10-30T01:05:04.000Z",
+      "fetchedAt": "2026-11-05T15:02:34.811Z",
+      "category": "Private Equity"
+    }
+  ],
+  "neuralink": [
+    {
+      "id": "85bf4f9052ff68e8",
+      "title": "Neuralink’s China rival targets obesity With ‘electronic’ GLP-1",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/04/neuralinks-china-rival-targets-obesity-with-electronic-glp-1",
+      "summary": "Chinese neurotechnology firm BrainCo is developing a wearable device that it says could suppress appetite by stimulating the brain.",
+      "sourceName": "The Star",
+      "publishedAt": "2026-11-04T02:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.052Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "04f0b05bd2e5bc47",
+      "title": "Elon Musk reveals names of first two products that his neurotechnology company Neuralink will launch",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-reveals-names-of-first-two-products-that-his-neurotechnology-company-neuralink-will-launch/articleshow/135403017.cms",
+      "summary": "Elon Musk has officially revealed the names of the first two commercial products under development at his brain-computer interface venture, Neuralink:",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-10-31T13:51:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5ba576d81deddb0d",
+      "title": "Musk: Neuralink’s Musk says Blindsight could let the blind see, pending regulatory nod",
+      "url": "https://www.malaymail.com/news/tech-gadgets/2026/10/31/musk-neuralinks-musk-says-blindsight-could-let-the-blind-see-pending-regulatory-nod/241401",
+      "summary": "WASHINGTON, Oct 31 — US entrepreneur Elon Musk said yesterday that his company, Neuralink, had unveiled a new product called Blindsight, designed to allow people who have lost...",
+      "sourceName": "Malay Mail",
+      "publishedAt": "2026-10-31T13:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "3259c690eb26ef61",
+      "title": "Neuralink Working On Technologies That Could Alter How People Perceive And Interact, Says Elon Musk",
+      "url": "https://www.ndtvprofit.com/technology/neuralink-working-on-technologies-that-could-alter-how-people-perceive-and-interact-says-elon-musk-12258389",
+      "summary": "Neuralink engineers held a 72-hour hackathon with a speech restoration study participant to prototype features for thought-based communication.",
+      "sourceName": "NDTV Profit",
+      "publishedAt": "2026-10-30T10:44:28.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "3fe69b4d35d1acd9",
+      "title": "Elon Musk predicts Neuralink could change how the brain controls body movements in coming years",
+      "url": "https://www.firstpost.com/tech/elon-musk-predicts-neuralink-could-change-how-the-brain-controls-body-movements-in-coming-years-14056553.html",
+      "summary": "Elon Musk believes advances in brain-computer interface technology could eventually help people with paralysis walk and use their hands again. The billionaire says scientists may be able to bypass damaged communication pathways between the brain and limbs, potentially opening new possibilities for people who have lost their ability to move.",
+      "sourceName": "Firstpost",
+      "publishedAt": "2026-10-30T09:05:03.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f793b54f63895f98",
+      "title": "Neuralink unveils ‘Telepathy’, ‘Blindsight’: Musk explains how they help with motion, eyesight",
+      "url": "https://www.financialexpress.com/life/technology-neuralink-unveils-telepathy-blindsight-musk-explains-how-they-help-with-motion-eyesight-4373040/",
+      "summary": "Neuralink unveils Telepathy and Blindsight, advanced brain-computer interfaces designed to restore motor control and vision. Telepathy enables digital control via brain signals, while Blindsight aims to restore sight through cortical implants.",
+      "sourceName": "The Financial Express",
+      "publishedAt": "2026-10-30T08:53:19.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "4672edb9f11c0679",
+      "title": "Elon Musk Teases Blindsight As Neuralink’s Second Product; Will It Cure Blindness?",
+      "url": "https://in.mashable.com/science/115554/elon-musk-teases-blindsight-as-neuralinks-second-product-will-it-cure-blindness",
+      "summary": "Will Neuralink help restore vision loss in patients born with the malady? The latest from Elon Musk's firm is awaiting regulatory approval.",
+      "sourceName": "Mashable India",
+      "publishedAt": "2026-10-30T08:44:28.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "6f4c4b15a657034e",
+      "title": "Control computers with your thoughts: Elon Musk reveals Neuralink’s first product, telepathy",
+      "url": "https://www.businesstoday.in/technology/news/story/control-computers-with-your-thoughts-elon-musk-reveals-neuralinks-first-product-telepathy-564720-2026-10-30",
+      "summary": "Elon Musk has introduced Neuralink's first consumer product, Telepathy, which allows users to interact with computers through brain signals alone. This breakthrough aims to enhance communication speed and assist people with paralysis.",
+      "sourceName": "Business Today",
+      "publishedAt": "2026-10-30T07:09:06.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5142471b825bbd7c",
+      "title": "Elon Musk unveils Neuralink’s ‘life-changing’ Telepathy, Blindsight brain implants",
+      "url": "https://www.thenews.com.pk/latest/1421835-elon-musk-unveils-neuralinks-life-changing-telepathy-blindsight-brain-implants",
+      "summary": "Elon Musk has unveiled Neuralink’s two brain implants with life-changing potential that could help people see and communicate with thoughts. The first implant is Blindsight that is aimed at...",
+      "sourceName": "The News International",
+      "publishedAt": "2026-10-30T06:57:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:07.053Z",
+      "category": "Private Equity"
+    }
+  ],
+  "kalshi": [
+    {
+      "id": "ee543a60bbd81c30",
+      "title": "Arkansas attorney general sues online firms Kalshi, VGW, accuses both of offering state-prohibited gambling",
+      "url": "https://www.arkansasonline.com/news/2026/nov/04/arkansas-attorney-general-sues-kalshi-vgw/",
+      "summary": "Arkansas Attorney General Tim Griffin filed lawsuits Wednesday against two companies accusing them of providing illegal gambling services in the state.",
+      "sourceName": "Arkansas Online",
+      "publishedAt": "2026-11-05T03:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:08.906Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f0c945e2183db913",
+      "title": "Tony Pollard Trade Market on Kalshi Trending Up Amidst Breece Hall Uncertainty",
+      "url": "https://www.si.com/prediction-markets/tony-pollard-trade-market-on-kalshi-trending-up-amidst-breece-hall-uncertainty-01m6kmvxm3zr",
+      "summary": "Kalshi is starting to lean on Tony Pollard being traded.",
+      "sourceName": "Sports Illustrated",
+      "publishedAt": "2026-11-05T02:54:32.000Z",
+      "fetchedAt": "2026-11-05T15:03:08.907Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "8c0dc683a164e6f9",
+      "title": "Kalshi Cites Election Probes in Response to Insider Trading Fear",
+      "url": "https://news.bloombergtax.com/daily-tax-report/kalshi-cites-election-probes-in-response-to-insider-trading-fear",
+      "summary": "Kalshi Inc. has conducted 60 investigations into its users’ election trading since the beginning of the year, the leading US prediction market provider said in a letter to the Senate Banking ranking member Elizabeth Warren (D-Mass.) and Sen. John Curtis (R-Utah).",
+      "sourceName": "Bloomberg Tax News",
+      "publishedAt": "2026-11-04T21:41:19.000Z",
+      "fetchedAt": "2026-11-05T15:03:08.907Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "561ffc989cb00085",
+      "title": "How First CFP Committee Rankings Impacted Markets on Kalshi",
+      "url": "https://wtop.com/news/2026/11/how-first-cfp-committee-rankings-impacted-markets-on-kalshi/",
+      "summary": "View how the first CFP committee rankings have shifted the future markets on Kalshi.",
+      "sourceName": "WTOP",
+      "publishedAt": "2026-11-04T19:30:49.000Z",
+      "fetchedAt": "2026-11-05T15:03:08.907Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "6b65a58cef7a9c32",
+      "title": "Kalshi Promo Code AMNY55: Get $55 Bonus for NBA Games (Nov. 4)",
+      "url": "https://www.amny.com/sports/kalshi-promo-code-amny55-nov-4/",
+      "summary": "New customers who open an account with Kalshi promo code AMNY55 and complete $25 in trades to unlock this $55 bonus.",
+      "sourceName": "AM New York",
+      "publishedAt": "2026-11-04T19:11:19.000Z",
+      "fetchedAt": "2026-11-05T15:03:08.907Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "478c5038e7e6fd68",
+      "title": "NCAAB Conference Probabilities on Kalshi After Season Openers",
+      "url": "https://wtop.com/news/2026/11/ncaab-conference-probabilities-on-kalshi-after-season-openers/",
+      "summary": "View the college basketball conference championship markets on Kalshi following the first games of the season.",
+      "sourceName": "WTOP",
+      "publishedAt": "2026-11-04T19:07:41.000Z",
+      "fetchedAt": "2026-11-05T15:03:08.907Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "a77bb7935c8555dd",
+      "title": "Kalshi Closes $1 Billion Funding",
+      "url": "https://vcnewsdaily.com/kalshi/venture-capital-funding/fdlsxtwrlh",
+      "summary": "SAN FRANSISCO, CA, Kalshi has raised $1 billion in a new funding round that values the prediction-market startup at $40 billion.",
+      "sourceName": "VC News Daily",
+      "publishedAt": "2026-11-02T18:39:37.000Z",
+      "fetchedAt": "2026-11-05T15:02:27.236Z",
+      "category": "Venture Capital"
+    },
+    {
+      "id": "5a81623589925a64",
+      "title": "Why Kalshi Wants to Repeal a 1958 Law About Onions",
+      "url": "https://www.nytimes.com/2026/10/30/business/kalshi-onion-futures-act-1958.html",
+      "summary": "A law enacted after a brazen scheme to rig onion prices in the 1950s puts the vegetable, as well as box office receipts, off-limits for prediction markets.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-10-30T18:48:28.000Z",
+      "fetchedAt": "2026-11-05T15:03:09.103Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "fb42b047d2caf9bd",
+      "title": "Kalshi valuation jumps to $40 billion in latest funding round",
+      "url": "https://www.cnbc.com/2026/10/29/kalshi-40-billion-valuation-funding-round.html",
+      "summary": "The prediction market platform one year ago was valued at $5 billion.",
+      "sourceName": "CNBC Finance",
+      "publishedAt": "2026-10-29T12:05:18.000Z",
+      "fetchedAt": "2026-11-05T15:02:26.391Z",
+      "category": "Private Equity"
+    }
+  ],
+  "perplexity": [
+    {
+      "id": "0f6b8dcaf88c16d8",
+      "title": "My phone runs a local 2B model that searches the web, and Perplexity feels pointless now",
+      "url": "https://www.xda-developers.com/phone-runs-local-model-that-searches-the-web-perplexity-feels-pointless/",
+      "summary": "A small model that has web is a powerful model",
+      "sourceName": "XDA Developers",
+      "publishedAt": "2026-11-02T15:30:22.000Z",
+      "fetchedAt": "2026-11-05T15:03:10.747Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "b8c2e58ab09a4c63",
+      "title": "I asked ChatGPT, Gemini, Claude and Perplexity if there really is an AI bubble and when it’s going to burst — and one compared it to the dot-com crash",
+      "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-gemini-claude-and-perplexity-if-there-really-is-an-ai-bubble-and-when-its-going-to-burst-and-one-compared-it-to-the-dot-com-crash",
+      "summary": "After asking four chatbots about the hot topic of the existence of an AI bubble and when it could burst, I was met with some intriguing responses",
+      "sourceName": "Tom's Guide",
+      "publishedAt": "2026-11-02T06:30:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:10.747Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "e6c757501482ad8c",
+      "title": "Perplexity’s AI got some answers wrong, but it helped Aravind Srinivas find his first users",
+      "url": "https://economictimes.indiatimes.com/world/business/perplexitys-ai-got-some-answers-wrong-but-it-helped-aravind-srinivas-find-his-first-users/articleshow/135328781.cms",
+      "summary": "Perplexitys early growth came from an unexpected way, people searching for their own social media profiles and sharing the AIs sometimes amusing answers online. Aravind Srinivas explains how the experiment attracted attention and helped shape the startups shift from Twitter search to a broader AI-powered answer engine.",
+      "sourceName": "The Economic Times",
+      "publishedAt": "2026-10-29T19:35:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:10.747Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "8073184f2305f610",
+      "title": "ChatGPT, Gemini and Perplexity are getting election facts wrong - and a new study shows why",
+      "url": "https://www.tomsguide.com/ai/chatgpt-gemini-and-perplexity-are-getting-election-facts-wrong-and-a-new-study-shows-why",
+      "summary": "A new study finds ChatGPT, Gemini and Perplexity give false answers about election issues, sometimes despite consulting official government sources.",
+      "sourceName": "Tom's Guide",
+      "publishedAt": "2026-10-29T14:49:54.000Z",
+      "fetchedAt": "2026-11-05T15:03:10.747Z",
+      "category": "Private Equity"
+    }
+  ],
+  "crusoe": [
+    {
+      "id": "3aa37f1fc5e1ca76",
+      "title": "Neocloud Selloff Is 'Overblown,' Says Crusoe CEO",
+      "url": "https://www.marketscreener.com/news/neocloud-selloff-is-overblown-says-crusoe-ceo-ce785cddde8afe25",
+      "summary": "Crusoe Chief Executive Officer Chase Lochmiller called the recent selloff of so-called neoclouds overblown and said rival CoreWeave Inc. has done some very good deals. He speaks to Dina Bass at...",
+      "sourceName": "MarketScreener",
+      "publishedAt": "2026-10-27T18:53:12.000Z",
+      "fetchedAt": "2026-11-05T15:03:12.646Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5ff79650f006626a",
+      "title": "Polar Expands Partnership with Crusoe in Norway with New 40MW AI Infrastructure Development",
+      "url": "https://www.manilatimes.net/2026/10/21/tmt-newswire/globenewswire/polar-expands-partnership-with-crusoe-in-norway-with-new-40mw-ai-infrastructure-development/2450713",
+      "summary": "DRA01 facility now live and powering Crusoe Cloud, as partnership expands into DRA02 to support continued growth of AI infrastructure in Europe",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-21T11:54:31.000Z",
+      "fetchedAt": "2026-11-05T15:03:12.646Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "d5a231d0ff56f6ea",
+      "title": "Crusoe Announces Support for NVIDIA DSX POD, Bringing Field-Proven Crusoe Spark™ Platform to the Expanding Modular Ecosystem",
+      "url": "https://www.manilatimes.net/2026/10/21/tmt-newswire/globenewswire/crusoe-announces-support-for-nvidia-dsx-pod-bringing-field-proven-crusoe-spark-platform-to-the-expanding-modular-ecosystem/2450700",
+      "summary": "Crusoe brings six years of field-proven experience engineering, building, and operating modular AI factories at scale, and is the first provider to manufacture its own data centers and integrate them with its cloud platform, Crusoe Cloud",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-21T11:34:19.000Z",
+      "fetchedAt": "2026-11-05T15:03:12.646Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "6b89c5ce30f1b7e9",
+      "title": "Crusoe Introduces Crusoe Spark™ Liquid, Its Next-Generation Modular AI Factory to Power Crusoe Cloud",
+      "url": "https://www.manilatimes.net/2026/10/21/tmt-newswire/globenewswire/crusoe-introduces-crusoe-spark-liquid-its-next-generation-modular-ai-factory-to-power-crusoe-cloud/2450696",
+      "summary": "Prefabricated, closed-loop liquid-cooled Crusoe Spark units deploy in months, adding Crusoe Cloud capacity wherever power and demand exist",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-21T11:34:14.000Z",
+      "fetchedAt": "2026-11-05T15:03:12.646Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "4817f3805d00fff9",
+      "title": "Crusoe Pledges $50 Million in Compute Credits to White House AI Science Initiative",
+      "url": "https://www.manilatimes.net/2026/10/09/tmt-newswire/globenewswire/crusoe-pledges-50-million-in-compute-credits-to-white-house-ai-science-initiative/2442105",
+      "summary": "Crusoe Co-Founder and CEO Chase Lochmiller announces commitment at White House 'Science: A New Golden Age' Summit",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-08T16:36:50.000Z",
+      "fetchedAt": "2026-11-05T15:03:12.646Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "fanatics": [
+    {
+      "id": "341e3132cf357f6c",
+      "title": "Michael Rubin wants Fanatics to be No. 1 in betting. Tuesday’s results made that climb steeper",
+      "url": "https://fortune.com/2026/11/04/michael-rubin-fanatics-sports-betting-midterms/",
+      "summary": "Fanatics backed Nebraska's failed mobile betting push, and a projected Democratic Congress has prediction markets, Rubin's newest bet, in its sights.",
+      "sourceName": "Fortune",
+      "publishedAt": "2026-11-04T16:46:43.000Z",
+      "fetchedAt": "2026-11-05T15:03:14.575Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "bdbec1f2792f405b",
+      "title": "Michigan State Spartans gear on sale at Fanatics for rivalry game",
+      "url": "https://www.mlive.com/shopping/2026/11/5-michigan-state-items-spartan-fans-should-grab-before-the-michigan-game-this-weekend.html",
+      "summary": "Shop MSU jerseys, hats, and accessories before Saturday's game at Michigan. Use code GO2ATT for discounts — some deals expire tonight.",
+      "sourceName": "M Live Michigan ",
+      "publishedAt": "2026-11-04T01:13:04.000Z",
+      "fetchedAt": "2026-11-05T15:03:14.575Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "cf8ab63ba343f4be",
+      "title": "AFL and Fanatics back junior and youth girls footy with $250,000 uniform grants program",
+      "url": "https://www.afl.com.au/news/1638631/afl-and-fanatics-back-junior-and-youth-girls-footy-with-250000-uniform-grants-program",
+      "summary": "The AFL and Fanatics have announced the return of the Junior and Youth Girls (JYG) Uniform Grants Program, with $250,000 in funding available to help community football clubs provide uniforms designed specifically for girls",
+      "sourceName": "AFL.com.au",
+      "publishedAt": "2026-11-03T09:19:00.000Z",
+      "fetchedAt": "2026-11-05T15:03:14.575Z",
+      "category": "Private Equity"
+    }
+  ],
+  "zipline-international": [],
+  "skild-ai": [],
+  "rippling": [
+    {
+      "id": "b633d82282d09316",
+      "title": "The Binance Hack Is Rippling Through Markets, From Stocks to Crypto",
+      "url": "https://www.businessinsider.com/binance-hack-crypto-bitcoin-bnb-coin-mstr-2026-10",
+      "summary": "A massive hack of the world's largest crypto exchange dragged digital assets and crypto-linked stocks lower on Friday.",
+      "sourceName": "Business Insider",
+      "publishedAt": "2026-10-30T13:15:13.000Z",
+      "fetchedAt": "2026-11-05T15:04:06.901Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "9f347a5549b3823b",
+      "title": "Neel Murthy Elevated To Chief Marketing Officer At Rippling, Takes On Bigger Leadership Role After Serving As VP Of Growth",
+      "url": "https://www.freepressjournal.in/business/neel-murthy-elevated-to-chief-marketing-officer-at-rippling-takes-on-bigger-leadership-role-after-serving-as-vp-of-growth",
+      "summary": "Rippling has promoted Neel Murthy to Chief Marketing Officer from Vice President of Growth. He previously worked with Goldbelly and Safe Deposit Box Insurance Coverage, LLC.",
+      "sourceName": "Free Press Journal",
+      "publishedAt": "2026-10-23T07:17:25.000Z",
+      "fetchedAt": "2026-11-05T15:04:06.901Z",
+      "category": "Private Equity"
+    }
+  ],
+  "ripple": [
+    {
+      "id": "d5c8ffcdfab8b45b",
+      "title": "Ex-Googlers' new Apache 2.0 model Ripple-65B Preview claims the U.S. open coding lead on two major benchmarks",
+      "url": "https://venturebeat.com/technology/ex-googlers-new-apache-2-0-model-ripple-65b-preview-claims-the-u-s-open-coding-lead-on-two-major-benchmarks",
+      "summary": "The appeal of Ricursive Intelligence's Ripple-65B Preview is the combination of downloadable weights, a permissive license, competitive company-reported coding results and a low-priced hosted entry point.",
+      "sourceName": "VentureBeat",
+      "publishedAt": "2026-11-05T00:55:41.000Z",
+      "fetchedAt": "2026-11-05T15:04:09.278Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5766424ebe680bef",
+      "title": "California, too, sees a blue wave in the 2026 elections - which comes with a ripple effect in coming years",
+      "url": "https://www.ocregister.com/2026/11/04/california-too-sees-a-blue-wave-in-the-2026-elections-which-comes-with-a-ripple-effect-in-coming-years/",
+      "summary": "Redistricting accomplished what state Democrats wanted, and some local members of Congress are about to gain prominence.",
+      "sourceName": "Santa Ana Orange County Register",
+      "publishedAt": "2026-11-04T21:54:20.000Z",
+      "fetchedAt": "2026-11-05T15:04:09.278Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "705c334f40026b43",
+      "title": "Ripple Executive Reveals Massive Growth of Company's London Hub",
+      "url": "https://u.today/ripple-executive-reveals-massive-growth-of-companys-london-hub",
+      "summary": "Ripple’s London office has grown from a modest two-floor operation into the company’s largest international hub outside the U.S., with Managing Director Cassie Craddock revealing that the rapidly expanding office is now over capacity.",
+      "sourceName": "U.Today",
+      "publishedAt": "2026-11-04T19:47:50.000Z",
+      "fetchedAt": "2026-11-05T15:04:09.278Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "e9aceaff31b63509",
+      "title": "Outcome of this year’s BYU-Utah game will have a ripple effect",
+      "url": "https://www.deseret.com/sports/2026/11/04/byu-cougars-utah-utes-rivalry-game/",
+      "summary": "Says BYU broadcaster of this year’s rivalry clash: “This game has reached epic levels. Can you think of a more insane scenario?”",
+      "sourceName": "Salt Lake City Deseret News",
+      "publishedAt": "2026-11-04T19:15:00.000Z",
+      "fetchedAt": "2026-11-05T15:04:09.279Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "afb7830773746cbc",
+      "title": "What's Next for Crypto? Ripple Exec Shares Key Insights From BlackRock Discussion",
+      "url": "https://u.today/whats-next-for-crypto-ripple-exec-shares-key-insights-from-blackrock-discussion",
+      "summary": "Ripple, BlackRock, Standard Chartered and Robinhood discuss what's next for digital assets at major event.",
+      "sourceName": "U.Today",
+      "publishedAt": "2026-11-04T13:30:07.000Z",
+      "fetchedAt": "2026-11-05T15:04:09.279Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "7be6b6958e098add",
+      "title": "Transylvania, Where Meadows Ripple and Dracula Legends Fade",
+      "url": "https://www.nytimes.com/2026/10/30/travel/via-transilvanica-romania-hike.html",
+      "summary": "On a three-day hike in Romania, a writer sidesteps the usual Bram Stoker draws and instead discovers medieval villages, ancient forests and rich living history.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-10-30T09:00:24.000Z",
+      "fetchedAt": "2026-11-05T15:04:08.776Z",
+      "category": "Private Equity"
+    }
+  ],
+  "shield-ai": [
+    {
+      "id": "8e8f3eb75766f4a6",
+      "title": "Shield AI cofounder teases 'snowball' of X",
+      "url": "https://breakingdefense.com/2026/11/shield-ai-cofounder-teases-snowball-of-x-bat-fighter-drone-announcements-in-europe/",
+      "summary": "Ryan Tseng told Breaking Defense that the prospective deals and new industry pacts will be publicized when “we're ready to announce them.”",
+      "sourceName": "Breaking Defense",
+      "publishedAt": "2026-11-04T16:15:00.000Z",
+      "fetchedAt": "2026-11-05T15:04:10.986Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "79b2788d2c2c5b9c",
+      "title": "Barzan Holdings Joint Venture with Rheinmetall AG, Rheinmetal Barzan Advanced Technologies (RBAT), and Shield AI to advance autonomy on Qatari Unmanned Surface Vessels (USV)",
+      "url": "https://www.prnewswire.co.uk/news-releases/barzan-holdings-joint-venture-with-rheinmetall-ag-rheinmetal-barzan-advanced-technologies-rbat-and-shield-ai-to-advance-autonomy-on-qatari-unmanned-surface-vessels-usv-302920788.html",
+      "summary": "/PRNewswire/ -- Shield AI, a leader in AI-powered mission autonomy, and Barzan Holdings Joint Venture RBAT signed a Memorandum of Understanding (MoU) at...",
+      "sourceName": "PR Newswire UK",
+      "publishedAt": "2026-10-28T05:03:00.000Z",
+      "fetchedAt": "2026-11-05T15:04:10.986Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "779296a57fb4aedf",
+      "title": "Shield AI software cuts autonomous flight development to six weeks",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/10/16/shield-ai-software-cuts-autonomous-flight-development-to-six-weeks/",
+      "summary": "Shield AI said this week that its Hivemind software helped Honeywell Aerospace achieve autonomous flight after six weeks, down from 54 weeks.",
+      "sourceName": "DefenseNews.com",
+      "publishedAt": "2026-10-19T15:00:00.000Z",
+      "fetchedAt": "2026-11-05T15:04:10.987Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "57f9d74a9140081c",
+      "title": "Shield AI’s X-BAT autonomous jet boasts twice the combat radius of an F-35 - but its defining feature has yet to be tested in the air",
+      "url": "https://www.techradar.com/pro/us-navy-could-see-first-vtol-x-bat-uav-by-end-of-this-month-as-external-funding-reaches-usd200-million-shield-ais-fighter-sized-drone-can-fly-2000-nautical-miles-reach-50-000-feet",
+      "summary": "Shield AI secures $150M Navy contract for 2,000 NM X-BAT combat jet",
+      "sourceName": "TechRadar",
+      "publishedAt": "2026-10-15T23:25:00.000Z",
+      "fetchedAt": "2026-11-05T15:04:10.987Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "c4b6e49661d0afb2",
+      "title": "Shield AI's X-BAT: The Navy's bet on vertical takeoff aircraft",
+      "url": "https://www.masslive.com/news/2026/10/150-million-navy-bet-on-an-ai-piloted-fighter-jet-that-flies-off-ships-without-runways.html",
+      "summary": "“X-BAT is being built to enhance the lethality, survivability and combat power of U.S. Naval Aviation.”",
+      "sourceName": "MassLive",
+      "publishedAt": "2026-10-08T21:54:06.000Z",
+      "fetchedAt": "2026-11-05T15:04:10.987Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "8daa20a7ba342557",
+      "title": "Shield AI, a Start-Up Making Military Drones, Raises $2 Billion",
+      "url": "https://www.nytimes.com/2026/03/26/business/dealbook/shield-ai-drones-aechelon-fund-raising.html",
+      "summary": "The company, which develops autonomous military technology, also plans to buy a maker of simulation software as interest in next-generation defense soars.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-03-26T11:57:21.000Z",
+      "fetchedAt": "2026-11-05T15:04:11.161Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "sandboxaq": [
+    {
+      "id": "25fbc655a35e930d",
+      "title": "SandboxAQ launches tools to test AI agents and track what they cost",
+      "url": "https://thenextweb.com/news/sandboxaq-switch-trust-roi-ai-agents",
+      "summary": "SandboxAQ's new Switch Trust and Switch ROI tools find, test, and guard company AI agents, and measure the cost and value of each one.",
+      "sourceName": "TNW",
+      "publishedAt": "2026-10-19T16:06:27.000Z",
+      "fetchedAt": "2026-11-05T15:05:00.144Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "vercel": [
+    {
+      "id": "dfab8d0d26ae5a50",
+      "title": "Cloudflare, Vercel Leaders Caution Against AI Cyber Panic",
+      "url": "https://www.businessinsider.com/cloudflare-vercel-leaders-caution-against-ai-cyber-panic-2026-10",
+      "summary": "AI is exposing security holes across the web. Cloudflare and Vercel executives explain the risks and why the internet could actually become safer.",
+      "sourceName": "Business Insider",
+      "publishedAt": "2026-10-23T09:00:03.000Z",
+      "fetchedAt": "2026-11-05T15:05:02.372Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "lambda": [
+    {
+      "id": "e79b92af9c3eb48d",
+      "title": "Company named for Lowndes County data center: What we know about Lambda, Inc.",
+      "url": "https://www.al.com/business/2026/11/company-named-for-lowndes-county-data-center-what-we-know-about-lambda-inc.html",
+      "summary": "The cloud company announced its $33 billion investment for Project Red Clay on Wednesday.",
+      "sourceName": "AL.com",
+      "publishedAt": "2026-11-04T20:00:58.000Z",
+      "fetchedAt": "2026-11-05T15:05:04.716Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "3dbe5a0f6fe98f94",
+      "title": "Police raid Lambda Chi Alpha, Pi Kappa Alpha houses at West Virginia University in hazing investigation",
+      "url": "https://nypost.com/2026/10/28/us-news/police-raid-lambda-chi-alpha-pi-kappa-alpha-houses-at-west-virginia-university-in-hazing-investigation/",
+      "summary": "Police raided two West Virginia University fraternity houses and seized evidence as part of an ongoing hazing investigation.",
+      "sourceName": "New York Post",
+      "publishedAt": "2026-10-28T06:07:48.000Z",
+      "fetchedAt": "2026-11-05T15:05:04.716Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f6b57c27f9df52c9",
+      "title": "Fountain Valley tops Valencia to stake claim to Lambda League crown",
+      "url": "https://www.latimes.com/socal/daily-pilot/sports/story/2026-10-26/fountain-valley-tops-valencia-to-stake-claim-to-lambda-league-crown",
+      "summary": "The Barons rout the Tigers, 49-14, on Friday to earn at least a share of the Lambda League football title, the first league championship for the program since 2008.",
+      "sourceName": "Los Angeles Times",
+      "publishedAt": "2026-10-26T21:48:00.000Z",
+      "fetchedAt": "2026-11-05T15:05:04.716Z",
+      "category": "Private Equity"
+    }
+  ],
+  "stoke-space": [
+    {
+      "id": "f5451e88ccc21d9a",
+      "title": "OSC Provides Stoke Space $150M Conditional Launchpad Loan",
+      "url": "https://www.europesays.com/3338187/",
+      "summary": "The Department of War’s Office of Strategic Capital has signed a conditional loan commitment with Stoke Space worth $150 million to help build a second",
+      "sourceName": "EUROPE SAYS",
+      "publishedAt": "2026-10-28T21:37:21.000Z",
+      "fetchedAt": "2026-11-05T15:05:07.499Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "71404e59e810ec96",
+      "title": "Stoke Space Secures $150 Million in Financing From Defense Department",
+      "url": "https://www.marketscreener.com/news/stoke-space-secures-150-million-in-financing-from-defense-department-ce785cdcd18af325",
+      "summary": "By Josh Beckerman\nThe Defense Department inked a $150 million conditional loan commitment with reusable-rocket company Stoke Space Technologies, giving the startup a capital injection as the U.S....",
+      "sourceName": "MarketScreener",
+      "publishedAt": "2026-10-26T23:08:22.000Z",
+      "fetchedAt": "2026-11-05T15:05:07.499Z",
+      "category": "Venture Capital"
+    }
+  ],
+  "discord": [
+    {
+      "id": "78eb5e2900b37d1f",
+      "title": "Discord CTO confirms the desktop and mobile apps are being rebuilt in Rust",
+      "url": "https://www.invenglobal.com/articles/28182/discord-cto-confirms-the-desktop-and-mobile-apps-are-being-rebuilt-in-rust",
+      "summary": "Discord is rebuilding its whole app in the Rust programming language, dropping Electron on desktop and React Native on mobile, according to Co-founder and Chief Technology Officer (CTO) Stanislav Vishnevskiy.",
+      "sourceName": "InvenGlobal",
+      "publishedAt": "2026-11-05T02:35:46.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "0846c6bafb7bdfb1",
+      "title": "No discord in NCP, every senior in party is respected & all decisions are taken in consultation with them, says Parth Pawar",
+      "url": "https://timesofindia.indiatimes.com/city/pune/no-discord-in-ncp-every-senior-in-party-is-respected-all-decisions-are-taken-in-consultation-with-them-says-parth-pawar/articleshow/135550667.cms",
+      "summary": "Parth Pawar denies discord in NCP, says seniors are consulted; core committee debates recent appointments, MLA concerns, and plans outreach in drought-hit areas.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T19:25:00.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "d41ac46b521abd33",
+      "title": "Last World of Warcraft: Forever patch before public release sends fan-run Shaman Discord server into lockdown: \"Class fantasies are getting destroyed\"",
+      "url": "https://www.gamesradar.com/games/world-of-warcraft/last-world-of-warcraft-forever-patch-before-public-release-sends-fan-run-shaman-discord-server-into-lockdown-class-fantasies-are-getting-destroyed/",
+      "summary": "Blizzard has a minor revolt going on",
+      "sourceName": "GamesRadar+",
+      "publishedAt": "2026-11-04T17:17:56.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f3fc17ac09d3dd8c",
+      "title": "Portable Screen for Gaming Setups That Keep Game Guides, Discord, and Stream Chat Above Your Laptop",
+      "url": "https://techbullion.com/portable-screen-for-gaming-setups-that-keep-game-guides-discord-and-stream-chat-above-your-laptop/",
+      "summary": "A portable screen for gaming clamps above your laptop and keeps guides, Discord, and stream chat in view all day. Read on to see how this simple setup helps you play, chat, and stream smoothly without ever switching windows again. Alt-tabbing ruins good games. One wrong click can cost you a round. The S15 Plus […]",
+      "sourceName": "TechBullion",
+      "publishedAt": "2026-11-04T15:27:48.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "ced41272e00c9f17",
+      "title": "SC rejects woman's plea to terminate six-month pregnancy over marital discord",
+      "url": "https://timesofindia.indiatimes.com/india/sc-rejects-womans-plea-to-terminate-six-month-pregnancy-over-marital-discord/articleshow/135540949.cms",
+      "summary": "NEW DELHI: The Supreme Court on Wednesday refused to allow a woman's plea for medical termination of her pregnancy which was over six months along citing",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T13:48:00.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "sector": "Healthcare",
+      "category": "Private Equity"
+    },
+    {
+      "id": "5b26e08e7cc7cb23",
+      "title": "Supreme Court dismisses woman’s plea to terminate 26-week pregnancy over marital discord",
+      "url": "https://www.hindustantimes.com/india-news/supreme-court-dismisses-woman-s-plea-to-terminate-26-week-pregnancy-over-marital-discord-101793788445544.html",
+      "summary": "The Supreme Court said a consensual pregnancy within a subsisting marriage cannot be terminated merely because the couple developed differences after conception. | India News",
+      "sourceName": "Hindustan Times",
+      "publishedAt": "2026-11-04T10:34:05.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "998eac7cb4b06c94",
+      "title": "Bengal man arrested from temple with wife's severed head; neighbours allege marital discord",
+      "url": "https://www.hindustantimes.com/india-news/bengal-man-arrested-from-temple-with-wifes-severed-head-neighbours-allege-marital-discord-101793770311694.html",
+      "summary": "The arrested man was identified as 46-year-old Rintu Sarkar, a former bus conductor for the state-owned North Bengal State Transport Corporation. | India News",
+      "sourceName": "Hindustan Times",
+      "publishedAt": "2026-11-04T05:48:06.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "939ce73e563a6f96",
+      "title": "Husband has rights too: SC on abortion plea, marital discord",
+      "url": "https://www.newsbytesapp.com/news/india/supreme-court-s-stance-on-pregnancy-termination/story",
+      "summary": "The Supreme Court ruled that marital discord is not a valid ground for terminating a pregnancy, emphasizing the father's rights over the unborn child in such cases.",
+      "sourceName": "NewsBytes",
+      "publishedAt": "2026-11-03T06:28:39.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "b88ff951bab36112",
+      "title": "Marital discord no ground for termination of pregnancy: SC",
+      "url": "https://timesofindia.indiatimes.com/india/marital-discord-no-ground-for-termination-of-pregnancy-sc/articleshow/135477214.cms",
+      "summary": "NEW DELHI: Supreme Court Monday found itself in a predicament on an abortion plea of a woman who sought its approval for termination of her over-six-month",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-02T23:22:00.000Z",
+      "fetchedAt": "2026-11-05T15:05:09.178Z",
+      "category": "Private Equity"
+    }
+  ],
+  "epic-games": [
+    {
+      "id": "1788441dd8175748",
+      "title": "Epic Games online director says Valve's response to \"Steam's AI clone and slop problem\" isn't enough, perhaps forgetting Epic's stance on AI slop",
+      "url": "https://www.gamesradar.com/games/epic-games-online-director-says-valves-response-to-steams-ai-clone-and-slop-problem-isnt-enough-perhaps-forgetting-epics-stance-on-ai-slop/",
+      "summary": "Steam just announced changes to its game review process amid an AI flood",
+      "sourceName": "GamesRadar+",
+      "publishedAt": "2026-11-04T19:22:29.000Z",
+      "fetchedAt": "2026-11-05T15:06:01.591Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "332e8c04dd8662d1",
+      "title": "Epic Games will remove Blueprints and Actors from Unreal Engine 6",
+      "url": "https://www.invenglobal.com/articles/28098/epic-games-will-remove-blueprints-and-actors-from-unreal-engine-6",
+      "summary": "Epic Games will remove Blueprints, Actors and the C++ Gameplay Framework from Unreal Engine 6 (UE6), moving gameplay programming to its own Verse language.",
+      "sourceName": "InvenGlobal",
+      "publishedAt": "2026-11-03T18:31:21.000Z",
+      "fetchedAt": "2026-11-05T15:06:01.591Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "1ff4195ae3af0169",
+      "title": "Epic Games Store Freebies: 10 PC Games Available For Limited Time",
+      "url": "https://www.ubergizmo.com/2026/11/epic-games-store-freebies/",
+      "summary": "The Epic Games Store is currently offering a special promotion for PC gamers, making 10 games available for free for a limited time. Developed by...",
+      "sourceName": "Ubergizmo",
+      "publishedAt": "2026-11-03T15:04:40.000Z",
+      "fetchedAt": "2026-11-05T15:06:01.591Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "04db1b457496445b",
+      "title": "SCOTUS sets hearing date for Apple’s appeal in Epic Games case",
+      "url": "https://9to5mac.com/2026/11/02/scotus-sets-hearing-date-for-apples-appeal-in-epic-games-case/",
+      "summary": "The U.S. Supreme Court has officially scheduled oral arguments in Apple’s appeal in its long-running legal battle with Epic Games.",
+      "sourceName": "9to5Mac",
+      "publishedAt": "2026-11-03T03:00:42.000Z",
+      "fetchedAt": "2026-11-05T15:06:01.591Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "254fe3de10f31f7f",
+      "title": "Epic Games Lays Off Over 1,000 Employees, Citing Fortnite Slump",
+      "url": "https://www.nytimes.com/2026/03/24/business/epic-games-layoffs-fortnite.html",
+      "summary": "The cut represents about 20 percent of the video game company’s work force, a spokeswoman said.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-03-24T19:09:00.000Z",
+      "fetchedAt": "2026-11-05T15:06:01.825Z",
+      "category": "Private Equity"
+    }
+  ],
+  "replit": [
+    {
+      "id": "81b86d2cd6bab375",
+      "title": "Goldman Sachs bans some employees from using AI, Replit CEO says this is widespread in finance",
+      "url": "https://www.indiatoday.in/technology/news/story/goldman-sachs-bans-some-employees-from-using-ai-replit-ceo-says-this-is-widespread-in-finance-3031550-2026-11-03",
+      "summary": "Goldman Sachs is restricting access to AI coding tools such as Claude Code and GitHub, limiting their use to engineers. The move has reportedly frustrated traders who had been using the tools to speed up every day work.",
+      "sourceName": "India Today",
+      "publishedAt": "2026-11-03T13:15:49.000Z",
+      "fetchedAt": "2026-11-05T15:06:03.455Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "4ff4e4aca633b21c",
+      "title": "Replit picks OpenAI over Anthropic as primary AI provider, says ChatGPT is better now",
+      "url": "https://www.indiatoday.in/technology/news/story/replit-picks-openai-over-anthropic-as-primary-ai-provider-says-chatgpt-is-better-now-3020544-2026-10-19",
+      "summary": "Replit has made OpenAI the default model for Replit Agent while keeping Anthropic's Claude available. The switch reflects performance, cost and partnership priorities as enterprise revenue expands.",
+      "sourceName": "India Today",
+      "publishedAt": "2026-10-19T05:47:45.000Z",
+      "fetchedAt": "2026-11-05T15:06:03.455Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "fcf73aabe3e37fa7",
+      "title": "Replit makes OpenAI its default over Anthropic, CEO says",
+      "url": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
+      "summary": "Over the weekend, Masad clarified that OpenAI would replace Anthropic as its default model provider. Claude will still be available to customers on the platform.",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-10-17T18:48:08.000Z",
+      "fetchedAt": "2026-11-05T15:06:03.455Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "8b39e74f534c2dee",
+      "title": "Replit ends Anthropic partnership, citing costs and AI performance concerns",
+      "url": "https://www.newsbytesapp.com/news/science/ai-coding-platform-replit-ditches-anthropic-over-cost-ai-performance-concerns/story",
+      "summary": "Replit, a popular AI coding platform, has ceased its collaboration with Anthropic, as announced by CEO Amjad Masad during his appearance at TechCrunch Disrupt.",
+      "sourceName": "NewsBytes",
+      "publishedAt": "2026-10-17T08:40:12.000Z",
+      "fetchedAt": "2026-11-05T15:06:03.455Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "fdd4c6f578d6ab89",
+      "title": "Replit is no longer working with Anthropic, CEO says",
+      "url": "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/",
+      "summary": "Replit CEO and co-founder Amjad Masad made the comments during TechCrunch Disrupt 2026.",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-10-16T21:22:28.000Z",
+      "fetchedAt": "2026-11-05T15:06:03.455Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "660063e865d4620d",
+      "title": "Replit's CEO says the future of work is the 'self-driving company'",
+      "url": "https://techcrunch.com/2026/10/16/replits-ceo-says-the-future-of-work-is-the-self-driving-company/",
+      "summary": "Replit CEO Amjad Masad envisions a future of “self-driving companies,” where AI agents handle day-to-day tasks and people focus on higher-level decisions.",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-10-16T12:55:09.000Z",
+      "fetchedAt": "2026-11-05T15:06:03.455Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "netskope": [
+    {
+      "id": "cdc16cd3edc04d3e",
+      "title": "Companies should put all AI agents in zero-trust category: Netskope founder",
+      "url": "https://www.business-standard.com/companies/start-ups/companies-should-put-all-ai-agents-in-zero-trust-category-netskope-founder-126102901491_1.html",
+      "summary": "AI agents must operate under strict controls, with enterprises held accountable for their actions, says Netskope CEO Sanjay Beri",
+      "sourceName": "Business Standard",
+      "publishedAt": "2026-10-29T16:36:35.000Z",
+      "fetchedAt": "2026-11-05T15:06:05.363Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "cf1178e4b9147b9e",
+      "title": "Netskope and BT International Expand Partnership to Deliver Integrated Security Service Edge Across Global Fabric",
+      "url": "https://www.marketscreener.com/news/netskope-and-bt-international-expand-partnership-to-deliver-integrated-security-service-edge-across-ce785dd2de8ff723",
+      "summary": "Netskope expanded its partnership with BT International. Organizations can now deploy optimized connectivity to Netskope?s Security Service Edge services through BT International's AI-ready Global...",
+      "sourceName": "MarketScreener",
+      "publishedAt": "2026-10-14T15:39:02.000Z",
+      "fetchedAt": "2026-11-05T15:06:05.363Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "15e0a290e308e027",
+      "title": "Macquarie Telecom and Netskope deepen partnership to bring unified network security and performance to Australian businesses and government",
+      "url": "https://itwire.com/it-industry-news/strategy/macquarie-telecom-and-netskope-deepen-partnership-to-bring-unified-network-security-and-performance-to-australian-businesses-and-government",
+      "summary": "Expanded partnership brings Netskope’s SD-WAN under Macquarie Telecom’s single-vendor SASE framework",
+      "sourceName": "iTWire",
+      "publishedAt": "2026-10-13T23:26:47.000Z",
+      "fetchedAt": "2026-11-05T15:06:05.363Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "83fb47ca7eb5bd74",
+      "title": "Cato Networks Appoints Former Palo Alto & Netskope Executive Chad Gardner as Chief Revenue Officer",
+      "url": "https://www.prnewswire.co.uk/news-releases/cato-networks-appoints-former-palo-alto--netskope-executive-chad-gardner-as-chief-revenue-officer-302901644.html",
+      "summary": "/C O R R E C T I O N -- Cato Networks/ In the news release, Cato Networks Appoints Former Palo Alto & Netskope Executive Chad Gardner as Chief Revenue Officer,...",
+      "sourceName": "PR Newswire UK",
+      "publishedAt": "2026-10-07T20:40:00.000Z",
+      "fetchedAt": "2026-11-05T15:06:05.363Z",
+      "category": "Private Equity"
+    }
+  ],
+  "whoop": [
+    {
+      "id": "de525ee702adf7f8",
+      "title": "Virat Kohli's WHOOP Band Breaks During India Vs New Zealand ODI, Umpire Comes To His Rescue",
+      "url": "https://in.mashable.com/sports/115767/virat-kohlis-whoop-band-breaks-during-india-vs-new-zealand-odi-umpire-comes-to-his-rescue",
+      "summary": "Virat Kohli's WHOOP fitness band came apart during India's ODI against New Zealand in Auckland. The batter searched for its missing pin before the umpire helped him recover it, creating a hilarious moment that went viral.",
+      "sourceName": "Mashable India",
+      "publishedAt": "2026-11-04T19:48:32.000Z",
+      "fetchedAt": "2026-11-05T15:06:07.247Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f94fc2251e243605",
+      "title": "LeBron James Deepens Commitment to WHOOP, Expanding 11-Year Relationship",
+      "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/lebron-james-deepens-commitment-to-whoop-expanding-11-year-relationship/",
+      "summary": "One of the first 100 WHOOP members, James strengthens his commitment to the human performance company as the two partner to advance the future of",
+      "sourceName": "The Expositor",
+      "publishedAt": "2026-10-29T13:20:28.000Z",
+      "fetchedAt": "2026-11-05T15:06:07.247Z",
+      "category": "Private Equity"
+    }
+  ],
+  "abridge": [],
+  "glean": [
+    {
+      "id": "07997e4cc69c66d8",
+      "title": "Emergys Forges Partnership with Glean to Accelerate Enterprise AI and Agentic Adoption",
+      "url": "https://www.tribuneindia.com/news/business/emergys-forges-partnership-with-glean-to-accelerate-enterprise-ai-and-agentic-adoption-2-2/",
+      "summary": "Alliance pairs Glean's enterprise AI platform with Emergys' expertise across SAP, ServiceNow, BMC, Salesforce and other enterprise platforms to turn scattered data and processes into measurable ROI RALEIGH, N.C., Nov. 3, 2026 /PRNewswire/ -- Emergys, a digital transformation services company...",
+      "sourceName": "The Tribune",
+      "publishedAt": "2026-11-03T06:55:58.000Z",
+      "fetchedAt": "2026-11-05T15:07:01.739Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "verkada": [
+    {
+      "id": "d6669ed531e85851",
+      "title": "Verkada Completes IRAP Assessment for Data Classified up to PROTECTED in Australia",
+      "url": "https://www.manilatimes.net/2026/10/20/tmt-newswire/pr-newswire/verkada-completes-irap-assessment-for-data-classified-up-to-protected-in-australia/2449148",
+      "summary": "**media[1267057]**Independent assessment against the Australian Government Information Security Manual extends Verkada's track record of government-grade security authorizations worldwide",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-19T19:59:17.000Z",
+      "fetchedAt": "2026-11-05T15:07:03.618Z",
+      "category": "Private Equity"
+    }
+  ],
+  "upgrade": [
+    {
+      "id": "3c18c591ab60f050",
+      "title": "HelloFresh has had a serious upgrade - here are 5 ways it's made its home meal kits fresher, healthier and more flexible",
+      "url": "https://www.tomsguide.com/home/kitchen-dining/hellofresh-has-had-a-serious-upgrade-here-are-5-ways-its-made-its-home-meal-kits-fresher-healthier-and-more-flexible",
+      "summary": "HelloFresh meal kits make dinnertime easy — here are five reasons why and how to save AU$240 on your first six boxes.",
+      "sourceName": "Tom's Guide",
+      "publishedAt": "2026-11-04T22:42:29.000Z",
+      "fetchedAt": "2026-11-05T15:07:05.624Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f53080028f4d909c",
+      "title": "Sault Ste. Marie Airport Parking System Upgrade - Week of November 8",
+      "url": "https://www.sootoday.com/classifieds/business-ads/browse-local-sales-offers-more/2163017",
+      "summary": "Parking System Upgrade - Week of November 8 The Sault Ste. Marie Airport will be upgrading its parking system during the week of November 8. As part of this project, all parking entrances, exits, and pay stations will be replaced.",
+      "sourceName": "SooToday",
+      "publishedAt": "2026-11-04T20:23:49.000Z",
+      "fetchedAt": "2026-11-05T15:07:05.624Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "2612bcc4efd95702",
+      "title": "America’s grid upgrade hinges on a 400-ton machine designed in the 1800s",
+      "url": "https://fortune.com/2026/11/04/power-transformer-shortage-grid-400-ton-electrical-steel-one-us-mill/",
+      "summary": "Between 2019 and 2025, demand for generator step-up transformers, those that connect power plants to the transmission grid, nearly tripled.",
+      "sourceName": "Fortune",
+      "publishedAt": "2026-11-04T19:39:22.000Z",
+      "fetchedAt": "2026-11-05T15:07:05.624Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "f974d4398afe8326",
+      "title": "Karnataka CM Shivakumar asks corporates to help upgrade 1,000 rural govt schools",
+      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-chief-minister-dk-shivakumar-corporates-back-rural-education-support-1000-govt-schools-csr-funds-3032552-2026-11-05",
+      "summary": "The Karnataka CM reiterated the commitment to improving government school infrastructure and called upon companies to direct their CSR contributions towards educational development, particularly in rural regions.",
+      "sourceName": "India Today",
+      "publishedAt": "2026-11-04T18:34:17.000Z",
+      "fetchedAt": "2026-11-05T15:07:05.624Z",
+      "sector": "Real Estate",
+      "category": "Private Equity"
+    }
+  ],
+  "mercury": [
+    {
+      "id": "257f9cb227df759f",
+      "title": "Virgo Shani Horoscope Today, 5 November 2026: Mercury Retrograde in Swati Slows a Loan Matter, Shani Insists on Papers",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/virgo-shani-horoscope-today-5-november-2026-mercury-retrograde-in-swati-slows-a-loan-matter-shani-insists-on-papers/articleshow/135453909.cms",
+      "summary": "Anything that needs a bank’s approval will test Virgo’s patience this Thursday.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T22:15:00.000Z",
+      "fetchedAt": "2026-11-05T15:07:07.487Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "27d9ed16019db51e",
+      "title": "Cancer Shani Horoscope Today, 5 November 2026: Sun-Mercury Meeting Still Echoes, and Shani Checks Your Work Record",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/cancer-shani-horoscope-today-5-november-2026-sun-mercury-meeting-still-echoes-and-shani-checks-your-work-record/articleshow/135453828.cms",
+      "summary": "For Cancer this Thursday, records and files speak louder than speeches.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T21:15:00.000Z",
+      "fetchedAt": "2026-11-05T15:07:07.487Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "52894c20e5c2654b",
+      "title": "Career & Money Predictions, 4th November 2026: Mercury Combust While Venus Sextiles Jupiter, Share Your Creative Ideas",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/career-money-predictions-4th-november-2026-mercury-combust-while-venus-sextiles-jupiter-share-your-creative-ideas/articleshow/135460189.cms",
+      "summary": "If paperwork feels oddly difficult on Wednesday, there is a reason. Retrograde Mercury in Tula lines up exactly with the Sun at around 7:50 pm IST.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T16:30:00.000Z",
+      "fetchedAt": "2026-11-05T15:07:07.487Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "e589d4d125e7ff33",
+      "title": "Love Horoscope Predictions, 4th November 2026: Retrograde Mercury Meets the Sun, Old Lovers May Reach Out",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/love-horoscope-predictions-4th-november-2026-retrograde-mercury-meets-the-sun-old-lovers-may-reach-out/articleshow/135458260.cms",
+      "summary": "Wednesday is one of the kinder days for love this month.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T15:30:00.000Z",
+      "fetchedAt": "2026-11-05T15:07:07.487Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "66d676abbf4efd3a",
+      "title": "Scorpio Horoscope Tomorrow, November 5, 2026: Mercury Retrograde Slows Your Plans Before the New Moon",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/scorpio-horoscope-tomorrow-november-5-2026-mercury-retrograde-slows-your-plans-before-the-new-moon/articleshow/135525713.cms",
+      "summary": "A plan that looked ready last week needs a few more days.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T14:15:00.000Z",
+      "fetchedAt": "2026-11-05T15:07:07.487Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "3f8f0bc919ba3745",
+      "title": "Cancer Horoscope Tomorrow, November 5, 2026: Sun-Mercury Meeting Still Echoes in Your Romance Zone",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/cancer-horoscope-tomorrow-november-5-2026-sun-mercury-meeting-still-echoes-in-your-romance-zone/articleshow/135525478.cms",
+      "summary": "A talk that felt finished may come back with a softer tone.",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-04T12:15:00.000Z",
+      "fetchedAt": "2026-11-05T15:07:07.487Z",
+      "category": "Private Equity"
+    }
+  ],
+  "cohesity": [
+    {
+      "id": "a6a613297bd4c678",
+      "title": "Cohesity Data Cloud Becomes the First Cloud Recovery Method Validated for Interoperability with IBM Terraform Self-Managed",
+      "url": "https://www.manilatimes.net/2026/10/27/tmt-newswire/pr-newswire/cohesity-data-cloud-becomes-the-first-cloud-recovery-method-validated-for-interoperability-with-ibm-terraform-self-managed/2454558",
+      "summary": "Organizations can now rapidly rebuild cloud applications after a cyberattack, using Terraform code to restore the declared configuration and Cohesity Data Cloud backups to restore the latest usable application data",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-27T02:17:53.000Z",
+      "fetchedAt": "2026-11-05T15:07:09.337Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "1635efb75210e7cc",
+      "title": "Cohesity Appoints Matthew Johnston as Senior Director, Partner Sales, Asia Pacific and Japan",
+      "url": "https://itwire.com/it-people-news/people-moves/cohesity-appoints-matthew-johnston-as-senior-director-partner-sales-asia-pacific-and-japan",
+      "summary": "Cohesity, a leader in AI-powered data security, today announced the appointment of Matthew Johnston as Senior Director, Partner Sales, Asia Pacific and Japan APJ. In his new...",
+      "sourceName": "iTWire",
+      "publishedAt": "2026-10-21T03:01:55.000Z",
+      "fetchedAt": "2026-11-05T15:07:09.337Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "psiquantum": [
+    {
+      "id": "07ca96536549b7b1",
+      "title": "Pentagon offers PsiQuantum a conditional loan of up to $150m",
+      "url": "https://thenextweb.com/news/psiquantum-loan-150m-department-of-war-office-of-strategic-capital",
+      "summary": "The PsiQuantum loan of up to $150m is conditional. CEO Victor Peng calls quantum “a critical technology” for US prosperity and national security.",
+      "sourceName": "TNW",
+      "publishedAt": "2026-10-08T15:43:13.000Z",
+      "fetchedAt": "2026-11-05T15:08:01.701Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "lightmatter": [],
+  "brex": [],
+  "arctic-wolf": [
+    {
+      "id": "0d8a621850d9ef0d",
+      "title": "Arctic Wolf 2026 Agentic Security Operations Report Reveals AI Now Resolves the Majority of Security Investigations in Its Agentic SOC - IT Voice",
+      "url": "https://www.europesays.com/3347913/",
+      "summary": "Arctic Wolf®, the cybersecurity and AI company, today released its 2026 Agentic Security Operations Report, revealing that agentic AI now resolves 60% of",
+      "sourceName": "EUROPE SAYS",
+      "publishedAt": "2026-11-02T11:40:17.000Z",
+      "fetchedAt": "2026-11-05T15:08:07.414Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "674f4ad4679e5fa5",
+      "title": "Young girl seriously injured by Arctic wolf at wildlife park in Germany",
+      "url": "https://www.foxnews.com/travel/arctic-wolf-attacks-child-special-zookeeper-event-girl-airlifted-hospital",
+      "summary": "An Arctic wolf attacked an 8-year-old girl during a zookeeper event at a wildlife park in Germany, leaving her seriously injured. An investigation is underway.",
+      "sourceName": "Fox News",
+      "publishedAt": "2026-10-31T20:30:07.000Z",
+      "fetchedAt": "2026-11-05T15:08:07.414Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "b01f17f7a931e35c",
+      "title": "8-year-old girl seriously hurt in Arctic wolf attack at zoo in Germany: officials",
+      "url": "https://wjla.com/news/nation-world/8-year-old-girl-seriously-hurt-in-arctic-wolf-attack-at-zoo-in-germany-officials-animals-injuries-wildlife-park",
+      "summary": "An 8-year-old was seriously hurt when at least one Artic wolf attacked her during a children's program at a wildlife park in Germany, according to officials.",
+      "sourceName": "WJLA",
+      "publishedAt": "2026-10-29T18:01:22.000Z",
+      "fetchedAt": "2026-11-05T15:08:07.414Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "bd6d5a588212c82c",
+      "title": "Arctic Wolf Named a Leader in 2026 QKS SPARK Matrix for AI SOC Automation",
+      "url": "https://www.manilatimes.net/2026/10/29/tmt-newswire/globenewswire/arctic-wolf-named-a-leader-in-2026-qks-spark-matrix-for-ai-soc-automation/2457542",
+      "summary": "Recognition highlights how the Aurora® Agentic SOC combines specialized AI agents with human expertise to deliver trusted security outcomes",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-29T14:45:51.000Z",
+      "fetchedAt": "2026-11-05T15:08:07.414Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    },
+    {
+      "id": "d7a56f0217839a36",
+      "title": "Arctic Wolf Named a Leader in 2026 QKS SPARK Matrix™ for AI SOC Automation",
+      "url": "https://www.prnewswire.co.uk/news-releases/arctic-wolf-named-a-leader-in-2026-qks-spark-matrix-for-ai-soc-automation-302923425.html",
+      "summary": "/PRNewswire/ -- Arctic Wolf®, the cybersecurity and AI company, today announced it has been named a Leader in the Q4 2026 QKS SPARK Matrix™ for AI SOC...",
+      "sourceName": "PR Newswire UK",
+      "publishedAt": "2026-10-29T08:46:00.000Z",
+      "fetchedAt": "2026-11-05T15:08:07.414Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "harness": [
+    {
+      "id": "8f36d6c291702974",
+      "title": "Kansas Democrats hope Adam Hamilton can harness Trump fatigue to oust Republican Sen. Roger Marshall",
+      "url": "https://www.wistv.com/2026/11/04/kansas-democrats-hope-adam-hamilton-can-harness-trump-fatigue-oust-republican-sen-roger-marshall/",
+      "summary": "Democrats in Kansas went into Tuesday’s election hoping that dissatisfaction with President Donald Trump, combined with the appeal of megachurch pastor Adam Hamilton’s well-funded campaign to middle-of-the-road voters, would oust Republican Sen. Roger Marshall and end a 94-year streak of losing Senate races.",
+      "sourceName": "WIS10",
+      "publishedAt": "2026-11-04T03:33:53.000Z",
+      "fetchedAt": "2026-11-05T15:08:09.236Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "508f9f18dfaa0a0f",
+      "title": "year ban for Tasmanian harness trainer Conor Crook, who doped his horses and placed bets",
+      "url": "https://www.abc.net.au/news/2026-11-04/tas-harness-trainer-conor-crook-banned-for-20-years/107344574",
+      "summary": "Beauty Point harness trainer and driver Conor Crook is banned from the sport after pleading guilty to 25 charges following a months-long investigation by TasRacing's Integrity Unit.",
+      "sourceName": "ABC (Australian Broadcasting Corporation)",
+      "publishedAt": "2026-11-04T00:43:23.000Z",
+      "fetchedAt": "2026-11-05T15:08:09.236Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "4f751b43f11ec4bd",
+      "title": "This US state is pushing to harness GPS technology to slow ‘super speeders’: How it works",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/this-us-state-is-pushing-to-harness-gps-technology-to-slow-super-speeders-how-it-works/articleshow/135507763.cms",
+      "summary": "Drivers weaving through highway traffic at high speeds – often referred to by state officials as “super speeders” – may soon find their gas pedals",
+      "sourceName": "Times of India",
+      "publishedAt": "2026-11-03T17:12:00.000Z",
+      "fetchedAt": "2026-11-05T15:08:09.236Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "the-farmers-dog": [
+    {
+      "id": "47620e137ce2bde7",
+      "title": "The Farmer's Dog review for 2026",
+      "url": "https://www.heraldtribune.com/story/shopping/pets/2026/10/29/the-farmers-dog-review/92503312007/",
+      "summary": "We priced The Farmer’s Dog for dogs from 5 to 100 pounds and asked veterinarians whether fresh food is worth the premium.",
+      "sourceName": "Herald-Tribune",
+      "publishedAt": "2026-10-29T21:19:59.000Z",
+      "fetchedAt": "2026-11-05T15:09:01.703Z",
+      "category": "Private Equity"
+    }
+  ],
+  "tanium": [],
+  "alchemy": [
+    {
+      "id": "41fe6320997e016f",
+      "title": "Alchemy Pay brings fiat and crypto payments to Telegram's Walt app",
+      "url": "https://crypto.news/alchemy-pay-brings-fiat-and-crypto-payments-to-telegrams-walt-app/",
+      "summary": "Alchemy Pay has integrated its fiat payment services into Telegram's Walt app, allowing users across 173 countries to buy and sell supported cryptocurrencies.",
+      "sourceName": "Crypto News",
+      "publishedAt": "2026-11-03T08:12:59.000Z",
+      "fetchedAt": "2026-11-05T15:09:05.389Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "e98c56af9c3aec64",
+      "title": "Matthew Perry’s sister’s heartbreaking new profession ‘Grief Alchemy’ following star’s death",
+      "url": "https://www.ladbible.com/entertainment/tv/matthew-perry-mia-sister-netflix-documentary-grief-alchemy-443929-20261026",
+      "summary": "Mia Perry-Bowick also spoke in the Netflix docuseries about how she 'knew' her brother's drug addiction was terminal 5 years before he died",
+      "sourceName": "LADbible",
+      "publishedAt": "2026-10-26T17:15:52.000Z",
+      "fetchedAt": "2026-11-05T15:09:05.389Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "14dc1aab1ab15e59",
+      "title": "Wayfarer Studios Sets 'The Alchemy Of Being Okay' With Abby Elliott",
+      "url": "https://deadline.com/2026/10/wayfarer-alchemy-of-being-okay-abby-elliott-1237170797/",
+      "summary": "Wayfarer Studios has set The Alchemy of Being Okay, with Yasmeen Fletcher, Cherien Dabis, Ibrahim Renno, Abubakr Ali, Justin Chambers and Abby Elliott .",
+      "sourceName": "Deadline",
+      "publishedAt": "2026-10-22T16:51:23.000Z",
+      "fetchedAt": "2026-11-05T15:09:05.389Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "cfd80c502655fd5d",
+      "title": "Mercury to gold: Marathon Fusion claims 10x CERN record, but can ‘modern alchemy’ work?",
+      "url": "https://www.businesstoday.in/technology/story/mercury-to-gold-marathon-fusion-claims-10x-cern-record-but-can-modern-alchemy-work-563022-2026-10-22",
+      "summary": "Marathon's 2025 paper estimated that a suitably designed fusion plant could produce around two tonnes of gold annually per gigawatt of thermal power. The company's broader projections have also cited thousands of kilograms per year at gigawatt scale.",
+      "sourceName": "Business Today",
+      "publishedAt": "2026-10-22T07:27:27.000Z",
+      "fetchedAt": "2026-11-05T15:09:05.389Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "64b791013256ca3f",
+      "title": "The 10 best alchemy cards in Magic: The Gathering, ranked",
+      "url": "https://www.polygon.com/best-alchemy-cards-magic-gathering-mgt/",
+      "summary": "Alchemy produced some of Magic’s wildest digital-only cards",
+      "sourceName": "Polygon",
+      "publishedAt": "2026-10-21T22:59:28.000Z",
+      "fetchedAt": "2026-11-05T15:09:05.389Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "8950cde4db27b4cf",
+      "title": "The alchemy of black gold: inside India’s multi-billion-dollar push to turn coal into cheap industrial gas",
+      "url": "https://www.livemint.com/industry/india-coal-gasification-mission-energy-security-risks-11792314297907.html",
+      "summary": "Sitting on 400 billion tonnes of coal and a crippling ₹2.7 trillion import bill for energy products and chemicals, India is racing to turn dirty rock into cheap gas. Can multi-billion-rupee bets overcome tough economic costs and volatile markets?",
+      "sourceName": "Livemint",
+      "publishedAt": "2026-10-18T12:04:28.000Z",
+      "fetchedAt": "2026-11-05T15:09:05.389Z",
+      "sector": "Infrastructure",
+      "category": "Private Equity"
+    }
+  ],
+  "divergent-3d": [],
+  "cribl": [],
+  "workato": [
+    {
+      "id": "c9be3ff307ea7f2f",
+      "title": "Workato announces agreement with Gulanga and Trellis Data to bring sovereign AI capability to Australian businesses and government",
+      "url": "https://www.manilatimes.net/2026/10/14/tmt-newswire/pr-newswire/workato-announces-agreement-with-gulanga-and-trellis-data-to-bring-sovereign-ai-capability-to-australian-businesses-and-government/2445173",
+      "summary": "Joint offering connects Workato's enterprise platform to Australian LLMs vetted for data sovereignty, with early testing and integration already under way",
+      "sourceName": "The Manila Times",
+      "publishedAt": "2026-10-14T01:48:04.000Z",
+      "fetchedAt": "2026-11-05T15:10:01.515Z",
+      "sector": "Tech",
+      "category": "Private Equity"
+    }
+  ],
+  "cityblock-health": [],
+  "polymarket": [
+    {
+      "id": "90f8dbc8ba881356",
+      "title": "Some Polymarket user funds stolen by hackers; exchange referring matter to U.K. authorities",
+      "url": "https://www.cnbc.com/2026/10/29/polymarket-reports-outage-on-international-exchange-halts-trading.html",
+      "summary": "The outage comes just days before the platform is expected to experience heightened trading during the U.S. midterm elections.",
+      "sourceName": "CNBC Finance",
+      "publishedAt": "2026-10-30T20:18:49.000Z",
+      "fetchedAt": "2026-11-05T15:12:28.400Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "37cb3abafe191626",
+      "title": "Polymarket Is Investigating Suspicious Bets on Israeli Election",
+      "url": "https://www.nytimes.com/2026/10/29/business/polymarket-investigates-israeli-bets.html",
+      "summary": "The company said it was looking into hundreds of new accounts that had placed wagers in two markets related to the election on Tuesday.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-10-29T23:37:36.000Z",
+      "fetchedAt": "2026-11-05T15:12:29.757Z",
+      "category": "Private Equity"
+    },
+    {
+      "id": "994409477faf1a7c",
+      "title": "Polymarket Is Investigating Suspicious Trades on Israel Election",
+      "url": "https://www.wsj.com/business/polymarket-investigating-suspicious-trades-on-israel-election-44626e53?mod=rss_markets_main",
+      "summary": "The trades under investigation came in shortly before polls closed, betting that Israeli Prime Minister Benjamin Netanyahu would do better than his opponent.",
+      "sourceName": "WSJ Markets",
+      "publishedAt": "2026-10-29T17:55:00.000Z",
+      "fetchedAt": "2026-11-05T15:12:28.932Z",
+      "category": "Private Equity"
+    }
+  ],
+  "kraken": [
+    {
+      "id": "d901b7ba038b5d00",
+      "title": "What’s Kraken?",
+      "url": "https://www.nytimes.com/2026/07/10/crosswords/daily-puzzle-2026-07-11.html",
+      "summary": "Dive into Jim Quinlan’s swell new themeless puzzle.",
+      "sourceName": "The New York Times",
+      "publishedAt": "2026-07-11T02:00:05.000Z",
+      "fetchedAt": "2026-11-05T15:12:31.135Z",
+      "category": "Private Equity"
+    }
+  ],
+  "sambanova": [],
+  "redwood-materials": [],
+  "nuro": [],
+  "tae-technologies": [],
+  "sila-nanotechnologies": [],
+  "agility-robotics": [],
+  "strava": [],
+  "addepar": [],
+  "postman": [],
+  "automation-anywhere": [],
+  "rappi": [],
+  "motive": [],
+  "chainalysis": [],
+  "neo4j": [],
+  "innovaccer": [],
+  "gecko-robotics": [],
+  "consensys": [],
+  "turo": [],
+  "datarobot": [],
+  "epirus": [],
+  "cresta": [],
+  "eight-sleep": [],
+  "attentive": [],
+  "loft-orbital": [],
+  "flexport": [],
+  "dragos": [],
+  "thrive-market": [],
+  "vectra-ai": [],
+  "dialpad": [],
+  "liquid-death": [],
+  "floqast": [],
+  "dataminr": [],
+  "greenlight": [],
+  "energyx": [],
+  "thoughtspot": [],
+  "6sense": [],
+  "patreon": [],
+  "workrise": [],
+  "zocdoc": [],
+  "impossible-foods": [],
+  "aviatrix": [],
+  "bigid": [],
+  "instabase": [],
+  "tealium": [],
+  "plenty": [],
+  "collective-health": [],
+  "avathon": [],
+  "bloomreach": [],
+  "starburst-data": [],
+  "acorns": [],
+  "singlestore": [],
+  "leolabs": [],
+  "newsela": [],
+  "kore-ai": [],
+  "apollo-io": []
+}

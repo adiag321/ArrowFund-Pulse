@@ -1,0 +1,235 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { companies } from "@/lib/companies";
+import { getCompanyDetail } from "@/lib/companyDetails";
+import { getCompanyNews } from "@/lib/companyNews";
+import { CompanyPriceChart } from "@/components/CompanyPriceChart";
+import { EfficiencyTabs } from "@/components/EfficiencyTabs";
+import { CompanyNewsList } from "@/components/CompanyNewsList";
+import { ValuationUpdates } from "@/components/ValuationUpdates";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { buildPricePoints, computeOneYearChange, formatPrice, formatCompactUsd, formatDate, SHARES_OUTSTANDING } from "@/lib/pricing";
+import { getValuationAuditLog, getRevenueAuditLog } from "@/lib/valuationAuditLog";
+
+// ISR, not fully static: company news is refreshed by a scheduled job independent of
+// deploys (see /api/cron/fetch-company-news), so pages need to pick up new data without
+// a rebuild. Matches the "Live · Updated Hourly" cadence shown in the app header.
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  return companies.map((c) => ({ id: c.id }));
+}
+
+export default async function CompanyDetailPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const company = companies.find((c) => c.id === id);
+  if (!company) notFound();
+
+  const detail = await getCompanyDetail(id);
+  const news = await getCompanyNews(id);
+  const valuationUpdates = await getValuationAuditLog(id);
+  const revenueUpdates = await getRevenueAuditLog(id);
+
+  // "Last updated" reflects whichever is more recent: the static valuation/funding snapshot
+  // (detail.consensusAsOf, bumped when that data is re-researched) or the newest news article
+  // this company has had fetched (article.fetchedAt, bumped by the hourly/daily cron jobs) —
+  // so the label actually moves when either new valuation info or new news comes in.
+  const latestNewsFetchedAt = news.reduce<string | null>(
+    (latest, a) => (!latest || a.fetchedAt > latest ? a.fetchedAt : latest),
+    null
+  );
+  const lastUpdatedIso = detail
+    ? latestNewsFetchedAt && new Date(latestNewsFetchedAt).getTime() > new Date(detail.consensusAsOf).getTime()
+      ? latestNewsFetchedAt
+      : detail.consensusAsOf
+    : latestNewsFetchedAt;
+
+  return (
+    <div className="min-h-screen bg-background">
+      <header className="sticky top-0 z-20 border-b border-zinc-200 bg-background/90 backdrop-blur dark:border-zinc-800">
+        <div className="flex items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
+          <Link href="/" className="flex items-center gap-3">
+            <span className="h-2.5 w-2.5 rounded-full bg-accent" />
+            <span className="font-heading text-xl font-bold uppercase leading-none tracking-tight text-foreground">
+              ArrowFund <span className="text-zinc-400 dark:text-zinc-600">Pulse</span>
+            </span>
+          </Link>
+          <ThemeToggle />
+        </div>
+      </header>
+
+      <main className="px-6 py-8 sm:px-10 lg:px-16">
+        <Link href="/?section=market-signal" className="mb-6 inline-block text-sm text-zinc-500 hover:text-accent dark:text-zinc-400">
+          ← Back to Market Signal
+        </Link>
+
+        {/* Header */}
+        <div className="flex items-center gap-4">
+          <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-zinc-300 font-heading text-2xl font-bold text-foreground dark:border-zinc-700">
+            {company.name.charAt(0).toUpperCase()}
+          </span>
+          <div>
+            <h1 className="font-heading text-2xl font-bold text-foreground">{company.name} Stock Price, Valuation &amp; IPO</h1>
+            {lastUpdatedIso && (
+              <p className="text-sm text-zinc-500 dark:text-zinc-400">Last updated on {formatDate(lastUpdatedIso)}</p>
+            )}
+          </div>
+        </div>
+
+        <div className="mt-4 rounded-xl border border-zinc-200 bg-zinc-50 p-4 text-sm text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
+          <span className="font-semibold text-foreground">Private company.</span> {company.name} is privately held. Its
+          shares are not listed on any public exchange and can only be accessed through private secondary transactions.
+        </div>
+
+        {!detail ? (
+          <div className="mt-8 rounded-xl border border-zinc-200 p-6 text-sm text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
+            <p>
+              <span className="font-medium text-foreground">Region:</span> {company.region} ·{" "}
+              <span className="font-medium text-foreground">Industry:</span> {company.sector} ·{" "}
+              <span className="font-medium text-foreground">Valuation:</span> {company.valuation}
+            </p>
+            <p className="mt-3">{company.description}</p>
+            <p className="mt-4 text-xs">
+              Detailed price, funding, and news data hasn&apos;t been compiled for {company.name} yet.
+            </p>
+          </div>
+        ) : (
+          <>
+            {/* Price summary */}
+            {(() => {
+              const points = buildPricePoints(detail.fundingRounds, detail.consensusValuationUsd, detail.consensusAsOf);
+              const { currentPrice, pct } = computeOneYearChange(points);
+              const isUp = pct >= 0;
+              const stats = [
+                {
+                  icon: (
+                    <polyline points="1 15 8 8 12 12 23 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  ),
+                  label: "Illustrative Price (est.)",
+                  value: (
+                    <>
+                      {formatPrice(currentPrice)} <span className="text-sm font-normal text-zinc-500 dark:text-zinc-400">/ share</span>
+                    </>
+                  ),
+                  badge: (
+                    <span
+                      className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-mono text-xs font-semibold ${
+                        isUp ? "bg-accent/10 text-accent" : "bg-zinc-100 text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400"
+                      }`}
+                    >
+                      {isUp ? "▲" : "▼"} {Math.abs(pct).toFixed(0)}% · 1Y
+                    </span>
+                  ),
+                  caption: `Yahoo Finance consensus · ${formatDate(detail.consensusAsOf)}`,
+                },
+                {
+                  icon: (
+                    <>
+                      <rect x="2" y="7" width="20" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" fill="none" stroke="currentColor" strokeWidth="2" />
+                    </>
+                  ),
+                  label: "Last Round Valuation",
+                  value: formatCompactUsd(detail.lastRoundValuationUsd),
+                  caption: `${detail.lastRoundLabel} · ${formatDate(detail.lastRoundDate)}`,
+                },
+                {
+                  icon: (
+                    <>
+                      <polygon points="12 2 2 7 12 12 22 7 12 2" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+                      <polyline points="2 17 12 22 22 17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      <polyline points="2 12 12 17 22 12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </>
+                  ),
+                  label: "Total Funding",
+                  value: formatCompactUsd(detail.totalFundingUsd),
+                  caption: detail.totalFundingNote,
+                },
+              ];
+              return (
+                <div className="mt-8 overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
+                  <div className="grid grid-cols-1 divide-y divide-zinc-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0 dark:divide-zinc-800">
+                    {stats.map((stat) => (
+                      <div key={stat.label} className="flex flex-col gap-2.5 p-6">
+                        <div className="flex items-center gap-2">
+                          <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent/10 text-accent">
+                            <svg viewBox="0 0 24 24" className="h-4 w-4">
+                              {stat.icon}
+                            </svg>
+                          </span>
+                          <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
+                            {stat.label}
+                          </p>
+                        </div>
+                        <p className="font-heading text-3xl font-bold leading-none text-foreground">{stat.value}</p>
+                        {stat.badge}
+                        <p className="text-xs text-zinc-500 dark:text-zinc-400">{stat.caption}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <p className="border-t border-zinc-200 bg-zinc-50 px-6 py-3 text-xs leading-relaxed text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
+                    The Illustrative Price is based on a separate, more recent consensus valuation (sourced from Yahoo
+                    Finance, captured {formatDate(detail.consensusAsOf)}) than the Last Round Valuation above — it can run
+                    ahead of or behind the last priced funding round since no new round has priced the company in between.
+                  </p>
+                </div>
+              );
+            })()}
+
+            <ValuationUpdates valuationEntries={valuationUpdates} revenueEntries={revenueUpdates} />
+
+            {/* About */}
+            <section className="mt-10">
+              <h2 className="font-heading text-lg font-bold text-foreground">About {company.name}</h2>
+              <div className="mt-3 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                {detail.aboutParagraphs.map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+              </div>
+            </section>
+
+            {/* Analytics */}
+            <section className="mt-10">
+              <h2 className="font-heading text-lg font-bold text-foreground">Analytics</h2>
+              <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                <CompanyPriceChart
+                  fundingRounds={detail.fundingRounds}
+                  consensusValuationUsd={detail.consensusValuationUsd}
+                  consensusAsOf={detail.consensusAsOf}
+                />
+              </div>
+              <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
+                real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds; the
+                hollow marker is today&apos;s consensus valuation.
+              </p>
+            </section>
+
+            {/* Efficiency */}
+            <section className="mt-10">
+              <h2 className="font-heading text-lg font-bold text-foreground">Efficiency</h2>
+              <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+                Key metrics dynamic — see the performance of {company.name}&apos;s key metrics, based on real market data.
+              </p>
+
+              <div className="mt-4">
+                <EfficiencyTabs
+                  revenue={detail.revenue}
+                  fundingRounds={detail.fundingRounds}
+                  consensusValuationUsd={detail.consensusValuationUsd}
+                  consensusAsOf={detail.consensusAsOf}
+                />
+              </div>
+            </section>
+
+            {/* Company News */}
+            <section className="mt-10 pb-12">
+              <h2 className="font-heading text-lg font-bold text-foreground">Company News</h2>
+              <CompanyNewsList companyName={company.name} news={news} />
+            </section>
+          </>
+        )}
+      </main>
+    </div>
+  );
+}
