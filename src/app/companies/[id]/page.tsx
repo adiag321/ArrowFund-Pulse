@@ -5,6 +5,9 @@ import { getCompanyDetail } from "@/lib/companyDetails";
 import { getCompanyNews } from "@/lib/companyNews";
 import { CompanyPriceChart } from "@/components/CompanyPriceChart";
 import { EfficiencyTabs } from "@/components/EfficiencyTabs";
+import { SpvInvestorChart } from "@/components/SpvInvestorChart";
+import { SpvRelatedPersonsTable } from "@/components/SpvRelatedPersonsTable";
+import { InstitutionalHoldersTable } from "@/components/InstitutionalHoldersTable";
 import { CompanyNewsList } from "@/components/CompanyNewsList";
 import { ValuationUpdates } from "@/components/ValuationUpdates";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -221,6 +224,52 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                 />
               </div>
             </section>
+
+            {/* SPV Investor Breakdown */}
+            {detail.spvFilings && detail.spvFilings.length > 0 && (
+              <section className="mt-10">
+                <h2 className="font-heading text-lg font-bold text-foreground">SPV Investor Breakdown</h2>
+                <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+                  Top SPVs by number of investors, from SEC Form D filings holding {company.name}. Filter by filing
+                  year to see which SPVs led each year.
+                </p>
+                <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                  <SpvInvestorChart filings={detail.spvFilings} />
+                </div>
+                <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                  Repeat sponsors with multiple same-structure filings (e.g. Hiive&apos;s Series I-VII, all &quot;a
+                  Series of Hiive Anthropic LLC&quot;) are combined into one bar with investor counts summed across
+                  filings in the selected year; hover a bar to see the filing count behind it.
+                </p>
+              </section>
+            )}
+
+            {/* SPV Related Persons */}
+            {detail.spvRelatedPersons && detail.spvRelatedPersons.length > 0 && (
+              <section className="mt-10">
+                <h2 className="font-heading text-lg font-bold text-foreground">SPV Related Persons</h2>
+                <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+                  People and entities named on {company.name}&apos;s SEC Form D filings — SPV promoters, managers,
+                  and signers. Filter by role type or search a name.
+                </p>
+                <div className="mt-4">
+                  <SpvRelatedPersonsTable data={detail.spvRelatedPersons} />
+                </div>
+              </section>
+            )}
+
+            {/* Institutional Holders */}
+            {detail.institutionalHolderPeople && detail.institutionalHolderPeople.length > 0 && (
+              <section className="mt-10">
+                <h2 className="font-heading text-lg font-bold text-foreground">Institutional Decision-Makers</h2>
+                <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+                  Portfolio managers at N-PORT mutual funds reporting a position in {company.name}. Filter by firm.
+                </p>
+                <div className="mt-4">
+                  <InstitutionalHoldersTable data={detail.institutionalHolderPeople} />
+                </div>
+              </section>
+            )}
 
             {/* Company News */}
             <section className="mt-10 pb-12">

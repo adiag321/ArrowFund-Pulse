@@ -143,14 +143,21 @@ export function EfficiencyTabs({
   const availableTabs = TABS.filter((t) => t.id !== "revenue" || revenue.length > 0);
   const [tab, setTab] = useState<TabId>(availableTabs[0].id);
 
-  const revenueRows: Row[] = [...revenue]
-    .sort((a, b) => new Date(a.asOf).getTime() - new Date(b.asOf).getTime())
-    .map((r, i, arr) => ({
-      year: new Date(r.asOf).getUTCFullYear(),
+  const revenueByYear = new Map<number, RevenuePoint>();
+  for (const r of [...revenue].sort((a, b) => new Date(a.asOf).getTime() - new Date(b.asOf).getTime())) {
+    revenueByYear.set(new Date(r.asOf).getUTCFullYear(), r);
+  }
+  const revenueYears = Array.from(revenueByYear.keys()).sort((a, b) => a - b);
+  const latestRevenueYear = revenueYears[revenueYears.length - 1];
+  const revenueRows: Row[] = revenueYears.map((year) => {
+    const r = revenueByYear.get(year)!;
+    return {
+      year,
       value: r.amountUsd,
-      isCurrent: i === arr.length - 1,
+      isCurrent: year === latestRevenueYear,
       tag: methodologyTag(r.note),
-    }));
+    };
+  });
   const revenueHasMixedMethodology = revenueRows.some((r, i) => i > 0 && r.tag !== revenueRows[i - 1].tag);
 
   const yearlyValuation = buildYearlyValuationPoints(fundingRounds, consensusValuationUsd, consensusAsOf);
