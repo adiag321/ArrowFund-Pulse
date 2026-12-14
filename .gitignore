@@ -40,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 *.xlsx
+
+# LinkedIn research output (scripts/find-linkedin-candidates.ts), not shipped
+data/linkedin-candidates.json

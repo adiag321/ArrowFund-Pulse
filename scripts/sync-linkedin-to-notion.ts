@@ -30,6 +30,15 @@ config({ path: ".env.local", quiet: true });
 const DRY_RUN = process.argv.includes("--dry-run");
 const WRITE_DELAY_MS = 350; // Notion allows ~3 requests/second per integration
 const FIRM_SEPARATOR = "; ";
+const FIRM_MAX = 2000; // Notion rich_text limit
+const FIRM_MORE = "…(more)"; // marks a Firm value that hit the limit; treated as complete
+
+/** Fits a firm list into Notion's limit, cutting at a separator and marking it as truncated. */
+function capFirmText(text: string): string {
+  if (text.length <= FIRM_MAX) return text;
+  const cut = text.slice(0, FIRM_MAX - FIRM_MORE.length - FIRM_SEPARATOR.length);
+  return cut.slice(0, cut.lastIndexOf(FIRM_SEPARATOR)) + FIRM_SEPARATOR + FIRM_MORE;
+}
 
 // Notion column names: must match the database exactly.
 const COL = {
@@ -188,7 +197,7 @@ const sorted = (s: Set<string>) => [...s].sort((a, b) => a.localeCompare(b));
 function sharedProperties(companies: Set<string>, firmText: string, sources: Set<string>) {
   return {
     [COL.company]: { multi_select: sorted(companies).map((co) => ({ name: optionName(co) })) },
-    [COL.firm]: { rich_text: [{ text: { content: firmText.slice(0, 2000) } }] },
+    [COL.firm]: { rich_text: [{ text: { content: capFirmText(firmText) } }] },
     [COL.source]: { multi_select: sorted(sources).map((s) => ({ name: s })) },
   };
 }
@@ -216,7 +225,8 @@ async function main() {
     const companies = new Set([...row.companies, ...[...c.companies].map(optionName)]);
     // Firm is free text (a firm name can itself contain "; "), so a firm counts as new only if
     // its exact text isn't already somewhere in the row's Firm value.
-    const newFirms = [...c.firms].filter((f) => !row.firmText.includes(f));
+    // A Firm value that already hit Notion's length limit is left as it is.
+    const newFirms = row.firmText.endsWith(FIRM_MORE) ? [] : [...c.firms].filter((f) => !row.firmText.includes(f));
     const sources = new Set([...row.sources, ...c.sources]);
     if (companies.size > row.companies.size || newFirms.length > 0 || sources.size > row.sources.size)
       toUpdate.push({ row, contact: c, companies, newFirms, sources });

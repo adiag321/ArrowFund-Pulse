@@ -165,6 +165,10 @@ people (not entities) into the shared Notion "LinkedIn Outreach" database (Perso
 Firm, Source, LinkedIn URL, Date Added, Status) that a Grok bot reads to schedule LinkedIn
 invites. One row per normalized LinkedIn URL: new URL → new row; existing URL → new
 Company/Firm/Source values appended. Never deletes, never touches Person Name/Date Added/Status.
+Finding new URLs: `npx tsx scripts/find-linkedin-candidates.ts` searches LinkedIn (Keenable API,
+`KEENABLE_API_KEY` in `.env.local`, research-only) for every SPV name without a URL and writes
+`data/linkedin-candidates.json` (gitignored): `auto` = name match + filing context in the headline,
+`review` = needs a human look. Audit `auto` before `--apply`; common names do produce false hits.
 Runs via `.github/workflows/sync-linkedin-to-notion.yml` on pushes to main that change
 `data/linkedin-profiles.json`. Env: `NOTION_API_KEY`, `NOTION_DATABASE_ID` (the database ID
 before `?v=` in the link, not the view ID).
