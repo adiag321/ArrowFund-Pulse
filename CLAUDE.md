@@ -3,7 +3,7 @@
 # Project Reference
 
 PE/VC market intelligence app, two tabs: **News** (live article feed) and **Market Signal**
-(static directory of the 100 highest-valued private companies, each with a detail page).
+(static directory of 156 high-valued private companies, each with a detail page).
 
 ## Tab 1: News (`/`, default tab)
 
@@ -32,11 +32,13 @@ dedup/classify/tag → stored as one shared `Article[]` list.
 
 ## Tab 2: Market Signal (`?section=market-signal`)
 
-Directory of 100 companies (static profile data) → click a card → `/companies/[id]` detail
+Directory of 156 companies (static profile data) → click a card → `/companies/[id]` detail
 page (valuation chart, funding rounds, revenue, About, **and that company's own news feed**).
 
 - **Company list:** `data/companies.json` (id, name, valuation, sector, region, description —
-  one-time Yahoo Finance snapshot, captured date in `COMPANIES_AS_OF`, `src/lib/companies.ts`).
+  the original 100 are a one-time Yahoo Finance snapshot; the 56 appended later came from the
+  price export, with researched descriptions and `valuation` = the export's latest known round
+  valuation ("—" / 0 if none), captured date in `COMPANIES_AS_OF`, `src/lib/companies.ts`).
   `id`/`name`/`sector`/`region`/`description` are static; `valuation`/`valuationUsd` **auto-sync**
   to `consensusValuationUsd` whenever a valuation signal fires (see Valuation Auto-Update) so
   the Market Signal grid card never drifts from the detail page's number. Read via
@@ -52,7 +54,7 @@ page (valuation chart, funding rounds, revenue, About, **and that company's own 
   `aboutParagraphs` stay hand-researched/static (no reliable free signal for either).
 - **Company-specific news** (the part that *does* refresh) — see below.
 - **UI:** `CompanyDirectory.tsx` (grid + Industry filter + search) → `CompanyCard.tsx` →
-  `/companies/[id]/page.tsx` (`generateStaticParams` over all 100 ids, `revalidate = 3600`
+  `/companies/[id]/page.tsx` (`generateStaticParams` over all 156 ids, `revalidate = 3600`
   — ISR, so the page itself rebuilds at most hourly to pick up new company news without a
   full redeploy).
 
@@ -66,7 +68,7 @@ Three independent fetch tracks, one shared merge, because each source has a diff
 │  free, no   │   │ 100 req/day  │   │ ~13s/req,   │
 │  quota      │   │ free tier    │   │ small quota │
 │             │   │              │   │             │
-│ ALL 100     │   │ 30 companies │   │ 3 companies │
+│ ALL 156     │   │ 30 companies │   │ 3 companies │
 │ companies,  │   │ per run,     │   │ per run,    │
 │ every run   │   │ rotating     │   │ rotating    │
 │             │   │ cursor       │   │ cursor      │
@@ -87,7 +89,7 @@ Three independent fetch tracks, one shared merge, because each source has a diff
   `matchRssForCompany` (matches the shared RSS pool by company name **in the headline only**,
   so a passing mention doesn't count), `mergeAndCapArticles`.
 - **Cron route:** `src/app/api/cron/fetch-company-news/route.ts`. Runs the RSS track against
-  all 100 companies every invocation (free). Runs GNews/NYT against a batch picked from a
+  all 156 companies every invocation (free). Runs GNews/NYT against a batch picked from a
   rotating cursor stored in Blob (`company-news-cursor.json`, `company-news-nyt-cursor.json`)
   — a full GNews rotation takes ~4 daily runs, a full NYT rotation ~34 runs. Each run merges
   into whatever's already stored, so one track never erases another's results.
@@ -153,6 +155,26 @@ it just reads text that was already pulled down for the news sections above.
   for manual review instead of disappearing. Deduped by `(companyId, sourceUrl)` via
   `dedupeNearMisses` so a recurring stale article doesn't get re-logged every run.
 
+### Clarity price data (99 companies; the UI never says "Clarity")
+
+`Clarity Top 100 – Private Company PPS & Valuation History.xlsx` (repo root, refreshed every two
+weeks by the Clarity Valuations bot) → `npm run import:clarity [-- path.xlsx]`
+(`scripts/import-clarity.ts`, uses `exceljs`) → `data/clarity.json`, keyed by our company id
+(name match + `ALIASES` map in the script; Clarity companies not on the website are skipped).
+Read via `src/lib/clarity.ts` (`getClarityCompany`), static: re-run the import and deploy for a
+new export. For a company in that file, `/companies/[id]` shows:
+- **Illustrative Price** = Summary "Latest Clarity PPS ($)" (+ "PPS change 1Y" badge); "—" if none (OpenAI).
+- **Last Round Valuation** = Summary "Last round valuation ($)" / type / date; **Total Funding** = "—".
+- **Analytics chart** = `PriceHistoryChart.tsx`, every point of "Price History Weekly" (6M/1Y/3Y/All).
+- **Efficiency** = "Funding rounds" tab (all Funding Rounds sheet rows/columns, "-" for blanks)
+  + Revenue tab; the Yahoo-based "Valuation history" tab and the `ValuationUpdates` panel are hidden.
+The 56 export-only companies have no `company-details.json` entry: their About copy lives in
+`data/company-about.json` and the page renders from clarity.json alone. `getAllCompanies`/
+`getAllCompanyDetails` merge Blob over the local files, so roster additions appear without a
+Blob reset. User-visible text must not mention Clarity (labels say "Price").
+Companies not in the export keep the Yahoo-based figures above. The news cron still updates
+`company-details.json`/`companies.json` for every company (the Market Signal grid card uses it).
+
 ### LinkedIn → Notion outreach sync
 
 `data/linkedin-profiles.json` holds verified LinkedIn URLs (rule: name AND a matching firm/SPV
@@ -179,9 +201,10 @@ before `?v=` in the link, not the view ID).
 data/
   news-data.json          General News tab feed (local fallback; Blob in prod)
   company-news.json       Per-company news, keyed by company id (local fallback; Blob in prod)
-  companies.json           100 companies — valuation/valuationUsd auto-sync (local fallback;
+  companies.json           156 companies — valuation/valuationUsd auto-sync (local fallback;
                             Blob in prod); id/name/sector/region/description stay static
-  company-details.json     100 companies — bootstrap snapshot (local fallback; Blob in prod,
+  company-about.json       About copy for the 56 export-only companies (no company-details entry)
+  company-details.json     original 100 — bootstrap snapshot (local fallback; Blob in prod,
                             auto-updated by valuationSignals/revenueSignals — see above)
 
   (Blob-only in prod; written locally too when using scripts/fetch-company-news.ts)
@@ -214,6 +237,7 @@ scripts/
   fetch-news.ts              Manual local runner — News tab
   fetch-company-news.ts      Manual local runner — per-company news + signal extraction
   sync-linkedin-to-notion.ts Adds new LinkedIn profiles to the shared Notion outreach database
+  import-clarity.ts          Clarity Excel export → data/clarity.json (npm run import:clarity)
 
 .github/workflows/
   fetch-news.yml              Hourly trigger → /api/cron/fetch-news

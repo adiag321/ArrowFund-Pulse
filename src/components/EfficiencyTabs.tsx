@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import type { FundingRound, RevenuePoint } from "@/types/companyDetail";
+import type { ClarityFundingRound } from "@/types/clarity";
 import { buildYearlyValuationPoints, formatCompactUsd } from "@/lib/pricing";
+import { formatPps } from "@/lib/clarity";
 
 type Row = { year: number; value: number; isCurrent: boolean; tag?: string };
 
@@ -115,7 +117,70 @@ function MetricTable({
   );
 }
 
+const DASH = <span className="text-zinc-400 dark:text-zinc-600">-</span>;
+
+function formatRoundDate(iso: string): string {
+  return new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+}
+
+// All rows and columns of the Excel "Funding Rounds" sheet for this company, as listed by
+// Clarity; "-" wherever Clarity doesn't list a value.
+function FundingRoundsTable({ rounds }: { rounds: ClarityFundingRound[] }) {
+  const columns = [
+    { label: "Date", info: undefined },
+    { label: "Round type", info: undefined },
+    { label: "Amount raised", info: undefined },
+    { label: "Valuation", info: "Post-money valuation." },
+    { label: "Price per share", info: undefined },
+  ];
+  return (
+    <div className="overflow-x-auto rounded-xl border border-zinc-200 dark:border-zinc-800">
+      <table className="w-full min-w-[600px] text-left text-sm">
+        <thead>
+          <tr className="bg-zinc-50 text-xs uppercase tracking-wide text-zinc-500 dark:bg-zinc-900 dark:text-zinc-400">
+            {columns.map((c, i) => (
+              <th key={c.label} className={`px-5 py-3 font-medium ${i >= 2 ? "text-right" : ""}`}>
+                <span className="inline-flex items-center gap-1.5">
+                  {c.label}
+                  {c.info && <InfoIcon title={c.info} />}
+                </span>
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rounds.length === 0 && (
+            <tr>
+              <td colSpan={columns.length} className="px-5 py-6 text-center text-zinc-500 dark:text-zinc-400">
+                No funding rounds available for this company.
+              </td>
+            </tr>
+          )}
+          {rounds.map((r, i) => (
+            <tr key={i} className={i > 0 ? "border-t border-dashed border-zinc-200 dark:border-zinc-800" : ""}>
+              <td className="whitespace-nowrap px-5 py-3.5 text-zinc-600 dark:text-zinc-400">
+                {r.date ? formatRoundDate(r.date) : DASH}
+              </td>
+              <td className="px-5 py-3.5 font-medium text-foreground">{r.roundType ?? DASH}</td>
+              <td className="px-5 py-3.5 text-right font-mono text-foreground">
+                {r.amountRaisedUsd !== null ? formatCompactUsd(r.amountRaisedUsd) : DASH}
+              </td>
+              <td className="px-5 py-3.5 text-right font-mono font-semibold text-foreground">
+                {r.valuationUsd !== null ? formatCompactUsd(r.valuationUsd) : DASH}
+              </td>
+              <td className="px-5 py-3.5 text-right font-mono text-foreground">
+                {r.pricePerShareUsd !== null ? formatPps(r.pricePerShareUsd) : DASH}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 const TABS = [
+  { id: "funding", label: "Funding rounds" },
   { id: "revenue", label: "Revenue" },
   { id: "valuation", label: "Valuation history" },
 ] as const;
@@ -134,13 +199,21 @@ export function EfficiencyTabs({
   fundingRounds,
   consensusValuationUsd,
   consensusAsOf,
+  roundsTable,
 }: {
   revenue: RevenuePoint[];
   fundingRounds: FundingRound[];
-  consensusValuationUsd: number;
-  consensusAsOf: string;
+  consensusValuationUsd?: number; // absent for companies that only have export data
+  consensusAsOf?: string;
+  // Present for companies in the Clarity export: shows the Clarity "Funding rounds" table in
+  // place of the older Yahoo-based "Valuation history" tab.
+  roundsTable?: ClarityFundingRound[];
 }) {
-  const availableTabs = TABS.filter((t) => t.id !== "revenue" || revenue.length > 0);
+  const availableTabs = TABS.filter((t) => {
+    if (t.id === "funding") return roundsTable !== undefined;
+    if (t.id === "valuation") return roundsTable === undefined;
+    return revenue.length > 0;
+  });
   const [tab, setTab] = useState<TabId>(availableTabs[0].id);
 
   const revenueByYear = new Map<number, RevenuePoint>();
@@ -160,7 +233,10 @@ export function EfficiencyTabs({
   });
   const revenueHasMixedMethodology = revenueRows.some((r, i) => i > 0 && r.tag !== revenueRows[i - 1].tag);
 
-  const yearlyValuation = buildYearlyValuationPoints(fundingRounds, consensusValuationUsd, consensusAsOf);
+  const yearlyValuation =
+    roundsTable === undefined && consensusValuationUsd !== undefined && consensusAsOf
+      ? buildYearlyValuationPoints(fundingRounds, consensusValuationUsd, consensusAsOf)
+      : [];
   const valuationRows: Row[] = yearlyValuation.map((p) => ({
     year: p.year,
     value: p.valuationUsd,
@@ -186,6 +262,15 @@ export function EfficiencyTabs({
         ))}
       </div>
 
+      {tab === "funding" && roundsTable && (
+        <>
+          <FundingRoundsTable rounds={roundsTable} />
+          <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
+            Tender offers, strategic and venture-debt rows are included; &quot;-&quot; means the value isn&apos;t
+            available.
+          </p>
+        </>
+      )}
       {tab === "revenue" && (
         <>
           <MetricTable

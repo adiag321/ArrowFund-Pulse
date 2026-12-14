@@ -36,7 +36,7 @@ export function CompanyDirectory({ companies }: { companies: Company[] }) {
       <div className="border-b border-zinc-200 px-6 py-4 sm:px-10 lg:px-16 dark:border-zinc-800">
         <h2 className="font-heading text-lg font-bold text-foreground">Market Signal</h2>
         <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-          The 100 highest-valued private companies, ranked by valuation.
+          {companies.length} of the highest-valued private companies, ranked by valuation.
         </p>
       </div>
 
@@ -67,7 +67,7 @@ export function CompanyDirectory({ companies }: { companies: Company[] }) {
         <div className="min-w-0 flex-1">
           <div className="sticky top-[72px] z-10 border-b border-zinc-200 bg-background/90 px-6 py-4 backdrop-blur sm:px-8 dark:border-zinc-800">
             <SearchInput value={query} onChange={setQuery} placeholder="Search companies…" />
-            <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">Valuations as of {formatDate(COMPANIES_AS_OF)}.</p>
+            <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">Valuations as of {formatDate(COMPANIES_AS_OF)}, or the latest known round valuation for newer additions.</p>
           </div>
 
           {filtered.length === 0 ? (

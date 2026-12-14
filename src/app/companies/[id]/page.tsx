@@ -4,6 +4,9 @@ import { companies } from "@/lib/companies";
 import { getCompanyDetail } from "@/lib/companyDetails";
 import { getCompanyNews } from "@/lib/companyNews";
 import { CompanyPriceChart } from "@/components/CompanyPriceChart";
+import { PriceHistoryChart } from "@/components/PriceHistoryChart";
+import { getClarityCompany, formatPps, formatPct } from "@/lib/clarity";
+import companyAbout from "../../../../data/company-about.json";
 import { EfficiencyTabs } from "@/components/EfficiencyTabs";
 import { SpvInvestorChart } from "@/components/SpvInvestorChart";
 import { SpvRelatedPersonsTable } from "@/components/SpvRelatedPersonsTable";
@@ -29,6 +32,11 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
   if (!company) notFound();
 
   const detail = await getCompanyDetail(id);
+  // Companies in the Clarity export (data/clarity.json) use Clarity's price, last round,
+  // weekly price chart and funding table; everyone else keeps the Yahoo-based figures.
+  const clarity = getClarityCompany(id);
+  // About copy for companies added from the price export (no company-details.json entry).
+  const aboutParagraphs = detail?.aboutParagraphs ?? (companyAbout as Record<string, string[]>)[id] ?? [];
   const news = await getCompanyNews(id);
   const valuationUpdates = await getValuationAuditLog(id);
   const revenueUpdates = await getRevenueAuditLog(id);
@@ -41,11 +49,10 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
     (latest, a) => (!latest || a.fetchedAt > latest ? a.fetchedAt : latest),
     null
   );
-  const lastUpdatedIso = detail
-    ? latestNewsFetchedAt && new Date(latestNewsFetchedAt).getTime() > new Date(detail.consensusAsOf).getTime()
-      ? latestNewsFetchedAt
-      : detail.consensusAsOf
-    : latestNewsFetchedAt;
+  const lastUpdatedIso = [latestNewsFetchedAt, detail?.consensusAsOf, clarity?.ppsAsOf].reduce<string | null>(
+    (latest, iso) => (iso && (!latest || new Date(iso).getTime() > new Date(latest).getTime()) ? iso : latest),
+    null
+  );
 
   return (
     <div className="min-h-screen bg-background">
@@ -84,7 +91,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
           shares are not listed on any public exchange and can only be accessed through private secondary transactions.
         </div>
 
-        {!detail ? (
+        {!detail && !clarity ? (
           <div className="mt-8 rounded-xl border border-zinc-200 p-6 text-sm text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
             <p>
               <span className="font-medium text-foreground">Region:</span> {company.region} ·{" "}
@@ -99,7 +106,102 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
         ) : (
           <>
             {/* Price summary */}
-            {(() => {
+            {clarity && (() => {
+              const lastRoundCaption = [
+                clarity.lastRoundType,
+                clarity.lastRoundDate ? formatDate(clarity.lastRoundDate) : null,
+                clarity.lastRoundType && clarity.lastRoundValuationUsd === null ? "no valuation listed" : null,
+              ]
+                .filter(Boolean)
+                .join(" · ");
+              const change1Y = clarity.ppsChange1Y;
+              const stats = [
+                {
+                  icon: (
+                    <polyline points="1 15 8 8 12 12 23 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  ),
+                  label: "Illustrative Price (est.)",
+                  value:
+                    clarity.latestPpsUsd !== null ? (
+                      <>
+                        {formatPps(clarity.latestPpsUsd)}{" "}
+                        <span className="text-sm font-normal text-zinc-500 dark:text-zinc-400">/ share</span>
+                      </>
+                    ) : (
+                      "—"
+                    ),
+                  badge:
+                    change1Y !== null ? (
+                      <span
+                        className={`inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 font-mono text-xs font-semibold ${
+                          change1Y >= 0 ? "bg-accent/10 text-accent" : "bg-zinc-100 text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400"
+                        }`}
+                      >
+                        {change1Y >= 0 ? "▲" : "▼"} {formatPct(Math.abs(change1Y)).replace("+", "")} · 1Y
+                      </span>
+                    ) : null,
+                  caption:
+                    clarity.latestPpsUsd !== null
+                      ? `Price${clarity.ppsAsOf ? ` · ${formatDate(clarity.ppsAsOf)}` : ""}`
+                      : `No price available for ${company.name}`,
+                },
+                {
+                  icon: (
+                    <>
+                      <rect x="2" y="7" width="20" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" fill="none" stroke="currentColor" strokeWidth="2" />
+                    </>
+                  ),
+                  label: "Last Round Valuation",
+                  value: clarity.lastRoundValuationUsd !== null ? formatCompactUsd(clarity.lastRoundValuationUsd) : "—",
+                  badge: null,
+                  caption: lastRoundCaption || "Not available",
+                },
+                {
+                  icon: (
+                    <>
+                      <polygon points="12 2 2 7 12 12 22 7 12 2" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+                      <polyline points="2 17 12 22 22 17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      <polyline points="2 12 12 17 22 12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </>
+                  ),
+                  label: "Total Funding",
+                  value: "—",
+                  badge: null,
+                  caption: "Not available",
+                },
+              ];
+              return (
+                <div className="mt-8 overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
+                  <div className="grid grid-cols-1 divide-y divide-zinc-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0 dark:divide-zinc-800">
+                    {stats.map((stat) => (
+                      <div key={stat.label} className="flex flex-col gap-2.5 p-6">
+                        <div className="flex items-center gap-2">
+                          <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent/10 text-accent">
+                            <svg viewBox="0 0 24 24" className="h-4 w-4">
+                              {stat.icon}
+                            </svg>
+                          </span>
+                          <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
+                            {stat.label}
+                          </p>
+                        </div>
+                        <p className="font-heading text-3xl font-bold leading-none text-foreground">{stat.value}</p>
+                        {stat.badge}
+                        <p className="text-xs text-zinc-500 dark:text-zinc-400">{stat.caption}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <p className="border-t border-zinc-200 bg-zinc-50 px-6 py-3 text-xs leading-relaxed text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
+                    The Illustrative Price is a model-derived estimate of price per share from secondary-market activity.
+                    It is not an executed trade price or an official valuation. Last Round Valuation is the post-money
+                    valuation of the most recent round.
+                  </p>
+                </div>
+              );
+            })()}
+
+            {!clarity && detail && (() => {
               const points = buildPricePoints(detail.fundingRounds, detail.consensusValuationUsd, detail.consensusAsOf);
               const { currentPrice, pct } = computeOneYearChange(points);
               const isUp = pct >= 0;
@@ -179,33 +281,50 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
               );
             })()}
 
-            <ValuationUpdates valuationEntries={valuationUpdates} revenueEntries={revenueUpdates} />
+            {/* News-detected valuation changes feed the Yahoo-based figures, so they'd contradict Clarity's. */}
+            {!clarity && <ValuationUpdates valuationEntries={valuationUpdates} revenueEntries={revenueUpdates} />}
 
             {/* About */}
-            <section className="mt-10">
-              <h2 className="font-heading text-lg font-bold text-foreground">About {company.name}</h2>
-              <div className="mt-3 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                {detail.aboutParagraphs.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-              </div>
-            </section>
+            {aboutParagraphs.length > 0 && (
+              <section className="mt-10">
+                <h2 className="font-heading text-lg font-bold text-foreground">About {company.name}</h2>
+                <div className="mt-3 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                  {aboutParagraphs.map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* Analytics */}
             <section className="mt-10">
               <h2 className="font-heading text-lg font-bold text-foreground">Analytics</h2>
-              <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
-                <CompanyPriceChart
-                  fundingRounds={detail.fundingRounds}
-                  consensusValuationUsd={detail.consensusValuationUsd}
-                  consensusAsOf={detail.consensusAsOf}
-                />
-              </div>
-              <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
-                Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
-                real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds; the
-                hollow marker is today&apos;s consensus valuation.
-              </p>
+              {clarity ? (
+                <>
+                  <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                    <PriceHistoryChart history={clarity.priceHistory} companyName={company.name} />
+                  </div>
+                  <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                    Weekly price (Friday close; the last point is the latest day). A model-derived estimate from
+                    secondary-market activity, not an executed trade price. Hover the chart for the price on any week.
+                  </p>
+                </>
+              ) : detail ? (
+                <>
+                  <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                    <CompanyPriceChart
+                      fundingRounds={detail.fundingRounds}
+                      consensusValuationUsd={detail.consensusValuationUsd}
+                      consensusAsOf={detail.consensusAsOf}
+                    />
+                  </div>
+                  <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                    Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
+                    real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds; the
+                    hollow marker is today&apos;s consensus valuation.
+                  </p>
+                </>
+              ) : null}
             </section>
 
             {/* Efficiency */}
@@ -217,16 +336,17 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
 
               <div className="mt-4">
                 <EfficiencyTabs
-                  revenue={detail.revenue}
-                  fundingRounds={detail.fundingRounds}
-                  consensusValuationUsd={detail.consensusValuationUsd}
-                  consensusAsOf={detail.consensusAsOf}
+                  revenue={detail?.revenue ?? []}
+                  fundingRounds={detail?.fundingRounds ?? []}
+                  consensusValuationUsd={detail?.consensusValuationUsd}
+                  consensusAsOf={detail?.consensusAsOf}
+                  roundsTable={clarity?.fundingRounds}
                 />
               </div>
             </section>
 
             {/* SPV Investor Breakdown */}
-            {detail.spvFilings && detail.spvFilings.length > 0 && (
+            {detail?.spvFilings && detail.spvFilings.length > 0 && (
               <section className="mt-10">
                 <h2 className="font-heading text-lg font-bold text-foreground">SPV Investor Breakdown</h2>
                 <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
@@ -245,7 +365,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
             )}
 
             {/* SPV Related Persons */}
-            {detail.spvRelatedPersons && detail.spvRelatedPersons.length > 0 && (
+            {detail?.spvRelatedPersons && detail.spvRelatedPersons.length > 0 && (
               <section className="mt-10">
                 <h2 className="font-heading text-lg font-bold text-foreground">SPV Related Persons</h2>
                 <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
@@ -259,7 +379,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
             )}
 
             {/* Institutional Holders */}
-            {detail.institutionalHolderPeople && detail.institutionalHolderPeople.length > 0 && (
+            {detail?.institutionalHolderPeople && detail.institutionalHolderPeople.length > 0 && (
               <section className="mt-10">
                 <h2 className="font-heading text-lg font-bold text-foreground">Institutional Decision-Makers</h2>
                 <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">

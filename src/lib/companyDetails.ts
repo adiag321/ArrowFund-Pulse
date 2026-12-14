@@ -25,7 +25,8 @@ async function readFromBlob(): Promise<Record<string, CompanyDetail> | null> {
 export async function getAllCompanyDetails(): Promise<Record<string, CompanyDetail>> {
   if (process.env.BLOB_READ_WRITE_TOKEN) {
     const blobData = await readFromBlob();
-    if (blobData) return blobData;
+    // Local entries fill in companies the cron hasn't written to Blob yet; Blob wins otherwise.
+    if (blobData) return { ...readLocal(), ...blobData };
   }
   return readLocal();
 }
