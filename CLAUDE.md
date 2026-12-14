@@ -153,6 +153,17 @@ it just reads text that was already pulled down for the news sections above.
   for manual review instead of disappearing. Deduped by `(companyId, sourceUrl)` via
   `dedupeNearMisses` so a recurring stale article doesn't get re-logged every run.
 
+### LinkedIn → Notion outreach sync
+
+Verified profiles in `data/linkedin-profiles.json` are pushed into a shared Notion database
+("LinkedIn Outreach": Person Name, Company, Firm, LinkedIn URL, Date Added, Status) that a Grok
+bot reads to schedule LinkedIn invites. `scripts/sync-linkedin-to-notion.ts` (`npm run sync:notion`,
+`-- --dry-run` to preview) is **add-only**, deduped by normalized LinkedIn URL; it never edits
+existing rows, so Status set in Notion is preserved. Runs automatically via
+`.github/workflows/sync-linkedin-to-notion.yml` on any push to main that changes
+`data/linkedin-profiles.json`. Env: `NOTION_API_KEY`, `NOTION_DATABASE_ID` (the database ID
+before `?v=` in the link, not the view ID).
+
 ## File Map
 
 ```
@@ -193,6 +204,7 @@ src/app/
 scripts/
   fetch-news.ts              Manual local runner — News tab
   fetch-company-news.ts      Manual local runner — per-company news + signal extraction
+  sync-linkedin-to-notion.ts Adds new LinkedIn profiles to the shared Notion outreach database
 
 .github/workflows/
   fetch-news.yml              Hourly trigger → /api/cron/fetch-news

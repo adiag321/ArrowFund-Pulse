@@ -8,9 +8,11 @@
     "start": "next start",
     "lint": "eslint",
     "fetch:news": "tsx scripts/fetch-news.ts",
-    "fetch:company-news": "tsx scripts/fetch-company-news.ts"
+    "fetch:company-news": "tsx scripts/fetch-company-news.ts",
+    "sync:notion": "tsx scripts/sync-linkedin-to-notion.ts"
   },
   "dependencies": {
+    "@notionhq/client": "^5.35.1",
     "@vercel/blob": "^2.8.0",
     "dotenv": "^18.0.3",
     "next": "16.3.6",
