@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import type { SpvRelatedPerson } from "@/types/companyDetail";
 import { SearchInput } from "@/components/SearchInput";
+import { getSpvLinkedinUrl, spvLinkedinSearchUrl } from "@/lib/linkedinProfiles";
 
 const KIND_LABELS: Record<SpvRelatedPerson["kind"], string> = {
   related: "Related",
@@ -95,7 +96,7 @@ export function SpvRelatedPersonsTable({ data }: { data: SpvRelatedPerson[] }) {
       </div>
 
       <div className="overflow-x-auto rounded-xl border border-zinc-200 dark:border-zinc-800">
-        <table className="w-full min-w-[700px] text-left text-sm">
+        <table className="w-full min-w-[800px] text-left text-sm">
           <thead>
             <tr className="whitespace-nowrap bg-zinc-50 text-xs uppercase tracking-wide text-zinc-500 dark:bg-zinc-900 dark:text-zinc-400">
               <th className="px-5 py-3 font-medium">SPV</th>
@@ -105,6 +106,7 @@ export function SpvRelatedPersonsTable({ data }: { data: SpvRelatedPerson[] }) {
               <th className="px-5 py-3 font-medium">City</th>
               <th className="px-5 py-3 font-medium">State</th>
               <th className="px-5 py-3 text-right font-medium">Filings</th>
+              <th className="px-5 py-3 font-medium">LinkedIn</th>
             </tr>
           </thead>
           <tbody>
@@ -124,6 +126,31 @@ export function SpvRelatedPersonsTable({ data }: { data: SpvRelatedPerson[] }) {
                 <td className="px-5 py-3 text-zinc-600 dark:text-zinc-400">{d.city ?? "—"}</td>
                 <td className="px-5 py-3 text-zinc-600 dark:text-zinc-400">{d.state ?? "—"}</td>
                 <td className="px-5 py-3 text-right text-zinc-600 dark:text-zinc-400">{d.filingCount}</td>
+                <td className="whitespace-nowrap px-5 py-3">
+                  {(() => {
+                    const url = getSpvLinkedinUrl(d.personOrEntity);
+                    return url ? (
+                      <a
+                        href={url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-accent hover:underline"
+                      >
+                        LinkedIn
+                      </a>
+                    ) : (
+                      <a
+                        href={spvLinkedinSearchUrl(d.personOrEntity)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="No verified profile yet: opens a LinkedIn search"
+                        className="text-xs text-zinc-400 hover:text-foreground hover:underline dark:text-zinc-500"
+                      >
+                        Search LinkedIn
+                      </a>
+                    );
+                  })()}
+                </td>
               </tr>
             ))}
           </tbody>

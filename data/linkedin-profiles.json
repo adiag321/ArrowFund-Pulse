@@ -1,5 +1,5 @@
 {
-  "_note": "LinkedIn profile URLs for Institutional Decision-Makers, keyed by \"<name>|<firm>\" exactly as in company-details.json. Only add a URL after confirming the profile's name AND employer match (search snippet or profile headline). Never guess. Unmatched people get a LinkedIn people-search link in the UI instead.",
+  "_note": "LinkedIn profile URLs for Institutional Decision-Makers, keyed by \"<name>|<firm>\" exactly as in company-details.json. Only add a URL after confirming the profile's name AND employer match (search snippet or profile headline). Never guess. Unmatched people get a LinkedIn people-search link in the UI instead. spvPeople/spvEntities: LinkedIn URLs for SPV Related Persons, keyed by \"personOrEntity\" exactly as in company-details.json spvRelatedPersons — /in/ profiles for individuals (synced to Notion), /company/ pages for LLCs/LPs/brokers (website only). Same verification rule: name AND a matching firm/SPV sponsor/company/role.",
   "profiles": {
     "Rick Rieder|BlackRock Advisors, LLC": "https://www.linkedin.com/in/rick-rieder-b64336249",
     "J. Blair Frank|Capital Research and Management Company": "https://www.linkedin.com/in/j-blair-frank-40b510110/",
@@ -84,5 +84,46 @@
     "Jeetil Patel|Columbia Management Investment Advisers, LLC": "https://www.linkedin.com/in/jeetilpatel/",
     "Shekhar Pramanick|Columbia Management Investment Advisers, LLC": "https://www.linkedin.com/in/shekhar-pramanick-a5b692103/",
     "Vimal Patel|Columbia Management Investment Advisers, LLC": "https://www.linkedin.com/in/vimalppatel/"
+  },
+  "spvPeople": {
+    "Aravind Lakshminarayanan": "https://www.linkedin.com/in/aravind-srinivas-16051987/",
+    "Aravind Srinivas Lakshminarayanan": "https://www.linkedin.com/in/aravind-srinivas-16051987/",
+    "Christopher Calicott": "https://www.linkedin.com/in/calicott/",
+    "Enrique Salem": "https://www.linkedin.com/in/enriquesalem/",
+    "John Collison": "https://www.linkedin.com/in/johnbcollison/",
+    "Keith Rabois": "https://www.linkedin.com/in/keith/",
+    "Michael Gordon": "https://www.linkedin.com/in/mgnyc/",
+    "Michael James Warren": "https://www.linkedin.com/in/michael-j-warren-b0a8526/",
+    "Michael R. Conn": "https://www.linkedin.com/in/michael-conn-48255323/",
+    "Michael Seibel": "https://www.linkedin.com/in/mwseibel/",
+    "Michelle Diamantis": "https://www.linkedin.com/in/michelle-diamantis-139aa8277/",
+    "Mindy Grossman": "https://www.linkedin.com/in/mindy-grossman-a9348a85/",
+    "Mitch Lasky": "https://www.linkedin.com/in/mitchlasky/",
+    "Mohamed Soliman": "https://www.linkedin.com/in/ventioneer/",
+    "Monica Long": "https://www.linkedin.com/in/monicalong/",
+    "Morgan Schwanke": "https://www.linkedin.com/in/morganschwanke/",
+    "NARASIMHAM AYYAGARI": "https://www.linkedin.com/in/narsi-ayyagari-5608271/",
+    "Narsi Ayyagari": "https://www.linkedin.com/in/narsi-ayyagari-5608271/",
+    "Nathan Dingler": "https://www.linkedin.com/in/nathandingler/",
+    "Olivia Gaudree": "https://www.linkedin.com/in/olivia-gaudree-a47317a3/",
+    "Sajid Rahman": "https://www.linkedin.com/in/rahmansajid/",
+    "Sajidur Rahman": "https://www.linkedin.com/in/rahmansajid/",
+    "Stanislav Vishnevskiy": "https://www.linkedin.com/in/svishnevskiy/"
+  },
+  "spvEntities": {
+    "(none) WCM Investment Management, LLC": "https://www.linkedin.com/company/wcm-investment-management/",
+    "(none) WCM Partners X MM, LLC": "https://www.linkedin.com/company/wcm-investment-management/",
+    "- Dominari Manager LLC": "https://www.linkedin.com/company/dominarisecurities/",
+    "- Edge Partners Management LLC": "https://www.linkedin.com/company/edge-partner/",
+    "- Fiduciary Financial Advisors, LLC": "https://www.linkedin.com/company/fiduciaryfinancialadvisors/",
+    "- Morgan Creek Capital Management, LLC": "https://www.linkedin.com/company/morgan-creek-capital-management/",
+    "- Moringa Management LLC": "https://www.linkedin.com/company/moringa-capital-management/",
+    "- Pantera Capital Partners LP": "https://www.linkedin.com/company/pantera-capital/",
+    "- Pantera Opportunities GP LLC": "https://www.linkedin.com/company/pantera-capital/",
+    "DOMINARI SECURITIES LLC (CRD 18975)": "https://www.linkedin.com/company/dominarisecurities/",
+    "Edge Partners Management LLC": "https://www.linkedin.com/company/edge-partner/",
+    "I-Bankers Direct, LLC (CRD 167533)": "https://www.linkedin.com/company/i-bankers-direct/",
+    "WCM Investment Management, LLC": "https://www.linkedin.com/company/wcm-investment-management/",
+    "WCM Partners X MM, LLC": "https://www.linkedin.com/company/wcm-investment-management/"
   }
 }

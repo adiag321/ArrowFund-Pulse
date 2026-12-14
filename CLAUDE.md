@@ -155,12 +155,17 @@ it just reads text that was already pulled down for the news sections above.
 
 ### LinkedIn → Notion outreach sync
 
-Verified profiles in `data/linkedin-profiles.json` are pushed into a shared Notion database
-("LinkedIn Outreach": Person Name, Company, Firm, LinkedIn URL, Date Added, Status) that a Grok
-bot reads to schedule LinkedIn invites. `scripts/sync-linkedin-to-notion.ts` (`npm run sync:notion`,
-`-- --dry-run` to preview) is **add-only**, deduped by normalized LinkedIn URL; it never edits
-existing rows, so Status set in Notion is preserved. Runs automatically via
-`.github/workflows/sync-linkedin-to-notion.yml` on any push to main that changes
+`data/linkedin-profiles.json` holds verified LinkedIn URLs (rule: name AND a matching firm/SPV
+sponsor/company/role, never guessed): `profiles` (Institutional Holders, keyed `name|firm`),
+`spvPeople` (SPV Related Persons, keyed by `personOrEntity` exactly as filed) and `spvEntities`
+(LinkedIn company pages for SPV LLCs/LPs/brokers, website only). Unverified rows show a
+"Search LinkedIn" link instead (`src/lib/linkedinProfiles.ts`).
+`scripts/sync-linkedin-to-notion.ts` (`npm run sync:notion`, `-- --dry-run` to preview) pushes
+people (not entities) into the shared Notion "LinkedIn Outreach" database (Person Name, Company,
+Firm, Source, LinkedIn URL, Date Added, Status) that a Grok bot reads to schedule LinkedIn
+invites. One row per normalized LinkedIn URL: new URL → new row; existing URL → new
+Company/Firm/Source values appended. Never deletes, never touches Person Name/Date Added/Status.
+Runs via `.github/workflows/sync-linkedin-to-notion.yml` on pushes to main that change
 `data/linkedin-profiles.json`. Env: `NOTION_API_KEY`, `NOTION_DATABASE_ID` (the database ID
 before `?v=` in the link, not the view ID).
 
