@@ -1,0 +1,167 @@
+// Live news for one company, read from Google News when its page is opened (cached for an hour by
+// /api/company-news/[companyId]). Google News indexes the outlets the team follows, including ones
+// with no usable feed of their own (PitchBook, Bloomberg, X, LinkedIn...): headline + link only.
+//
+// These articles are display-only: they are not written to Blob, so they never reach
+// valuationSignals/revenueSignals and cannot change a company's numbers.
+
+import Parser from "rss-parser";
+import { mergeNewest } from "./companyNewsFetcher";
+import { escapeRegex, toArticle } from "./newsFetcher";
+import type { Article } from "@/types/article";
+
+const MAX_ARTICLES = 25;
+const SOCIAL_LEAD = 120; // a post must name the company this early on, or it only mentions it in passing
+const MAX_SOCIAL = 5; // X/LinkedIn posts far outnumber articles for the big names
+const TIMEOUT_MS = 8000;
+
+const OUTLETS = [
+  "finance.yahoo.com", "bloomberg.com", "cnbc.com", "techcrunch.com", "pitchbook.com", "privateequityinternational.com",
+  "tradingview.com", "morningstar.com", "alpha-sense.com", "forgeglobal.com", "hiive.com",
+];
+const SOCIAL = ["x.com", "twitter.com", "linkedin.com"];
+const SOCIAL_SOURCE = /^(X|Twitter|LinkedIn)\b/;
+
+// What headlines call a company, where that differs from our name.
+const NEWS_NAMES: Record<string, string> = {
+  "anduril-industries": "Anduril",
+  "zipline-international": "Zipline",
+  "varda-space-industries": "Varda",
+  "sila-nanotechnologies": "Sila",
+  "higgsfield-ai": "Higgsfield",
+  "mistral-ai": "Mistral",
+  "skild-ai": "Skild",
+};
+
+// Names that are also everyday words (or teams, places, people), with words that identify the
+// company. Their headlines must use the name capitalised AND contain one of these or a BUSINESS word.
+const AMBIGUOUS: Record<string, string> = {
+  ramp: "fintech|corporate card|spend management",
+  crusoe: "data center|AI|cloud|energy",
+  fanatics: "Rubin|sportsbook|collectibles|merchandise|Topps",
+  "zipline-international": "drone|delivery",
+  ripple: "XRP|crypto|stablecoin|RLUSD|Garlinghouse",
+  rippling: "HR|payroll|Parker Conrad|software",
+  perplexity: "AI|search|Comet|Srinivas",
+  lambda: "GPU|AI cloud|Nvidia|data center",
+  discord: "app|chat|gaming|users",
+  kraken: "crypto|exchange|bitcoin",
+  abridge: "AI|clinical|health",
+  glean: "AI|enterprise|Arvind Jain",
+  upgrade: "fintech|Laplanche|personal loan",
+  mercury: "bank|fintech|Akhund",
+  harness: "DevOps|Jyoti Bansal|software delivery",
+  alchemy: "blockchain|web3|crypto|developer platform",
+  postman: "API|developer",
+  motive: "fleet|trucking|dashcam",
+  attentive: "SMS|marketing",
+  deel: "HR|payroll|Bouaziz|hiring|employer of record|Rippling|startup|valuation|IPO",
+  dragos: "cybersecurity|OT|industrial",
+  greenlight: "debit card|kids|fintech",
+  plenty: "vertical farm|indoor farm|strawberr",
+  acorns: "investing app|fintech|Noah Kerner",
+  sierra: "AI|Bret Taylor|agents",
+  saronic: "autonomous|vessel|Navy|shipbuild",
+  huntress: "cybersecurity|threat|security",
+  fever: "ticketing|Candlelight|live entertainment|experiences",
+  exa: "AI search|search engine|API",
+  cognition: "Devin|Windsurf|AI coding|Scott Wu",
+  modal: "AI infrastructure|serverless|GPU",
+  hadrian: "factory|factories|defense|manufactur",
+  hark: "AI|Adcock",
+  radiant: "nuclear|reactor|microreactor",
+  epirus: "Leonidas|microwave|drone",
+  cresta: "AI|contact center",
+  "1x": "robot|humanoid|NEO",
+  "varda-space-industries": "space|capsule|orbit|reentry",
+  "sila-nanotechnologies": "battery|anode|silicon",
+  "discovery-loop": "AI|startup",
+};
+// For these even a BUSINESS word proves nothing ("Rating Upgrade", "IPO Fever"): context words only.
+const CONTEXT_ONLY = new Set(["upgrade", "fever", "alchemy", "greenlight", "plenty", "deel"]);
+const BUSINESS =
+  "raises?|raised|raising|funding|valuation|valued at|startup|fintech|unicorn|IPO|Series [A-H]|investors?|acquires?|acquisition|tender offer|secondary|pre-IPO|co-?founder|venture";
+const NOT_THE_COMPANY: Record<string, RegExp> = {
+  whoop: /whoop,? whoop|whoop[- ]?(ass|ing|s\b)|to whoop/i,
+  "together-ai": /\btogether (AI|ai)\b/,
+  fever: /\b(IPO|AI|Anthropic|OpenAI|SpaceX|crypto|gold) fever|fever (fuels|lifts|sends|pitch|dream)|Indiana|WNBA|Caitlin|Lassa|dengue|valley fever|yellow fever|swine|Blue Dot/i,
+  harness: /racing|horse|obituar|agent harness|harness(es)? (the|for|developer)/i,
+  ramp: /off-ramp|on-ramp|boat ramp|highway|interstate|I-\d|closure|flyover|ramp(s|ed)? up/i,
+  kraken: /Seattle|NHL|hockey|goalie|Octopus|rum\b/i,
+  sierra: /Sierra (Mojada|Nevada|Leone|Club|Space|Madre|Wireless|Vista|Metals)|High Sierra/i,
+  mercury: /Mercury (Prize|Systems|Insurance|Marine|News|General)|Phoenix|Freddie|WNBA|poisoning|thermometer|retrograde|planet/i,
+  crusoe: /Robinson/i,
+  hadrian: /Hadrian['’]s|emperor|Roman/i,
+  lambda: /AWS Lambda|IntelliNews|Lambda (Studios|Chi|Legal|function|School)/i,
+  cognition: /Cognition (Therapeutics|Kit)/i,
+  radiant: /Prime Radiant|Radiant (Logistics|Opto|Capital)/i,
+  "1x": /1xBet|\b1X2/i,
+  epirus: /Greece|Greek/i,
+  dragos: /Dragoș|Dragos [A-Z][a-z]+(escu|eanu|u)\b/,
+  alchemy: /Alchemy (Pay|Stars)/i,
+  "varda-space-industries": /Agn[eè]s/i,
+  saronic: /Saronic Gulf|Athens|island/i,
+  motive: /motive for|murder|shooting|Motive (Partners|Capital)/i,
+};
+// Company-profile and quote pages that Google News lists as if they were articles.
+const NOT_AN_ARTICLE =
+  /company profile|obituary|funding rounds & list of investors|valuation, history & news|IPO timeline and financing|stock price|\| current price|browse companies|how to (buy|invest)|privacy (policy|notice)|terms of (service|use)|\bjobs?\b at|careers|LinkedIn Jobs|hiring now|pre-IPO perps|price data$|page \d+ of \d+/i;
+
+const newsNameFor = (id: string, name: string) => NEWS_NAMES[id] ?? name;
+
+/** True when the headline is about this company rather than something else with the same name. */
+export function isAboutCompany(title: string, id: string, name: string): boolean {
+  const context = AMBIGUOUS[id];
+  const newsName = escapeRegex(newsNameFor(id, name));
+  if (!new RegExp(`(?<![\\w-])${newsName}(?![\\w-])`, context ? "" : "i").test(title)) return false;
+  if (NOT_THE_COMPANY[id]?.test(title) || NOT_AN_ARTICLE.test(title)) return false;
+  // Case-sensitive for the short all-caps ones (AI, HR, OT), which otherwise match inside words.
+  return !context || new RegExp(`\\b(${context})`).test(title) || (!CONTEXT_ONLY.has(id) && new RegExp(`\\b(${BUSINESS})\\b`, "i").test(title));
+}
+
+const parser = new Parser<object, { source?: string | { _?: string } }>({ customFields: { item: ["source"] } });
+
+async function search(query: string): Promise<Article[]> {
+  const url = new URL("https://news.google.com/rss/search");
+  url.search = new URLSearchParams({ q: query, hl: "en-US", gl: "US", ceid: "US:en" }).toString();
+  const res = await fetch(url, { cache: "no-store", headers: { "User-Agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!res.ok) throw new Error(`Google News responded ${res.status}`);
+  const { items } = await parser.parseString(await res.text());
+  return items.flatMap((item) => {
+    if (!item.title || !item.link || !item.isoDate) return [];
+    const source = (typeof item.source === "string" ? item.source : item.source?._)?.trim() ?? "Google News";
+    const suffix = ` - ${source}`;
+    const title = item.title.endsWith(suffix) ? item.title.slice(0, -suffix.length) : item.title;
+    return [toArticle({ title, url: item.link, sourceName: source, publishedAt: item.isoDate })];
+  });
+}
+
+const sites = (list: string[]) => `(${list.map((s) => `site:${s}`).join(" OR ")})`;
+
+/** Newest articles for a company. `complete` is false when a search failed, so callers can retry sooner. */
+export async function fetchLiveCompanyNews(id: string, name: string, stored: Article[]): Promise<{ articles: Article[]; complete: boolean }> {
+  const newsName = newsNameFor(id, name);
+  const context = AMBIGUOUS[id];
+  const base = context
+    ? `"${newsName}" (${[...context.split("|"), "funding", "valuation", "startup"].map((t) => (t.includes(" ") ? `"${t}"` : t)).join(" OR ")})`
+    : `"${newsName}"`;
+  const results = await Promise.allSettled([
+    search(`${base} when:14d`),
+    search(`${base} ${sites(OUTLETS)} when:90d`),
+    search(`${base} ${sites(SOCIAL)} when:14d`),
+  ]);
+  const found = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
+  for (const r of results) if (r.status === "rejected") console.warn(`[live-news] ${id}:`, (r.reason as Error).message);
+
+  // The company's own site rarely names itself in a headline ("Introducing The Loop"), so its
+  // posts count on source alone; four words or more skips bare product and legal pages.
+  const ownPost = (a: Article) =>
+    [newsName, `${newsName} Newsroom`, name].includes(a.sourceName) && a.title.split(/\s+/).length >= 4 && !NOT_AN_ARTICLE.test(a.title);
+  const relevant = [...found, ...stored].filter((a) => ownPost(a) || isAboutCompany(a.title, id, name));
+  const isSocial = (a: Article) => SOCIAL_SOURCE.test(a.sourceName);
+  const social = mergeNewest(MAX_SOCIAL, relevant.filter((a) => isSocial(a) && a.title.split(/\s+/).length >= 6 && isAboutCompany(a.title.slice(0, SOCIAL_LEAD), id, name)));
+  return {
+    articles: mergeNewest(MAX_ARTICLES, relevant.filter((a) => !isSocial(a)), social),
+    complete: results.every((r) => r.status === "fulfilled"),
+  };
+}

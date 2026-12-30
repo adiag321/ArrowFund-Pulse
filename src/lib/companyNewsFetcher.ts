@@ -104,6 +104,10 @@ export async function fetchGNewsAndRssForCompany(
 // capping to the newest MAX_ARTICLES. Re-merging previously stored articles each time means
 // a "fast track only" run never erases articles a slower source (NYT) contributed earlier.
 export function mergeAndCapArticles(...lists: Article[][]): Article[] {
+  return mergeNewest(MAX_ARTICLES, ...lists);
+}
+
+export function mergeNewest(max: number, ...lists: Article[][]): Article[] {
   const cutoff = Date.now() - LOOKBACK_DAYS * 24 * 60 * 60 * 1000;
   const seenUrls = new Set<string>();
   const seenTitles = new Set<string>();
@@ -120,7 +124,7 @@ export function mergeAndCapArticles(...lists: Article[][]): Article[] {
   }
 
   merged.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
-  return merged.slice(0, MAX_ARTICLES);
+  return merged.slice(0, max);
 }
 
 // Convenience wrapper for one-off/manual fetches (all sources, single company) — used by

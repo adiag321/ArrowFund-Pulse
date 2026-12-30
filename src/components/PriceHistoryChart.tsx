@@ -1,8 +1,23 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useState } from "react";
 import type { ClarityPricePoint } from "@/types/clarity";
+import type { Block } from "@/types/block";
 import { formatPct, formatPps } from "@/lib/clarity";
+
+export const BLOCK_STATUS_COLORS: Record<string, string> = {
+  Available: "#2563eb",
+  Reserved: "#d97706",
+  Sold: "#7c3aed",
+  Withdrawn: "#71717a",
+};
+export const blockColor = (status: string | null) => BLOCK_STATUS_COLORS[status ?? ""] ?? "#0891b2";
+
+const DOT_R = 3;
+const DOT_HIT_R = 8; // invisible hover area, so small dots stay easy to point at
+const NO_PRICE_COLOR = "#a1a1aa";
+const NO_PRICE_ROW = 26; // height of the row under the plot for blocks with no price
+const NO_BLOCKS: Block[] = [];
 
 const DAY = 24 * 60 * 60 * 1000;
 const RANGES = [
@@ -78,27 +93,46 @@ function formatDay(t: number): string {
   return new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 
-export function PriceHistoryChart({ history, companyName }: { history: ClarityPricePoint[]; companyName: string }) {
+export function PriceHistoryChart({
+  history,
+  companyName,
+  blocks = NO_BLOCKS,
+  selectedIds = [],
+  onShowBlocks,
+  onLeaveBlocks,
+}: {
+  history: ClarityPricePoint[];
+  companyName: string;
+  blocks?: Block[]; // drawn as dots; those with no pps go in a "No price" row under the plot
+  selectedIds?: string[];
+  onShowBlocks?: (ids: string[], anchor: Element) => void; // cursor, tap or keyboard focus on a dot
+  onLeaveBlocks?: () => void;
+}) {
   const gradientId = useId();
-  const wrapRef = useRef<HTMLDivElement>(null);
+  // State, not a ref: the plot can appear later (once blocks load), and must be measured then.
+  const [wrap, setWrap] = useState<HTMLDivElement | null>(null);
   const [width, setWidth] = useState(720);
   const [range, setRange] = useState<RangeId>("All");
   const [hoverIndex, setHoverIndex] = useState<number | null>(null);
 
   useEffect(() => {
-    const el = wrapRef.current;
-    if (!el) return;
+    if (!wrap) return;
     const ro = new ResizeObserver(([entry]) => setWidth(Math.max(280, Math.round(entry.contentRect.width))));
-    ro.observe(el);
+    ro.observe(wrap);
     return () => ro.disconnect();
-  }, []);
+  }, [wrap]);
 
   const all: Point[] = useMemo(
     () => history.map((p) => ({ t: new Date(p.date).getTime(), price: p.price })),
     [history]
   );
-  const first = all[0]?.t ?? 0;
-  const last = all[all.length - 1]?.t ?? 0;
+  const allDots = useMemo(
+    () => blocks.map((b) => ({ id: b.id, name: b.name, status: b.status, estimated: b.ppsBasis !== null, t: new Date(b.date).getTime(), price: b.pps })),
+    [blocks]
+  );
+  const allTimes = [...all, ...allDots].map((p) => p.t);
+  const first = allTimes.length ? Math.min(...allTimes) : 0;
+  const last = allTimes.length ? Math.max(...allTimes) : 0;
 
   // Only offer ranges shorter than the history we actually have (plus "All").
   const ranges = RANGES.filter((r) => r.days === Infinity || r.days * DAY < last - first);
@@ -109,8 +143,10 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
     const from = last - cfg.days * DAY;
     return all.filter((p) => p.t >= from);
   }, [all, range, last]);
+  const rangeDays = RANGES.find((r) => r.id === range)!.days;
+  const dots = rangeDays === Infinity ? allDots : allDots.filter((d) => d.t >= last - rangeDays * DAY);
 
-  if (points.length === 0) {
+  if (points.length === 0 && dots.length === 0) {
     return (
       <div className="flex h-48 items-center justify-center text-sm text-zinc-500 dark:text-zinc-400">
         No price history available for {companyName}.
@@ -119,29 +155,47 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
   }
 
   const plotW = width - PAD.left - PAD.right;
-  const plotH = HEIGHT - PAD.top - PAD.bottom;
-  const tMin = points[0].t;
-  const tMax = points[points.length - 1].t;
-  const prices = points.map((p) => p.price);
-  const yTicks = niceTicks(Math.min(...prices), Math.max(...prices));
-  const yMin = yTicks[0];
-  const yMax = yTicks[yTicks.length - 1];
+  const prices = [...points, ...dots].flatMap((p) => (p.price === null ? [] : [p.price]));
+  const noPriceRow = dots.some((d) => d.price === null) ? NO_PRICE_ROW : 0;
+  const plotH = prices.length > 0 ? HEIGHT - PAD.top - PAD.bottom : 0; // nothing to plot: just the row
+  const height = PAD.top + plotH + noPriceRow + PAD.bottom;
+  const axisY = PAD.top + plotH + noPriceRow;
+  const times = [...points, ...dots].map((p) => p.t);
+  const tMin = Math.min(...times);
+  const tMax = Math.max(...times);
+  const yTicks = prices.length > 0 ? niceTicks(Math.min(...prices), Math.max(...prices)) : [];
+  const yMin = yTicks[0] ?? 0;
+  const yMax = yTicks[yTicks.length - 1] ?? 0;
 
   const x = (t: number) => PAD.left + (tMax === tMin ? plotW / 2 : ((t - tMin) / (tMax - tMin)) * plotW);
   const y = (v: number) => PAD.top + plotH - ((v - yMin) / (yMax - yMin || 1)) * plotH;
 
+  const dotY = (d: { price: number | null }) => (d.price === null ? PAD.top + plotH + noPriceRow / 2 : y(d.price));
+
   const line = points.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.price).toFixed(1)}`).join("");
-  const area = `${line}L${x(tMax).toFixed(1)},${PAD.top + plotH}L${x(tMin).toFixed(1)},${PAD.top + plotH}Z`;
+  const lineStart = points[0]?.t ?? tMin;
+  const lineEnd = points[points.length - 1]?.t ?? tMax;
+  const area = points.length
+    ? `${line}L${x(lineEnd).toFixed(1)},${PAD.top + plotH}L${x(lineStart).toFixed(1)},${PAD.top + plotH}Z`
+    : "";
   const xTicks = timeTicks(tMin, tMax, Math.max(2, Math.floor(plotW / 90)));
 
-  const startPrice = points[0].price;
-  const endPrice = points[points.length - 1].price;
+  const startPrice = points[0]?.price ?? 0;
+  const endPrice = points[points.length - 1]?.price ?? 0;
   const change = startPrice ? endPrice / startPrice - 1 : 0;
   const up = change >= 0;
 
   const hover = hoverIndex !== null ? points[hoverIndex] : null;
 
+  // Dots drawn on top of each other open together, so none is unreachable.
+  function showDot(target: (typeof dots)[number], anchor: Element) {
+    setHoverIndex(null);
+    const near = dots.filter((d) => Math.hypot(x(d.t) - x(target.t), dotY(d) - dotY(target)) <= DOT_HIT_R);
+    onShowBlocks?.([target.id, ...near.filter((d) => d.id !== target.id).map((d) => d.id)], anchor);
+  }
+
   function onMove(clientX: number, rect: DOMRect) {
+    if (points.length === 0) return;
     const px = ((clientX - rect.left) / rect.width) * width;
     const t = tMin + ((px - PAD.left) / plotW) * (tMax - tMin);
     let best = 0;
@@ -161,9 +215,9 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
       <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-foreground">
-            Implied price per share (est.)
+            {points.length > 0 ? "Implied price per share (est.)" : prices.length > 0 ? "Block prices per share" : "Blocks (no price stated)"}
           </h3>
-          <p className="mt-1 flex flex-wrap items-baseline gap-2">
+          {points.length > 0 && <p className="mt-1 flex flex-wrap items-baseline gap-2">
             <span className="font-heading text-2xl font-bold text-foreground">{formatPps(endPrice)}</span>
             <span
               className={`rounded-full px-2 py-0.5 font-mono text-xs font-semibold ${
@@ -175,9 +229,9 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
               {formatPct(change)}
             </span>
             <span className="text-xs text-zinc-500 dark:text-zinc-400">
-              {formatDay(tMin)} – {formatDay(tMax)}
+              {formatDay(lineStart)} – {formatDay(lineEnd)}
             </span>
-          </p>
+          </p>}
         </div>
         <div className="flex gap-1">
           {ranges.map((r) => (
@@ -199,11 +253,11 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
         </div>
       </div>
 
-      <div ref={wrapRef} className="w-full min-w-0 overflow-hidden">
+      <div ref={setWrap} className="w-full min-w-0 overflow-hidden">
         {/* viewBox + width 100%: scales to the container even before the first measurement,
             then the ResizeObserver re-lays it out at the real width so text stays crisp. */}
         <svg
-          viewBox={`0 0 ${width} ${HEIGHT}`}
+          viewBox={`0 0 ${width} ${height}`}
           width="100%"
           className="block h-auto touch-none select-none"
           onMouseMove={(e) => onMove(e.clientX, e.currentTarget.getBoundingClientRect())}
@@ -243,10 +297,10 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
 
           {xTicks.map(({ t, label }) => (
             <g key={t}>
-              <line x1={x(t)} x2={x(t)} y1={PAD.top + plotH} y2={PAD.top + plotH + 4} className="stroke-zinc-300 dark:stroke-zinc-700" />
+              <line x1={x(t)} x2={x(t)} y1={axisY} y2={axisY + 4} className="stroke-zinc-300 dark:stroke-zinc-700" />
               <text
                 x={x(t)}
-                y={HEIGHT - 10}
+                y={height - 10}
                 textAnchor="middle"
                 className="fill-zinc-500 text-[11px] dark:fill-zinc-400"
               >
@@ -255,11 +309,26 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
             </g>
           ))}
 
+          {noPriceRow > 0 && (
+            <>
+              <line x1={PAD.left} x2={width - PAD.right} y1={axisY} y2={axisY} className="stroke-zinc-200 dark:stroke-zinc-800" />
+              <text
+                x={PAD.left - 10}
+                y={axisY - noPriceRow / 2}
+                textAnchor="end"
+                dominantBaseline="middle"
+                className="fill-zinc-500 text-[11px] dark:fill-zinc-400"
+              >
+                No price
+              </text>
+            </>
+          )}
+
           <path d={area} fill={`url(#${gradientId})`} />
           <path d={line} fill="none" stroke="var(--accent)" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
 
-          {!hover && (
-            <circle cx={x(tMax)} cy={y(endPrice)} r={4} fill="var(--accent)" stroke="var(--background)" strokeWidth={2} />
+          {!hover && points.length > 0 && (
+            <circle cx={x(lineEnd)} cy={y(endPrice)} r={4} fill="var(--accent)" stroke="var(--background)" strokeWidth={2} />
           )}
 
           {hover && (
@@ -290,6 +359,40 @@ export function PriceHistoryChart({ history, companyName }: { history: ClarityPr
               </foreignObject>
             </g>
           )}
+
+          {dots.map((d) => (
+            <circle
+              key={d.id}
+              cx={x(d.t)}
+              cy={dotY(d)}
+              r={selectedIds.includes(d.id) ? DOT_R + 1.5 : DOT_R}
+              fill={d.price === null ? NO_PRICE_COLOR : d.estimated ? "var(--background)" : blockColor(d.status)}
+              stroke={d.estimated ? blockColor(d.status) : "var(--background)"}
+              strokeWidth={d.estimated ? 1.5 : 1}
+              pointerEvents="none"
+            />
+          ))}
+          {dots.map((d) => (
+            <circle
+              key={d.id}
+              cx={x(d.t)}
+              cy={dotY(d)}
+              r={DOT_HIT_R}
+              fill="transparent"
+              className="cursor-pointer outline-none focus-visible:stroke-foreground"
+              role="button"
+              tabIndex={0}
+              aria-label={`${d.name}, ${
+                d.price === null ? "no price stated" : `${d.estimated ? "about " : ""}${formatPps(d.price)} per share`
+              }, ${formatDay(d.t)}`}
+              onMouseEnter={(e) => showDot(d, e.currentTarget)}
+              onMouseMove={(e) => e.stopPropagation()} // keep the price-line tooltip out of the way
+              onMouseLeave={onLeaveBlocks}
+              onClick={(e) => showDot(d, e.currentTarget)}
+              onFocus={(e) => showDot(d, e.currentTarget)}
+              onBlur={onLeaveBlocks}
+            />
+          ))}
         </svg>
       </div>
     </div>

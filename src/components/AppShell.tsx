@@ -6,7 +6,6 @@ import type { Company } from "@/types/company";
 import { NewsFeed } from "./NewsFeed";
 import { CompanyDirectory } from "./CompanyDirectory";
 import { ThemeToggle } from "./ThemeToggle";
-import { COMPANIES_AS_OF } from "@/lib/companies";
 import { formatDate } from "@/lib/pricing";
 
 const SECTIONS = [
@@ -16,7 +15,15 @@ const SECTIONS = [
 
 type SectionId = (typeof SECTIONS)[number]["id"];
 
-export function AppShell({ articles, companies }: { articles: Article[]; companies: Company[] }) {
+export function AppShell({
+  articles,
+  companies,
+  pricesAsOf,
+}: {
+  articles: Article[];
+  companies: Company[];
+  pricesAsOf: string; // newest price date in the data
+}) {
   const router = useRouter();
   const searchParams = useSearchParams();
   // The active tab lives in the URL (?section=market-signal), not component state — so
@@ -47,7 +54,7 @@ export function AppShell({ articles, companies }: { articles: Article[]; compani
             <div className="flex items-center gap-3">
               <span className="hidden items-center gap-1.5 rounded-full border border-zinc-300 px-3 py-1 font-mono text-[11px] uppercase tracking-wide text-zinc-500 sm:inline-flex dark:border-zinc-700 dark:text-zinc-400">
                 <span className={`h-1.5 w-1.5 rounded-full ${activeSection === "news" ? "bg-accent" : "bg-zinc-400 dark:bg-zinc-600"}`} />
-                {activeSection === "news" ? "Live · Updated Hourly" : `Static Snapshot · ${formatDate(COMPANIES_AS_OF)}`}
+                {activeSection === "news" ? "Live · Updated Hourly" : `Prices updated · ${formatDate(pricesAsOf)}`}
               </span>
               <ThemeToggle />
             </div>

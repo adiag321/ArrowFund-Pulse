@@ -100,6 +100,27 @@ Three independent fetch tracks, one shared merge, because each source has a diff
 - **Read path:** `src/lib/companyNews.ts` (`getCompanyNews(id)`) — Blob first if
   `BLOB_READ_WRITE_TOKEN` is set, else local file. Called from `/companies/[id]/page.tsx`.
 
+### Live company news (hourly, on page open)
+
+The daily job above is only the fallback. When a company page opens, `CompanyNewsList.tsx` calls
+`/api/company-news/[companyId]` → `src/lib/liveCompanyNews.ts`: three Google News searches (general;
+Yahoo Finance/Bloomberg/CNBC/TechCrunch/PitchBook/PEI/TradingView/Morningstar/AlphaSense/Forge/Hiive;
+X + LinkedIn), merged with the stored news and cached at the CDN for an hour. It does not depend on
+the GitHub schedule, which often runs hours late. Headline + link only (many outlets are paywalled).
+- Display-only: never written to Blob, so it cannot trigger valuation/revenue signals.
+- `isAboutCompany` drops same-name stories. Names that are everyday words (Ramp, Fever, Kraken...)
+  need an entry in `AMBIGUOUS` / `NOT_THE_COMPANY`; add one when a new company has such a name.
+- Google answers 429 to bursts: don't loop it over all companies.
+
+### Attio blocks on the price chart
+
+`/api/blocks/[companyId]` → `src/lib/attioBlocks.ts` reads the team's Attio Blocks (read-only,
+`ATTIO_API_KEY`, 5-minute cache); `BlocksPriceChart.tsx` draws them as hover dots. Without the key the
+charts work as before. **There is no sign-in: with the key set, anyone who can open the deployment can
+read names, prices and deal notes, so restrict access to it first.** Attio has no price field:
+`src/lib/blockPricing.ts` reads PPS/valuation from the Terms text, else estimates PPS from the
+valuation and the last priced round's share count (hollow dots), else puts the block in the "No price" row.
+
 ### Valuation + revenue auto-update (no new API calls)
 
 At the end of every `fetch-company-news` cron run, each company's full (already-fetched)
@@ -279,5 +300,6 @@ Hand-populated bootstrap (no job writes these directly — Blob takes over once 
 `GNEWS_API_KEY`, `NYT_API_KEY` — fetch quotas (GNews: 100 req/day free tier; NYT: free tier,
 ~13s between requests to stay under rate limit). `BLOB_READ_WRITE_TOKEN` — enables
 Vercel Blob reads/writes; without it the app falls back to the local `data/*.json` files.
+`ATTIO_API_KEY` — read-only Attio token (Records + Object configuration) for the block dots.
 `CRON_SECRET` — Bearer token the cron routes require. `DEPLOYMENT_URL` — used by the GitHub
 Actions workflows to know which deployment to hit.

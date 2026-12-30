@@ -3,8 +3,9 @@ import { notFound } from "next/navigation";
 import { companies } from "@/lib/companies";
 import { getCompanyDetail } from "@/lib/companyDetails";
 import { getCompanyNews } from "@/lib/companyNews";
+import { isAboutCompany } from "@/lib/liveCompanyNews";
 import { CompanyPriceChart } from "@/components/CompanyPriceChart";
-import { PriceHistoryChart } from "@/components/PriceHistoryChart";
+import { BlocksPriceChart } from "@/components/BlocksPriceChart";
 import { getClarityCompany, formatPps, formatPct } from "@/lib/clarity";
 import companyAbout from "../../../../data/company-about.json";
 import { EfficiencyTabs } from "@/components/EfficiencyTabs";
@@ -43,7 +44,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
   const clarity = getClarityCompany(id);
   // About copy for companies added from the price export (no company-details.json entry).
   const aboutParagraphs = detail?.aboutParagraphs ?? (companyAbout as Record<string, string[]>)[id] ?? [];
-  const news = await getCompanyNews(id);
+  const news = (await getCompanyNews(id)).filter((a) => isAboutCompany(a.title, company.id, company.name));
   const valuationUpdates = await getValuationAuditLog(id);
   const revenueUpdates = await getRevenueAuditLog(id);
 
@@ -341,35 +342,52 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
               <h2 className="font-heading text-lg font-bold text-foreground">Analytics</h2>
               {clarity ? (
                 <>
-                  <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
-                    <PriceHistoryChart history={clarity.priceHistory} companyName={company.name} />
-                  </div>
-                  <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
-                    Weekly price (Friday close; the last point is the latest day). A model-derived estimate from
-                    secondary-market activity, not an executed trade price. Hover the chart for the price on any week.
-                  </p>
-                </>
-              ) : detail ? (
-                <>
-                  <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
-                    {listing && <h3 className="mb-3 text-sm font-semibold text-foreground">Pre-IPO estimates</h3>}
-                    <CompanyPriceChart
-                      fundingRounds={chartRounds}
-                      consensusValuationUsd={showConsensus ? detail.consensusValuationUsd : null}
-                      consensusAsOf={detail.consensusAsOf}
+                  <div className="mt-4">
+                    <BlocksPriceChart
+                      companyId={company.id}
+                      companyName={company.name}
+                      history={clarity.priceHistory}
                     />
                   </div>
-                  <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
-                    Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
-                    real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds
-                    {!showConsensus
-                      ? "."
-                      : listing
-                        ? `; the hollow marker is the consensus valuation as of ${formatDate(detail.consensusAsOf)}.`
-                        : "; the hollow marker is today\u2019s consensus valuation."}
-                  </p>
+                  {clarity.priceHistory.length > 0 && (
+                    <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                      Weekly price (Friday close; the last point is the latest day). A model-derived estimate from
+                      secondary-market activity, not an executed trade price. Hover the chart for the price on any week.
+                    </p>
+                  )}
                 </>
-              ) : null}
+              ) : (
+                <div className="mt-4">
+                  <BlocksPriceChart
+                    companyId={company.id}
+                    companyName={company.name}
+                    history={[]}
+                    fallback={
+                      detail && (
+                        <>
+                          <div className="rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                            {listing && <h3 className="mb-3 text-sm font-semibold text-foreground">Pre-IPO estimates</h3>}
+                            <CompanyPriceChart
+                              fundingRounds={chartRounds}
+                              consensusValuationUsd={showConsensus ? detail.consensusValuationUsd : null}
+                              consensusAsOf={detail.consensusAsOf}
+                            />
+                          </div>
+                          <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                            Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
+                            real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds
+                            {!showConsensus
+                              ? "."
+                              : listing
+                                ? `; the hollow marker is the consensus valuation as of ${formatDate(detail.consensusAsOf)}.`
+                                : "; the hollow marker is today\u2019s consensus valuation."}
+                          </p>
+                        </>
+                      )
+                    }
+                  />
+                </div>
+              )}
             </section>
 
             {/* Efficiency */}
@@ -439,7 +457,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
             {/* Company News */}
             <section className="mt-10 pb-12">
               <h2 className="font-heading text-lg font-bold text-foreground">Company News</h2>
-              <CompanyNewsList companyName={company.name} news={news} />
+              <CompanyNewsList companyId={company.id} companyName={company.name} news={news} />
             </section>
           </>
         )}

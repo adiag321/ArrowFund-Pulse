@@ -1,0 +1,25 @@
+// A supply block from Attio, as returned by /api/blocks/[companyId].
+export type BlockContact = { role: string; name: string };
+
+export type Block = {
+  id: string;
+  name: string;
+  date: string; // ISO timestamp the block was logged in Attio
+  status: string | null; // Available | Reserved | Sold | Withdrawn
+  classification: string | null;
+  contacts: BlockContact[];
+  firm: string | null;
+  sellerFund: string | null;
+  sizeUsd: number | null;
+  // Read out of the free-text Terms / Block Name (Attio has no price field). null = not stated.
+  pps: number | null;
+  ppsBasis: string | null; // set when pps is an estimate from the valuation: how it was worked out
+  valuationUsd: number | null;
+  priceNeedsCheck: boolean; // more than one price was found; `pps` is the first
+  terms: string | null;
+  overview: string | null;
+  statusUpdate: string | null;
+  source: string | null;
+  externalOwner: string | null;
+  attioUrl: string | null;
+};

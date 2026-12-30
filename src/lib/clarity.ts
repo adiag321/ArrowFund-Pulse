@@ -8,6 +8,12 @@ const data = clarityData as ClarityData;
 
 export const CLARITY_AS_OF = data.asOf;
 
+// The newest price date of any company; moves by itself with each import.
+export const LATEST_PRICE_DATE = Object.values(data.companies).reduce(
+  (latest, c) => (c.ppsAsOf && c.ppsAsOf > latest ? c.ppsAsOf : latest),
+  data.asOf ?? ""
+);
+
 export function getClarityCompany(id: string): ClarityCompany | undefined {
   return data.companies[id];
 }
