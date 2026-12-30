@@ -23,7 +23,7 @@ export function CompanyPriceChart({
   consensusAsOf,
 }: {
   fundingRounds: FundingRound[];
-  consensusValuationUsd: number;
+  consensusValuationUsd: number | null; // null = funding rounds only
   consensusAsOf: string;
 }) {
   const [range, setRange] = useState<RangeId>("All");

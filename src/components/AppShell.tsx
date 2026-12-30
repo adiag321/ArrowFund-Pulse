@@ -11,7 +11,7 @@ import { formatDate } from "@/lib/pricing";
 
 const SECTIONS = [
   { id: "news", label: "News" },
-  { id: "market-signal", label: "Market Signal" },
+  { id: "market-signal", label: "Companies" },
 ] as const;
 
 type SectionId = (typeof SECTIONS)[number]["id"];

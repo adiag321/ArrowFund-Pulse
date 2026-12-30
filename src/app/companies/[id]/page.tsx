@@ -33,6 +33,11 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
   const listing = company.publicListing;
 
   const detail = await getCompanyDetail(id);
+  // Once a company has IPO'd its chart is pre-IPO only: the news cron keeps moving the consensus
+  // valuation after the listing, so anything dated on/after the IPO pricing is left out.
+  const isPreIpo = (iso: string) => !listing || iso.slice(0, 10) < listing.pricedOn;
+  const chartRounds = detail?.fundingRounds.filter((r) => isPreIpo(r.date)) ?? [];
+  const showConsensus = !!detail && (isPreIpo(detail.consensusAsOf) || chartRounds.length === 0);
   // Companies in the Clarity export (data/clarity.json) use Clarity's price, last round,
   // weekly price chart and funding table; everyone else keeps the Yahoo-based figures.
   const clarity = getClarityCompany(id);
@@ -71,7 +76,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
 
       <main className="px-6 py-8 sm:px-10 lg:px-16">
         <Link href="/?section=market-signal" className="mb-6 inline-block text-sm text-zinc-500 hover:text-accent dark:text-zinc-400">
-          ← Back to Market Signal
+          ← Back to Companies
         </Link>
 
         {/* Header */}
@@ -349,19 +354,19 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
                     {listing && <h3 className="mb-3 text-sm font-semibold text-foreground">Pre-IPO estimates</h3>}
                     <CompanyPriceChart
-                      fundingRounds={detail.fundingRounds}
-                      consensusValuationUsd={detail.consensusValuationUsd}
+                      fundingRounds={chartRounds}
+                      consensusValuationUsd={showConsensus ? detail.consensusValuationUsd : null}
                       consensusAsOf={detail.consensusAsOf}
                     />
                   </div>
                   <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
                     Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
-                    real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds; the
-                    hollow marker is{" "}
-                    {listing
-                      ? `the consensus valuation as of ${formatDate(detail.consensusAsOf)}, before the IPO`
-                      : "today\u2019s consensus valuation"}
-                    .
+                    real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds
+                    {!showConsensus
+                      ? "."
+                      : listing
+                        ? `; the hollow marker is the consensus valuation as of ${formatDate(detail.consensusAsOf)}.`
+                        : "; the hollow marker is today\u2019s consensus valuation."}
                   </p>
                 </>
               ) : null}

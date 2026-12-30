@@ -16,9 +16,10 @@ export function priceFromValuation(valuationUsd: number): number {
   return valuationUsd / SHARES_OUTSTANDING;
 }
 
+// Pass null for the consensus to plot funding rounds only (needs at least one round).
 export function buildPricePoints(
   fundingRounds: FundingRound[],
-  consensusValuationUsd: number,
+  consensusValuationUsd: number | null,
   consensusAsOf: string
 ): PricePoint[] {
   const roundPoints: PricePoint[] = fundingRounds.map((r) => ({
@@ -28,6 +29,7 @@ export function buildPricePoints(
     isConsensus: false,
     source: r.source,
   }));
+  if (consensusValuationUsd === null) return roundPoints.sort((a, b) => a.date - b.date);
   const consensusPoint: PricePoint = {
     date: new Date(consensusAsOf).getTime(),
     price: priceFromValuation(consensusValuationUsd),
