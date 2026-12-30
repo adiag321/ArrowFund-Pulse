@@ -13,7 +13,14 @@ export function CompanyCard({ company }: { company: Company }) {
   return (
     <div className="flex flex-col rounded-xl border border-zinc-200 bg-background p-5 dark:border-zinc-800">
       <Initial name={company.name} />
-      <h3 className="mt-3 font-heading text-lg font-bold leading-snug text-foreground">{company.name}</h3>
+      <div className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1">
+        <h3 className="font-heading text-lg font-bold leading-snug text-foreground">{company.name}</h3>
+        {company.publicListing && (
+          <span className="rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-accent">
+            Public
+          </span>
+        )}
+      </div>
       <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{company.description}</p>
 
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400">

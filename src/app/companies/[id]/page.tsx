@@ -321,6 +321,12 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   {aboutParagraphs.map((p, i) => (
                     <p key={i}>{p}</p>
                   ))}
+                  {listing && (
+                    <p>
+                      {company.name} went public on {formatDate(listing.since)}, listing on {listing.exchange} under the ticker{" "}
+                      {listing.ticker} at an IPO price of {formatPps(listing.ipoPriceUsd)} per share.
+                    </p>
+                  )}
                 </div>
               </section>
             )}
@@ -341,6 +347,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
               ) : detail ? (
                 <>
                   <div className="mt-4 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                    {listing && <h3 className="mb-3 text-sm font-semibold text-foreground">Pre-IPO estimates</h3>}
                     <CompanyPriceChart
                       fundingRounds={detail.fundingRounds}
                       consensusValuationUsd={detail.consensusValuationUsd}
@@ -350,7 +357,11 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
                     Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
                     real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds; the
-                    hollow marker is today&apos;s consensus valuation.
+                    hollow marker is{" "}
+                    {listing
+                      ? `the consensus valuation as of ${formatDate(detail.consensusAsOf)}, before the IPO`
+                      : "today\u2019s consensus valuation"}
+                    .
                   </p>
                 </>
               ) : null}
