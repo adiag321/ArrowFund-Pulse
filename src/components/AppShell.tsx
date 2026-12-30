@@ -40,7 +40,7 @@ export function AppShell({ articles, companies }: { articles: Article[]; compani
               </span>
             </div>
             <p className="text-sm text-zinc-500 dark:text-zinc-400">
-              Real-time intelligence on private equity and venture capital deals.
+              Real-time intelligence on private equity & venture capital deals.
             </p>
           </div>
           <div className="flex flex-col items-end gap-2.5">
