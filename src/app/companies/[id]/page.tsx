@@ -30,6 +30,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
   const { id } = await params;
   const company = companies.find((c) => c.id === id);
   if (!company) notFound();
+  const listing = company.publicListing;
 
   const detail = await getCompanyDetail(id);
   // Companies in the Clarity export (data/clarity.json) use Clarity's price, last round,
@@ -79,7 +80,14 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
             {company.name.charAt(0).toUpperCase()}
           </span>
           <div>
-            <h1 className="font-heading text-2xl font-bold text-foreground">{company.name} Stock Price, Valuation &amp; IPO</h1>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <h1 className="font-heading text-2xl font-bold text-foreground">{company.name} Stock Price, Valuation &amp; IPO</h1>
+              {listing && (
+                <span className="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-accent">
+                  Public
+                </span>
+              )}
+            </div>
             {lastUpdatedIso && (
               <p className="text-sm text-zinc-500 dark:text-zinc-400">Last updated on {formatDate(lastUpdatedIso)}</p>
             )}
@@ -87,8 +95,17 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
         </div>
 
         <div className="mt-4 rounded-xl border border-zinc-200 bg-zinc-50 p-4 text-sm text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-          <span className="font-semibold text-foreground">Private company.</span> {company.name} is privately held. Its
-          shares are not listed on any public exchange and can only be accessed through private secondary transactions.
+          {listing ? (
+            <>
+              <span className="font-semibold text-foreground">Public company.</span> {company.name} is publicly traded on{" "}
+              {listing.exchange} under the ticker {listing.ticker}, since {formatDate(listing.since)}.
+            </>
+          ) : (
+            <>
+              <span className="font-semibold text-foreground">Private company.</span> {company.name} is privately held. Its
+              shares are not listed on any public exchange and can only be accessed through private secondary transactions.
+            </>
+          )}
         </div>
 
         {!detail && !clarity ? (
@@ -210,13 +227,14 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   icon: (
                     <polyline points="1 15 8 8 12 12 23 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   ),
-                  label: "Illustrative Price (est.)",
+                  label: listing ? "IPO Price" : "Illustrative Price (est.)",
                   value: (
                     <>
-                      {formatPrice(currentPrice)} <span className="text-sm font-normal text-zinc-500 dark:text-zinc-400">/ share</span>
+                      {listing ? formatPps(listing.ipoPriceUsd) : formatPrice(currentPrice)}{" "}
+                      <span className="text-sm font-normal text-zinc-500 dark:text-zinc-400">/ share</span>
                     </>
                   ),
-                  badge: (
+                  badge: listing ? null : (
                     <span
                       className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-mono text-xs font-semibold ${
                         isUp ? "bg-accent/10 text-accent" : "bg-zinc-100 text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400"
@@ -225,7 +243,9 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                       {isUp ? "▲" : "▼"} {Math.abs(pct).toFixed(0)}% · 1Y
                     </span>
                   ),
-                  caption: `Yahoo Finance consensus · ${formatDate(detail.consensusAsOf)}`,
+                  caption: listing
+                    ? `${listing.exchange}: ${listing.ticker} · ${formatDate(listing.pricedOn)}`
+                    : `Yahoo Finance consensus · ${formatDate(detail.consensusAsOf)}`,
                 },
                 {
                   icon: (
@@ -273,9 +293,18 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                     ))}
                   </div>
                   <p className="border-t border-zinc-200 bg-zinc-50 px-6 py-3 text-xs leading-relaxed text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-                    The Illustrative Price is based on a separate, more recent consensus valuation (sourced from Yahoo
-                    Finance, captured {formatDate(detail.consensusAsOf)}) than the Last Round Valuation above — it can run
-                    ahead of or behind the last priced funding round since no new round has priced the company in between.
+                    {listing ? (
+                      <>
+                        The IPO Price is the price per share set at the initial public offering, not the current share price.
+                        Last Round Valuation and Total Funding are from before the IPO.
+                      </>
+                    ) : (
+                      <>
+                        The Illustrative Price is based on a separate, more recent consensus valuation (sourced from Yahoo
+                        Finance, captured {formatDate(detail.consensusAsOf)}) than the Last Round Valuation above — it can run
+                        ahead of or behind the last priced funding round since no new round has priced the company in between.
+                      </>
+                    )}
                   </p>
                 </div>
               );
