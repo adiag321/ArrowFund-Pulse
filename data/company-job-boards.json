@@ -1,0 +1,438 @@
+{
+ "openai": [
+  "ashby",
+  "openai"
+ ],
+ "anthropic": [
+  "greenhouse",
+  "anthropic"
+ ],
+ "databricks": [
+  "greenhouse",
+  "databricks"
+ ],
+ "stripe": [
+  "greenhouse",
+  "stripe"
+ ],
+ "anduril-industries": [
+  "greenhouse",
+  "andurilindustries"
+ ],
+ "ramp": [
+  "ashby",
+  "ramp"
+ ],
+ "neuralink": [
+  "greenhouse",
+  "neuralink"
+ ],
+ "kalshi": [
+  "ashby",
+  "kalshi"
+ ],
+ "perplexity": [
+  "ashby",
+  "perplexity"
+ ],
+ "crusoe": [
+  "ashby",
+  "crusoe"
+ ],
+ "fanatics": [
+  "greenhouse",
+  "fanaticsinc"
+ ],
+ "zipline-international": [
+  "greenhouse",
+  "flyzipline"
+ ],
+ "ripple": [
+  "greenhouse",
+  "ripple"
+ ],
+ "shield-ai": [
+  "ashby",
+  "shield"
+ ],
+ "polymarket": [
+  "ashby",
+  "polymarket"
+ ],
+ "sandboxaq": [
+  "ashby",
+  "sandboxaq"
+ ],
+ "vercel": [
+  "greenhouse",
+  "vercel"
+ ],
+ "lambda": [
+  "ashby",
+  "lambda"
+ ],
+ "discord": [
+  "greenhouse",
+  "discord"
+ ],
+ "epic-games": [
+  "greenhouse",
+  "epicgames"
+ ],
+ "replit": [
+  "ashby",
+  "replit"
+ ],
+ "whoop": [
+  "ashby",
+  "whoop"
+ ],
+ "abridge": [
+  "ashby",
+  "abridge"
+ ],
+ "verkada": [
+  "greenhouse",
+  "verkada"
+ ],
+ "mercury": [
+  "greenhouse",
+  "mercury"
+ ],
+ "redwood-materials": [
+  "greenhouse",
+  "redwoodmaterials"
+ ],
+ "psiquantum": [
+  "greenhouse",
+  "psiquantum"
+ ],
+ "lightmatter": [
+  "greenhouse",
+  "lightmatter"
+ ],
+ "brex": [
+  "greenhouse",
+  "brex"
+ ],
+ "harness": [
+  "greenhouse",
+  "harnessinc"
+ ],
+ "nuro": [
+  "greenhouse",
+  "nuro"
+ ],
+ "the-farmers-dog": [
+  "greenhouse",
+  "thefarmersdog"
+ ],
+ "tanium": [
+  "greenhouse",
+  "tanium"
+ ],
+ "alchemy": [
+  "ashby",
+  "alchemy"
+ ],
+ "cribl": [
+  "ashby",
+  "cribl"
+ ],
+ "workato": [
+  "greenhouse",
+  "workato"
+ ],
+ "sila-nanotechnologies": [
+  "greenhouse",
+  "silananotechnologies"
+ ],
+ "agility-robotics": [
+  "greenhouse",
+  "agilityrobotics"
+ ],
+ "strava": [
+  "ashby",
+  "strava"
+ ],
+ "neo4j": [
+  "greenhouse",
+  "neo4j"
+ ],
+ "gecko-robotics": [
+  "ashby",
+  "gecko-robotics"
+ ],
+ "consensys": [
+  "greenhouse",
+  "consensys"
+ ],
+ "epirus": [
+  "greenhouse",
+  "epirus"
+ ],
+ "cresta": [
+  "greenhouse",
+  "cresta"
+ ],
+ "eight-sleep": [
+  "ashby",
+  "eightsleep"
+ ],
+ "attentive": [
+  "greenhouse",
+  "attentive"
+ ],
+ "loft-orbital": [
+  "lever",
+  "loftorbital"
+ ],
+ "flexport": [
+  "greenhouse",
+  "flexport"
+ ],
+ "dragos": [
+  "greenhouse",
+  "dragos"
+ ],
+ "thrive-market": [
+  "greenhouse",
+  "thrivemarket"
+ ],
+ "dialpad": [
+  "greenhouse",
+  "dialpad"
+ ],
+ "liquid-death": [
+  "greenhouse",
+  "liquiddeath"
+ ],
+ "floqast": [
+  "lever",
+  "floqast"
+ ],
+ "greenlight": [
+  "lever",
+  "greenlight"
+ ],
+ "6sense": [
+  "greenhouse",
+  "6sense"
+ ],
+ "patreon": [
+  "ashby",
+  "patreon"
+ ],
+ "zocdoc": [
+  "greenhouse",
+  "zocdoc"
+ ],
+ "aviatrix": [
+  "greenhouse",
+  "aviatrix"
+ ],
+ "bigid": [
+  "greenhouse",
+  "bigid"
+ ],
+ "collective-health": [
+  "greenhouse",
+  "collectivehealth"
+ ],
+ "avathon": [
+  "greenhouse",
+  "avathon"
+ ],
+ "bloomreach": [
+  "greenhouse",
+  "bloomreach"
+ ],
+ "starburst-data": [
+  "greenhouse",
+  "starburst"
+ ],
+ "acorns": [
+  "ashby",
+  "acorns"
+ ],
+ "singlestore": [
+  "greenhouse",
+  "singlestore"
+ ],
+ "leolabs": [
+  "greenhouse",
+  "leolabsinc"
+ ],
+ "newsela": [
+  "greenhouse",
+  "newsela"
+ ],
+ "kore-ai": [
+  "greenhouse",
+  "koreaiinc"
+ ],
+ "apollo-io": [
+  "ashby",
+  "apollo"
+ ],
+ "figure-ai": [
+  "greenhouse",
+  "figureai"
+ ],
+ "dailypay": [
+  "ashby",
+  "dailypay"
+ ],
+ "apptronik": [
+  "greenhouse",
+  "apptronik"
+ ],
+ "isomorphic-labs": [
+  "greenhouse",
+  "isomorphiclabs"
+ ],
+ "sierra": [
+  "ashby",
+  "sierra"
+ ],
+ "tenstorrent": [
+  "greenhouse",
+  "tenstorrent"
+ ],
+ "saronic": [
+  "ashby",
+  "saronic"
+ ],
+ "huntress": [
+  "greenhouse",
+  "huntress"
+ ],
+ "physical-intelligence": [
+  "ashby",
+  "physicalintelligence"
+ ],
+ "higgsfield-ai": [
+  "ashby",
+  "higgsfieldai"
+ ],
+ "scale-ai": [
+  "greenhouse",
+  "scaleai"
+ ],
+ "fever": [
+  "greenhouse",
+  "feverup"
+ ],
+ "fireblocks": [
+  "greenhouse",
+  "fireblocks"
+ ],
+ "extropic": [
+  "ashby",
+  "extropic"
+ ],
+ "elevenlabs": [
+  "ashby",
+  "elevenlabs"
+ ],
+ "fireworks-ai": [
+  "ashby",
+  "fireworks"
+ ],
+ "d-matrix": [
+  "ashby",
+  "d-matrix"
+ ],
+ "varda-space-industries": [
+  "greenhouse",
+  "vardaspace"
+ ],
+ "discovery-loop": [
+  "ashby",
+  "discovery-loop"
+ ],
+ "onebrief": [
+  "ashby",
+  "onebrief"
+ ],
+ "exa": [
+  "ashby",
+  "exa"
+ ],
+ "cognition": [
+  "ashby",
+  "cognition"
+ ],
+ "modal": [
+  "ashby",
+  "modal"
+ ],
+ "tensordyne": [
+  "greenhouse",
+  "tensordyne"
+ ],
+ "seatgeek": [
+  "greenhouse",
+  "seatgeek"
+ ],
+ "commure": [
+  "ashby",
+  "commure"
+ ],
+ "1x": [
+  "ashby",
+  "1x"
+ ],
+ "mapbox": [
+  "ashby",
+  "mapbox"
+ ],
+ "mercor": [
+  "ashby",
+  "mercor"
+ ],
+ "hark": [
+  "greenhouse",
+  "hark"
+ ],
+ "baseten": [
+  "ashby",
+  "baseten"
+ ],
+ "radiant": [
+  "ashby",
+  "radiant"
+ ],
+ "waymo": [
+  "greenhouse",
+  "waymo"
+ ],
+ "veriff": [
+  "greenhouse",
+  "veriff"
+ ],
+ "legora": [
+  "ashby",
+  "legora"
+ ],
+ "together-ai": [
+  "greenhouse",
+  "togetherai"
+ ],
+ "observe-ai": [
+  "greenhouse",
+  "observeai"
+ ],
+ "kobold-metals": [
+  "greenhouse",
+  "koboldmetals"
+ ],
+ "altos-labs": [
+  "greenhouse",
+  "altoslabs"
+ ],
+ "reflection-ai": [
+  "ashby",
+  "reflectionai"
+ ]
+}

@@ -11,7 +11,7 @@ import { escapeRegex, toArticle } from "./newsFetcher";
 import type { Article } from "@/types/article";
 
 const MAX_ARTICLES = 25;
-const SOCIAL_LEAD = 120; // a post must name the company this early on, or it only mentions it in passing
+export const SOCIAL_LEAD = 120; // a post must name the company this early on, or it only mentions it in passing
 const MAX_SOCIAL = 5; // X/LinkedIn posts far outnumber articles for the big names
 const TIMEOUT_MS = 8000;
 
@@ -20,7 +20,7 @@ const OUTLETS = [
   "tradingview.com", "morningstar.com", "alpha-sense.com", "forgeglobal.com", "hiive.com",
 ];
 const SOCIAL = ["x.com", "twitter.com", "linkedin.com"];
-const SOCIAL_SOURCE = /^(X|Twitter|LinkedIn)\b/;
+export const SOCIAL_SOURCE = /^(X|Twitter|LinkedIn)\b/;
 
 // What headlines call a company, where that differs from our name.
 const NEWS_NAMES: Record<string, string> = {
@@ -35,7 +35,7 @@ const NEWS_NAMES: Record<string, string> = {
 
 // Names that are also everyday words (or teams, places, people), with words that identify the
 // company. Their headlines must use the name capitalised AND contain one of these or a BUSINESS word.
-const AMBIGUOUS: Record<string, string> = {
+export const AMBIGUOUS: Record<string, string> = {
   ramp: "fintech|corporate card|spend management",
   crusoe: "data center|AI|cloud|energy",
   fanatics: "Rubin|sportsbook|collectibles|merchandise|Topps",
@@ -82,18 +82,20 @@ const CONTEXT_ONLY = new Set(["upgrade", "fever", "alchemy", "greenlight", "plen
 const BUSINESS =
   "raises?|raised|raising|funding|valuation|valued at|startup|fintech|unicorn|IPO|Series [A-H]|investors?|acquires?|acquisition|tender offer|secondary|pre-IPO|co-?founder|venture";
 const NOT_THE_COMPANY: Record<string, RegExp> = {
+  "scale-ai": /\b(to|can|and|helps?|companies|you) scale AI\b|\bscale AI (growth|cloud|adoption|agents|infrastructure|deployments?|workloads)/i,
+  stripe: /Red Stripe|stripes\b/i,
   whoop: /whoop,? whoop|whoop[- ]?(ass|ing|s\b)|to whoop/i,
   "together-ai": /\btogether (AI|ai)\b/,
   fever: /\b(IPO|AI|Anthropic|OpenAI|SpaceX|crypto|gold) fever|fever (fuels|lifts|sends|pitch|dream)|Indiana|WNBA|Caitlin|Lassa|dengue|valley fever|yellow fever|swine|Blue Dot/i,
   harness: /racing|horse|obituar|agent harness|harness(es)? (the|for|developer)/i,
   ramp: /off-ramp|on-ramp|boat ramp|highway|interstate|I-\d|closure|flyover|ramp(s|ed)? up/i,
   kraken: /Seattle|NHL|hockey|goalie|Octopus|rum\b/i,
-  sierra: /Sierra (Mojada|Nevada|Leone|Club|Space|Madre|Wireless|Vista|Metals)|High Sierra/i,
-  mercury: /Mercury (Prize|Systems|Insurance|Marine|News|General)|Phoenix|Freddie|WNBA|poisoning|thermometer|retrograde|planet/i,
+  sierra: /Sierra (Signorelli|Pacific|Mojada|Nevada|Leone|Club|Space|Madre|Wireless|Vista|Metals)|(High|Grand) Sierra/i,
+  mercury: /Mercury (Computing|Prize|Systems|Insurance|Marine|News|General)|Phoenix|Freddie|WNBA|poisoning|thermometer|retrograde|planet/i,
   crusoe: /Robinson/i,
   hadrian: /Hadrian['’]s|emperor|Roman/i,
   lambda: /AWS Lambda|IntelliNews|Lambda (Studios|Chi|Legal|function|School)/i,
-  cognition: /Cognition (Therapeutics|Kit)/i,
+  cognition: /Cognition (Therapeutics|Kit)|(language|memory|research|social|spatial|animal)\b.*\bcognition/i,
   radiant: /Prime Radiant|Radiant (Logistics|Opto|Capital)/i,
   "1x": /1xBet|\b1X2/i,
   epirus: /Greece|Greek/i,
@@ -104,10 +106,10 @@ const NOT_THE_COMPANY: Record<string, RegExp> = {
   motive: /motive for|murder|shooting|Motive (Partners|Capital)/i,
 };
 // Company-profile and quote pages that Google News lists as if they were articles.
-const NOT_AN_ARTICLE =
+export const NOT_AN_ARTICLE =
   /company profile|obituary|funding rounds & list of investors|valuation, history & news|IPO timeline and financing|stock price|\| current price|browse companies|how to (buy|invest)|privacy (policy|notice)|terms of (service|use)|\bjobs?\b at|careers|LinkedIn Jobs|hiring now|pre-IPO perps|price data$|page \d+ of \d+/i;
 
-const newsNameFor = (id: string, name: string) => NEWS_NAMES[id] ?? name;
+export const newsNameFor = (id: string, name: string) => NEWS_NAMES[id] ?? name;
 
 /** True when the headline is about this company rather than something else with the same name. */
 export function isAboutCompany(title: string, id: string, name: string): boolean {
@@ -119,12 +121,13 @@ export function isAboutCompany(title: string, id: string, name: string): boolean
   return !context || new RegExp(`\\b(${context})`).test(title) || (!CONTEXT_ONLY.has(id) && new RegExp(`\\b(${BUSINESS})\\b`, "i").test(title));
 }
 
-const parser = new Parser<object, { source?: string | { _?: string } }>({ customFields: { item: ["source"] } });
+export const parser = new Parser<object, { source?: string | { _?: string } }>({ customFields: { item: ["source"] } });
 
-async function search(query: string): Promise<Article[]> {
+/** `keepSeconds`: reuse an earlier answer that recent. Refusals (429) are never kept, so an old answer outlives them. */
+export async function search(query: string, keepSeconds = 0): Promise<Article[]> {
   const url = new URL("https://news.google.com/rss/search");
   url.search = new URLSearchParams({ q: query, hl: "en-US", gl: "US", ceid: "US:en" }).toString();
-  const res = await fetch(url, { cache: "no-store", headers: { "User-Agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+  const res = await fetch(url, { ...(keepSeconds > 0 ? { next: { revalidate: keepSeconds } } : { cache: "no-store" as const }), headers: { "User-Agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(TIMEOUT_MS) });
   if (!res.ok) throw new Error(`Google News responded ${res.status}`);
   const { items } = await parser.parseString(await res.text());
   return items.flatMap((item) => {

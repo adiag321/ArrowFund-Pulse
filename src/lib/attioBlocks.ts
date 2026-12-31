@@ -28,7 +28,7 @@ const ALIASES: Record<string, string> = {
   kobold: "kobold-metals",
 };
 const siteIdByName = new Map(companies.map((c) => [norm(c.name), c.id]));
-const siteIdFor = (attioName: string) => ALIASES[norm(attioName)] ?? siteIdByName.get(norm(attioName)) ?? null;
+export const siteIdFor = (attioName: string) => ALIASES[norm(attioName)] ?? siteIdByName.get(norm(attioName)) ?? null;
 
 const PEOPLE_FIELDS = [
   ["seller_contact_link", "Seller"],
@@ -36,6 +36,9 @@ const PEOPLE_FIELDS = [
   ["intermediaries_2", "Intermediary"],
   ["referrals_source", "Referred by"],
 ] as const;
+
+/** Key prefix for blocks of companies that have no page here; the rest of the key is the Attio name. */
+export const OFF_SITE = "attio:";
 
 async function loadBlocks(): Promise<Map<string, Block[]>> {
   const records = await queryAll("blocks");
@@ -52,8 +55,8 @@ async function loadBlocks(): Promise<Map<string, Block[]>> {
   const bySite = new Map<string, Block[]>();
   for (const r of records) {
     const underlying = companyNames.get(refs(r, "underlying_company")[0] ?? "");
-    const siteId = underlying ? siteIdFor(underlying) : null;
-    if (!siteId) continue;
+    if (!underlying) continue;
+    const siteId = siteIdFor(underlying) ?? `${OFF_SITE}${underlying}`;
 
     const contacts: BlockContact[] = [];
     for (const [slug, role] of PEOPLE_FIELDS) {
@@ -128,6 +131,11 @@ let cache: { at: number; data: Promise<Map<string, Block[]>> } | null = null;
 export { isAttioConfigured } from "@/lib/attio";
 
 export async function getBlocksForCompany(companyId: string): Promise<Block[]> {
+  return companyId.startsWith(OFF_SITE) ? [] : ((await getAllBlocks()).get(companyId) ?? []);
+}
+
+/** Blocks of every company, by our company id (or OFF_SITE + name). */
+export async function getAllBlocks(): Promise<Map<string, Block[]>> {
   if (!cache || Date.now() - cache.at > CACHE_MS) {
     const entry = { at: Date.now(), data: loadBlocks() };
     cache = entry;
@@ -135,5 +143,5 @@ export async function getBlocksForCompany(companyId: string): Promise<Block[]> {
       if (cache === entry) cache = null; // don't keep serving a failed load
     });
   }
-  return (await cache.data).get(companyId) ?? [];
+  return cache.data;
 }

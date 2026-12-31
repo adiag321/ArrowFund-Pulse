@@ -6,11 +6,13 @@ import type { Company } from "@/types/company";
 import { NewsFeed } from "./NewsFeed";
 import { CompanyDirectory } from "./CompanyDirectory";
 import { InvestorsView } from "./InvestorsView";
+import { SignalsView } from "./SignalsView";
 import { ThemeToggle } from "./ThemeToggle";
 import { formatDate } from "@/lib/pricing";
 
 const SECTIONS = [
   { id: "news", label: "News" },
+  { id: "signals", label: "Market Signals" },
   { id: "market-signal", label: "Companies" },
   { id: "investors", label: "Investors" },
 ] as const;
@@ -59,11 +61,11 @@ export function AppShell({
             <div className="flex items-center gap-3">
               <span className="hidden items-center gap-1.5 rounded-full border border-zinc-300 px-3 py-1 font-mono text-[11px] uppercase tracking-wide text-zinc-500 sm:inline-flex dark:border-zinc-700 dark:text-zinc-400">
                 <span className={`h-1.5 w-1.5 rounded-full ${activeSection !== "market-signal" ? "bg-accent" : "bg-zinc-400 dark:bg-zinc-600"}`} />
-                {activeSection === "news" ? "Live · Updated Hourly" : activeSection === "investors" ? "Live from Attio" : `Prices updated · ${formatDate(pricesAsOf)}`}
+                {activeSection === "news" || activeSection === "signals" ? "Live · Updated Hourly" : activeSection === "investors" ? "Live from Attio" : `Prices updated · ${formatDate(pricesAsOf)}`}
               </span>
               <ThemeToggle />
             </div>
-            <nav className="flex items-center gap-5">
+            <nav className="flex flex-wrap items-center gap-x-5 gap-y-1">
               {sections.map((section) => (
                 <button
                   key={section.id}
@@ -86,6 +88,8 @@ export function AppShell({
           <NewsFeed articles={articles} />
         ) : activeSection === "investors" ? (
           <InvestorsView />
+        ) : activeSection === "signals" ? (
+          <SignalsView />
         ) : (
           <CompanyDirectory companies={companies} />
         )}
