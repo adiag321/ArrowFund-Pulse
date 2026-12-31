@@ -134,6 +134,7 @@ job pages (investor relations / SOX / public-company roles; boards in `data/comp
 `src/lib/wideSignals.ts` covers **every other company**, seed to IPO: wide Google News searches plus the News tab's articles (company name read from the
 headline, `companyId: null`), all new Form D filings (fundraises and SPVs), S-1/F-1s, chapter 11 cases and contracts of $10M+. Filings marked `bulk` are
 folded into one row per day. The stage (early/growth/late) is only what the headline states; directory companies count as late.
+`.github/workflows/refresh-signals.yml` loads the API every 3 hours so the tab stays current without visitors.
 Companies already listed must not be in the job boards file. Mutual fund reports (SEC NPORT) are left out: the SEC wants a contact email in each request.
 
 ### Investors tab (`?section=investors`)
