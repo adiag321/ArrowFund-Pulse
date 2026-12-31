@@ -121,6 +121,14 @@ read names, prices and deal notes, so restrict access to it first.** Attio has n
 `src/lib/blockPricing.ts` reads PPS/valuation from the Terms text, else estimates PPS from the
 valuation and the last priced round's share count (hollow dots), else puts the block in the "No price" row.
 
+### Investors tab (`?section=investors`)
+
+`/api/investors` → `src/lib/attioInvestors.ts` reads investor-type people from Attio (10-minute cache);
+`InvestorsView.tsx` lists them by city and `InvestorGlobe.tsx` draws the globe (d3-geo + world-atlas).
+City = the person's own, else their firm's. Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.
+**Internal data, no sign-in:** on Vercel the tab and API stay off until `INVESTORS_ENABLED=1` is set. Only set
+it once access to the deployment is restricted.
+
 ### Valuation + revenue auto-update (no new API calls)
 
 At the end of every `fetch-company-news` cron run, each company's full (already-fetched)

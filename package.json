@@ -15,18 +15,24 @@
   "dependencies": {
     "@notionhq/client": "^5.35.1",
     "@vercel/blob": "^2.8.0",
+    "d3-geo": "^3.1.2",
     "dotenv": "^18.0.3",
     "next": "16.3.6",
     "next-themes": "^0.4.6",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "rss-parser": "^3.13.0"
+    "rss-parser": "^3.13.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/d3-geo": "^3.1.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
     "eslint": "^9",
     "eslint-config-next": "16.3.6",
     "exceljs": "^4.4.0",
