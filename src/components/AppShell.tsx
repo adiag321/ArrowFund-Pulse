@@ -26,7 +26,7 @@ export function AppShell({
   articles: Article[];
   companies: Company[];
   pricesAsOf: string; // newest price date in the data
-  showInvestors: boolean; // internal data: off on deployments unless switched on
+  showInvestors: boolean; // off without an Attio key, or when switched off
 }) {
   const router = useRouter();
   const searchParams = useSearchParams();

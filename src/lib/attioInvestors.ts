@@ -1,6 +1,6 @@
 // Investors for the globe, read live from Attio people (server only). INTERNAL DATA: names, check
-// sizes, interests. The app has no sign-in, so on Vercel this stays off until INVESTORS_ENABLED=1
-// is set, which should only happen once access to the deployment is restricted.
+// sizes, interests. The app has no sign-in, so anyone who can open the deployment can read them.
+// Set INVESTORS_ENABLED=0 to switch the tab and API off.
 
 import { isAttioConfigured, queryAll, recordsByIds, refs, text, type AttioRecord } from "@/lib/attio";
 import { CITY_ALIASES, CITY_COORDS, CITY_STATES } from "@/lib/cityCoords";
@@ -24,7 +24,7 @@ const TYPES: Record<string, string> = {
 };
 const EXCLUDED_TAGS = new Set(["Blacklist", "Unethical", "Sociopath"]);
 
-export const isInvestorsEnabled = () => isAttioConfigured() && (!process.env.VERCEL || process.env.INVESTORS_ENABLED === "1");
+export const isInvestorsEnabled = () => isAttioConfigured() && process.env.INVESTORS_ENABLED !== "0";
 
 const options = (r: AttioRecord, slug: string) => (r.values[slug] ?? []).flatMap((v) => v.option?.title ?? []);
 const compactUsd = (n: number) => `$${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n)}`;
