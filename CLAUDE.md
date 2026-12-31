@@ -156,6 +156,8 @@ left out), merged to one entry per person by `src/lib/accessPeople.ts`; the comp
 city comes from `data/people-locations.json`: verified LinkedIn profile, else SEC filing address (often the
 issuer's office), else the firm's head office, else the SPV's address; all but LinkedIn are labelled. New LinkedIn URLs or filings need a
 city added there by hand, or the person lands in "No city".
+Third button, "2027 tour": stops and events in `src/lib/tour2027.ts` (edit dates there; Venice and Beverly Hills belong to the Los Angeles stop),
+shown by `TourPanel.tsx`. A stop lists everyone whose city is within its `miles`, split by last contact (90 days).
 **Internal data, no sign-in:** anyone who can open the deployment can read it. Set `INVESTORS_ENABLED=0` and
 redeploy to switch the tab and API off.
 

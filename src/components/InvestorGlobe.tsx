@@ -10,6 +10,7 @@ import type { InvestorPlace } from "@/types/investor";
 const topology = world as unknown as Topology<{ countries: GeometryCollection; land: GeometryCollection }>;
 const LAND = feature(topology, topology.objects.land);
 const BORDERS = mesh(topology, topology.objects.countries, (a, b) => a !== b);
+const NO_PLACES: InvestorPlace[] = [];
 const GRATICULE = geoGraticule10();
 
 const SIZE = 640;
@@ -42,7 +43,7 @@ function GlobeButton({ label, onClick, children }: { label: string; onClick: () 
   );
 }
 
-export function InvestorGlobe({ places, dotClass, selectedId, onSelect }: { places: PlaceCount[]; dotClass: string; selectedId: string | null; onSelect: (id: string) => void }) {
+export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = NO_PLACES, selectedId, onSelect }: { places: PlaceCount[]; dotClass: string; backdrop?: InvestorPlace[]; route?: InvestorPlace[]; selectedId: string | null; onSelect: (id: string) => void }) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>(START);
   const viewRef = useRef(view);
@@ -98,7 +99,7 @@ export function InvestorGlobe({ places, dotClass, selectedId, onSelect }: { plac
   }, []);
 
   const scale = BASE_SCALE * view.zoom;
-  const { paths, dots } = useMemo(() => {
+  const { paths, dots, specks } = useMemo(() => {
     const projection = geoOrthographic()
       .translate([SIZE / 2, SIZE / 2])
       .scale(scale)
@@ -106,24 +107,33 @@ export function InvestorGlobe({ places, dotClass, selectedId, onSelect }: { plac
       .clipAngle(90)
       .clipExtent([[0, 0], [SIZE, SIZE]]);
     const path = geoPath(projection);
+    const isTour = route.length > 0; // few stops, some close together: smaller dots, and every one gets its name
     const visible = places.flatMap(({ place, count }) => {
       if (geoDistance([place.lng, place.lat], [view.lng, view.lat]) > Math.PI / 2 - 0.02) return [];
       const xy = projection([place.lng, place.lat]);
       if (!xy || xy[0] < 0 || xy[0] > SIZE || xy[1] < 0 || xy[1] > SIZE) return [];
-      return [{ place, count, x: xy[0], y: xy[1], r: 2.5 + Math.sqrt(count) * 1.35 }];
+      return [{ place, count, x: xy[0], y: xy[1], r: isTour ? 4 + Math.sqrt(count) * 0.4 : 2.5 + Math.sqrt(count) * 1.35 }];
     });
     visible.sort((a, b) => b.count - a.count);
 
     // Biggest cities get their name first; a label that would cover another one is left out.
     const boxes: { x: number; y: number; w: number }[] = [];
     const labelled = visible.map((d) => {
-      const box = { x: d.x + d.r + 4, y: d.y, w: d.place.city.length * 6.4 };
-      const free = boxes.length < MAX_LABELS && box.x + box.w < SIZE && boxes.every((b) => Math.abs(b.y - box.y) > 13 || box.x > b.x + b.w || b.x > box.x + box.w);
+      const w = d.place.city.length * 6.4;
+      const right = { x: d.x + d.r + 4, y: d.y, w };
+      const options = isTour ? [right, { x: d.x - w / 2, y: d.y - d.r - 10, w }, { x: d.x - w / 2, y: d.y + d.r + 11, w }] : [right];
+      const box = options.find((o) => o.x + w < SIZE && boxes.every((b) => Math.abs(b.y - o.y) > 13 || o.x > b.x + b.w || b.x > o.x + o.w));
+      const free = box !== undefined && boxes.length < MAX_LABELS;
       if (free) boxes.push(box);
-      return { ...d, label: free };
+      return { ...d, label: free, labelX: (box ?? right).x, labelY: (box ?? right).y };
     });
-    return { paths: { land: path(LAND) ?? "", borders: path(BORDERS) ?? "", graticule: path(GRATICULE) ?? "" }, dots: labelled };
-  }, [places, scale, view.lng, view.lat]);
+    const specks = backdrop.flatMap((p) => {
+      const xy = geoDistance([p.lng, p.lat], [view.lng, view.lat]) > Math.PI / 2 - 0.02 ? null : projection([p.lng, p.lat]);
+      return xy && xy[0] > 0 && xy[0] < SIZE && xy[1] > 0 && xy[1] < SIZE ? [{ id: p.id, x: xy[0], y: xy[1] }] : [];
+    });
+    const line = route.length > 1 ? (path({ type: "LineString", coordinates: route.map((p) => [p.lng, p.lat]) }) ?? "") : "";
+    return { specks, paths: { line, land: path(LAND) ?? "", borders: path(BORDERS) ?? "", graticule: path(GRATICULE) ?? "" }, dots: labelled };
+  }, [places, backdrop, route, scale, view.lng, view.lat]);
 
   const hovered = dots.find((d) => d.place.id === hoverId);
 
@@ -159,6 +169,11 @@ export function InvestorGlobe({ places, dotClass, selectedId, onSelect }: { plac
         <path d={paths.land} className="fill-zinc-200 dark:fill-zinc-800" />
         <path d={paths.borders} fill="none" strokeWidth={0.5} className="stroke-zinc-400 dark:stroke-zinc-600" />
 
+        {specks.map((s) => (
+          <circle key={s.id} cx={s.x} cy={s.y} r={1.8} pointerEvents="none" className="fill-foreground/40" />
+        ))}
+        {paths.line && <path d={paths.line} fill="none" strokeWidth={1.2} strokeDasharray="4 4" pointerEvents="none" className="stroke-accent/60" />}
+
         {[...dots].reverse().map((d) => {
           const selected = d.place.id === selectedId;
           return (
@@ -185,8 +200,8 @@ export function InvestorGlobe({ places, dotClass, selectedId, onSelect }: { plac
             (d.label || d.place.id === selectedId) && (
               <text
                 key={d.place.id}
-                x={d.x + d.r + 4}
-                y={d.y}
+                x={d.labelX}
+                y={d.labelY}
                 dominantBaseline="middle"
                 pointerEvents="none"
                 strokeWidth={3}

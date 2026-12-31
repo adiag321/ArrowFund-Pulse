@@ -4,13 +4,17 @@ import Link from "next/link";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { InvestorGlobe, type PlaceCount } from "@/components/InvestorGlobe";
 import { RelativeTime } from "@/components/RelativeTime";
+import { TourCalendar, TourStopEvents } from "@/components/TourPanel";
+import { CONTACT, contactOf, isNear, TOUR, TOUR_EVENTS, type Contact } from "@/lib/tour2027";
 import type { AccessPerson, Investor, InvestorData } from "@/types/investor";
 
 const NO_CITY = "no-city"; // nothing known
 const AREA = "area:"; // + country code: country known, city not
 const INVESTOR_SOURCE = { own: "", firm: "firm’s location", notes: "from Attio notes", phone: "from phone number", email: "from email address" };
 
-type Group = "attio" | "access"; // black dots | red dots
+type Group = "attio" | "access" | "tour"; // black dots | red dots | orange dots
+type TourFilter = Contact | "access";
+const ROUTE = TOUR_EVENTS.map((e) => e.stop).filter((s, n, all) => s !== all[n - 1]); // the stops in the order we travel
 const plural = (n: number) => `${n} ${n === 1 ? "person" : "people"}`;
 const PLACE_SOURCE = { linkedin: "", filing: "SEC filing address", firm: "firm’s location", spv: "SPV’s address" };
 const countryName = (code: string | null) => {
@@ -120,6 +124,8 @@ export function InvestorsView() {
   const [type, setType] = useState<string | null>(null);
   const [company, setCompany] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
+  const [tourFilter, setTourFilter] = useState<TourFilter | null>(null);
+  const [now] = useState(() => Date.now());
 
   useEffect(() => {
     const controller = new AbortController();
@@ -177,6 +183,19 @@ export function InvestorsView() {
     return [...byPlace].map(([id, count]) => ({ place: placeById.get(id)!, count })).sort((a, b) => b.count - a.count || a.place.city.localeCompare(b.place.city));
   }, [matches, accessMatches, placeById]);
 
+  const tour = useMemo(() => {
+    const byStop = new Map(
+      TOUR.map((stop) => {
+        const near = new Set(data?.places.filter((p) => isNear(stop, p)).map((p) => p.id));
+        const here = (p: Investor | AccessPerson) => p.place !== null && near.has(p.place);
+        // Whoever we spoke to last comes first.
+        const investors = (data?.investors ?? []).filter(here).sort((a, b) => (b.lastContacted ?? "").localeCompare(a.lastContacted ?? ""));
+        return [stop.id, { investors, access: (data?.access ?? []).filter(here) }];
+      })
+    );
+    return { byStop, counts: TOUR.map((place) => ({ place, count: byStop.get(place.id)!.investors.length + byStop.get(place.id)!.access.length })) };
+  }, [data]);
+
   if (failed) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Investors couldn&apos;t be loaded from Attio. Refresh the page to try again.</p>;
   if (!data) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Loading investors from Attio…</p>;
 
@@ -186,35 +205,54 @@ export function InvestorsView() {
   const areas = [...areaCounts]
     .sort((a, b) => Number(a[0] === NO_CITY) - Number(b[0] === NO_CITY) || b[1] - a[1])
     .map(([id, count]) => ({ id, city: id === NO_CITY ? "Place not known" : countryName(id.slice(AREA.length)), note: id === NO_CITY ? "" : "city not known", count }));
+  const stop = group === "tour" ? TOUR.find((s) => s.id === selected) : undefined;
+  const nearby = stop && tour.byStop.get(stop.id)!;
+  const today = new Date(now).toLocaleDateString("en-CA"); // YYYY-MM-DD
   const listing = selected !== null || query !== "" || company !== null;
-  const shown = listing ? matches.filter(inPlace) : [];
-  const shownAccess = listing ? accessMatches.filter(inPlace) : [];
+  const shown = nearby
+    ? nearby.investors.filter((i) => !tourFilter || contactOf(i.lastContacted, now) === tourFilter)
+    : listing
+      ? matches.filter(inPlace)
+      : [];
+  const shownAccess = nearby ? (!tourFilter || tourFilter === "access" ? nearby.access : []) : listing ? accessMatches.filter(inPlace) : [];
   const companyName = companies.find((c) => c.id === company)?.name;
   const pickGroup = (g: Group) => {
     setGroup(g);
     setType(null);
     setCompany(null);
     setSelected(null);
+    setSearch("");
+    setTourFilter(null);
+  };
+  const pickStop = (id: string) => {
+    setSelected(id);
+    setTourFilter(null);
   };
   const place = selected ? placeById.get(selected) : null;
   const area = areas.find((a) => a.id === selected);
 
   return (
     <div className="grid gap-8 px-6 py-8 sm:px-10 lg:grid-cols-[24rem_1fr] lg:px-16">
-      <section className="order-2 min-w-0 lg:order-1 lg:h-[calc(100vh-11rem)] lg:overflow-y-auto lg:pr-3">
+      {/* A new key per tour stop, so its list opens at the top */}
+      <section key={group === "tour" ? `tour ${selected}` : "list"} className="order-2 min-w-0 lg:order-1 lg:h-[calc(100vh-11rem)] lg:overflow-y-auto lg:pr-3">
         {selected && (
           <button onClick={() => setSelected(null)} className="mb-3 text-sm text-zinc-500 hover:text-foreground dark:text-zinc-400">
-            ← All cities
+            ← {stop ? "All stops" : "All cities"}
           </button>
         )}
-        <h1 className="font-heading text-3xl font-bold tracking-tight text-foreground">{area?.city ?? (place?.city ?? (companyName ? `Access to ${companyName}` : group === "access" ? "Company access" : "Our investors"))}</h1>
-        {selected && (
+        <h1 className="font-heading text-3xl font-bold tracking-tight text-foreground">{stop?.city ?? area?.city ?? (group === "tour" ? "2027 tour" : null) ?? (place?.city ?? (companyName ? `Access to ${companyName}` : group === "access" ? "Company access" : "Our investors"))}</h1>
+        {group === "tour" && (
+          <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+            {nearby ? `${plural(nearby.investors.length + nearby.access.length)} within ${stop.miles} miles` : "Dates are provisional. Click a stop to see who to invite."}
+          </p>
+        )}
+        {selected && group !== "tour" && (
           <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
             {[plural(shown.length + shownAccess.length), place && countryName(place.country), area?.note].filter(Boolean).join(" · ")}
           </p>
         )}
 
-        <input
+        {group !== "tour" && <input
           type="search"
           value={search}
           onChange={(e) => {
@@ -224,7 +262,7 @@ export function InvestorsView() {
           placeholder="Find a person, firm, city or company"
           aria-label="Find a person, firm, city or company"
           className="mt-4 w-full rounded-lg border border-zinc-300 bg-background px-3 py-2 text-sm text-foreground placeholder:text-zinc-500 dark:border-zinc-700"
-        />
+        />}
         <div className="mt-3 flex flex-wrap gap-1.5">
           <FilterButton active={group === "attio"} onClick={() => pickGroup("attio")}>
             <span aria-hidden className={`mr-1.5 inline-block h-2 w-2 rounded-full ${group === "attio" ? "bg-background" : "bg-foreground"}`} />
@@ -233,6 +271,10 @@ export function InvestorsView() {
           <FilterButton active={group === "access"} onClick={() => pickGroup("access")}>
             <span aria-hidden className="mr-1.5 inline-block h-2 w-2 rounded-full bg-red-600" />
             Company access {data.access.length}
+          </FilterButton>
+          <FilterButton active={group === "tour"} onClick={() => pickGroup("tour")}>
+            <span aria-hidden className="mr-1.5 inline-block h-2 w-2 rounded-full bg-accent" />
+            2027 tour
           </FilterButton>
         </div>
         {group === "attio" && (
@@ -274,18 +316,35 @@ export function InvestorsView() {
           </>
         )}
 
-        {listing ? (
+        {stop && nearby && (
+          <>
+            <TourStopEvents stop={stop} today={today} />
+            <h2 className="mt-5 text-xs font-medium text-zinc-500 dark:text-zinc-400">Who to invite</h2>
+            <div className="mt-1.5 flex flex-wrap gap-1.5">
+              {([...Object.keys(CONTACT), "access"] as TourFilter[]).map((f) => (
+                <FilterButton key={f} active={tourFilter === f} onClick={() => setTourFilter(tourFilter === f ? null : f)}>
+                  {f === "access" ? `Company access ${nearby.access.length}` : `${CONTACT[f]} ${nearby.investors.filter((i) => contactOf(i.lastContacted, now) === f).length}`}
+                </FilterButton>
+              ))}
+            </div>
+          </>
+        )}
+
+        {group === "tour" && !stop ? (
+          <TourCalendar today={today} countOf={(id) => tour.counts.find((c) => c.place.id === id)?.count ?? 0} onSelect={pickStop} />
+        ) : listing ? (
           shown.length + shownAccess.length > 0 ? (
             <ul className="mt-4 divide-y divide-zinc-200 dark:divide-zinc-800">
+              {nearby && shown.map((i) => <InvestorRow key={i.id} investor={i} city={cityOf(i)} />)}
               {shownAccess.map((p) => (
-                <AccessRow key={p.id} person={p} city={selected ? null : (cityOf(p) ?? "Place not known")} company={company} />
+                <AccessRow key={p.id} person={p} city={selected && !nearby ? null : (cityOf(p) ?? "Place not known")} company={company} />
               ))}
-              {shown.map((i) => (
+              {!nearby && shown.map((i) => (
                 <InvestorRow key={i.id} investor={i} city={selected && !(area && i.region) ? null : (cityOf(i) ?? areaName(i))} />
               ))}
             </ul>
           ) : (
-            <p className="mt-6 text-sm text-zinc-500 dark:text-zinc-400">Nobody matches.</p>
+            <p className="mt-6 text-sm text-zinc-500 dark:text-zinc-400">{nearby && !tourFilter ? "Nobody we know has a city near here." : "Nobody matches."}</p>
           )
         ) : (
           <ul className="mt-4 divide-y divide-zinc-200 dark:divide-zinc-800">
@@ -304,8 +363,15 @@ export function InvestorsView() {
       </section>
 
       <section className="order-1 min-w-0 lg:order-2">
-        <InvestorGlobe places={counts} dotClass={group === "access" ? "fill-red-600" : "fill-foreground"} selectedId={selected} onSelect={setSelected} />
-        <p className="mt-3 text-center text-xs text-zinc-500 dark:text-zinc-400">{group === "access" ? "People with access to a company." : "Our investors from Attio."} Bigger dots have more people. Drag to turn, scroll to zoom, click a city to see who is there.</p>
+        <InvestorGlobe
+          places={group === "tour" ? tour.counts : counts}
+          dotClass={group === "tour" ? "fill-accent" : group === "access" ? "fill-red-600" : "fill-foreground"}
+          backdrop={group === "tour" ? data.places : undefined}
+          route={group === "tour" ? ROUTE : undefined}
+          selectedId={selected}
+          onSelect={group === "tour" ? pickStop : setSelected}
+        />
+        <p className="mt-3 text-center text-xs text-zinc-500 dark:text-zinc-400">{group === "tour" ? "Small grey dots are cities where we know people." : group === "access" ? "People with access to a company." : "Our investors from Attio."} Bigger dots have more people. Drag to turn, scroll to zoom, click a {group === "tour" ? "stop to see who to invite" : "city to see who is there"}.</p>
       </section>
     </div>
   );
