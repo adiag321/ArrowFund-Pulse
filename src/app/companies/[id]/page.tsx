@@ -236,7 +236,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   label: listing ? "IPO Price" : "Illustrative Price (est.)",
                   value: (
                     <>
-                      {listing ? formatPps(listing.ipoPriceUsd) : formatPrice(currentPrice)}{" "}
+                      {listing?.ipoPriceUsd ? formatPps(listing.ipoPriceUsd) : formatPrice(currentPrice)}{" "}
                       <span className="text-sm font-normal text-zinc-500 dark:text-zinc-400">/ share</span>
                     </>
                   ),
@@ -330,7 +330,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   {listing && (
                     <p>
                       {company.name} went public on {formatDate(listing.since)}, listing on {listing.exchange} under the ticker{" "}
-                      {listing.ticker} at an IPO price of {formatPps(listing.ipoPriceUsd)} per share.
+                      {listing.ticker}{listing.ipoPriceUsd ? ` at an IPO price of ${formatPps(listing.ipoPriceUsd)} per share` : ""}.
                     </p>
                   )}
                 </div>

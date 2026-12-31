@@ -6,6 +6,6 @@ export type Company = {
   sector: string; // drives the Industry filter
   region: string; // HQ country
   description: string;
-  // Set by hand once the company has IPO'd. pricedOn = IPO pricing date, since = first trading day (ISO dates).
-  publicListing?: { exchange: string; ticker: string; ipoPriceUsd: number; pricedOn: string; since: string };
+  // Set by hand once the company has IPO'd (no ipoPriceUsd for a SPAC merger). pricedOn = IPO pricing date, since = first trading day (ISO dates).
+  publicListing?: { exchange: string; ticker: string; ipoPriceUsd?: number; pricedOn: string; since: string };
 };

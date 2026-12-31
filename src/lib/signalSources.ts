@@ -249,8 +249,11 @@ export const courtSignals = () =>
       const names = group.map((c) => `"${newsNameFor(c.id, c.name)}"`).join(" OR ");
       const from = new Date(Math.floor((Date.now() - COURT_DAYS * DAY_MS) / (7 * DAY_MS)) * 7 * DAY_MS); // changes weekly, so the saved answer is reused
       url.search = new URLSearchParams({ type: "r", q: `caseName:(${names}) AND chapter:(7 OR 11) AND dateFiled:[${day(from.getTime())} TO *]`, order_by: "dateFiled desc" }).toString();
-      const res = await fetch(url, { next: { revalidate: 12 * HOUR }, headers: UA, signal: AbortSignal.timeout(12000) });
-      if (!res.ok) throw new Error(`courtlistener.com responded ${res.status}`);
+      const res = await fetch(url, { next: { revalidate: 12 * HOUR }, headers: UA, signal: AbortSignal.timeout(12000) }).catch(() => null);
+      if (!res?.ok) {
+        console.warn(`[signals] courts: one group failed (${res?.status ?? "no answer"})`); // the others still count
+        continue;
+      }
       for (const item of (await parser.parseString(await res.text())).items) {
         const debtor = (item.title ?? "").split(/ and | v\. /)[0].trim();
         const c = group.find((c) => isCompanyItself(debtor, newsNameFor(c.id, c.name)));

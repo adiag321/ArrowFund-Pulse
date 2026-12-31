@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { head } from "@vercel/blob";
+import { readBlobJson } from "@/lib/blobJson";
 import {
   VALUATION_LOG_BLOB_PATHNAME,
   VALUATION_NEAR_MISS_BLOB_PATHNAME,
@@ -22,16 +22,7 @@ function readLocalJson<T>(filePath: string, fallback: T): T {
   }
 }
 
-async function readFromBlob<T>(pathname: string): Promise<T | null> {
-  try {
-    const meta = await head(pathname);
-    const res = await fetch(meta.url, { cache: "no-store" });
-    if (!res.ok) return null;
-    return (await res.json()) as T;
-  } catch {
-    return null;
-  }
-}
+const readFromBlob = <T>(pathname: string) => readBlobJson<T>(pathname);
 
 // Same Blob-first, local-fallback pattern as companyNews.ts/companyDetails.ts. These logs are
 // written by valuationSignals.ts (via the cron route in production, or scripts/fetch-company-news.ts

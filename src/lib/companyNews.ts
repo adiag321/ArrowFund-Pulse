@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { head } from "@vercel/blob";
+import { readBlobJson } from "@/lib/blobJson";
 import type { Article } from "@/types/article";
 
 const DATA_PATH = path.join(process.cwd(), "data", "company-news.json");
@@ -15,16 +15,7 @@ function readLocalFile(): Record<string, Article[]> {
   }
 }
 
-async function readFromBlob(): Promise<Record<string, Article[]> | null> {
-  try {
-    const meta = await head(BLOB_PATHNAME);
-    const res = await fetch(meta.url, { cache: "no-store" });
-    if (!res.ok) return null;
-    return (await res.json()) as Record<string, Article[]>;
-  } catch {
-    return null;
-  }
-}
+const readFromBlob = () => readBlobJson<Record<string, Article[]>>(BLOB_PATHNAME);
 
 export async function getCompanyNews(id: string): Promise<Article[]> {
   if (process.env.BLOB_READ_WRITE_TOKEN) {

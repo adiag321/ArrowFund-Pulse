@@ -233,6 +233,10 @@ The 56 export-only companies have no `company-details.json` entry: their About c
 `data/company-about.json` and the page renders from clarity.json alone. `getAllCompanies`/
 `getAllCompanyDetails` merge Blob over the local files, so roster additions appear without a
 Blob reset. User-visible text must not mention Clarity (labels say "Price").
+**Companies added from Attio (172, on 2026-12-31):** 40 are in the export (Top 300 sheet) and need only roster + About entries. The other 132 are in
+`data/researched-companies.json`, same shape as clarity.json without prices: rounds researched on the web, each with `sourceUrl`; `note` marks reported or
+converted figures. `getClarityCompany` falls back to it, so the export wins once it covers a company. Card valuation = latest known round, "—" when unknown or outdated.
+Attio names that differ from ours go in `ALIASES` in `attioBlocks.ts`; everyday-word names need an `AMBIGUOUS` entry in `liveCompanyNews.ts`.
 Companies not in the export keep the Yahoo-based figures above. The news cron still updates
 `company-details.json`/`companies.json` for every company (the Market Signal grid card uses it).
 

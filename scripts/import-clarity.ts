@@ -26,6 +26,12 @@ const ALIASES: Record<string, string> = {
   divergent: "divergent-3d",
   modallabs: "modal",
   "1xusholdco": "1x",
+  cityblock: "cityblock-health",
+  harbinger: "harbinger-motors",
+  falai: "fal",
+  moonshot: "moonshot-ai",
+  colossallaboratoriesbiosciences: "colossal-biosciences",
+  chaos: "chaos-industries",
 };
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");

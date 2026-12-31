@@ -15,9 +15,10 @@ export const blockColor = (status: string | null) => BLOCK_STATUS_COLORS[status 
 
 const DOT_R = 3;
 const DOT_HIT_R = 8; // invisible hover area, so small dots stay easy to point at
-const NO_PRICE_COLOR = "#a1a1aa";
+export const NO_PRICE_COLOR = "#a1a1aa";
 const NO_PRICE_ROW = 26; // height of the row under the plot for blocks with no price
 const NO_BLOCKS: Block[] = [];
+const MAX_CHANGE = 20; // +2,000%
 
 const DAY = 24 * 60 * 60 * 1000;
 const RANGES = [
@@ -100,6 +101,7 @@ export function PriceHistoryChart({
   selectedIds = [],
   onShowBlocks,
   onLeaveBlocks,
+  chartKey,
 }: {
   history: ClarityPricePoint[];
   companyName: string;
@@ -107,6 +109,7 @@ export function PriceHistoryChart({
   selectedIds?: string[];
   onShowBlocks?: (ids: string[], anchor: Element) => void; // cursor, tap or keyboard focus on a dot
   onLeaveBlocks?: () => void;
+  chartKey?: React.ReactNode; // what the line and dots mean, shown above the plot
 }) {
   const gradientId = useId();
   // State, not a ref: the plot can appear later (once blocks load), and must be measured then.
@@ -184,6 +187,7 @@ export function PriceHistoryChart({
   const endPrice = points[points.length - 1]?.price ?? 0;
   const change = startPrice ? endPrice / startPrice - 1 : 0;
   const up = change >= 0;
+  const showChange = change < MAX_CHANGE;
 
   const hover = hoverIndex !== null ? points[hoverIndex] : null;
 
@@ -219,7 +223,8 @@ export function PriceHistoryChart({
           </h3>
           {points.length > 0 && <p className="mt-1 flex flex-wrap items-baseline gap-2">
             <span className="font-heading text-2xl font-bold text-foreground">{formatPps(endPrice)}</span>
-            <span
+{/* Some histories start with a placeholder such as $1, so a huge change means nothing. */}
+            {showChange && <span
               className={`rounded-full px-2 py-0.5 font-mono text-xs font-semibold ${
                 up
                   ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-400"
@@ -227,7 +232,7 @@ export function PriceHistoryChart({
               }`}
             >
               {formatPct(change)}
-            </span>
+            </span>}
             <span className="text-xs text-zinc-500 dark:text-zinc-400">
               {formatDay(lineStart)} – {formatDay(lineEnd)}
             </span>
@@ -253,6 +258,7 @@ export function PriceHistoryChart({
         </div>
       </div>
 
+      {chartKey}
       <div ref={setWrap} className="w-full min-w-0 overflow-hidden">
         {/* viewBox + width 100%: scales to the container even before the first measurement,
             then the ResizeObserver re-lays it out at the real width so text stays crisp. */}
@@ -347,13 +353,13 @@ export function PriceHistoryChart({
                   <p className="text-[11px] text-zinc-500 dark:text-zinc-400">{formatDay(hover.t)}</p>
                   <p className="font-heading text-sm font-bold text-foreground">
                     {formatPps(hover.price)}{" "}
-                    <span
+                    {hoverChange < MAX_CHANGE && <span
                       className={`font-mono text-[11px] font-semibold ${
                         hoverChange >= 0 ? "text-emerald-600 dark:text-emerald-400" : "text-red-600 dark:text-red-400"
                       }`}
                     >
                       {formatPct(hoverChange)}
-                    </span>
+                    </span>}
                   </p>
                 </div>
               </foreignObject>

@@ -161,7 +161,15 @@ function FundingRoundsTable({ rounds }: { rounds: ClarityFundingRound[] }) {
               <td className="whitespace-nowrap px-5 py-3.5 text-zinc-600 dark:text-zinc-400">
                 {r.date ? formatRoundDate(r.date) : DASH}
               </td>
-              <td className="px-5 py-3.5 font-medium text-foreground">{r.roundType ?? DASH}</td>
+              <td className="px-5 py-3.5 font-medium text-foreground">
+                {r.roundType ?? DASH}
+                {r.note && <span className="ml-2 text-xs font-normal text-zinc-500 dark:text-zinc-400">{r.note}</span>}
+                {r.sourceUrl && (
+                  <a href={r.sourceUrl} target="_blank" rel="noreferrer" className="ml-2 text-xs font-normal text-zinc-500 underline hover:text-accent dark:text-zinc-400">
+                    Source
+                  </a>
+                )}
+              </td>
               <td className="px-5 py-3.5 text-right font-mono text-foreground">
                 {r.amountRaisedUsd !== null ? formatCompactUsd(r.amountRaisedUsd) : DASH}
               </td>

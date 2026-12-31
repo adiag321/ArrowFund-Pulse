@@ -9,6 +9,8 @@ export type ClarityFundingRound = {
   amountRaisedUsd: number | null;
   valuationUsd: number | null; // post-money, as listed by Clarity
   pricePerShareUsd: number | null;
+  sourceUrl?: string; // researched companies only: the page that states these figures
+  note?: string; // "reported" (not confirmed by the company) and/or "approximate" (converted or rounded)
 };
 
 export type ClarityPricePoint = {

@@ -1,4 +1,4 @@
-import { head } from "@vercel/blob";
+import { readBlobJson } from "@/lib/blobJson";
 import type { Company } from "@/types/company";
 import companiesData from "../../data/companies.json";
 
@@ -15,16 +15,7 @@ export const companies: Company[] = companiesData;
 // "as of" label in the UI can't silently go stale.
 export const COMPANIES_AS_OF = "2026-11-04";
 
-async function readFromBlob(): Promise<Company[] | null> {
-  try {
-    const meta = await head(COMPANIES_BLOB_PATHNAME);
-    const res = await fetch(meta.url, { cache: "no-store" });
-    if (!res.ok) return null;
-    return (await res.json()) as Company[];
-  } catch {
-    return null;
-  }
-}
+const readFromBlob = () => readBlobJson<Company[]>(COMPANIES_BLOB_PATHNAME);
 
 // Blob-first, local-fallback — same pattern as companyDetails.ts. The Market Signal grid's
 // card valuation reads through this instead of the static `companies` export so it never

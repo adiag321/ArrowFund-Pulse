@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { PriceHistoryChart, BLOCK_STATUS_COLORS, blockColor } from "@/components/PriceHistoryChart";
+import { ChartKey, type KeyItem } from "@/components/ChartKey";
+import { PriceHistoryChart, BLOCK_STATUS_COLORS, NO_PRICE_COLOR, blockColor } from "@/components/PriceHistoryChart";
 import { formatPps } from "@/lib/clarity";
 import { formatDate } from "@/lib/pricing";
 import type { Block } from "@/types/block";
@@ -138,7 +139,15 @@ export function BlocksPriceChart({
   const dots = blocks.filter((b) => isPlottable(b, history));
   const unplotted = blocks.filter((b) => !isPlottable(b, history));
   const selected = blocks.filter((b) => selectedIds.includes(b.id));
-  const statuses = Object.keys(BLOCK_STATUS_COLORS).filter((s) => dots.some((b) => b.pps !== null && b.status === s));
+  const priced = dots.filter((b) => b.pps !== null);
+  const statuses = Object.keys(BLOCK_STATUS_COLORS).filter((s) => priced.some((b) => b.status === s));
+  const keyItems: KeyItem[] = [
+    ...(history.length > 0 ? [{ label: "Price per share (est.)", color: "var(--accent)", shape: "line" } as const] : []),
+    ...statuses.map((s) => ({ label: `${s} block`, color: BLOCK_STATUS_COLORS[s], shape: "dot" }) as const),
+    ...(priced.some((b) => !BLOCK_STATUS_COLORS[b.status ?? ""]) ? [{ label: "Block, other or no status", color: blockColor(null), shape: "dot" } as const] : []),
+    ...(priced.some((b) => b.ppsBasis) ? [{ label: "Hollow: price estimated from valuation", color: "#71717a", shape: "hollow" } as const] : []),
+    ...(dots.length > priced.length ? [{ label: "Block with no price", color: NO_PRICE_COLOR, shape: "dot" } as const] : []),
+  ];
 
   return (
     <div ref={wrapRef} className="relative">
@@ -157,20 +166,9 @@ export function BlocksPriceChart({
             selectedIds={selectedIds}
             onShowBlocks={show}
             onLeaveBlocks={closeSoon}
+            chartKey={<ChartKey items={keyItems} />}
           />
-          {dots.length > 0 && (
-            <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400">
-              <span>Each dot is a block, by date added and price per share. Hover over one for details.</span>
-              {dots.some((b) => b.pps === null) && <span>Grey dots in the bottom row have no price stated.</span>}
-              {dots.some((b) => b.ppsBasis) && <span>Hollow dots are prices estimated from the block&apos;s valuation.</span>}
-              {statuses.map((s) => (
-                <span key={s} className="inline-flex items-center gap-1.5">
-                  <span className="inline-block h-2.5 w-2.5 rounded-full" style={{ background: BLOCK_STATUS_COLORS[s] }} />
-                  {s}
-                </span>
-              ))}
-            </p>
-          )}
+          {dots.length > 0 && <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">Hover over a dot to see the block&apos;s details.</p>}
         </div>
       )}
       {failed && <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">Blocks couldn&apos;t be loaded from Attio.</p>}

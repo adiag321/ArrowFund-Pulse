@@ -222,5 +222,695 @@
   "kindbody": [
     "Kindbody operates a network of fertility clinics offering IVF, egg freezing and related care, and provides fertility benefits for employers. It was founded in 2018 by Gina Bartasi, who previously founded Progyny, and is based in New York City.",
     "In March 2023 Kindbody raised $100 million from Perceptive Advisors at a $1.8 billion valuation, bringing total equity and debt funding to more than $290 million. In May 2025 it opened a clinic and IVF lab in Charlotte, and in June 2025 its board named David Stern chief executive officer."
+  ],
+  "tether": [
+    "Tether issues USDT, a stablecoin pegged to the US dollar. The company was started in 2014 as Realcoin by Brock Pierce, Reeve Collins and Craig Sellars. It is headquartered in San Salvador, El Salvador, and led by chief executive Paolo Ardoino.",
+    "Tether reported about $10 billion of net profit for 2025. It was reported in September 2025 to be exploring a private placement at a $500 billion valuation, and in February 2026 to be considering a smaller raise. No completed round has been confirmed; in December 2026 Ardoino said there was no fundraising update to share."
+  ],
+  "revolut": [
+    "Revolut provides bank accounts, cards, currency exchange and investing through a mobile app. It was founded in London in 2015 by Nik Storonsky and Vlad Yatsenko and is headquartered there. It had about 68.3 million retail customers at the end of 2025.",
+    "In November 2026 Revolut confirmed it had completed a secondary share sale valuing it at $115 billion, up from $75 billion in November 2025. It received a full UK banking licence in March 2026 and an Australian banking licence in July 2026."
+  ],
+  "paradromics": [
+    "Paradromics develops high data-rate brain-computer interfaces. Its first product, the Connexus BCI, is an investigational implant intended to help people with severe motor impairment communicate. The company was founded in 2015 by chief executive Matt Angle and is headquartered in Austin, Texas.",
+    "Paradromics raised a $33 million Series A in May 2023 and received a strategic investment of undisclosed size from the NEOM Investment Fund in February 2025. In June 2026 it announced the first implantation in its FDA-approved Connect-One study, performed at the University of Michigan."
+  ],
+  "lovable": [
+    "Lovable makes an AI tool that lets users build applications by describing them in plain language. It was founded in 2023 by Anton Osika and Fabian Hedin and is headquartered in Stockholm. It also has offices in London, Boston, San Francisco and New York.",
+    "In August 2026 Lovable raised a $400 million Series C at a $13.3 billion valuation, up from $6.6 billion in December 2025. Its annualized revenue was reported at $500 million in June 2026, compared with $200 million in November 2025."
+  ],
+  "bedrock-robotics": [
+    "Bedrock Robotics makes a retrofit kit that lets existing excavators work autonomously on construction sites. It was founded in 2024 by Boris Sofman, Kevin Peterson, Ajay Gummalla and Tom Eliaz, several of them former Waymo engineers. It is based in San Francisco.",
+    "In October 2026 the company closed a $600 million Series C co-led by CapitalG and Emergence Capital at a $4.1 billion post-money valuation. It had raised a $270 million Series B in February 2026 at $1.75 billion, after coming out of stealth in July 2025."
+  ],
+  "persona-ai": [
+    "Persona AI builds humanoid robots for industrial tasks such as welding, grinding, painting and inspection. It was founded in 2024 by Nic Radford, Jerry Pratt and Jide Akinyode. It operates from Houston, Texas, and Pensacola, Florida.",
+    "A September 2026 SEC filing was reported to show $65.36 million sold toward a planned $141.96 million offering. In October 2026 a Daiwa House growth fund was reported as an investor, with no amount given. The company previously closed a $27 million pre-seed round in May 2025."
+  ],
+  "modretro": [
+    "ModRetro designs hardware for playing classic video games. Its first product, the Chromatic, is a Game Boy-style handheld released in 2024, and it has been developing a console modelled on the Nintendo 64. The founders are Palmer Luckey and chief executive Torin Herndon, and one company database lists its base as Los Angeles.",
+    "A May 2026 SEC filing showed about $145.2 million raised out of a $150 million equity offering. The filing did not name investors or give a valuation. In March 2026 the company had been reported to be in talks at a $1 billion valuation, which has not been confirmed."
+  ],
+  "atomic-machines": [
+    "Atomic Machines develops the Matter Compiler, a platform that fabricates micro-machines directly from digital designs. Its first device is PrimeSwitch, a relay aimed at AI data centers. The company was founded in 2019 by Jeff Holden, formerly of Amazon and Uber, and works from Emeryville and Santa Clara, California.",
+    "The company came out of stealth on October 7, 2026 and disclosed $250 million of cumulative funding. It did not give a valuation or split the total by round. Investors include OneIM, Gigafund, XTX Ventures and Valor Equity Partners."
+  ],
+  "deepseek": [
+    "DeepSeek develops large language models. It was founded in July 2023 by Liang Wenfeng, who is also chief executive, and grew out of the Chinese hedge fund High-Flyer. It is headquartered in Hangzhou, Zhejiang.",
+    "DeepSeek raised its first external funding in June 2026, about 50 billion yuan ($7.4 billion), with Tencent and CATL among the investors. A second round of about 105.5 billion yuan ($15.8 billion) was reported in October 2026. Details of the second round come from press reports, and published dollar valuations differ."
+  ],
+  "bluecore-energy": [
+    "Bluecore Energy is developing floating power plants that place small water-cooled nuclear reactors on barges. It was founded by Kofi Asante, who previously worked at Uber Freight, about seven months before its July 2026 launch. It is headquartered at the Port of Long Beach, California.",
+    "The company announced a $10 million pre-seed round in July 2026 and a $50 million seed round led by Silverton Partners in September 2026. It has begun engagement with the US Nuclear Regulatory Commission and the US Coast Guard."
+  ],
+  "komainu": [
+    "Komainu provides custody and related services for digital assets to institutional clients. It was established in 2018 as a joint venture of Nomura, Ledger and CoinShares. It is based in Jersey and has entities in Dubai and the United Kingdom.",
+    "In January 2025 Komainu announced a $75 million investment from Blockstream's venture arm, funded in bitcoin and subject to regulatory approvals, to complete its Series B. It raised a $25 million Series A led by Alan Howard in March 2021. In 2026 it launched a collateral service called Komainu CORE."
+  ],
+  "flapping-airplanes": [
+    "Flapping Airplanes is a research lab studying ways to train AI models with less data and compute. It was founded in late 2025 by Ben Spector, Asher Spector and Aidan Smith. It is based in San Francisco and had no product on sale as of October 2026.",
+    "The lab launched in January 2026 with $180 million of seed funding from GV, Sequoia and Index Ventures. In October 2026 it raised $1 billion led by Index Ventures and Lux Capital, at a valuation reported by Bloomberg as $6 billion."
+  ],
+  "hebbia": [
+    "Hebbia makes AI software that analyzes large sets of documents for finance, law and government users. Its main product is called Matrix. The company was founded in 2020 by George Sivulka, who was then at Stanford, and is based in New York City.",
+    "Hebbia raised a $130 million Series B led by Andreessen Horowitz in July 2024 at a valuation of roughly $700 million. In February 2026 the Presight-Shorooq AI fund disclosed an investment in the company without giving an amount."
+  ],
+  "dyna-robotics": [
+    "Dyna Robotics develops robots run by its own AI model, DYNA-1, for repetitive tasks such as folding napkins. It was founded in 2024 by Lindon Gao, York Yang and Jason Ma. Gao and Yang earlier co-founded Caper AI, which Instacart bought in 2021. It is listed as based in Redwood City, California.",
+    "In September 2025 Dyna raised a $120 million Series A at a valuation of more than $600 million, with CRV, First Round Capital and RoboStrategy leading. It had come out of stealth in March 2025 with a $23.5 million seed round."
+  ],
+  "standard-bots": [
+    "Standard Bots designs and assembles robot arms for factories, with payloads from 7 to 30 kg, along with the software that runs them. It was co-founded by chief executive Evan Beard. Its robots are assembled in Glen Cove, New York.",
+    "In June 2026 Standard Bots raised a $200 million Series C at a $1 billion valuation, with RoboStrategy and General Catalyst among the investors. Part of the money is for expanding the Glen Cove facility to 70,000 square feet. In July 2024 it disclosed $63 million of total funding, including a Series B led by General Catalyst."
+  ],
+  "reflect-orbital": [
+    "Reflect Orbital is developing satellites that redirect sunlight to locations on Earth for energy and lighting. Ben Nowack started the company in October 2021, with Tristan Semmelhack as co-founder. It is based in Hawthorne, California.",
+    "In November 2026 the company announced $73.5 million of new funding from investors including Sequoia Capital and Lux Capital, taking its total above $100 million. It raised a $20 million Series A in May 2025. Its first demonstration was reported as planned for the second quarter of 2027."
+  ],
+  "terranova": [
+    "Terranova builds robots that inject a slurry of wood waste underground to lift land at risk of flooding. Laurence Allen founded it, originally as Levitree, while an undergraduate at UC Berkeley. Its first target area is San Rafael, California.",
+    "The company came out of stealth in November 2025 with a $7 million seed round led by Congruent Ventures and Outlander, at a valuation of $25.1 million. It has quoted $92 million to raise 240 acres in San Rafael by four feet."
+  ],
+  "space-markets": [
+    "Space Markets is building a platform for trading futures and event contracts tied to space resources, including satellite bandwidth, launch capacity and Earth observation data. It runs on Base, the Coinbase-backed blockchain network. Nick Trudgen is chief executive. One database lists it in the United States, and earlier coverage described a technical team in Abu Dhabi.",
+    "The company came out of stealth in May 2026 with an investment of undisclosed size from Coinbase Ventures. Its first products are prediction markets on Starship deployment and access costs, in-orbit computing and re-entry."
+  ],
+  "firestorm-labs": [
+    "Firestorm Labs makes drones and xCell, a manufacturing unit housed in shipping containers that can 3D print drone systems near where they are used. It was founded in 2022, and its co-founders are Dan Magy, Chad McCoy and Ian Muceus. It is based in San Diego.",
+    "In April 2026 Firestorm raised an $82 million Series B led by Washington Harbour Partners, taking total funding to $153 million. It raised a $47 million Series A in July 2025, which included $12 million of venture debt. It also holds a $100 million Air Force contract."
+  ],
+  "betr": [
+    "Betr operates a real-money gaming app with fantasy sports picks, social casino games and prediction markets. It was founded in 2022 by Joey Levy and Jake Paul and is based in Miami. It previously held sportsbook licenses in some US states before moving to other products.",
+    "Betr's latest confirmed round was $15 million in March 2024 at a $375 million valuation, which brought total funding to $100 million. In March 2026 it announced a partnership with Polymarket for prediction markets, and in September 2026 it launched a combined app called Betr 2.0."
+  ],
+  "odeko": [
+    "Odeko supplies independent coffee shops and cafes with ordering, delivery and inventory software. It was founded in 2019 by Dane Atkinson, who is chief executive. It is based in New York.",
+    "In March 2025 Odeko announced $126 million of new financing, made up of a $96 million Series E led by B Capital and a $30 million credit facility. Total equity raised was then about $273 million. It had raised a $53 million Series D in April 2023."
+  ],
+  "hubble-network": [
+    "Hubble Network operates a satellite and terrestrial network that receives signals from Bluetooth Low Energy devices, used for tracking and monitoring equipment and goods. Its chief executive is Alex Haro, a co-founder of Life360. The company is based in Seattle.",
+    "Hubble announced a $200 million Series C on September 23, 2026 at a $1.6 billion valuation, led by Smith Point Capital, bringing total funding to $300 million. It followed a $70 million Series B in September 2025 and a $20 million Series A announced in 2023."
+  ],
+  "playr1": [
+    "PLAYR1 sells canned drinks and powdered stick packs, in caffeinated and caffeine-free versions, positioned around focus and hydration. It was founded by AJ Foppe, who serves as chief product officer. Tony Hirsch is chief executive, and the company is based in St. Louis, Missouri.",
+    "In July 2026 PLAYR1 announced a partnership with K-12 Food Solutions to supply schools. A Form D filed on September 17, 2026 reported $1 million sold to one investor in a $6 million debt offering. No equity round or valuation was found."
+  ],
+  "mach-industries": [
+    "Mach Industries develops and manufactures defense systems. It is run by its founder and chief executive, Ethan Thornton. Its headquarters in Huntington Beach, California include a 115,000-square-foot manufacturing facility.",
+    "Mach announced a $300 million Series C at a $1.8 billion valuation on June 1, 2026, then a $600 million extension at a $3.7 billion valuation on September 10, 2026. In May 2026 it bought solid rocket motor company Exquadrum for $50 million in cash and equity."
+  ],
+  "langchain": [
+    "LangChain maintains an open-source framework for building applications on large language models and sells LangSmith, a platform for testing, deploying and monitoring AI agents. Harrison Chase and Ankush Gola started the company in early 2023. It is headquartered in San Francisco, with offices in New York, Boston and Amsterdam.",
+    "LangChain announced a $300 million Series C at a $3 billion valuation in November 2026, led by CapitalG, bringing total funding to $460 million. It had raised a $125 million Series B at a $1.25 billion valuation in October 2025. More than 7,000 organizations use LangSmith, according to press coverage of the Series C."
+  ],
+  "generalist-ai": [
+    "Generalist develops AI models that control robots performing physical tasks. It was founded in 2024 by former Google DeepMind researchers Pete Florence and Andy Zeng and former Boston Dynamics engineer Andrew Barry. It is headquartered in San Mateo, California.",
+    "Generalist announced a $400 million round led by Radical Ventures at a $2 billion valuation in June 2026. In August 2026 TechCrunch reported, citing unnamed sources, that an extension of nearly $200 million led by 8VC valued the company at $3 billion. Its GEN-1 model was launched in April 2026."
+  ],
+  "allica-bank": [
+    "Allica Bank is a UK-licensed digital bank for established small and medium-sized businesses. It launched in its current form in 2019 and is headquartered in London. Richard Davies is chief executive, and the bank serves more than 30,000 businesses.",
+    "Allica announced a $155 million Series D led by Ventura Capital in February 2026, at a reported valuation of about $1.2 billion. The funds are for UK growth, technology and a first international expansion. It previously raised a 100 million pound Series C led by TCV in December 2022."
+  ],
+  "arc": [
+    "Arc is a public blockchain built by Circle for payments, currency exchange and other financial activity using stablecoins. It uses USDC to pay transaction fees. Arc is a network developed by Circle, a listed company that trades under the ticker CRCL, and not a separately listed company.",
+    "In May 2026 Circle announced a $222 million presale of the ARC token led by a16z crypto, valuing the network at $3 billion on a fully diluted basis. Decrypt reported that the public main network opened on September 16, 2026."
+  ],
+  "lumilens": [
+    "Lumilens develops optical interconnect products for AI data centers. It was founded in 2024 and is led by co-founder and chief executive Ankur Singla, who earlier founded Contrail Systems and Volterra. Ted Schmidt is co-founder and chief technology officer, and the company is based in San Jose, California.",
+    "Lumilens came out of stealth on August 6, 2026 with more than $900 million in total funding, including a Series C of more than $700 million at a $5.51 billion valuation. The company said its first product was shipping into production data centers."
+  ],
+  "yangtze-memory-technologies": [
+    "Yangtze Memory Technologies (YMTC) makes 3D NAND flash memory wafers, packaged chips and solid state drives. It was founded in Wuhan in July 2016 by Tsinghua Unigroup, the Hubei provincial government and a state semiconductor fund. Chen Nanxiang is chairman and chief executive.",
+    "In April 2025 its parent company was reported to have raised about 9.44 billion yuan at a post-money valuation of about 161.6 billion yuan. In August 2026 the Shanghai Stock Exchange accepted the parent's application for a STAR Market IPO seeking 33 billion yuan ($4.9 billion). No report of completed trading was found as of December 31, 2026."
+  ],
+  "grafana-labs": [
+    "Grafana Labs sells monitoring and observability software built around the open-source Grafana, Loki and related projects. It was founded in 2014, and its co-founders include Raj Dutt, the chief executive named in company releases, and Torkel Odegaard, who created Grafana. It is based in New York City.",
+    "Data providers list a Series E of about $250 million at a $9 billion valuation in March 2026, after press reports in February of talks led by GIC. No company announcement of that round was found. In August 2024 the company completed a $270 million primary and secondary transaction at a valuation of over $6 billion."
+  ],
+  "cato-networks": [
+    "Cato Networks sells a cloud service that combines wide area networking and network security, a category known as SASE. It was founded in 2015 by Shlomo Kramer, a co-founder of Check Point and Imperva, and Gur Shatz. It is based in Tel Aviv.",
+    "Cato announced a $359 million Series G at a valuation of more than $4.8 billion on June 30, 2025, and extended it by $50 million in September 2025. Total funding exceeds $1 billion. The company reported annual recurring revenue above $350 million for 2025."
+  ],
+  "republic": [
+    "Republic operates platforms for investing in startups, private funds and tokenized assets. It was founded in 2016 by Kendrick Nguyen, Paul Menchov and Peter Green. It is headquartered in New York City.",
+    "Republic announced a $150 million Series B led by Valor Equity Partners in October 2021, following a $36 million Series A led by Galaxy Interactive in March 2021. Neither announcement disclosed a valuation, and no later priced round was found."
+  ],
+  "humanoid": [
+    "Humanoid develops humanoid robots, including wheeled models, for logistics, manufacturing and retail customers. It was founded in London in May 2024 by Artem Sokolov.",
+    "Humanoid announced a $152 million Series A at a $1.35 billion post-money valuation on July 21, 2026, led by Prime Movers Lab with Bosch and Schaeffler among the investors. Total funding is $270 million. The company planned to begin rolling out beta robots in the fourth quarter of 2026."
+  ],
+  "tensorwave": [
+    "TensorWave runs data center clusters of AMD Instinct accelerators and rents the capacity for AI training and inference. Its co-founders include chief executive Darrick Horton and president Piotr Tomasik. It is headquartered in Las Vegas.",
+    "TensorWave announced a $350 million Series B at a $1.55 billion valuation on June 10, 2026, co-led by Magnetar and AMD Ventures. The same firms co-led its $100 million Series A in May 2025."
+  ],
+  "signifyd": [
+    "Signifyd provides software that screens online orders for fraud and covers merchants against chargebacks on approved orders. It was established in 2011 and is headquartered in San Jose, California.",
+    "Signifyd announced a $205 million Series E led by Owl Rock Capital at a $1.34 billion valuation on April 15, 2021. It had raised a $100 million Series D led by Premji Invest in May 2018. No later funding round was found."
+  ],
+  "core-automation": [
+    "Core Automation researches new deep learning methods and uses AI agents to automate its own research. It was founded in March 2026 by former OpenAI research executive Jerry Tworek with co-founders including Rohan Anil, Joanne Jang and Anmol Gulati. It is based in San Francisco.",
+    "The company was reported to have raised $100 million at a $1 billion valuation in spring 2026. A Form D filed on July 30, 2026 reported about $432 million sold in a further offering. No company-confirmed valuation for that offering was found."
+  ],
+  "zainar": [
+    "ZaiNar develops software that synchronizes 5G and Wi-Fi signals so that wireless networks can measure location without satellites or cameras. It was founded in 2017, and its co-founders include chief executive Daniel Jacker and Philip Kratz. It is headquartered in Belmont, California.",
+    "ZaiNar announced a $190 million Series A2 at a $3.5 billion post-money valuation in December 2026, co-led by Steve Jurvetson and IfMagic Ventures. It came out of stealth in February 2026, saying it had raised more than $100 million in total at a valuation above $1 billion."
+  ],
+  "rainmaker": [
+    "Rainmaker Technology Corporation uses drones, radar and forecasting software for cloud seeding intended to increase water supply. It was founded in 2023 by Augustus Doricko, its chief executive, and is based in El Segundo, California. In October 2024 it bought North American Weather Consultants.",
+    "Rainmaker announced a $100 million Series B on September 21, 2026 and declined to disclose a valuation. It had raised a $25 million Series A led by Lowercarbon Capital in May 2025 and a $6.3 million seed round in May 2024."
+  ],
+  "tevel-aerobotics": [
+    "Tevel makes autonomous flying robots that pick fruit in orchards. It was founded in 2017 by Yaniv Maor and is based in Gedera, Israel. Fruit producers it works with include Unifrutti in Chile and HMC Farms in California.",
+    "Tevel raised an $18 million Series C reported in March 2026, led by Sound Media Ventures with Maverick Ventures Israel, Kubota, AgFunder and OurCrowd participating. It raised $20 million in 2020 from investors including Kubota."
+  ],
+  "atomarine": [
+    "Atomarine plans to run AI data centers on floating platforms powered by small modular reactors mounted on ships. It was founded by Dimitris Koutentakis and Emile Germonpre, described in press coverage as MIT students, and took part in Y Combinator's Summer 2026 batch. Coverage of its seed round places it in Cambridge, Massachusetts.",
+    "Atomarine raised a $19 million seed round led by Y Combinator, reported in November 2026. Its first pilot is expected to use natural gas generators, with nuclear power planned later, because no small modular reactor is yet commercially available."
+  ],
+  "sesame-ai": [
+    "Sesame develops AI voice assistants designed to hold natural conversations and is working on smart glasses. It was founded in June 2023 by Brendan Iribe, a co-founder and former chief executive of Oculus, with Ankit Kumar and Ryan Brown. It is based in San Francisco.",
+    "Sesame announced a $250 million Series B on October 21, 2025, with Sequoia Capital and Spark Capital as lead investors, and opened a beta of its app. It had raised a $47.5 million Series A led by Andreessen Horowitz in February 2025."
+  ],
+  "american-terawatt": [
+    "American Terawatt plans a national 525 kV direct current transmission network for large industrial loads, with a stated goal of 14 GW of capacity by 2030. It was incorporated in Delaware in 2025 and is based in San Francisco. Anton Troynikov is listed as chief executive.",
+    "A Form D filed on May 27, 2026 reported about $52.6 million of equity sold to 85 investors. The filing does not give a valuation."
+  ],
+  "snorkel-ai": [
+    "Snorkel AI provides datasets, evaluation rubrics and training environments to AI labs and enterprises. It was founded in 2019 by researchers from the Stanford AI Lab, and Alex Ratner is co-founder and chief executive. Its 2026 announcements are issued from San Francisco.",
+    "Snorkel announced a $350 million Series E at a $3.5 billion valuation on September 22, 2026, co-led by Insight Partners and S32. The company said its annualized revenue run rate had passed $375 million. It had raised a $100 million Series D at a $1.3 billion valuation in May 2025."
+  ],
+  "etched": [
+    "Etched designs chips and complete computing systems for AI inference, the stage at which trained models respond to users. It was founded in 2022 by Gavin Uberti, Chris Zhu and Robert Wachen and is headquartered in San Jose, California. Its first announced chip, Sohu, was built specifically for transformer models.",
+    "In August 2026 the company raised $700 million at a $21 billion valuation in a round led by Jane Street, which had tested and bought its hardware. That followed a $300 million Series C at a $10.3 billion valuation in July 2026 and a $500 million round at about $5 billion announced in January 2026."
+  ],
+  "thinking-machines-lab": [
+    "Thinking Machines Lab develops AI models and tools, including Tinker, a product launched in October 2025 that lets researchers and developers customize open-weight models. It was founded in 2025 by Mira Murati, formerly chief technology officer of OpenAI, and collaborators, and is based in San Francisco.",
+    "The company closed a $2 billion seed round led by Andreessen Horowitz in July 2025 at a $12 billion valuation, with Nvidia, Accel, ServiceNow, Cisco, AMD and Jane Street taking part. In September 2026 media reported talks on a further round at a valuation of about $40 billion; no company announcement of a completed round was found."
+  ],
+  "spacex": [
+    "SpaceX builds and launches rockets and spacecraft and operates the Starlink satellite internet network. It was founded in 2002 by Elon Musk. In February 2026 it acquired Musk's AI company xAI in a transaction that valued SpaceX at $1 trillion and xAI at $250 billion.",
+    "SpaceX listed on the Nasdaq under the ticker SPCX on June 12, 2026, raising about $75 billion at $135 per share, the largest IPO on record. The shares closed their first day at $160.95, valuing the company above $2 trillion. An insider share sale in December 2025 had valued it at about $800 billion."
+  ],
+  "ricursive-intelligence": [
+    "Ricursive Intelligence is developing AI systems that design chips and improve those designs automatically. It was founded by former Google researchers Anna Goldie, the chief executive, and Azalia Mirhoseini, the chief technology officer, who co-created the AlphaChip project.",
+    "The company raised $300 million in a Series A led by Lightspeed Venture Partners at a $4 billion post-money valuation in January 2026. The round came less than two months after a $35 million seed round at a $750 million valuation, bringing total funding to $335 million."
+  ],
+  "aalo-atomics": [
+    "Aalo Atomics develops small, factory-built nuclear reactors and plants intended to power data centers. It was founded in 2023 by Matt Loszak and Yasir Arafat, who previously led the MARVEL reactor project at Idaho National Laboratory. The company is based in Austin, Texas, where it has a pilot manufacturing plant.",
+    "Aalo announced a $100 million Series B led by Valor Equity Partners in August 2025, taking total funding to more than $136 million. Its Aalo-X test reactor completed a zero-power criticality demonstration at Idaho National Laboratory on July 4, 2026. Axios reported in July 2026 that the company's website cited more than $300 million raised, but no announcement of a later round was found."
+  ],
+  "bitwise-asset-management": [
+    "Bitwise Asset Management offers crypto index funds, exchange-traded products, active strategies and staking services to advisors, institutions and individuals. It was founded in 2017 by Hunter Horsley and Hong Kim. The company is headquartered in San Francisco, with offices in New York and London.",
+    "Bitwise completed a $70 million equity raise in February 2025 led by Electric Capital, following a $70 million Series B in June 2021. It acquired staking provider Chorus One in February 2026, and in August 2026 it cut about 14% of its staff during a decline in digital asset prices."
+  ],
+  "weka": [
+    "WEKA, formerly known as WekaIO, provides data storage and memory software for AI and other high-performance computing workloads. Liran Zvibel is co-founder and chief executive. The company's headquarters are in Campbell, California.",
+    "WEKA raised $140 million in a Series E led by Valor Equity Partners in May 2024 at a $1.6 billion post-money valuation, combining new shares with a secondary sale. The previous round was a $135 million Series D in November 2022 at a $750 million valuation. No later round was found."
+  ],
+  "omaze": [
+    "Omaze runs prize draws, mainly for houses, with part of the proceeds going to charities. It was founded in 2012 by Matt Pohlson and Ryan Cummins and began in Los Angeles with celebrity experiences as prizes. By 2023 it had moved fully to house draws and relocated its headquarters to London.",
+    "The latest funding round found is an $85 million Series C announced in September 2021 and led by Moore Strategic Ventures, which brought total funding to $127 million. Omaze had raised more than $300 million for charities as of August 2026."
+  ],
+  "matx": [
+    "MatX designs processors for training and running large language models. It was founded in 2022 by Reiner Pope, the chief executive, and Mike Gunter, the chief technology officer, both of whom worked on Google's TPU chips.",
+    "The company raised $500 million in a Series B announced in February 2026 and led by Jane Street and Situational Awareness, without disclosing the valuation. The money is intended to complete its first product, MatX One, and scale manufacturing, with shipments planned for 2027."
+  ],
+  "podium": [
+    "Podium provides software that local businesses use to communicate with customers and take payments. It was founded in 2014 by Eric Rea and Dennis Steele and is based in Lehi, Utah.",
+    "The latest funding round found is a $201 million Series D in November 2021 at a $3 billion post-money valuation, led by YC Continuity. It followed a $125 million Series C in April 2020 at a valuation of about $1.5 billion."
+  ],
+  "drivenets": [
+    "DriveNets supplies networking software and systems that telecom operators and AI data centers use in place of traditional routers. It was founded by Ido Susan, the chief executive, and Hillel Kobrinsky, and is based in Ra'anana, Israel. It came out of stealth in 2019 with $110 million of funding.",
+    "In June 2026 the company completed a $410 million Series D, taking total capital raised to $1 billion. Globes reported a valuation of $8.5 billion for the round, which the company did not state in its release. DriveNets says it has more than $1 billion in secured business and has been cash-flow positive since 2025."
+  ],
+  "notion": [
+    "Notion makes a workspace application that combines documents, databases, project management and AI features. It was founded in San Francisco in 2013; co-founders include Ivan Zhao and Simon Last. The company is headquartered in San Francisco.",
+    "In January 2026 GIC, Sequoia Capital and Index Ventures bought about $270 million of shares from current and former employees at an $11 billion valuation. The company's last primary raise was a $275 million round in October 2021 at a $10 billion valuation."
+  ],
+  "general-intuition": [
+    "General Intuition builds AI models that learn to perceive and act in virtual and physical environments, using gameplay clips from the video-sharing platform Medal. It was spun out of Medal in 2025 and is led by Medal co-founder Pim de Witte, with co-founders including Eloi Alonso, Adam Jelley and Vincent Micheli. The company is based in New York.",
+    "In September 2026 it raised $220 million at a $6.2 billion valuation from investors including Valor Equity Partners, Atreides, Point72, Khosla Ventures and General Catalyst. That followed a $320 million Series A at a $2.3 billion valuation in June 2026 and a $133.7 million seed round in October 2025."
+  ],
+  "socure": [
+    "Socure provides software that verifies identities and detects fraud for banks, fintech companies, government agencies and other organizations. It was founded in 2012, and Johnny Ayers is co-founder and chief executive.",
+    "In August 2026 Socure announced a $156 million investment led by Summit Partners at a $5.2 billion valuation, including a tender offer for employees, and acquired the fraud investigation startup Fravity. The company reported $364 million of annual recurring revenue at the end of the second quarter of 2026. Its Series E in November 2021 raised $450 million at a $4.5 billion valuation."
+  ],
+  "cesiumastro": [
+    "CesiumAstro develops software-defined communications payloads, phased array antennas and satellites for commercial and defense customers. It was founded in 2017 and is led by founder and chief executive Shey Sabripour. The company is headquartered near Austin, Texas, with sites in Colorado, California, the United Kingdom, Germany and Japan.",
+    "In February 2026 it secured $470 million of Series C capital, made up of $270 million in equity led by Trousdale Ventures and a $200 million financing package from the Export-Import Bank of the United States and J.P. Morgan. The funds are for a new 270,000-square-foot headquarters and added manufacturing capacity."
+  ],
+  "nscale": [
+    "Nscale builds and operates data centers and provides GPU computing and related software for AI workloads in Europe, North America and Asia. It was founded by Josh Payne, launched in 2024 after emerging from the cryptocurrency miner Arkon Energy, and is based in London.",
+    "Nscale raised $2 billion in a Series C in March 2026 at a $14.6 billion valuation, led by Aker ASA and 8090 Industries. It filed publicly in September 2026 to list on the New York Stock Exchange under the symbol NSCL, and Bloomberg reported in December 2026 that the IPO had been pushed to 2027. In September 2026 it also agreed $3.36 billion of convertible financing that converts at an IPO."
+  ],
+  "plata": [
+    "Plata is a Mexican digital financial company that began with credit cards and now operates as Banco Plata. It was founded in 2023; press accounts name Neri Tollardo, the chief executive, and Danil Anisimov as founders, and Bloomberg describes it as founded by Oleg Tinkov and partners. It obtained a Mexican banking license in December 2024 and started full banking operations in March 2026.",
+    "In April 2026 Plata raised $405 million at a $5 billion valuation. That followed a $250 million equity round at $3.1 billion in October 2025 and a $160 million Series A at $1.5 billion in March 2025. It had about 2.5 million active credit customers in April 2026 and has raised more than $2 billion in combined equity and debt since 2023."
+  ],
+  "atomic-industries": [
+    "Atomic Industries develops software and operates facilities to automate the design and production of tools, molds and dies used in manufacturing. It was founded in 2019 by Aaron Slodov, the chief executive, Austin Bishop and Lou Young Jr., and is based in Detroit.",
+    "The company raised a $25 million Series A in September 2025, after a $17 million seed round in December 2023. In December 2026 the Pentagon's Office of Strategic Capital announced a conditional loan commitment of up to $1.125 billion for a manufacturing campus, under which Atomic is expected to raise about the same amount in private capital."
+  ],
+  "terran-biosciences": [
+    "Terran Biosciences develops therapies and imaging software for neurological and psychiatric diseases. It was founded in 2017 by Sam Clark, a physician-scientist who is chief executive. Sources list its base as either New York or Miami.",
+    "Its programs include TerXT, a combination of xanomeline and trospium prodrugs for schizophrenia, and an extended-release form of idazoxan licensed from Pierre Fabre. A private market data provider lists a Series B in February 2024 with no amount disclosed; no company funding announcement was found."
+  ],
+  "unix-ai": [
+    "UniX AI, known in Chinese as Youliqi, develops humanoid robots and the AI models that control them. Its Wanda line of wheeled, two-armed robots is used in hotels and other commercial settings. It was founded in 2024 by Yang Fengyu (Fred Yang) and is based in Suzhou, with its registered entity in Shanghai.",
+    "In November 2026 the company raised 500 million yuan (about $75 million) in a Pre-A round whose investors included its customer Greenland. It had raised nearly 300 million yuan in March 2026 and 300 million yuan across two rounds announced in December 2025. No valuation has been disclosed."
+  ],
+  "tradingview": [
+    "TradingView operates a platform with charts, market data and a social network for traders and investors. It was founded in 2011 by Stan Bokov, Denis Globa and Constantin Ivanov. It is headquartered in New York, with offices in London, Malaga and Tbilisi.",
+    "In October 2021 the company raised $298 million in a round led by Tiger Global at a $3 billion valuation. It had raised $37 million in May 2018 in a round led by Insight Venture Partners. No newer company-announced round was found."
+  ],
+  "flutterwave": [
+    "Flutterwave provides payment processing and money transfer services to businesses in Africa and abroad. It was founded in 2016 by Olugbenga Agboola, Iyinoluwa Aboyeji and Adeleke Adekoya. It is headquartered in San Francisco, with major operations in Lagos, Nigeria.",
+    "In June 2026 Flutterwave announced a Series E with an investment from Ripple at a valuation of about $3.2 billion, without disclosing the amount. Circle Ventures made a separate strategic investment in July 2026. The company's Series D in February 2022 raised $250 million at a valuation of more than $3 billion."
+  ],
+  "blacksmith": [
+    "Blacksmith runs continuous integration jobs, the automated building and testing of code, on its own computing infrastructure as a complement to GitHub Actions. It was founded in January 2024 by Aditya Jayaprakash, Aayush Shah and Aditya Maru, who met at the University of Waterloo. The company is based in San Francisco.",
+    "In October 2026 Blacksmith raised a $66 million Series C led by Sequoia Capital at a $1 billion valuation. It had announced a $45 million Series B led by Peak XV Partners at a $550 million valuation in August 2026. Total funding is about $124.5 million."
+  ],
+  "destinus": [
+    "Destinus designs and manufactures cruise missiles, drones and other autonomous flight systems. It was founded in 2021 by Mikhail Kokorich and began as a hypersonic aircraft project in Switzerland. It is now headquartered in the Netherlands and had about 750 engineers and specialists across Europe in December 2025.",
+    "In December 2025 Destinus secured a 50 million euro facility from Commerzbank alongside 140 million euros of convertible instruments and shareholder loans, bringing total capital raised to nearly 400 million euros. In October 2026 Helsing said it would join the company's latest funding round; terms were not disclosed, and Bloomberg reported a valuation of around 6 billion euros. Press reports say the company is preparing an IPO in Amsterdam."
+  ],
+  "bytedance": [
+    "ByteDance is a Chinese internet company known for the short video apps TikTok and Douyin and the news app Toutiao. It was founded in 2012 by Zhang Yiming and Liang Rubo and is headquartered in Beijing. Liang Rubo is chief executive.",
+    "In November 2026 The Information reported that ByteDance planned to buy back up to $6 billion of shares from existing investors at a valuation of about $400 billion. A minority stake sale in November 2025 reportedly valued the company at about $480 billion. In September 2026 it was reported to have secured a $29.6 billion offshore loan for general corporate purposes and AI infrastructure."
+  ],
+  "canva": [
+    "Canva runs an online design platform used to create presentations, social media graphics, documents and other visual content. It was founded by Melanie Perkins, Cliff Obrecht and Cameron Adams, with 2013 commonly given as the founding year, and is headquartered in Sydney.",
+    "In August 2025 Canva opened an employee share sale at a $42 billion valuation, up from $32 billion in 2024, and reported annual revenue of $3.3 billion. In August 2026, investors Blackbird and AirTree marked the company at about $34.9 billion, and an independent valuation used for employee shares put it at about $31 billion. These later marks are not funding rounds."
+  ],
+  "foundation": [
+    "Foundation, legally Foundation Future Industries, develops humanoid robots under the Phantom name for industrial and defense work, supplied under service contracts. It was founded in 2024 in San Francisco by Sankaet Pathak, Mike LeBlanc and Arjun Sethi. Pathak, the chief executive, previously led the fintech company Synapse, which filed for Chapter 11 in April 2024.",
+    "The one confirmed round is $11 million of pre-seed funding announced in August 2024 with Tribe Capital. Larger raises at valuations of $1 billion and above $3 billion were reported in 2025 and 2026 but not confirmed as closed. In November 2026 the company was reported to have missed payroll since October 30, and Reuters reported that Base Group of South Korea was preparing a $150 million investment, which was still pending in mid-December."
+  ],
+  "armada": [
+    "Armada supplies modular data centers, connectivity and AI software for remote or disconnected locations such as military operations, oil fields and mining sites. It was founded in late 2022 by Dan Wright, the chief executive, and Jon Runyan, the chief operating officer. The company is based in San Francisco.",
+    "In May 2026 Armada announced a $230 million Series B co-led by Overmatch, BlackRock and 8090 Industries, bringing total funding to nearly $500 million. Most reports describe the $2 billion valuation as pre-money. The round followed a $131 million raise in July 2025."
+  ],
+  "anaconda": [
+    "Anaconda provides a Python distribution and an enterprise platform for managing open source packages, data science and AI development. It was founded in 2011, was formerly called Continuum Analytics, and took its current name in 2017. The company is headquartered in Austin, Texas.",
+    "In July 2025 Anaconda announced a Series C of over $150 million led by Insight Partners with Mubadala Capital, reported at a $1.5 billion valuation. At that time it stated annual recurring revenue above $150 million and profitable operations. In 2026 it announced acquisitions including Outerbounds, Kilo Code and Enkrypt AI."
+  ],
+  "qonto": [
+    "Qonto provides online business accounts, payment cards and finance management tools for small and medium-sized companies and freelancers. It was founded in 2016 by Alexandre Prot and Steve Anavi and is headquartered in Paris. It expanded from France into Germany, Italy and Spain.",
+    "In January 2022 Qonto raised EUR 486 million (about $552 million) in a Series D led by Tiger Global and TCV at a EUR 4.4 billion (about $5 billion) valuation. In April 2022 it ran a crowdfunding campaign of about EUR 5 million for customers. No later priced primary round was found."
+  ],
+  "openrouter": [
+    "OpenRouter gives developers a single API and marketplace for using AI models from many different providers. It was founded in 2023 by Alex Atallah and Louis Vichy. The company is based in New York City.",
+    "In May 2026 OpenRouter announced a $113 million Series B led by CapitalG, with the venture arms of NVIDIA, ServiceNow, MongoDB, Snowflake and Databricks taking part. The New York Times reported a valuation of about $1.3 billion post-money. The company said weekly volume had grown from 5 trillion to 25 trillion tokens over the prior six months.",
+    "In August 2026 Stripe agreed to buy OpenRouter. The companies did not disclose the price; press reports put it between $7 billion and $8 billion or more. No confirmation that the deal has closed was found as of December 31, 2026."
+  ],
+  "toss": [
+    "Toss is a financial app operated by Viva Republica that covers money transfers, payments, banking, securities and other services. It was founded by Lee Seung-gun, a former dentist, and the app launched as a money transfer service in 2015. The company is headquartered in Seoul.",
+    "Viva Republica raised $405 million in a Series G announced in December 2022 at a valuation of 9.1 trillion won (about $7 billion). In December 2025, investors including GIC, Baillie Gifford, Wellington and WCM were reported to have bought existing shares. A planned US listing was reported as on hold in September 2026."
+  ],
+  "quince": [
+    "Quince is an online retailer that sells clothing, home goods and accessories shipped directly from manufacturers. It was founded by Sid Gupta and Sourabh Mahajan, operated as Last Brand before taking the Quince name in 2020, and is based in San Francisco.",
+    "In March 2026 Quince raised $500 million in a Series E led by ICONIQ at a $10.1 billion post-money valuation. The company said revenue exceeded $1 billion in the previous year. ICONIQ also led its 2025 Series D, reported at more than $4.5 billion."
+  ],
+  "turbopuffer": [
+    "turbopuffer provides a serverless vector and full-text search database built on cloud object storage. It was launched in 2023 by former Shopify engineers Simon Eskildsen, the chief executive, and Justine Li, the chief technology officer. The company is based in Ottawa, with offices in Vancouver and New York City.",
+    "In December 2025 turbopuffer announced new financing with Thrive Capital as a new investor alongside existing backer Lachy Groom, without disclosing the amount or valuation. According to its chief executive, the company has raised less than $1 million in primary capital. It was reported to have reached a $100 million annualized revenue rate by March 2026."
+  ],
+  "anchorage-digital": [
+    "Anchorage Digital is a federally regulated crypto bank that provides digital asset custody and related services to institutions. It was founded in 2017 by Nathan McCauley, the chief executive, and Diogo Monica, and is headquartered in San Francisco. It issues the USAT stablecoin for Tether.",
+    "In February 2026 Tether made a $100 million equity investment that valued Anchorage Digital at $4.2 billion. The company announced its first employee tender offer at the same valuation. Its previous round was a $350 million Series D led by KKR in December 2021 at a valuation above $3 billion."
+  ],
+  "turion-space": [
+    "Turion Space builds and operates spacecraft for space domain awareness, imaging of objects in orbit, debris removal and satellite servicing. It was founded in 2020 or 2021, as sources differ, by Ryan Westerdahl, a former SpaceX engineer, with Tyler James Pierce and Patryk Wiatr. The company is based in Irvine, California.",
+    "In April 2026 Turion announced a Series B of more than $75 million led by Washington Harbour Partners. The valuation was not disclosed. The money is intended to raise production from eight to about 40 vehicles a year."
+  ],
+  "the-nuclear-company": [
+    "The Nuclear Company plans and manages construction of nuclear reactors, using existing reactor designs and giving priority to sites that already hold permits or licenses. It was founded in 2023 by Jonathan Webb, Kiran Bhatraju and Patrick Maloney. Its first fleet is planned at 6 gigawatts, and it has an engineering and construction office in Columbia, South Carolina.",
+    "In May 2025 it was reported to have secured $51.3 million in a Series A led by Eclipse, bringing total funding to $70 million. In 2026 it announced a services arm, a Kentucky campus called Prosperity One and a partnership with Brookfield. No priced round after the Series A was confirmed."
+  ],
+  "cart-com": [
+    "Cart.com provides commerce and logistics services for brands, including fulfillment and order management software. Its founders include Omair Tariq, the chief executive, and Jim Jacobsen, the executive chairman. The company moved its headquarters from Austin to Houston in late 2023.",
+    "In March 2026 Cart.com announced a $180 million growth equity investment led by Springcoast Partners, without stating a valuation. In May 2025 it raised $50 million at a $1.6 billion post-money valuation. The 2026 funding is intended for its logistics network and AI features."
+  ],
+  "wayve": [
+    "Wayve develops AI driving software for cars and robotaxis that learns from data and does not depend on detailed maps. It was co-founded in 2017 in Cambridge by Alex Kendall, who is chief executive, and is now based in London.",
+    "In February 2026 Wayve announced a $1.2 billion Series D at an $8.6 billion post-money valuation, led by Eclipse, Balderton and SoftBank Vision Fund 2, plus up to $300 million from Uber tied to deployment milestones. AMD, Arm and Qualcomm Ventures added $60 million in April 2026. An $85 million employee tender offer followed in mid-2026."
+  ],
+  "dexterity": [
+    "Dexterity makes AI-controlled industrial robots for warehouse and logistics work such as handling parcels. It was founded in 2017 by Samir Menon, the chief executive and a former Stanford PhD student, and is based in Redwood City, California. Reported customers include FedEx, UPS and GXO.",
+    "In March 2025 Dexterity raised $95 million at a post-money valuation of $1.65 billion, according to Bloomberg, with backing from Lightspeed Venture Partners and Sumitomo. That brought total funding to nearly $300 million. No later round was found."
+  ],
+  "labelbox": [
+    "Labelbox provides data labeling software, training data and evaluation services used to build AI models. It was founded in 2018 by Manu Sharma, the chief executive, and Brian Rieger, among others. The company is based in San Francisco.",
+    "In October 2026 Labelbox announced more than $100 million in Series E financing led by Infinitum Partners at a $1.25 billion pre-money valuation, combining equity with a credit facility. The company says it serves more than 400 customers. Its previous round was a $110 million Series D led by SoftBank Vision Fund 2 in January 2022."
+  ],
+  "alife-health": [
+    "Alife Health develops AI software for in vitro fertilization, including tools that help clinicians assess embryos. It was founded in 2020 by Paxton Maeder-York and is based in San Francisco.",
+    "The company raised a $22 million Series A in March 2022 after a $9.5 million seed round in May 2021. In May 2026 it announced US FDA clearance for its Embryo Predict product and a network-wide partnership with the European fertility group FutureLife. A partnership with First Fertility in the United States followed in July 2026."
+  ],
+  "warhound": [
+    "Warhound plans to supply working dogs to the US military, law enforcement and first responders, combining genetics technology licensed from Colossal Biosciences with defense technology from Anduril. Ben Lamm of Colossal developed the concept and sits on the board, and David Spirk, a former Pentagon chief data officer, is chief executive. The company is based in Dallas.",
+    "Warhound came out of stealth on October 22, 2026 with $200 million in seed funding at a reported $1.2 billion post-money valuation. Lamm said at launch that it had no signed customers yet. Palmer Luckey of Anduril was described as a partner without equity."
+  ],
+  "eh-energy": [
+    "EH Energy, formerly EH Group, develops and makes hydrogen fuel cells for on-site power at data centers, with other uses in industry, defense, aerospace and drones. It was founded in 2017, and its co-founders are Mardit Matian and Chris Brandon. The company is based in Nyon, Switzerland, with sites in India and Houston.",
+    "In 2026 Smart Society Capital acquired a majority stake as the company raised nearly $45 million, and Brynne Kennedy became chief executive. The company plans a factory in Houston in 2027. Earlier funding includes a pre-Series A of over CHF 5 million in January 2022.",
+    "Dealroom reported in December 2026 that Smart Society Capital had taken a majority stake in the company, which raised nearly $45 million during 2026."
+  ],
+  "vast-data": [
+    "VAST Data provides a software platform combining data storage, database and computing functions for AI and other large-scale workloads. It was founded in 2016 by Renen Hallak, Shachar Fienblit and Jeff Denworth. Its headquarters are listed as New York City, it describes itself as remote-first, and it has roots in Israel.",
+    "In April 2026 VAST announced a Series F at a $30 billion valuation, with a total of about $1 billion in primary and secondary capital, led by Drive Capital with Access Industries. It reported more than $500 million in committed annual recurring revenue and over $4 billion in cumulative bookings. Hyundai and Kia made a strategic investment of undisclosed size in October 2026."
+  ],
+  "moove": [
+    "Moove finances, owns and operates vehicle fleets for ride-hailing platforms and runs depots for autonomous vehicles. It was founded in 2020 in Lagos by Ladi Delano and Jide Odunsi and is headquartered in the United Arab Emirates. It operates about 42,000 vehicles in 29 cities across 13 countries.",
+    "In August 2026 Moove raised a $250 million Series C led by Mubadala, with Woven Capital and Ion Pacific as co-leads, at a $2.1 billion valuation. It reported annual recurring revenue of $420 million. Through a partnership with Waymo it runs autonomous fleet operations in Phoenix and Miami, with London planned next."
+  ],
+  "boundary-stabilization-authority": [
+    "Boundary Stabilization Authority, LLC (BSA) sells a platform that governs AI systems by checking an agent's intent, evidence, decision and action before it acts. It lists versions for enterprises, government, robotics and AI products. Its terms of service give an address in San Diego, California.",
+    "No funding rounds, founders or founding date were found in public sources."
+  ],
+  "positron-ai": [
+    "Positron AI designs hardware for AI inference, the stage where trained models are run. It was co-founded in 2023 by Thomas Sohmers and Edward Kmett, and Mitesh Agrawal, formerly of Lambda, is CEO. Its first product is called Atlas and its next chip is called Asimov.",
+    "In September 2026 the company was reported to have raised $875 million in a two-part Series C at a $5 billion post-money valuation. In February 2026 it raised a $230 million Series B at a post-money valuation above $1 billion."
+  ],
+  "trade-republic": [
+    "Trade Republic runs a mobile platform for investing and saving. It was co-founded by Christian Hecker, Thomas Pischke and Marco Cancellieri and launched in 2019. The company is based in Berlin and reports more than 10 million users.",
+    "In December 2025 existing shares worth 1.2 billion euros were sold at a valuation of 12.5 billion euros, with no new money going to the company. Its previous valuation, set in June 2022, was about 5 billion euros."
+  ],
+  "temporal": [
+    "Temporal Technologies develops an open-source platform for durable execution, which lets software processes resume after a failure. It was founded in 2019 by Samar Abbas and Maxim Fateev, who earlier created the Cadence workflow engine at Uber. Press coverage describes it as a Seattle startup.",
+    "In September 2026 Temporal announced a $550 million Series E at a $12.55 billion valuation, led by Lightspeed. It had raised a $300 million Series D at a $5 billion post-money valuation in February 2026, led by Andreessen Horowitz."
+  ],
+  "axiom-space": [
+    "Axiom Space is building a commercial space station and spacesuits for NASA. It was founded in 2016, and Kam Ghaffarian is a founder and executive chairman. Jonathan Cirtain became CEO in October 2025.",
+    "Axiom announced $350 million of equity and debt financing in February 2026, co-led by Type One Ventures and Qatar Investment Authority. The round reached a final close of more than $525 million in June 2026, when MUFG Bank joined. The company did not disclose a valuation."
+  ],
+  "bugatti": [
+    "Bugatti Automobiles builds limited-series luxury sports cars in Molsheim, France. The original brand was established by Ettore Bugatti in 1909, and Volkswagen set up the present company in 1998. Since November 2021 it has been part of Bugatti Rimac, which was created as a joint venture of Rimac Group (55%) and Porsche (45%).",
+    "In September 2026 a consortium led by HOF Capital completed the purchase of Porsche's stakes in Bugatti Rimac and Rimac Group. Terms were not disclosed. Mate Rimac was named to take over as President of Bugatti Automobiles."
+  ],
+  "moldco": [
+    "MoldCo offers online lab testing and treatment for people with mold-related illness through a network of licensed clinicians. Ariana Thacker, its CEO, launched the company in 2023 after her own illness. Company directories list its headquarters as Boston, Massachusetts.",
+    "In September 2025 MoldCo announced $8 million of seed funding co-led by Cantos and Collaborative Fund, for a stated total of $11 million. It had announced a $3 million pre-seed round in December 2024."
+  ],
+  "simile": [
+    "Simile builds AI models of human behavior that companies use to test how people may respond to a decision. It was founded by Stanford researchers Joon Sung Park, who is CEO, Michael Bernstein and Percy Liang. Named customers include CVS Health. A 2026 profile places its headquarters in San Francisco.",
+    "In July 2026 Simile announced a $200 million Series B at a $2 billion valuation, led by Greenoaks. It followed a $100 million Series A in February 2026 led by Index Ventures."
+  ],
+  "grayscale-investments": [
+    "Grayscale Investments manages funds that give investors exposure to cryptocurrencies, including Bitcoin and Ethereum trusts. It was founded in 2013 by Barry Silbert and is a subsidiary of Digital Currency Group. Peter Mintzberg is CEO.",
+    "Grayscale publicly filed for an initial public offering in November 2025, planning to list on the New York Stock Exchange as GRAY. A May 2026 report said the offering had been delayed, and no listing was found as of the end of 2026. It reported about $35 billion of assets under management as of September 2025."
+  ],
+  "ninjaone": [
+    "NinjaOne sells software that IT teams use to monitor, patch and secure computers and other devices. It was founded in 2014 by Sal Sferlazza and Chris Matarese and was earlier called NinjaRMM. The company is based in Austin, Texas.",
+    "In June 2026 NinjaOne announced more than $400 million of secondary funding at a $12.3 billion valuation. In February 2025 it announced $500 million at a $5 billion valuation, led by ICONIQ Growth and CapitalG."
+  ],
+  "securitize": [
+    "Securitize provides technology and services for issuing, managing and trading tokenized securities. It was founded in 2017 and Carlos Domingo is co-founder and CEO. Its press releases are issued from Miami and New York, and it works with BlackRock on the BUIDL tokenized fund.",
+    "Securitize completed its merger with Cantor Equity Partners II on July 1, 2026. Its shares were due to begin trading on the New York Stock Exchange as SECZ on July 2, 2026. BlackRock led a $47 million investment in the company in May 2024."
+  ],
+  "dunamu": [
+    "Dunamu operates Upbit, the largest cryptocurrency exchange in South Korea. The company was founded in 2012, and the predecessor of Kakao Ventures invested in it in 2013.",
+    "Naver Financial agreed in November 2025 to acquire Dunamu through a share exchange. The planned completion has been moved to March 31, 2027 while the Fair Trade Commission reviews the deal. In May 2026 Hana Bank and three Samsung affiliates agreed to buy existing Dunamu shares from Kakao."
+  ],
+  "whatnot": [
+    "Whatnot runs a marketplace where sellers auction and sell goods, including collectibles, over live video. It was founded in 2019 by Grant LaFontaine and Logan Head. The company is based in Los Angeles.",
+    "In August 2026 Whatnot announced a $545 million Series G at a $20 billion valuation, led by ICONIQ, Lightspeed and Avra. In October 2025 it raised a $225 million Series F at $11.5 billion and planned a tender offer of up to $126 million."
+  ],
+  "rypplzz": [
+    "Rypplzz develops Interlife, a geo-location platform used to connect digital content and services with precise physical spaces. Josh Pendrick is founder and CEO. Its press releases are issued from Los Angeles.",
+    "In December 2023 Rypplzz announced $3 million of seed funding led by KB Partners, for a stated total of $6.8 million. It had announced a $3 million pre-seed round in June 2023. No later funding was found."
+  ],
+  "vulcan-elements": [
+    "Vulcan Elements makes rare-earth magnets used in products such as drones and other defense equipment. It was founded in 2023 by former US Navy officer John Maslin and Piotr Kulik. It operates a pilot plant in Durham, North Carolina.",
+    "In August 2025 the company announced a $65 million Series A led by Altimeter Capital. In November 2025 it announced an expansion to be financed by a $620 million US government loan and $550 million in private capital, with the Department of Commerce to receive $50 million of equity."
+  ],
+  "fab2": [
+    "Fab2 is developing compact semiconductor factories and makes much of the equipment used in them. It was founded by Sam Zeloof and chip architect Jim Keller as Atomic Semi. It took its current name in July 2026 and moved its operations to Texas.",
+    "In September 2026 Fab2 was reported to have raised a $500 million Series A led by Fundomo at a $3.7 billion valuation. An earlier $15 million seed round in 2023 was led by the OpenAI Startup Fund."
+  ],
+  "exowatt": [
+    "Exowatt makes the P3, a modular unit that collects solar heat, stores it and converts it to electricity, aimed at data centers and industrial users. It was founded in 2023 by Hannan Happi, who is CEO, and Atomic CEO Jack Abraham. The company is based in Miami.",
+    "In November 2025 Exowatt raised $50 million in an extension of its Series A, which had closed at $70 million in April 2025. In January 2026 it launched ExoRise, a unit that develops land and power sites for data centers."
+  ],
+  "brinc": [
+    "BRINC makes drones that police and fire departments use to respond to emergency calls. It was founded by Blake Resnick, who is CEO, and is based in Seattle. TechCrunch gives its founding year as 2017.",
+    "In July 2026 BRINC announced a $125 million round led by Motorola Solutions, with Index Ventures and Dylan Field participating. It did not disclose the valuation. In April 2025 it raised $75 million led by Index Ventures."
+  ],
+  "trustedrouter": [
+    "TrustedRouter gives developers access to AI models from many providers through one interface. It uses confidential computing so that the router cannot read customer prompts. It was founded by Joseph Perla and is based in the Brickell area of Miami.",
+    "In October 2026 TrustedRouter said it had closed a $6 million seed round led by Sierra Ventures. It had announced $1.25 million of seed funding in August 2026, with investors including Sam Lessin and Bill Tai."
+  ],
+  "wintermute": [
+    "Wintermute trades digital assets, provides liquidity to exchanges and runs an over-the-counter trading desk. It was founded in 2017 and Evgeny Gaevoy, a former Optiver trader, is a founder and CEO. Its headquarters are in London.",
+    "The latest round with confirmed terms is a $20 million Series B announced in January 2021 and led by Lightspeed Venture Partners. Later reports said Tencent invested, but no confirmed amount or valuation was found."
+  ],
+  "parasail": [
+    "Parasail lets customers run AI models on pooled GPU capacity and pay by usage without long contracts. It was started in 2023 by Mike Henry, who is CEO and earlier founded Mythic, and Tim Harris, CEO of Swift Navigation. A company profile lists its headquarters in San Mateo, California.",
+    "In April 2026 Parasail announced a $32 million Series A co-led by Touring Capital and Kindred Ventures. It launched publicly in April 2025 with $10 million of seed funding."
+  ],
+  "diamond-foundry": [
+    "Diamond Foundry produces single-crystal diamond in reactors, for jewelry and for industrial and technology uses. It was founded in 2012 by Martin Roscheisen and Jeremy Scholz. It has operated a factory in Washington state.",
+    "The latest priced round found is a $200 million investment from Fidelity in 2021 at a $1.8 billion valuation, which brought its total to a reported $315 million. In November 2026 the company announced a 200 mm single-crystal diamond."
+  ],
+  "carta": [
+    "Carta provides software that private companies and investors use to manage share ownership, valuations and funds. It was founded in 2012 as eShares by Henry Ward and Manu Kumar. Ward is CEO and the company is based in San Francisco.",
+    "Carta raised a $500 million Series G in August 2021 at a $7.4 billion valuation, led by Silver Lake. TechCrunch reported in June 2024 that it was working on a secondary sale at a $2 billion valuation; no confirmation that the sale was completed was found."
+  ],
+  "vast-space": [
+    "Vast develops commercial space stations, starting with the single-module Haven-1 and followed by the larger Haven-2, which it proposes as a successor to the International Space Station. The company was founded in 2021 by Jed McCaleb and is based in Long Beach, California. Max Haot is chief executive.",
+    "In March 2026 Vast announced $500 million of new funding, made up of a $300 million Series A and $200 million of debt. It has not disclosed a valuation. In January 2026 the company moved the target for Haven-1 to be ready for launch to the first quarter of 2027."
+  ],
+  "fuse-energy": [
+    "Fuse Energy supplies electricity and gas to households in the United Kingdom and invests in renewable energy generation. It was founded in 2022 by former Revolut executives Alan Chang and Charles Orr, originally under the name Tesseract. The company is headquartered in London.",
+    "In December 2025 Fuse raised $70 million at a $5 billion valuation in a round led by Balderton Capital and Lowercarbon Capital. In June 2026 it added a $30 million Series B extension led by 20VC and Collaborative Fund, which brought total funding to about $250 million."
+  ],
+  "novig": [
+    "Novig operates a peer-to-peer sports prediction market in which users trade on game outcomes with one another. It was founded by Jacob Fortinsky and Kelechi Ukah; Fortinsky began work on it in 2021 while at Harvard. The company is based in New York.",
+    "In February 2026 Novig raised a $75 million Series B led by Pantera Capital at a $500 million valuation. In September 2026 press reports said it was raising new capital at a valuation of up to $2 billion, but the size and completion of that round had not been confirmed in the sources reviewed."
+  ],
+  "eliseai": [
+    "EliseAI makes AI assistants that handle leasing, resident communication and other administrative tasks for property managers, and similar work for healthcare providers. It was founded in 2017 by Minna Song and Tony Stoyanov and was previously called MeetElise. The company is headquartered in New York City.",
+    "In September 2026 EliseAI raised $350 million at a $4 billion valuation, led by Bessemer Venture Partners and Andreessen Horowitz. That followed a $250 million Series E in August 2025 at a $2.2 billion valuation. The company said its annual recurring revenue passed $200 million in 2026."
+  ],
+  "ai-io": [
+    "ai.io develops AI tools for sport, including the aiScout talent identification app, the 3DAT motion analysis product and aiLab. Players can record drills on a phone and have them assessed by the software. The company is headquartered in London; Darren Peries is founder and chief executive.",
+    "In February 2026 HUMAIN, an AI company owned by Saudi Arabia's Public Investment Fund, acquired a controlling stake in ai.io and used it to launch a division called HUMAIN Sport. The terms were not disclosed. aiScout is also used in Major League Soccer's MLS NEXT youth program."
+  ],
+  "cylake": [
+    "Cylake is developing a security platform that analyzes network, endpoint and cloud data inside a customer's own infrastructure instead of sending it to outside cloud services. It targets government agencies, critical infrastructure operators and regulated industries. The company was founded in 2026 by Nir Zuk, founder of Palo Alto Networks, with Wilson Xu and Ehud (Udi) Shamir, a co-founder of SentinelOne. It is listed as headquartered in Sunnyvale, California.",
+    "Cylake launched in March 2026 with a $45 million seed round led by Greylock Partners. In September 2026 it raised $245 million through a convertible note, bringing total funding to $290 million. In September 2026 it expected a beta version by the end of 2026 and general availability in 2027."
+  ],
+  "apex-space": [
+    "Apex builds standardized satellite buses, the spacecraft platforms that carry a customer's payload and provide power, propulsion, navigation and computing. Its first product is the Aries bus. The company was founded in 2022 by Ian Cinnamon and Max Benassi and is based in Los Angeles.",
+    "In June 2026 Apex announced more than $200 million of new growth funding at a $2.3 billion valuation, led by Glade Brook Capital Partners and co-led by Washington Harbour Partners. This followed a $200 million Series D in September 2025 that valued it at over $1 billion. In October 2026 it was reported to be in talks for a further round, which had not been confirmed as closed in the sources reviewed."
+  ],
+  "xiaohongshu": [
+    "Xiaohongshu, known in English as RedNote, runs a social platform where users share posts and videos on shopping, travel, beauty and other lifestyle topics, combined with online shopping. It was founded in 2013 by Miranda Qu and Charlwin Mao, starting as a guide for Chinese shoppers. The company is headquartered in Shanghai.",
+    "The company raised $500 million in November 2021 at a reported $20 billion valuation. In early 2026 a US dollar fund reportedly sold part of its stake at a $30 billion valuation; other reports of secondary trades cited figures up to $50 billion. In June 2026 Reuters reported that it had hired banks for a possible Hong Kong listing, and no completed listing was found in the sources reviewed."
+  ],
+  "semperis": [
+    "Semperis makes software that monitors, protects and restores identity systems, including Microsoft Active Directory. It was founded by Mickey Bresman, Guy Teverovsky and Matan Liberman and began offering services in 2015. The company is headquartered in Hoboken, New Jersey.",
+    "In June 2024 Semperis raised $125 million in equity and debt from J.P. Morgan and Hercules Capital at a valuation of over $1 billion. Its previous round was a Series C of more than $200 million led by KKR in May 2022. In November 2026 it updated its Lightning Identity Security Platform to cover AI agents."
+  ],
+  "bolt": [
+    "Bolt provides checkout and payment software that lets shoppers complete purchases in one click across participating online stores. It was founded in 2014 by Ryan Breslow and Eric Feldman, who were students at Stanford. The company is based in San Francisco.",
+    "Bolt raised $355 million in January 2022 at a reported $11 billion valuation. Its valuation was later reported at about $300 million in 2024, a fall of 97%. A proposed $450 million financing announced in 2024 was not completed. In August 2026 the company was seeking up to $27 million in convertible bridge funding from existing investors, and no closing was found in the sources reviewed."
+  ],
+  "genesis-ai": [
+    "Genesis AI develops foundation models that control robots, along with its own robot hardware. It was founded in December 2024 by Zhou Xian, who holds a robotics PhD from Carnegie Mellon, and Théophile Gervet, a former Mistral researcher. The company operates from Silicon Valley and Paris.",
+    "In November 2026 Genesis AI announced a $500 million Series A at a $3.5 billion post-money valuation, co-led by Premji Invest, Khosla Ventures and Eclipse. It launched in July 2025 with a $105 million seed round and released its GENE-26.5 model in May 2026."
+  ],
+  "emulate": [
+    "Emulate makes Organ-Chips, small devices lined with living human cells that reproduce organ functions so that researchers can test drugs without relying only on animal studies. The technology was developed at Harvard's Wyss Institute, and the company launched in July 2014. It is based in Boston.",
+    "Emulate raised an $82 million Series E in September 2021, led by Northpond Ventures and Perceptive Advisors, which took total funding to about $225 million. Funding databases also list a Series F of about $47 million in March 2024, for which no company announcement was found."
+  ],
+  "nominal": [
+    "Nominal makes software for collecting, reviewing and analyzing test data from complex hardware such as aircraft and satellites. It was founded in 2022 by engineers and operators from Anduril, Lockheed Martin and Palantir, including chief executive Cameron McCord. The company is listed as based in Los Angeles, with an office in Austin; some recent coverage describes it as Austin-based.",
+    "In November 2026 Nominal raised a $240 million Series C at a $3 billion valuation, led by Lightspeed Venture Partners and Insight Partners. In March 2026 it had raised $80 million at a $1 billion valuation in a round led by Founders Fund."
+  ],
+  "federato": [
+    "Federato provides software that helps insurance companies select, underwrite and manage policies, using AI to analyze risks and automate routine work. It was founded by Will Ross and William Steenbergen, who met as graduate students at Stanford. The company is based in San Francisco.",
+    "In November 2025 Federato raised a $100 million Series D led by Growth Equity at Goldman Sachs Alternatives, which took total funding above $180 million. It had raised a $40 million Series C led by StepStone Group in November 2024. The Series D valuation was not disclosed."
+  ],
+  "sunday-robotics": [
+    "Sunday, also known as Sunday Robotics, develops Memo, a wheeled home robot designed to clear tables, load dishwashers and do laundry. It was founded by Tony Zhao and Cheng Chi, roboticists who trained at Stanford. The company is based in Mountain View, California.",
+    "In March 2026 Sunday raised a $165 million Series B led by Coatue at a $1.15 billion valuation, bringing total funding to about $200 million. It came out of stealth in November 2025 with $35 million from Benchmark and Conviction."
+  ],
+  "moonpay": [
+    "MoonPay provides payment infrastructure for buying and selling cryptocurrency with cards, bank transfers and other methods, both directly and inside partner apps. It was founded in 2018 by Ivan Soto-Wright, the chief executive, and Victor Faramond. Several sources list the company as based in Miami.",
+    "MoonPay raised $555 million in November 2021 at a $3.4 billion valuation in a round led by Tiger Global and Coatue. In December 2025 Bloomberg reported that Intercontinental Exchange was in talks to invest at a valuation of about $5 billion. No announcement that this deal closed was found in the sources reviewed."
+  ],
+  "onodrim-industries": [
+    "Onodrim Industries acquires majority stakes in companies across European defense supply chains and provides them with long-term capital, technology and operational support. Its founders include former Palantir leaders Aistis Šimaitis, the chief executive, and Alexander Blessing, the chief technology officer, along with Christian Garrett. The company is based in Amsterdam.",
+    "In November 2026 Onodrim announced a $300 million Series A led by Lux Capital at a $1.3 billion valuation. It had announced a seed round of 40 million euros in February 2026, led by Founders Fund, Lakestar and General Catalyst."
+  ],
+  "candy-ai": [
+    "Candy.ai is a subscription service on which adults chat with AI characters and generate personalized images, videos and voice messages. It is operated by EverAI, which launched it in 2023 and was co-founded by Michael Monin and Thomas Lacroix. Alexis Soulopoulos is chief executive. The company is based in Santa Venera, Malta.",
+    "Research firm Sacra estimated EverAI's annualized revenue at $221 million in October 2026, up from $74 million at the end of 2025. In November 2026 the company was reported to be seeking outside investment. In August 2026 the UK Advertising Standards Authority ruled that one of its Candy AI advertisements was harmful."
+  ],
+  "a24": [
+    "A24 produces and distributes films and television series. It was founded in 2012 by Daniel Katz, David Fenkel and John Hodges and is headquartered in New York City. Hodges left the company in 2018.",
+    "In December 2026 A24 raised $400 million in a round led by XN, with a reported valuation of $5 billion before the new money. Its previous round, led by Thrive Capital in June 2024, valued the company at $3.5 billion, up from $2.5 billion in March 2022."
+  ],
+  "prometheus": [
+    "Prometheus, formerly Project Prometheus, develops artificial intelligence for engineering and manufacturing in fields such as computing, aerospace and automotive. It was launched in November 2025 by Jeff Bezos and Vik Bajaj, who are co-chief executives. The company is based in San Francisco, with offices in London and Zurich.",
+    "The company launched with a reported $6.2 billion in funding, partly from Bezos. In June 2026 it raised $12 billion at a valuation of about $41 billion. It acquired the AI agent startup General Agents in November 2025."
+  ],
+  "nous-research": [
+    "Nous Research develops open-source language models and Hermes Agent, an autonomous AI assistant. It began as an informal open-source research collective and was incorporated in 2023. Its founders are Jeffrey Quesnelle, Karan Malhotra, Shivani Mitra and the researcher known as Teknium. Most company profiles list Austin, Texas as its base.",
+    "In April 2025 the company raised a $50 million Series A led by Paradigm. Hermes Agent was released in February 2026. In October 2026 the company confirmed a $90 million Series B, reported to be led by Robot Ventures at a $1.5 billion valuation."
+  ],
+  "alphasense": [
+    "AlphaSense provides a search and research platform covering company filings, broker research, expert interviews and news. It was founded by Jack Kokko and Raj Neervannan, who met at the Wharton School; most sources date the company to 2011. It is headquartered in New York City.",
+    "In June 2026 AlphaSense announced a $350 million round at a $7.5 billion valuation, up from $4 billion previously. Vitruvian Partners, Accenture Ventures and J.P. Morgan Asset Management led the round. The company said annual recurring revenue passed $600 million in the first quarter of 2026."
+  ],
+  "applied-intuition": [
+    "Applied Intuition develops software for building, testing and running vehicles and autonomous machines, with customers in automotive and defense. It was founded in 2017 by Qasar Younis, the chief executive, and Peter Ludwig. It is headquartered in Sunnyvale, California.",
+    "In June 2025 the company announced a $600 million Series F and tender offer at a $15 billion valuation. The financing was co-led by BlackRock-managed funds and Kleiner Perkins."
+  ],
+  "decagon": [
+    "Decagon develops AI agents that handle customer service requests by chat, email, voice and text message. It was founded in August 2023 by Jesse Zhang and Ashwin Sreenivas. The company is headquartered in San Francisco, with offices in New York City and London.",
+    "In June 2025 Decagon raised a $131 million Series C at a $1.5 billion valuation. In January 2026 it announced a $250 million Series D led by Coatue Management and Index Ventures at a $4.5 billion valuation."
+  ],
+  "the-boring-company": [
+    "The Boring Company builds tunnels and designs its own tunnel boring machines, including Prufrock. It operates the Vegas Loop, which carries passengers in Tesla cars beneath Las Vegas. Elon Musk set it up as a SpaceX subsidiary in 2017, and it became a separate company in 2018. It is based in Bastrop, Texas, and also describes Las Vegas as a headquarters.",
+    "In September 2026 the company raised a $3 billion Series D led by the United Arab Emirates at a $23 billion valuation. Its previous round, in 2022, raised $675 million. The company is building the Music City Loop in Nashville and signed an agreement in 2026 for the first phase of a Dubai Loop."
+  ],
+  "harbinger-motors": [
+    "Harbinger makes electric and hybrid chassis for medium-duty commercial vehicles. It was founded in 2021 by John Harris, Phillip Weicker and Will Eberts. The company is based in Garden Grove, California.",
+    "Harbinger raised a $100 million Series B in January 2025. A $160 million Series C followed in November 2025, co-led by FedEx, which ordered 53 chassis. In November 2026 a further $240 million round was reported to fund expansion into new product categories."
+  ],
+  "clickhouse": [
+    "ClickHouse develops an open-source column-oriented database used for real-time analytics, along with a managed cloud service. The software originated at Yandex, and the company was incorporated in September 2021 to commercialize it. Its co-founders are Aaron Katz, Alexey Milovidov and Yury Izrailevsky. It is headquartered in the San Francisco Bay Area, with a subsidiary in Amsterdam.",
+    "In January 2026 ClickHouse raised a $400 million Series D led by Dragoneer at a $15 billion valuation and acquired Langfuse, an AI observability startup. In December 2026 it announced a $500 million Series E led by Goldman Sachs Alternatives at a valuation of about $25 billion."
+  ],
+  "fluidstack": [
+    "Fluidstack builds data centers and supplies GPU computing capacity to AI companies. It was founded in 2017 in Oxford, England, by Gary Wu, Cesar Maklary and James Cox. Recent coverage lists New York as its headquarters.",
+    "In July 2026 the company confirmed an $830 million Series A at a $7.5 billion valuation, led by Situational Awareness. In September 2026 Forbes and other outlets reported a further $1.5 billion round led by Jane Street at a valuation of about $18 billion; Fluidstack declined to comment on that report."
+  ],
+  "erebor-bank": [
+    "Erebor is a digital bank for technology companies, including those in crypto and artificial intelligence. It was founded in 2025 by Palmer Luckey, with Joe Lonsdale also described as a founder or backer. The bank is headquartered in Columbus, Ohio, with a second office in New York.",
+    "Erebor received conditional approval from the Office of the Comptroller of the Currency in October 2025 and its national bank charter in February 2026. In December 2025 it raised $350 million led by Lux Capital at a $4.35 billion valuation. By July 2026 deposits had reached about $4 billion."
+  ],
+  "atoms": [
+    "Atoms develops specialized robots for the food, mining and transport industries and includes the CloudKitchens ghost kitchen business. It is the renamed City Storage Systems, the holding company Travis Kalanick built after leaving Uber in 2017. The company is based in Los Angeles.",
+    "Kalanick announced the Atoms name and robotics focus in March 2026. In July 2026 the company announced a funding round of about $1.7 billion led by Andreessen Horowitz."
+  ],
+  "valar-atomics": [
+    "Valar Atomics develops small nuclear reactors intended for mass production, with data centers among the intended power users. It was founded in 2023 by Isaiah Taylor, who is chief executive. Most sources place the company in El Segundo, California.",
+    "The company raised a $130 million Series A in November 2025. In 2026 its Ward 250 test reactor in Utah was reported to have reached criticality. In August 2026 it announced a $1 billion Series B and a separate $200 million credit facility."
+  ],
+  "helsing": [
+    "Helsing develops artificial intelligence software for defense systems, strike drones and underwater surveillance systems. It was founded in March 2021 by Torsten Reil, Gundbert Scherf and Niklas Köhler. The company is based in Munich, with subsidiaries in Estonia, France and the United Kingdom.",
+    "Helsing announced its HX-2 strike drone in December 2024. In July 2026 it raised a $1.8 billion Series E led by Dragoneer and co-led by Lightspeed at a valuation of about $18 billion. Its previous reported valuation was 12 billion euros in June 2025."
+  ],
+  "cyera": [
+    "Cyera develops software that locates, classifies and protects company data and governs how AI tools use it. It was founded in 2021 by Yotam Segev and Tamar Bar-Ilan, with Yonatan Itay later recognized as a third co-founder. It is headquartered in New York City and has a research and development center in Tel Aviv.",
+    "Cyera raised $400 million at a $9 billion valuation in January 2026 and was valued at $12 billion in June 2026. In December 2026 it announced a $1 billion Series H led by Cyberstarts at a $20 billion valuation. It also named Tom Schmit as president."
+  ],
+  "harvey": [
+    "Harvey develops AI software for legal work, used by law firms and in-house legal teams. It was founded in 2022 by Winston Weinberg, a former litigator, and Gabriel Pereyra, a former AI research scientist. The company is headquartered in San Francisco.",
+    "In March 2026 Harvey raised $200 million co-led by GIC and Sequoia at an $11 billion valuation. In September 2026 it announced a further $550 million co-led by Diffusion and Lightspeed Venture Partners at a $15.5 billion valuation."
+  ],
+  "fal": [
+    "fal provides infrastructure and programming interfaces that let developers run generative image, video and audio models. It was founded in 2021 by Burkay Gur and Gorkem Yurtseven. The company is based in San Francisco.",
+    "fal raised a $140 million Series D in December 2025. In November 2026 it was reported to have raised a $1.3 billion Series F led by Bessemer Venture Partners at a $16 billion valuation."
+  ],
+  "xsight-labs": [
+    "Xsight Labs designs Ethernet switch chips and data processing units for AI data centers and network operators. It was founded in 2017, and its co-founders include Guy Koren and Gal Malach. The company is Israeli; sources variously give Kiryat Gat and Tel Aviv as its base, and it has offices in the United States.",
+    "In July 2026 the company closed a round of more than $300 million at a $2.8 billion post-money valuation. Fidelity Management & Research Company led the round. The company emerged from stealth in December 2020."
+  ],
+  "gimlet-labs": [
+    "Gimlet Labs operates an inference cloud that splits AI workloads across chips from different makers. It was founded in 2023 by Zain Asgar, Michelle Nguyen, Omid Azizi, Natalie Serrino and James Bartlett, and grew out of a Stanford research project. It is based in San Francisco.",
+    "The company raised an $80 million Series A led by Menlo Ventures in March 2026. In September 2026 it raised a $300 million Series B led by Andreessen Horowitz at a $3 billion valuation, with Arm and Microsoft's venture fund M12 among the new investors."
+  ],
+  "chai-discovery": [
+    "Chai Discovery develops AI models for designing antibodies and other drug molecules. It was founded in 2024 by Joshua Meier, Jack Dent, Matthew McPartlon and Jacques Boitreaud. The company is based in San Francisco.",
+    "The company raised a $130 million Series B at a $1.3 billion valuation in December 2025. In July 2026 it announced a $400 million Series C at a $3.8 billion valuation. It has collaborations with Eli Lilly and Novartis, both announced in 2026."
+  ],
+  "instinct": [
+    "Instinct makes an AI personal assistant for consumers that is reached by text, call or app. It connects to a user's apps to handle tasks such as bookings, bill payments and scheduling. The company was founded by Noah Shinn, who is chief executive, and is based in San Francisco. Sources differ on whether it was founded in 2025 or 2026.",
+    "The assistant launched by invitation in August 2026. That month the company raised $250 million co-led by Index Ventures and Benchmark at a $2.5 billion valuation. In September 2026 it announced a $1 billion Series C led by Sequoia Capital, Benchmark and Coatue at a $10 billion valuation."
+  ],
+  "base-power": [
+    "Base Power installs home batteries that provide backup power and support the electric grid. It was founded in 2023 by Zach Dell, the chief executive, and Justin Lopas, the chief operating officer. The company is headquartered in Austin, Texas.",
+    "The company raised a $200 million Series B in April 2025 and a $1 billion Series C led by Addition in October 2025. In August 2026 it announced a $1 billion Series D at a $13 billion post-money valuation. It introduced Base Core, a US-built home battery, at the same time."
+  ],
+  "moonshot-ai": [
+    "Moonshot AI develops the Kimi series of open-weight language models and a related assistant, API and coding agent. It was founded in Beijing in March 2023 by Yang Zhilin, Zhou Xinyu and Wu Yuxin. Its investors include Alibaba and Tencent.",
+    "In May 2026 the company was reported to have raised about $2 billion at a valuation above $20 billion, and by July 2026 its reported valuation was $35 billion. It released the Kimi K3 model in July 2026. In September 2026 it was reported to have filed confidentially for a Hong Kong stock market listing."
+  ],
+  "iceye": [
+    "ICEYE manufactures and operates small synthetic aperture radar satellites, which can image the ground through cloud and darkness. It was founded in 2014 by Rafal Modrzewski and Pekka Laurila as a spin-off from Aalto University. The company is based in Espoo, Finland.",
+    "In June 2026 ICEYE announced a 450 million euro Series F led by General Atlantic at a valuation of more than 10 billion euros. Including a secondary placement, the round exceeded 1 billion euros. In November 2026 it launched a 2.05 billion euro tender offer for the Italian rocket maker Avio."
+  ],
+  "general-matter": [
+    "General Matter is developing uranium enrichment to supply fuel for current and advanced nuclear reactors. It was co-founded in January 2024 by Scott Nolan, a former SpaceX engineer and Founders Fund partner, and was incubated at Founders Fund. The company is based in California.",
+    "It raised a $50 million Series A led by Founders Fund in April 2025. In August 2025 it leased part of the former Paducah Gaseous Diffusion Plant in Kentucky, where it plans a $1.5 billion enrichment facility. In January 2026 the US Department of Energy awarded it a $900 million contract."
+  ],
+  "plaid": [
+    "Plaid provides technology that lets financial apps connect to users' bank accounts to check balances and make payments. It was founded in 2012 by Zach Perret and William Hockey. The company is based in San Francisco and operates in the United States, Canada and Europe.",
+    "In April 2025 Plaid sold about $575 million of common stock at a $6.1 billion valuation. In February 2026 it completed an employee share sale at an $8 billion valuation. An earlier agreement for Visa to buy Plaid for $5.3 billion was abandoned after the US Department of Justice sued."
+  ],
+  "castelion": [
+    "Castelion designs and manufactures hypersonic weapons, including the Blackbeard missile. It was founded in November 2022 by three former SpaceX employees, Bryon Hargis, Sean Pitt and Andrew Kreitz. Sources place its headquarters in Torrance or El Segundo, California, and its main production campus is in Sandoval County, New Mexico.",
+    "The company announced a $350 million Series B in 2025. In August 2026 it announced a Series C at a $13 billion valuation, made up of $800 million in equity and a $250 million credit facility."
+  ],
+  "fractile": [
+    "Fractile develops AI inference chips designed to avoid moving model data to separate off-chip memory. It was founded in 2022 by Walter Goodwin, an Oxford-trained engineer who is chief executive. The company is British; sources variously list London and Newbury as its base.",
+    "In May 2026 Fractile raised a $220 million Series B. In November 2026 it raised a $720 million Series C led by Thrive Capital, Founders Fund, Lightspeed and Redpoint."
+  ],
+  "redis": [
+    "Redis provides enterprise software and cloud services built around the Redis in-memory database. It was founded in 2011 as Garantia Data by Ofer Bengal and Yiftach Shoolman and later renamed Redis Labs, then Redis. It is headquartered in San Francisco, with a research and development center in Tel Aviv.",
+    "In April 2021 the company raised a $110 million Series G led by Tiger Global at a valuation of more than $2 billion. In 2020 it raised a $100 million Series F from Bain Capital Ventures and TCV."
+  ],
+  "colossal-biosciences": [
+    "Colossal Biosciences develops genetic engineering and reproductive technology aimed at recreating traits of extinct animals, including the woolly mammoth, Tasmanian tiger and dodo. It was founded in 2021 by entrepreneur Ben Lamm and Harvard geneticist George Church. The company is based in Dallas, Texas.",
+    "In January 2025 it raised a $200 million Series C led by TWG Global at a $10.2 billion valuation. Later in 2025 it announced animals it described as dire wolves, a claim disputed by outside scientists and the IUCN."
+  ],
+  "relativity-space": [
+    "Relativity Space develops rockets and engines for commercial satellite launches. It was founded in 2015 by Tim Ellis and Jordan Noone. The company is headquartered in Long Beach, California, and has been led by former Google chief executive Eric Schmidt since March 2025.",
+    "Its last disclosed priced round found was a $650 million raise led by Fidelity in June 2021 at a $4.2 billion valuation. The company retired its Terran 1 rocket after one test flight in order to focus on the larger, partly reusable Terran R. It says it has signed Terran R launch agreements worth more than $2.9 billion."
+  ],
+  "chaos-industries": [
+    "CHAOS Industries develops radar and sensing systems, including Vanquish, a networked radar that detects drones, missiles and aircraft. It was founded in 2022, and its founders include John Tenet, the chief executive, and Bo Marr, the chief technology officer. The company is based in Los Angeles.",
+    "In May 2025 it raised a $275 million Series C led by NEA and co-led by Accel. In November 2025 it raised a $510 million Series D led by Valor Equity Partners at a $4.5 billion valuation, bringing total funding to about $1 billion."
+  ],
+  "rapyd": [
+    "Rapyd provides payment processing, payouts and related financial services to businesses through a single platform. It was started as CashDash, a digital wallet, by Arik Shtilman, Arkady Karpman and Omer Priel; most sources date it to 2016. It was founded in Tel Aviv and is listed as headquartered in London.",
+    "In March 2025 Rapyd raised $500 million at a valuation of about $4.5 billion, compared with $15 billion in 2022. The funding supported its purchase of PayU's Global Payments business, completed in 2025."
+  ],
+  "nexthop-ai": [
+    "Nexthop AI develops network switches and software for large cloud and AI data centers. It was founded in 2024 by Anshul Sadana, a former chief operating officer of Arista Networks. The company is based in Santa Clara, California.",
+    "It launched publicly in March 2025 with $110 million in funding led by Lightspeed Venture Partners. In March 2026 it announced a $500 million Series B at a $4.2 billion valuation and introduced three new switches."
+  ],
+  "icon": [
+    "ICON develops robotic 3D-printing systems, materials and software for construction. It was founded in 2017 by Jason Ballard, Alex Le Roux and Evan Loomis. The company is headquartered in Austin, Texas.",
+    "In March 2026 ICON launched Titan, a multi-story printing system sold to outside builders. In October 2026 it announced a $200 million Series D co-led by Baillie Gifford and BlackRock-managed funds, at a reported valuation of about $1.4 billion."
+  ],
+  "helion-energy": [
+    "Helion is developing a fusion system intended to generate electricity from deuterium and helium-3 fuel. It was founded in 2013 by David Kirtley, John Slough, Chris Pihl and George Votroubek. The company is based in Everett, Washington.",
+    "In January 2025 Helion raised a $425 million Series F. In June 2026 it announced a $465 million Series G led by Thrive Capital at a $15.5 billion post-money valuation. It is working on a fusion plant to supply power to Microsoft."
+  ],
+  "commonwealth-fusion-systems": [
+    "Commonwealth Fusion Systems is developing fusion power plants based on tokamaks with high-field superconducting magnets. It was founded in 2018 as a spin-off from the Massachusetts Institute of Technology; its co-founders include Bob Mumgaard, Dennis Whyte and Brandon Sorbom. The company is headquartered in Devens, Massachusetts.",
+    "The company raised $863 million in August 2025. In July 2026 it announced about $1 billion in new funding, bringing its total raised to about $4 billion, without disclosing a valuation. Its SPARC demonstration machine was reported in 2026 to be roughly 80 percent built."
+  ],
+  "cohere": [
+    "Cohere develops large language models and AI products for businesses, regulated industries and the public sector. It was founded in 2019 by Aidan Gomez, Ivan Zhang and Nick Frosst. The company was founded in Toronto and, since merging with Germany's Aleph Alpha, has dual headquarters in Toronto and Berlin.",
+    "In August 2025 Cohere raised $500 million at a $6.8 billion valuation. In October 2026 it was reported to have announced an initial close of a Series E of up to 7 billion Canadian dollars at a prospective valuation of 35.7 billion Canadian dollars. It completed the Aleph Alpha merger on December 23, 2026."
+  ],
+  "ami-labs": [
+    "AMI Labs, short for Advanced Machine Intelligence, develops world models, AI systems meant to learn how the physical world behaves. It was started in late 2025 by Yann LeCun, formerly chief AI scientist at Meta, with co-founders including Pascale Fung. LeCun is executive chairman and Alexandre LeBrun is chief executive. The company is based in Paris, with locations in New York, Montreal and Singapore.",
+    "In March 2026 AMI Labs announced $1.03 billion in seed funding at a $3.5 billion pre-money valuation. The round was co-led by Cathay Innovation, Greycroft, Hiro Capital, HV Capital and Bezos Expeditions."
+  ],
+  "synchron": [
+    "Synchron develops the Stentrode, a brain-computer interface delivered through the jugular vein and intended for people with paralysis. Its founders are neurologist Tom Oxley and biomedical engineer Nick Opie; sources differ on the founding year. The company is based in New York, with operations in San Diego and Melbourne.",
+    "In November 2025 Synchron raised a $200 million Series D led by Double Point Ventures, bringing total funding to $345 million. In November 2026 it paused trial enrollment for its second-generation Stentrode because of a performance problem with the device's lead. The company said the pause was voluntary and not prompted by safety concerns; job cuts were also reported."
+  ],
+  "supabase": [
+    "Supabase provides an open-source platform that gives developers a PostgreSQL database and related backend services. It was founded in 2020 by Paul Copplestone, the chief executive, and Ant Wilson, the chief technology officer, and took part in Y Combinator that summer. The company works remotely, and Y Combinator lists its location as San Francisco.",
+    "In October 2025 Supabase raised a $100 million Series E led by Accel and Peak XV at a $5 billion valuation. In June 2026 it announced a $500 million Series F led by GIC at a $10.5 billion post-money valuation."
   ]
 }

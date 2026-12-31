@@ -1,0 +1,5754 @@
+{
+  "tether": {
+    "clarityName": "Tether",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": null,
+    "lastRoundDate": null,
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": []
+  },
+  "revolut": {
+    "clarityName": "Revolut",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Secondary Sale",
+    "lastRoundDate": "2026-11-04",
+    "lastRoundValuationUsd": 115000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-04",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": 115000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tech.eu/2026/11/04/revolut-confirms-115bn-valuation-after-completing-secondary-sale/"
+      },
+      {
+        "date": "2025-11-24",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": 75000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/amp/post/380141/revolut-75-billion-usd-valuation"
+      },
+      {
+        "date": "2024-08-16",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": 45000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/08/16/uk-neobank-revolut-valued-at-45b-after-secondary-market-sale"
+      },
+      {
+        "date": "2021-07-15",
+        "roundType": "Series E",
+        "amountRaisedUsd": 800000000,
+        "valuationUsd": 33000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/07/15/revolut-confirms-a-fresh-800m-in-funding-at-a-33b-valuation-to-supercharge-its-financial-services-superapp/"
+      },
+      {
+        "date": "2020-02-24",
+        "roundType": "Series D",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 5500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2020/02/24/revolut-raises-500-million-at-5-5-billion-valuation"
+      },
+      {
+        "date": "2018-04-25",
+        "roundType": "Series C",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 1700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2018/04/25/revolunicorn/"
+      },
+      {
+        "date": "2017-07-12",
+        "roundType": "Series B",
+        "amountRaisedUsd": 66000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tech.eu/2017/07/12/revolut-raises-investment/"
+      }
+    ]
+  },
+  "paradromics": {
+    "clarityName": "Paradromics",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Strategic Investment",
+    "lastRoundDate": "2025-02-12",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-02-12",
+        "roundType": "Strategic Investment",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.paradromics.com/news/neom-investment-fund-partners-with-paradromics-to-drive-innovation-in-neurotechnology-healthcare"
+      },
+      {
+        "date": "2023-05-18",
+        "roundType": "Series A",
+        "amountRaisedUsd": 33000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.paradromics.com/news/paradromics-raises-33-million-in-funding-achieves-breakthrough-medical-device-designation-from-fda"
+      },
+      {
+        "date": "2021-07-22",
+        "roundType": "Seed",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.paradromics.com/news/paradromics-raises-20mm-in-seed-funding-led-by-prime-movers-lab-to-advance-brain-computer-interfaces"
+      }
+    ]
+  },
+  "lovable": {
+    "clarityName": "Lovable",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-08-12",
+    "lastRoundValuationUsd": 13300000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-12",
+        "roundType": "Series C",
+        "amountRaisedUsd": 400000000,
+        "valuationUsd": 13300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/08/12/vibe-coding-startup-lovable-doubles-valuation-13-3b-400m-raise/"
+      },
+      {
+        "date": "2025-12-18",
+        "roundType": "Series B",
+        "amountRaisedUsd": 330000000,
+        "valuationUsd": 6600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/12/18/vibe-coding-startup-lovable-raises-330m-at-a-6-6b-valuation/"
+      },
+      {
+        "date": "2025-07-17",
+        "roundType": "Series A",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1800000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://lovable.dev/blog/200m-series-a-fundraise"
+      },
+      {
+        "date": "2025-02-25",
+        "roundType": "Pre-Series A",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth",
+        "note": "approximate"
+      }
+    ]
+  },
+  "bedrock-robotics": {
+    "clarityName": "Bedrock Robotics",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-10-26",
+    "lastRoundValuationUsd": 4100000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-26",
+        "roundType": "Series C",
+        "amountRaisedUsd": 600000000,
+        "valuationUsd": 4100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
+      },
+      {
+        "date": "2026-02-04",
+        "roundType": "Series B",
+        "amountRaisedUsd": 270000000,
+        "valuationUsd": 1750000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.constructiondive.com/news/bedrock-robotics-raise-ai-automation-funding/811982/"
+      },
+      {
+        "date": "2025-07-16",
+        "roundType": "Series A",
+        "amountRaisedUsd": 60000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://8vc.com/resources/bedrock-series-a"
+      }
+    ]
+  },
+  "persona-ai": {
+    "clarityName": "Persona AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Strategic Investment",
+    "lastRoundDate": "2026-10-02",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-02",
+        "roundType": "Strategic Investment",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/158471-daiwa-house-growth-fund-backs-texas-humanoid-robot-maker-persona-ai/"
+      },
+      {
+        "date": "2026-09-14",
+        "roundType": "Undisclosed (Form D)",
+        "amountRaisedUsd": 65360000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://runtimewire.com/article/persona-ai-sells-65m-planned-142m-humanoid-robot-offering"
+      },
+      {
+        "date": "2025-05-14",
+        "roundType": "Pre-Seed",
+        "amountRaisedUsd": 27000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.newswire.ca/news-releases/persona-ai-raises-27m-oversubscribed-pre-seed-to-deliver-the-future-of-humanoid-robotics-863812574.html"
+      }
+    ]
+  },
+  "modretro": {
+    "clarityName": "ModRetro",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed (Form D)",
+    "lastRoundDate": "2026-05-27",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-27",
+        "roundType": "Undisclosed (Form D)",
+        "amountRaisedUsd": 145200000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/129859-modretro-raises-145m-for-retro-inspired-gaming-consoles/",
+        "note": "approximate"
+      },
+      {
+        "date": "2024-12-01",
+        "roundType": "Undisclosed (Form D)",
+        "amountRaisedUsd": 19100000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/modretro",
+        "note": "reported"
+      }
+    ]
+  },
+  "atomic-machines": {
+    "clarityName": "Atomic Machines",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2025-02-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-02-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.techcompanynews.com/atomic-machines-raises-250-million-in-funding/"
+      },
+      {
+        "date": "2022-11-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 69200000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.techcompanynews.com/atomic-machines-raises-250-million-in-funding/",
+        "note": "reported, approximate"
+      }
+    ]
+  },
+  "deepseek": {
+    "clarityName": "DeepSeek",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-10-30",
+    "lastRoundValuationUsd": 92000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-30",
+        "roundType": "Series B",
+        "amountRaisedUsd": 15800000000,
+        "valuationUsd": 92000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.allblogthings.com/2026/10/deepseek-closes-15-8-billion-series-b-at-86-billion-valuation.html",
+        "note": "reported, approximate"
+      },
+      {
+        "date": "2026-06-17",
+        "roundType": "Series A",
+        "amountRaisedUsd": 7400000000,
+        "valuationUsd": 52000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.caixinglobal.com/2026-07-17/deepseek-reaches-52-billion-valuation-in-round-backed-by-tencent-catl-102465358.html",
+        "note": "approximate"
+      }
+    ]
+  },
+  "bluecore-energy": {
+    "clarityName": "Bluecore Energy",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2026-09-08",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-08",
+        "roundType": "Seed",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/09/08/nuclear-startup-bluecore-energy-raises-50m-seed-round-just-two-months-after-launch/"
+      },
+      {
+        "date": "2026-07-21",
+        "roundType": "Pre-Seed",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/07/21/this-uber-alumn-just-raised-a-10m-pre-seed-to-build-portable-nuclear-enegry/"
+      }
+    ]
+  },
+  "komainu": {
+    "clarityName": "Komainu",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2025-01-16",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-01-16",
+        "roundType": "Series B",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/amp/post/334968/komainu-strategic-investment-blockstream-bitcoin"
+      },
+      {
+        "date": "2021-03-09",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.coindesk.com/business/2021/03/09/hedge-fund-manager-alan-howard-leads-25m-raise-for-crypto-custodian-komainu/"
+      }
+    ]
+  },
+  "flapping-airplanes": {
+    "clarityName": "Flapping Airplanes",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-10-21",
+    "lastRoundValuationUsd": 6000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-21",
+        "roundType": "Series A",
+        "amountRaisedUsd": 1000000000,
+        "valuationUsd": 6000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://thenextweb.com/news/flapping-airplanes-1b-6b-valuation",
+        "note": "reported"
+      },
+      {
+        "date": "2026-01-28",
+        "roundType": "Seed",
+        "amountRaisedUsd": 180000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://magica.com/news/flapping-airplanes-billion-series-a-efficiency",
+        "note": "reported"
+      }
+    ]
+  },
+  "hebbia": {
+    "clarityName": "Hebbia",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B Extension",
+    "lastRoundDate": "2026-02-24",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-24",
+        "roundType": "Series B Extension",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.cbinsights.com/company/hebbia/financials"
+      },
+      {
+        "date": "2024-07-09",
+        "roundType": "Series B",
+        "amountRaisedUsd": 130000000,
+        "valuationUsd": 700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/07/09/ai-startup-hebbia-rased-130m-at-a-700m-valuation-on-13-million-of-profitable-revenue",
+        "note": "approximate"
+      },
+      {
+        "date": "2022-09-27",
+        "roundType": "Series A",
+        "amountRaisedUsd": 30000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://hebbia.com/blog/hebbia-raises-usd30-million-led-by-index-ventures-to-launch-the-future-of",
+        "note": "reported"
+      }
+    ]
+  },
+  "dyna-robotics": {
+    "clarityName": "Dyna Robotics",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2025-09-15",
+    "lastRoundValuationUsd": 600000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-09-15",
+        "roundType": "Series A",
+        "amountRaisedUsd": 120000000,
+        "valuationUsd": 600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.bloomberglaw.com/private-equity/dyna-robotics-raises-120-million-in-funding-from-nvidia-amazon"
+      },
+      {
+        "date": "2025-03-25",
+        "roundType": "Seed",
+        "amountRaisedUsd": 23500000,
+        "valuationUsd": 100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2025/03/25/exclusive-instacart-smart-cart-startup-350m-google-deepmind-low-cost-robots/",
+        "note": "approximate"
+      }
+    ]
+  },
+  "standard-bots": {
+    "clarityName": "Standard Bots",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-06-09",
+    "lastRoundValuationUsd": 1000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-09",
+        "roundType": "Series C",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots"
+      },
+      {
+        "date": "2024-07-12",
+        "roundType": "Series B",
+        "amountRaisedUsd": 39000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2024-07-12/general-catalyst-amazon-bet-63-million-on-ai-robotics-startup"
+      }
+    ]
+  },
+  "reflect-orbital": {
+    "clarityName": "Reflect Orbital",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed",
+    "lastRoundDate": "2026-11-10",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-10",
+        "roundType": "Undisclosed",
+        "amountRaisedUsd": 73500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.descubre.vc/en/news/reflect-orbital-raises-73-5m-in-new-funding-2026-11-10?format=md",
+        "note": "reported"
+      },
+      {
+        "date": "2025-05-14",
+        "roundType": "Series A",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://spacemart.com/reflect-orbital-raises-20-million-in-series-a-funding-to-advance-satellite-constellation-999/"
+      },
+      {
+        "date": "2024-09-24",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/09/24/sequoias-first-space-investment-since-spacex-is-sunlight-seller-reflect-orbital"
+      }
+    ]
+  },
+  "terranova": {
+    "clarityName": "Terranova",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2025-11-07",
+    "lastRoundValuationUsd": 25100000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-11-07",
+        "roundType": "Seed",
+        "amountRaisedUsd": 7000000,
+        "valuationUsd": 25100000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/11/07/one-founders-plan-to-save-his-city-san-rafael-with-terraforming-robots/"
+      }
+    ]
+  },
+  "space-markets": {
+    "clarityName": "Space Markets",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2026-05-28",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-28",
+        "roundType": "Seed",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://payloadspace.com/space-markets-emerges-from-stealth-with-coinbase-ventures-investment/"
+      }
+    ]
+  },
+  "firestorm-labs": {
+    "clarityName": "Firestorm Labs",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-04-29",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-04-29",
+        "roundType": "Series B",
+        "amountRaisedUsd": 82000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/04/29/firestorm-labs-raises-82m-to-take-drone-factories-into-the-field/"
+      },
+      {
+        "date": "2025-07-16",
+        "roundType": "Series A",
+        "amountRaisedUsd": 47000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://washingtontechnology.com/companies/2025/07/firestorm-labs-fetches-47m-series-capital/406766/"
+      },
+      {
+        "date": "2024-04-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 12500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://washingtontechnology.com/companies/2025/07/firestorm-labs-fetches-47m-series-capital/406766/",
+        "note": "approximate"
+      }
+    ]
+  },
+  "betr": {
+    "clarityName": "Betr",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed",
+    "lastRoundDate": "2024-03-06",
+    "lastRoundValuationUsd": 375000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-03-06",
+        "roundType": "Undisclosed",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": 375000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.casino.org/news/betr-raises-15m-lifting-valuation-375-million/"
+      },
+      {
+        "date": "2023-06-27",
+        "roundType": "Series A2",
+        "amountRaisedUsd": 35000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://prnewswire.com/news-releases/betr-raises-35m-in-series-a2-at-300m-pre-money-valuation-301864650.html"
+      },
+      {
+        "date": "2022-08-08",
+        "roundType": "Series A",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://refreshmiami.com/news/jake-pauls-micro-betting-app-betr-raises-50m-series-a/"
+      }
+    ]
+  },
+  "odeko": {
+    "clarityName": "Odeko",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2025-03-04",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-03-04",
+        "roundType": "Series E",
+        "amountRaisedUsd": 96000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dailycoffeenews.com/2025/03/06/coffee-shop-software-provider-odeko-nears-300-million-in-funding"
+      },
+      {
+        "date": "2023-04-18",
+        "roundType": "Series D",
+        "amountRaisedUsd": 53000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2023/04/18/b-capital-odeko-restaurant-tech/"
+      },
+      {
+        "date": "2022-01-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 77000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2023/04/18/b-capital-odeko-restaurant-tech/",
+        "note": "reported"
+      }
+    ]
+  },
+  "hubble-network": {
+    "clarityName": "Hubble Network",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-09-23",
+    "lastRoundValuationUsd": 1600000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-23",
+        "roundType": "Series C",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/09/23/hubble-network-raises-200m-to-bring-global-coverage-to-all-bluetooth-le-devices/"
+      },
+      {
+        "date": "2025-09-24",
+        "roundType": "Series B",
+        "amountRaisedUsd": 70000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://seraphim.vc/news/hubble-network-raises-70m-bluetooth-satellite-funding/"
+      },
+      {
+        "date": "2023-05-31",
+        "roundType": "Series A",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2023/05/31/hubble-network-is-building-out-a-space-based-bluetooth-network-to-connect-over-billion-devices/amp/"
+      }
+    ]
+  },
+  "playr1": {
+    "clarityName": "PLAYR1",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Debt Offering",
+    "lastRoundDate": "2026-09-17",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-17",
+        "roundType": "Debt Offering",
+        "amountRaisedUsd": 1000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.formds.com/issuers/playr1-inc"
+      }
+    ]
+  },
+  "mach-industries": {
+    "clarityName": "Mach Industries",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C Extension",
+    "lastRoundDate": "2026-09-10",
+    "lastRoundValuationUsd": 3700000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-10",
+        "roundType": "Series C Extension",
+        "amountRaisedUsd": 600000000,
+        "valuationUsd": 3700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/09/10/defense-tech-mach-industries-doubles-valuation-to-3-7b-in-3-months/"
+      },
+      {
+        "date": "2026-06-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 1800000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/06/01/defense-tech-darling-mach-industries-hits-1-8b-valuation-a-4x-jump-in-a-year/"
+      },
+      {
+        "date": "2025-06-17",
+        "roundType": "Series B",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 470000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/06/17/two-year-old-defense-tech-mach-industries-confirms-100m-raise-led-by-khosla-bedrock"
+      },
+      {
+        "date": "2023-10-04",
+        "roundType": "Series A",
+        "amountRaisedUsd": 79000000,
+        "valuationUsd": 335000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2023/10/04/defense-startup-mach-industries-closes-79m-series-a-at-335m-valuation"
+      },
+      {
+        "date": "2023-06-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 5700000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/06/17/two-year-old-defense-tech-mach-industries-confirms-100m-raise-led-by-khosla-bedrock"
+      }
+    ]
+  },
+  "langchain": {
+    "clarityName": "LangChain",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-11-13",
+    "lastRoundValuationUsd": 3000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-13",
+        "roundType": "Series C",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith"
+      },
+      {
+        "date": "2025-10-20",
+        "roundType": "Series B",
+        "amountRaisedUsd": 125000000,
+        "valuationUsd": 1250000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2025/10/20/exclusive-early-ai-darling-langchain-is-now-a-unicorn-with-a-fresh-125-million-in-funding/"
+      },
+      {
+        "date": "2024-02-15",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": 200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2025/10/20/exclusive-early-ai-darling-langchain-is-now-a-unicorn-with-a-fresh-125-million-in-funding/"
+      },
+      {
+        "date": "2023-04-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2025/10/20/exclusive-early-ai-darling-langchain-is-now-a-unicorn-with-a-fresh-125-million-in-funding/"
+      }
+    ]
+  },
+  "generalist-ai": {
+    "clarityName": "Generalist AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B Extension",
+    "lastRoundDate": "2026-08-25",
+    "lastRoundValuationUsd": 3000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-25",
+        "roundType": "Series B Extension",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/",
+        "note": "reported, approximate"
+      },
+      {
+        "date": "2026-06-04",
+        "roundType": "Series B",
+        "amountRaisedUsd": 400000000,
+        "valuationUsd": 2000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/06/04/generalist-ai-raises-400m-2b-valuation-build-general-intelligence-real-world/"
+      },
+      {
+        "date": "2025-03-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 128000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/companies/generalist-ai/",
+        "note": "reported"
+      }
+    ]
+  },
+  "allica-bank": {
+    "clarityName": "Allica Bank",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series D",
+    "lastRoundDate": "2026-02-25",
+    "lastRoundValuationUsd": 1200000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-25",
+        "roundType": "Series D",
+        "amountRaisedUsd": 155000000,
+        "valuationUsd": 1200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/126124-allica-bank-raises-155m-to-become-uks-latest-fintech-unicorn/",
+        "note": "approximate"
+      },
+      {
+        "date": "2022-12-05",
+        "roundType": "Series C",
+        "amountRaisedUsd": 122000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.allica.bank/press-releases/allica-bank-raises-100m-series-c-in-funding-round-led-by-tcv",
+        "note": "approximate"
+      },
+      {
+        "date": "2021-11-24",
+        "roundType": "Series B",
+        "amountRaisedUsd": 147000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.allica.bank/press-releases/allica-bank-signs-110m-series-b-funding-round",
+        "note": "approximate"
+      }
+    ]
+  },
+  "arc": {
+    "clarityName": "Arc",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Token Presale",
+    "lastRoundDate": "2026-05-11",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-11",
+        "roundType": "Token Presale",
+        "amountRaisedUsd": 222000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://cointelegraph.com/news/circle-raise-222-million-arc-token-presale-3-billion"
+      }
+    ]
+  },
+  "lumilens": {
+    "clarityName": "Lumilens",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-08-06",
+    "lastRoundValuationUsd": 5510000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-06",
+        "roundType": "Series C",
+        "amountRaisedUsd": 700000000,
+        "valuationUsd": 5510000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/08/06/optical-networking-startup-lumilens-launches-900m-funding/"
+      },
+      {
+        "date": "2025-10-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 107000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/companies/lumilens/",
+        "note": "reported"
+      }
+    ]
+  },
+  "yangtze-memory-technologies": {
+    "clarityName": "Yangtze Memory Technologies",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Parent Company Funding Round",
+    "lastRoundDate": "2025-04-27",
+    "lastRoundValuationUsd": 22300000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-04-27",
+        "roundType": "Parent Company Funding Round",
+        "amountRaisedUsd": 1300000000,
+        "valuationUsd": 22300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tmtpost.com/7549758.html",
+        "note": "approximate"
+      }
+    ]
+  },
+  "grafana-labs": {
+    "clarityName": "Grafana Labs",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2026-03-01",
+    "lastRoundValuationUsd": 9000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-03-01",
+        "roundType": "Series E",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 9000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/grafana-labs",
+        "note": "reported"
+      },
+      {
+        "date": "2024-08-21",
+        "roundType": "Series D Extension (primary and secondary)",
+        "amountRaisedUsd": 270000000,
+        "valuationUsd": 6000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://grafana.com/press/2024/grafana-labs-soars-past-250m-arr-and-5000-customers-completes-270m-primary-and-secondary-transaction-and-named-a-leader-in-the-gartner-magic-quadrant-for-observability-platforms/"
+      },
+      {
+        "date": "2022-04-06",
+        "roundType": "Series D",
+        "amountRaisedUsd": 240000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2022/04/06/grafana-labs-raises-240m-series-d"
+      },
+      {
+        "date": "2021-08-24",
+        "roundType": "Series C",
+        "amountRaisedUsd": 220000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://grafana.com/press/2021/grafana-labs-raises-220m-to-accelerate-global-adoption-and-development-of-open-source-visualization-and-observability-platform/"
+      },
+      {
+        "date": "2020-08-17",
+        "roundType": "Series B",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://grafana.com/press/2020/08/17/grafana-labs-raises-50-million-to-accelerate-rd-investments-in-open-source-logs-metrics-and-composable-observability/"
+      },
+      {
+        "date": "2019-10-24",
+        "roundType": "Series A",
+        "amountRaisedUsd": 24000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://grafana.com/press/2019/10/24/grafana-labs-closes-series-a/"
+      }
+    ]
+  },
+  "cato-networks": {
+    "clarityName": "Cato Networks",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series G Extension",
+    "lastRoundDate": "2025-09-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-09-01",
+        "roundType": "Series G Extension",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://sacra.com/c/cato-networks"
+      },
+      {
+        "date": "2025-06-30",
+        "roundType": "Series G",
+        "amountRaisedUsd": 359000000,
+        "valuationUsd": 4800000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-1001514443"
+      },
+      {
+        "date": "2023-09-19",
+        "roundType": "Equity Round",
+        "amountRaisedUsd": 238000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-1001458185"
+      },
+      {
+        "date": "2021-10-19",
+        "roundType": "Series F",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 2500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-1001387843"
+      },
+      {
+        "date": "2020-11-17",
+        "roundType": "Series E",
+        "amountRaisedUsd": 130000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2020/11/17/cato-network-snags-130m-series-e-on-1b-valuation-as-cloud-wide-area-networking-thrives"
+      },
+      {
+        "date": "2020-04-07",
+        "roundType": "Series D",
+        "amountRaisedUsd": 77000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-1001324933"
+      }
+    ]
+  },
+  "republic": {
+    "clarityName": "Republic",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2021-10-19",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-10-19",
+        "roundType": "Series B",
+        "amountRaisedUsd": 150000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://finance.yahoo.com/news/republic-closes-150m-series-b-193226327.html"
+      },
+      {
+        "date": "2021-03-17",
+        "roundType": "Series A",
+        "amountRaisedUsd": 36000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2021/03/18/investment-platform-startup-republic-raises-36m-expand-ability-investors-exit-early/"
+      }
+    ]
+  },
+  "humanoid": {
+    "clarityName": "Humanoid",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-07-21",
+    "lastRoundValuationUsd": 1350000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-07-21",
+        "roundType": "Series A",
+        "amountRaisedUsd": 152000000,
+        "valuationUsd": 1350000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tech.eu/2026/07/21/uk-robotics-startup-humanoid-hits-135b-valuation-with-152m-series-a/"
+      }
+    ]
+  },
+  "tensorwave": {
+    "clarityName": "TensorWave",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-06-10",
+    "lastRoundValuationUsd": 1550000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-10",
+        "roundType": "Series B",
+        "amountRaisedUsd": 350000000,
+        "valuationUsd": 1550000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tensorwave.com/blog/tensorwave-raises-350-million-series-b-at-1-55b-valuation-to-expand-global-amd-powered-ai-infrastructure"
+      },
+      {
+        "date": "2025-05-14",
+        "roundType": "Series A",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://finance.yahoo.com/news/tensorwave-secures-100-million-series-110000004.html"
+      },
+      {
+        "date": "2024-10-08",
+        "roundType": "SAFE",
+        "amountRaisedUsd": 43000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.datacenterdynamics.com/en/news/ai-gpu-cloud-platform-tensorwave-closes-43m-funding-round"
+      }
+    ]
+  },
+  "signifyd": {
+    "clarityName": "Signifyd",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2021-04-15",
+    "lastRoundValuationUsd": 1340000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-04-15",
+        "roundType": "Series E",
+        "amountRaisedUsd": 205000000,
+        "valuationUsd": 1340000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.signifyd.com/?p=17391"
+      },
+      {
+        "date": "2018-05-29",
+        "roundType": "Series D",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.signifyd.com/blog/100-million-series-d-funding/"
+      },
+      {
+        "date": "2017-05-04",
+        "roundType": "Series C",
+        "amountRaisedUsd": 56000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2017/05/04/signifyd-raises-56-million-for-e-commerce-fraud-protection/amp/"
+      }
+    ]
+  },
+  "core-automation": {
+    "clarityName": "Core Automation",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed Equity Round",
+    "lastRoundDate": "2026-07-30",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-07-30",
+        "roundType": "Undisclosed Equity Round",
+        "amountRaisedUsd": 432125053,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://sacra.com/c/core-automation",
+        "note": "reported"
+      },
+      {
+        "date": "2026-04-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/135167-core-automation-eyes-300m-500m-raise-at-4b-valuation-six-weeks-after-lau/",
+        "note": "reported"
+      }
+    ]
+  },
+  "zainar": {
+    "clarityName": "ZaiNar",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A2",
+    "lastRoundDate": "2026-12-10",
+    "lastRoundValuationUsd": 3500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-12-10",
+        "roundType": "Series A2",
+        "amountRaisedUsd": 190000000,
+        "valuationUsd": 3500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://sacra.com/c/zainar/"
+      },
+      {
+        "date": "2026-02-19",
+        "roundType": "Undisclosed Round",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.pymnts.com/?p=3496656"
+      }
+    ]
+  },
+  "rainmaker": {
+    "clarityName": "Rainmaker",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-09-21",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-21",
+        "roundType": "Series B",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://runtimewire.com/article/rainmaker-raises-100m-series-b-drone-cloud-seeding"
+      },
+      {
+        "date": "2025-05-05",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dot.la/losangeles-startup-rainmaker-secures-25million-2671924648.html"
+      },
+      {
+        "date": "2024-05-07",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6300000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2024/05/07/cloud-seeding-startup-rainmaker-raises-6-million/"
+      }
+    ]
+  },
+  "tevel-aerobotics": {
+    "clarityName": "Tevel Aerobotics",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-03-26",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-03-26",
+        "roundType": "Series C",
+        "amountRaisedUsd": 18000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.fruitnet.com/eurofruit/tevel-secures-funding-for-flying-robot-harvesters/271009.article"
+      },
+      {
+        "date": "2020-10-01",
+        "roundType": "Undisclosed Round",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://agfundernews.com/tevel-flying-fruit-bots-raise-20m-from-kubota-forbon-agfunder.html",
+        "note": "approximate"
+      }
+    ]
+  },
+  "atomarine": {
+    "clarityName": "Atomarine",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2026-11-11",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-11",
+        "roundType": "Seed",
+        "amountRaisedUsd": 19000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://bebeez.eu/2026/11/11/atomarine-raises-19m-for-nuclear-powered-floating-data-centers/"
+      }
+    ]
+  },
+  "sesame-ai": {
+    "clarityName": "Sesame AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2025-10-21",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-10-21",
+        "roundType": "Series B",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=3060397"
+      },
+      {
+        "date": "2025-02-27",
+        "roundType": "Series A",
+        "amountRaisedUsd": 47500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://research.contrary.com/company/sesame-ai"
+      }
+    ]
+  },
+  "american-terawatt": {
+    "clarityName": "American Terawatt",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed Equity Round",
+    "lastRoundDate": "2026-05-27",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-27",
+        "roundType": "Undisclosed Equity Round",
+        "amountRaisedUsd": 52564341,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://formds.com/issuers/american-terawatt-inc"
+      }
+    ]
+  },
+  "snorkel-ai": {
+    "clarityName": "Snorkel AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2026-09-22",
+    "lastRoundValuationUsd": 3500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-22",
+        "roundType": "Series E",
+        "amountRaisedUsd": 350000000,
+        "valuationUsd": 3500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.snorkel.ai/blog/snorkel-ai-raises-350m-to-scale-the-data-factory"
+      },
+      {
+        "date": "2025-05-29",
+        "roundType": "Series D",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 1300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.silicon.co.uk/press-release/snorkel-ai-announces-100-million-series-d-and-expanded-platform-to-power-next-phase-of-ai-with-expert-data"
+      },
+      {
+        "date": "2021-08-09",
+        "roundType": "Series C",
+        "amountRaisedUsd": 85000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://finance.yahoo.com/news/snorkel-ai-raises-85-million-140000098.html"
+      }
+    ]
+  },
+  "etched": {
+    "clarityName": "Etched",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series D",
+    "lastRoundDate": "2026-08-18",
+    "lastRoundValuationUsd": 21000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-18",
+        "roundType": "Series D",
+        "amountRaisedUsd": 700000000,
+        "valuationUsd": 21000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/"
+      },
+      {
+        "date": "2026-07-23",
+        "roundType": "Series C",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 10300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/",
+        "note": "reported"
+      },
+      {
+        "date": "2026-01-13",
+        "roundType": "Series B",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/?p=727691"
+      },
+      {
+        "date": "2025-04-01",
+        "roundType": "Undisclosed round",
+        "amountRaisedUsd": 85000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/etched/",
+        "note": "reported"
+      },
+      {
+        "date": "2024-06-25",
+        "roundType": "Series A",
+        "amountRaisedUsd": 120000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/06/25/etched-is-building-an-ai-chip-that-only-runs-transformer-models/"
+      },
+      {
+        "date": "2023-03-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 5400000,
+        "valuationUsd": 34000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2024/06/25/transformer-model-chipmaker-etched-ai-raises-120m-challenge-nvidias-market-dominance/"
+      }
+    ]
+  },
+  "thinking-machines-lab": {
+    "clarityName": "Thinking Machines Lab",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2025-07-15",
+    "lastRoundValuationUsd": 12000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-07-15",
+        "roundType": "Seed",
+        "amountRaisedUsd": 2000000000,
+        "valuationUsd": 12000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/"
+      }
+    ]
+  },
+  "spacex": {
+    "clarityName": "SpaceX",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "IPO",
+    "lastRoundDate": "2026-06-12",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-12",
+        "roundType": "IPO",
+        "amountRaisedUsd": 75000000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.npr.org/2026/06/12/nx-s1-5855004/stock-ai-spacex-ipo-elon-musk",
+        "note": "approximate"
+      },
+      {
+        "date": "2025-12-12",
+        "roundType": "Tender offer",
+        "amountRaisedUsd": null,
+        "valuationUsd": 800000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2025/12/13/spacex-ipo-plan-2026-secondary-offering-insider-share-sale-800-billion-valuation/",
+        "note": "approximate"
+      },
+      {
+        "date": "2025-07-15",
+        "roundType": "Tender offer",
+        "amountRaisedUsd": null,
+        "valuationUsd": 400000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.spokesman.com/stories/2025/jul/15/spacex-plans-share-sale-that-would-value-company-a"
+      },
+      {
+        "date": "2024-12-11",
+        "roundType": "Tender offer",
+        "amountRaisedUsd": 1250000000,
+        "valuationUsd": 350000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.nbcnewyork.com/news/business/money-report/spacex-valuation-surges-to-350-billion-as-company-buys-back-stock/6060508/"
+      },
+      {
+        "date": "2023-01-03",
+        "roundType": "Undisclosed round",
+        "amountRaisedUsd": 750000000,
+        "valuationUsd": 137000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.foxbusiness.com/markets/spacex-raises-750-million-funding-valuation-137-billion-report",
+        "note": "reported"
+      },
+      {
+        "date": "2022-05-01",
+        "roundType": "Undisclosed round",
+        "amountRaisedUsd": 1700000000,
+        "valuationUsd": 127000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.foxbusiness.com/markets/spacex-raises-750-million-funding-valuation-137-billion-report"
+      }
+    ]
+  },
+  "ricursive-intelligence": {
+    "clarityName": "Ricursive Intelligence",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-01-26",
+    "lastRoundValuationUsd": 4000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-01-26",
+        "roundType": "Series A",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 4000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.lw.com/en/news/2026/01/latham-watkins-advises-ricursive-intelligence-in-series-a-funding-round"
+      },
+      {
+        "date": "2025-12-02",
+        "roundType": "Seed",
+        "amountRaisedUsd": 35000000,
+        "valuationUsd": 750000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/?p=93065",
+        "note": "reported"
+      }
+    ]
+  },
+  "aalo-atomics": {
+    "clarityName": "Aalo Atomics",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2025-08-19",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-08-19",
+        "roundType": "Series B",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/08/19/aalo-atomics-raises-100m-to-build-a-microreactor-and-data-center-together"
+      },
+      {
+        "date": "2024-08-14",
+        "roundType": "Series A",
+        "amountRaisedUsd": 27000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.aalo.com/post/aalo-atomics-raises-27m-series-a"
+      },
+      {
+        "date": "2023-04-11",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6260000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://aalo.com/post/aalo-atomics-raises-6-26m-seed-round"
+      }
+    ]
+  },
+  "bitwise-asset-management": {
+    "clarityName": "Bitwise Asset Management",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed round",
+    "lastRoundDate": "2025-02-25",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-02-25",
+        "roundType": "Undisclosed round",
+        "amountRaisedUsd": 70000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://bitwiseinvestments.com/newsroom/bitwise-announces-new-70m-backing"
+      },
+      {
+        "date": "2021-06-15",
+        "roundType": "Series B",
+        "amountRaisedUsd": 70000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.investmentnews.com/mutual-funds/crypto-fund-manager-completes-70m-series-b-funding/207767"
+      },
+      {
+        "date": "2017-12-12",
+        "roundType": "Seed",
+        "amountRaisedUsd": 4000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://prnewswire.com/news-releases/cryptocurrency-index-fund-manager-bitwise-raises-4m-in-seed-round-300570416.html"
+      }
+    ]
+  },
+  "weka": {
+    "clarityName": "WEKA",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2024-05-15",
+    "lastRoundValuationUsd": 1600000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-05-15",
+        "roundType": "Series E",
+        "amountRaisedUsd": 140000000,
+        "valuationUsd": 1600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.weka.io/news/weka-nets-140m-in-series-e-funding-at-1-6b-valuation"
+      },
+      {
+        "date": "2022-11-15",
+        "roundType": "Series D",
+        "amountRaisedUsd": 135000000,
+        "valuationUsd": 750000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2442715"
+      },
+      {
+        "date": "2022-01-04",
+        "roundType": "Undisclosed round",
+        "amountRaisedUsd": 73000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.weka.io/news/weka-increases-funding-to-140-million"
+      },
+      {
+        "date": "2019-05-14",
+        "roundType": "Series C",
+        "amountRaisedUsd": 31700000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.weka.io/news/wekaio-raises-31-7-million-in-series-c-funding"
+      },
+      {
+        "date": "2016-06-07",
+        "roundType": "Series B",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/weka/",
+        "note": "reported"
+      }
+    ]
+  },
+  "omaze": {
+    "clarityName": "Omaze",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2021-09-16",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-09-16",
+        "roundType": "Series C",
+        "amountRaisedUsd": 85000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://labusinessjournal.com/technology/omaze-raises-85-million-fundraising-platform/"
+      },
+      {
+        "date": "2020-08-13",
+        "roundType": "Series B",
+        "amountRaisedUsd": 30000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/news/omaze-lands-30m-series-b-toward-goal-of-raising-1b-for-charities"
+      },
+      {
+        "date": "2015-07-15",
+        "roundType": "Series A",
+        "amountRaisedUsd": 9000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2015/07/15/omaze-the-democratized-fundraising-platform-picks-up-9-million-in-series-a"
+      }
+    ]
+  },
+  "matx": {
+    "clarityName": "MatX",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-02-24",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-24",
+        "roundType": "Series B",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/02/24/nvidia-challenger-ai-chip-startup-matx-raised-500m/",
+        "note": "reported"
+      },
+      {
+        "date": "2024-11-22",
+        "roundType": "Series A",
+        "amountRaisedUsd": 95000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/matx/",
+        "note": "reported"
+      },
+      {
+        "date": "2023-12-04",
+        "roundType": "Seed",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/matx/"
+      }
+    ]
+  },
+  "podium": {
+    "clarityName": "Podium",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series D",
+    "lastRoundDate": "2021-11-15",
+    "lastRoundValuationUsd": 3000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-11-15",
+        "roundType": "Series D",
+        "amountRaisedUsd": 201000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/11/15/utahs-podium-raises-pre-ipo-round-boosting-its-valuation-to-3-billion"
+      },
+      {
+        "date": "2020-04-07",
+        "roundType": "Series C",
+        "amountRaisedUsd": 125000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2020/04/07/utahs-podium-raises-125m-series-c-led-by-yc-after-reaching-100m-arr",
+        "note": "approximate"
+      },
+      {
+        "date": "2018-06-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 60000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/startups/utahs-podium-raises-125m-series-c/"
+      },
+      {
+        "date": "2017-05-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 32000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/startups/utahs-podium-raises-125m-series-c/"
+      }
+    ]
+  },
+  "drivenets": {
+    "clarityName": "DriveNets",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series D",
+    "lastRoundDate": "2026-06-01",
+    "lastRoundValuationUsd": 8500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 410000000,
+        "valuationUsd": 8500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-1001544564",
+        "note": "reported"
+      },
+      {
+        "date": "2022-08-17",
+        "roundType": "Series C",
+        "amountRaisedUsd": 262000000,
+        "valuationUsd": 2500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.calcalistech.com/ctechnews/article/by788nca9",
+        "note": "reported"
+      },
+      {
+        "date": "2021-01-27",
+        "roundType": "Series B",
+        "amountRaisedUsd": 208000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/01/27/drivenets-nabs-208m-at-a-1b-valuation-for-its-cloud-based-alternative-to-network-routers/"
+      },
+      {
+        "date": "2019-02-14",
+        "roundType": "Series A",
+        "amountRaisedUsd": 110000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=1783782"
+      }
+    ]
+  },
+  "notion": {
+    "clarityName": "Notion",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Tender offer",
+    "lastRoundDate": "2026-01-26",
+    "lastRoundValuationUsd": 11000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-01-26",
+        "roundType": "Tender offer",
+        "amountRaisedUsd": 270000000,
+        "valuationUsd": 11000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://notion.com/blog/gic-sequoia-index-purchase-notion-shares",
+        "note": "approximate"
+      },
+      {
+        "date": "2021-10-08",
+        "roundType": "Series C",
+        "amountRaisedUsd": 275000000,
+        "valuationUsd": 10000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2021/10/08/productivity-startup-notion-valued-10b-latest-275m-funding-round"
+      },
+      {
+        "date": "2020-04-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": 2000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://sacra.com/c/notion/"
+      }
+    ]
+  },
+  "general-intuition": {
+    "clarityName": "General Intuition",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Undisclosed round",
+    "lastRoundDate": "2026-09-29",
+    "lastRoundValuationUsd": 6200000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-29",
+        "roundType": "Undisclosed round",
+        "amountRaisedUsd": 220000000,
+        "valuationUsd": 6200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/?p=848784"
+      },
+      {
+        "date": "2026-06-25",
+        "roundType": "Series A",
+        "amountRaisedUsd": 320000000,
+        "valuationUsd": 2300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/136129-general-intuition-raises-320m-series-a-at-2-3b-valuation/"
+      },
+      {
+        "date": "2025-10-16",
+        "roundType": "Seed",
+        "amountRaisedUsd": 133700000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2025/10/16/spatial-temporal-reasoning-startup-general-intuition-closes-133-7m-investment/"
+      }
+    ]
+  },
+  "socure": {
+    "clarityName": "Socure",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Growth investment",
+    "lastRoundDate": "2026-08-27",
+    "lastRoundValuationUsd": 5200000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-27",
+        "roundType": "Growth investment",
+        "amountRaisedUsd": 156000000,
+        "valuationUsd": 5200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/08/27/socure-raises-156m-at-5-2b-valuation-and-acquires-ai-startup-fravity/"
+      },
+      {
+        "date": "2021-11-09",
+        "roundType": "Series E",
+        "amountRaisedUsd": 450000000,
+        "valuationUsd": 4500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2230878"
+      },
+      {
+        "date": "2021-03-16",
+        "roundType": "Series D",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 1300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2230878"
+      },
+      {
+        "date": "2020-08-25",
+        "roundType": "Series C-1",
+        "amountRaisedUsd": 35000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/socure/",
+        "note": "reported"
+      },
+      {
+        "date": "2019-02-28",
+        "roundType": "Series C",
+        "amountRaisedUsd": 30000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/socure/",
+        "note": "reported"
+      },
+      {
+        "date": "2017-08-09",
+        "roundType": "Series B",
+        "amountRaisedUsd": 13900000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/socure/",
+        "note": "reported"
+      },
+      {
+        "date": "2016-12-13",
+        "roundType": "Series A-1",
+        "amountRaisedUsd": 13000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/socure/",
+        "note": "reported"
+      },
+      {
+        "date": "2014-10-28",
+        "roundType": "Series A",
+        "amountRaisedUsd": 2500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/socure/",
+        "note": "reported"
+      }
+    ]
+  },
+  "cesiumastro": {
+    "clarityName": "CesiumAstro",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-02-02",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-02",
+        "roundType": "Series C",
+        "amountRaisedUsd": 270000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://cesiumastro.com/press-release/cesiumastro-closes-470m-series-c",
+        "note": "reported"
+      },
+      {
+        "date": "2024-06-18",
+        "roundType": "Series B+",
+        "amountRaisedUsd": 65000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://spacenews.com/?p=444402"
+      },
+      {
+        "date": "2022-03-02",
+        "roundType": "Series B",
+        "amountRaisedUsd": 60000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20220302005268/en/5158924/CesiumAstro-Secures-60-Million-in-Oversubscribed-Series-B-Funding"
+      },
+      {
+        "date": "2019-03-13",
+        "roundType": "Series A",
+        "amountRaisedUsd": 12400000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://spacenews.com/?p=86776"
+      }
+    ]
+  },
+  "nscale": {
+    "clarityName": "Nscale",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Convertible notes",
+    "lastRoundDate": "2026-09-25",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-25",
+        "roundType": "Convertible notes",
+        "amountRaisedUsd": 3360000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/nscale/",
+        "note": "reported"
+      },
+      {
+        "date": "2026-07-01",
+        "roundType": "Series C-2",
+        "amountRaisedUsd": 32000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/companies/nscale/",
+        "note": "reported"
+      },
+      {
+        "date": "2026-03-09",
+        "roundType": "Series C",
+        "amountRaisedUsd": 2000000000,
+        "valuationUsd": 14600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/03/09/ai-cloud-startup-nscale-raises-2b-funding-14-6b-valuation/"
+      },
+      {
+        "date": "2025-10-01",
+        "roundType": "Pre-Series C SAFE",
+        "amountRaisedUsd": 433000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.uktech.news/ai/ai-hyperscaler-nscale-raises-new-capital-days-after-1bn-round-20251001"
+      },
+      {
+        "date": "2025-09-25",
+        "roundType": "Series B",
+        "amountRaisedUsd": 1100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://thenextweb.com/news/nscale-raises-2bn-series-c-at-14-6bn-valuation"
+      },
+      {
+        "date": "2024-12-10",
+        "roundType": "Series A",
+        "amountRaisedUsd": 155000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.verdict.co.uk/nscale-155m-ai-data/",
+        "note": "reported, approximate"
+      }
+    ]
+  },
+  "plata": {
+    "clarityName": "Plata",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-04-15",
+    "lastRoundValuationUsd": 5000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-04-15",
+        "roundType": "Series C",
+        "amountRaisedUsd": 405000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.themoscowtimes.com/2026/04/16/tinkov-founded-fintech-plata-hits-5bln-valuation-after-405m-funding-round-a92520"
+      },
+      {
+        "date": "2025-10-16",
+        "roundType": "Series B",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 3100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://ffnews.com/newsarticle/funding/plata-doubles-its-valuation-to-3-1-billion-following-a-250-million-equity-round/"
+      },
+      {
+        "date": "2025-03-11",
+        "roundType": "Series A",
+        "amountRaisedUsd": 160000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latamlist.com/plata-becomes-mexicos-newest-unicorn-with-160m-series-a"
+      }
+    ]
+  },
+  "atomic-industries": {
+    "clarityName": "Atomic Industries",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2025-09-23",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-09-23",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://pulse2.com/atomic-industries-25-million-secured-to-advance-ai-based-manufacturing/amp/"
+      },
+      {
+        "date": "2023-12-04",
+        "roundType": "Seed",
+        "amountRaisedUsd": 17000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2023/12/04/atomic-industries-closes-17m-seed-to-exascale-americas-industrial-base"
+      },
+      {
+        "date": "2022-04-05",
+        "roundType": "Pre-seed",
+        "amountRaisedUsd": 3200000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2022/04/05/atomic-industries-pre-seed-funding/"
+      }
+    ]
+  },
+  "terran-biosciences": {
+    "clarityName": "Terran Biosciences",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2024-02-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-02-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.caplight.com/company/terranbiosciences",
+        "note": "reported"
+      }
+    ]
+  },
+  "unix-ai": {
+    "clarityName": "UniX AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Pre-A",
+    "lastRoundDate": "2026-11-09",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-09",
+        "roundType": "Pre-A",
+        "amountRaisedUsd": 75100000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/170748-unix-ai-raises-75-1m-pre-a-as-its-own-customer-greenland-takes-stake/"
+      },
+      {
+        "date": "2026-08-01",
+        "roundType": "Pre-A+",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://pitchhub.36kr.com/project/3313808743707911",
+        "note": "approximate"
+      },
+      {
+        "date": "2026-03-02",
+        "roundType": "Pre-A",
+        "amountRaisedUsd": 43000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://finance.eastmoney.com/a/202603023658321415.html",
+        "note": "approximate"
+      },
+      {
+        "date": "2025-12-05",
+        "roundType": "Angel+++",
+        "amountRaisedUsd": 42000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.stcn.com/article/detail/3527600.html",
+        "note": "approximate"
+      },
+      {
+        "date": "2025-09-01",
+        "roundType": "Angel++",
+        "amountRaisedUsd": 14000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://pitchhub.36kr.com/project/3313808743707911",
+        "note": "approximate"
+      },
+      {
+        "date": "2025-05-01",
+        "roundType": "Angel and Angel+",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://finance.sina.cn/2025-08-04/detail-infiucqm2281048.d.html",
+        "note": "approximate"
+      }
+    ]
+  },
+  "tradingview": {
+    "clarityName": "TradingView",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2021-10-14",
+    "lastRoundValuationUsd": 3000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-10-14",
+        "roundType": "Series C",
+        "amountRaisedUsd": 298000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://cointelegraph.com/news/tradingview-completes-new-funding-round-with-3b-valuation"
+      },
+      {
+        "date": "2018-05-21",
+        "roundType": "Series B",
+        "amountRaisedUsd": 37000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2018/05/21/cryptocurrency-and-a-stock-market-boom-pushes-tradingview-to-37-million-in-new-funding"
+      }
+    ]
+  },
+  "flutterwave": {
+    "clarityName": "Flutterwave",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Strategic investment",
+    "lastRoundDate": "2026-07-07",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-07-07",
+        "roundType": "Strategic investment",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://weetracker.com/2026/07/07/flutterwave-circle-ventures-investment-usdc-payments-africa/"
+      },
+      {
+        "date": "2026-06-16",
+        "roundType": "Series E",
+        "amountRaisedUsd": null,
+        "valuationUsd": 3200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/134902-ripple-backs-flutterwaves-series-e-at-a-3-2b-valuation/"
+      },
+      {
+        "date": "2022-02-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://businessamlive.com/successful-250m-series-d-funding-pushes-flutterwaves-value-to-3bn/"
+      },
+      {
+        "date": "2021-03-09",
+        "roundType": "Series C",
+        "amountRaisedUsd": 170000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/03/09/african-payments-company-flutterwave-raises-170m-now-valued-at-over-1b/"
+      },
+      {
+        "date": "2020-01-21",
+        "roundType": "Series B",
+        "amountRaisedUsd": 35000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2020/01/21/african-fintech-firm-flutterwave-raises-35m-partners-with-worldpay/"
+      }
+    ]
+  },
+  "blacksmith": {
+    "clarityName": "Blacksmith",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-10-21",
+    "lastRoundValuationUsd": 1000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-21",
+        "roundType": "Series C",
+        "amountRaisedUsd": 66000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/164699-blacksmith-hits-1b-valuation-with-66m-series-c-led-by-sequoia/"
+      },
+      {
+        "date": "2026-08-12",
+        "roundType": "Series B",
+        "amountRaisedUsd": 45000000,
+        "valuationUsd": 550000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=3151847"
+      },
+      {
+        "date": "2025-09-17",
+        "roundType": "Series A",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": 60000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=3151847"
+      },
+      {
+        "date": "2025-05-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 3500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.techcrunch.com/2025/09/17/google-ventures-doubles-down-on-dev-tool-startup-blacksmith-just-4-months-after-its-seed-round/"
+      }
+    ]
+  },
+  "destinus": {
+    "clarityName": "Destinus",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Debt facility",
+    "lastRoundDate": "2025-12-18",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-12-18",
+        "roundType": "Debt facility",
+        "amountRaisedUsd": 58600000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://defence-industry.eu/destinus-secures-e50-million-commerzbank-financing-bringing-total-capital-raised-to-nearly-e400-million/",
+        "note": "approximate"
+      },
+      {
+        "date": "2025-12-18",
+        "roundType": "Convertible notes and shareholder loans",
+        "amountRaisedUsd": 164000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://defence-industry.eu/destinus-secures-e50-million-commerzbank-financing-bringing-total-capital-raised-to-nearly-e400-million/",
+        "note": "approximate"
+      },
+      {
+        "date": "2022-02-08",
+        "roundType": "Seed",
+        "amountRaisedUsd": 29000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2022/02/08/momentus-founder-destinus-hypersonic-plane-29m-funding"
+      }
+    ]
+  },
+  "bytedance": {
+    "clarityName": "ByteDance",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Share Buyback",
+    "lastRoundDate": "2026-11-13",
+    "lastRoundValuationUsd": 400000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-13",
+        "roundType": "Share Buyback",
+        "amountRaisedUsd": null,
+        "valuationUsd": 400000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://investinglive.com/stocks/bytedance-plans-6bn-share-buyback-at-about-400-billion-valuation-up-20-in-a-year/"
+      },
+      {
+        "date": "2025-11-01",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 480000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2025-08-28",
+        "roundType": "Share Buyback",
+        "amountRaisedUsd": null,
+        "valuationUsd": 330000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.dawn.com/news/1937775/tiktok-owner-sets-valuation-at-over-330-billion"
+      },
+      {
+        "date": "2024-11-16",
+        "roundType": "Share Buyback",
+        "amountRaisedUsd": null,
+        "valuationUsd": 300000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/11/16/tiktok-parent-bytedance-reportedly-values-itself-at-300-billion"
+      },
+      {
+        "date": "2023-03-01",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 220000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2020-12-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 2000000000,
+        "valuationUsd": 180000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance",
+        "note": "reported"
+      },
+      {
+        "date": "2018-10-01",
+        "roundType": "Series E",
+        "amountRaisedUsd": 3000000000,
+        "valuationUsd": 75000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2017-08-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 2000000000,
+        "valuationUsd": 20000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2017-04-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 1000000000,
+        "valuationUsd": 11000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2014-06-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2013-09-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": 60000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      },
+      {
+        "date": "2012-07-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 5000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/bytedance"
+      }
+    ]
+  },
+  "canva": {
+    "clarityName": "Canva",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Secondary / Fund Investment",
+    "lastRoundDate": "2026-06-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-01",
+        "roundType": "Secondary / Fund Investment",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2025-08-20",
+        "roundType": "Employee Share Sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": 42000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.bloomberglaw.com/antitrust/canva-begins-share-sale-at-42-billion-valuation-in-road-to-ipo",
+        "note": "approximate"
+      },
+      {
+        "date": "2024-10-01",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": 32000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2024-05-01",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 25000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2024-01-01",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": 1600000000,
+        "valuationUsd": 26000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2023-08-01",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": 150000000,
+        "valuationUsd": 25500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva",
+        "note": "approximate"
+      },
+      {
+        "date": "2021-09-01",
+        "roundType": "Series F",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 40000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2021-04-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 71000000,
+        "valuationUsd": 15000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2020-06-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 60000000,
+        "valuationUsd": 6000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2019-10-01",
+        "roundType": "Series E",
+        "amountRaisedUsd": 85000000,
+        "valuationUsd": 3200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2019-05-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 70000000,
+        "valuationUsd": 2500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2018-01-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2016-09-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": 345000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2015-10-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": 165000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2015-05-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 6000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      },
+      {
+        "date": "2014-07-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 3600000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva",
+        "note": "approximate"
+      },
+      {
+        "date": "2013-03-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 3000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/canva"
+      }
+    ]
+  },
+  "foundation": {
+    "clarityName": "Foundation",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Pre-Seed",
+    "lastRoundDate": "2024-08-22",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-08-22",
+        "roundType": "Pre-Seed",
+        "amountRaisedUsd": 11000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/08/22/founder-of-failed-fintech-synapse-says-hes-raised-11m-for-new-robotics-startup",
+        "note": "reported"
+      }
+    ]
+  },
+  "armada": {
+    "clarityName": "Armada",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-05-19",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-19",
+        "roundType": "Series B",
+        "amountRaisedUsd": 230000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://pulse2.com/armada-230-million-series-b-raised-to-scale-modular-ai-infrastructure-and-u-s-ai-manufacturing/?noamp=mobile"
+      },
+      {
+        "date": "2025-07-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 131000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://research.contrary.com/company/armada"
+      },
+      {
+        "date": "2024-07-11",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2024/07/11/exclusive-armada-lands-40-million-in-funding-round-led-by-microsofts-m12/"
+      },
+      {
+        "date": "2023-12-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 55000000,
+        "valuationUsd": 245000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/armada"
+      },
+      {
+        "date": "2023-02-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 13000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://research.contrary.com/company/armada"
+      }
+    ]
+  },
+  "anaconda": {
+    "clarityName": "Anaconda",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2025-07-31",
+    "lastRoundValuationUsd": 1500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-07-31",
+        "roundType": "Series C",
+        "amountRaisedUsd": 150000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://sacra.com/c/anaconda",
+        "note": "reported"
+      },
+      {
+        "date": "2021-04-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 39000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/anaconda"
+      },
+      {
+        "date": "2018-06-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 5000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/anaconda"
+      },
+      {
+        "date": "2017-07-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/anaconda"
+      },
+      {
+        "date": "2015-07-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 24000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/anaconda"
+      }
+    ]
+  },
+  "qonto": {
+    "clarityName": "Qonto",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Equity Crowdfunding",
+    "lastRoundDate": "2022-04-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2022-04-01",
+        "roundType": "Equity Crowdfunding",
+        "amountRaisedUsd": 5000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/qonto",
+        "note": "approximate"
+      },
+      {
+        "date": "2022-01-10",
+        "roundType": "Series D",
+        "amountRaisedUsd": 552000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2022/01/10/business-banking-startup-qonto-raises-552-million-at-5-billion-valuation",
+        "note": "approximate"
+      },
+      {
+        "date": "2020-01-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 115000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/qonto",
+        "note": "reported, approximate"
+      },
+      {
+        "date": "2018-09-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 23000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/qonto",
+        "note": "approximate"
+      },
+      {
+        "date": "2017-06-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 11000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/qonto",
+        "note": "approximate"
+      },
+      {
+        "date": "2017-01-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 2000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/qonto",
+        "note": "approximate"
+      }
+    ]
+  },
+  "openrouter": {
+    "clarityName": "OpenRouter",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-05-26",
+    "lastRoundValuationUsd": 1300000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-26",
+        "roundType": "Series B",
+        "amountRaisedUsd": 113000000,
+        "valuationUsd": 1300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year"
+      },
+      {
+        "date": "2025-06-25",
+        "roundType": "Series A",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": 547000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year"
+      }
+    ]
+  },
+  "toss": {
+    "clarityName": "Toss",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Secondary Sale",
+    "lastRoundDate": "2025-12-17",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-12-17",
+        "roundType": "Secondary Sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2025-12-17/south-korea-s-toss-app-is-said-to-get-fresh-backing-from-baillie-gifford-gic",
+        "note": "reported"
+      },
+      {
+        "date": "2022-12-19",
+        "roundType": "Series G",
+        "amountRaisedUsd": 405000000,
+        "valuationUsd": 7000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2460653",
+        "note": "approximate"
+      },
+      {
+        "date": "2021-06-01",
+        "roundType": "Pre-Series G",
+        "amountRaisedUsd": 410000000,
+        "valuationUsd": 7400000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2460653",
+        "note": "approximate"
+      },
+      {
+        "date": "2020-08-01",
+        "roundType": "Series F",
+        "amountRaisedUsd": 173000000,
+        "valuationUsd": 2600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      },
+      {
+        "date": "2019-08-01",
+        "roundType": "Series E",
+        "amountRaisedUsd": 64000000,
+        "valuationUsd": 2200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      },
+      {
+        "date": "2018-12-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 80000000,
+        "valuationUsd": 1200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      },
+      {
+        "date": "2018-06-01",
+        "roundType": "Series D (bridge)",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      },
+      {
+        "date": "2017-03-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 48000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      },
+      {
+        "date": "2016-04-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 24000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      },
+      {
+        "date": "2015-07-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 4500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss",
+        "note": "approximate"
+      },
+      {
+        "date": "2014-08-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 1000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/toss"
+      }
+    ]
+  },
+  "quince": {
+    "clarityName": "Quince",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2026-03-11",
+    "lastRoundValuationUsd": 10100000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-03-11",
+        "roundType": "Series E",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 10100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=3101620"
+      },
+      {
+        "date": "2025-07-28",
+        "roundType": "Series D",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 4500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/e-commerce/iconiq-investment-doubles-quince-valuation/",
+        "note": "reported"
+      },
+      {
+        "date": "2025-01-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 120000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/quince"
+      },
+      {
+        "date": "2023-05-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 77000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/quince"
+      },
+      {
+        "date": "2021-11-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/quince"
+      },
+      {
+        "date": "2021-01-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/quince"
+      },
+      {
+        "date": "2019-11-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 4000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/quince"
+      },
+      {
+        "date": "2019-03-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 5000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/quince"
+      }
+    ]
+  },
+  "turbopuffer": {
+    "clarityName": "turbopuffer",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2025-12-19",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-12-19",
+        "roundType": "Seed",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/"
+      }
+    ]
+  },
+  "anchorage-digital": {
+    "clarityName": "Anchorage Digital",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Strategic Investment",
+    "lastRoundDate": "2026-02-05",
+    "lastRoundValuationUsd": 4200000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-05",
+        "roundType": "Strategic Investment",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 4200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://theblock.co/post/388639/tether-deepens-ties-with-anchorage-digital-through-100m-equity-investment-at-4-2b-valuation"
+      },
+      {
+        "date": "2026-02-05",
+        "roundType": "Employee Tender Offer",
+        "amountRaisedUsd": null,
+        "valuationUsd": 4200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://theblock.co/post/388639/tether-deepens-ties-with-anchorage-digital-through-100m-equity-investment-at-4-2b-valuation"
+      },
+      {
+        "date": "2021-12-15",
+        "roundType": "Series D",
+        "amountRaisedUsd": 350000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://anchorage.com/insights/anchorage-digital-raises-350-million-series-d-funding-led-by-kkr"
+      },
+      {
+        "date": "2021-02-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 80000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/post/127579/crypto-bank-anchorage-series-d-funding-kkr-goldman-sachs-others"
+      },
+      {
+        "date": "2019-07-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/anchorage-digital"
+      },
+      {
+        "date": "2019-01-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 17000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/anchorage-digital"
+      }
+    ]
+  },
+  "turion-space": {
+    "clarityName": "Turion Space",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-04-15",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-04-15",
+        "roundType": "Series B",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.citybiz.co/article/834655/turion-space-closes-75m-series-b-to-scale-orbital-intelligence-infrastructure/"
+      },
+      {
+        "date": "2025-04-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/turion-space"
+      },
+      {
+        "date": "2024-12-02",
+        "roundType": "Series A",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://spaceinsider.tech/2024/12/02/veteran-ventures-capital-backs-turion-space-to-advance-space-domain-awareness-and-satellite-servicing"
+      },
+      {
+        "date": "2022-03-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 2000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/turion-space"
+      },
+      {
+        "date": "2021-09-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6000000,
+        "valuationUsd": 36000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/turion-space"
+      },
+      {
+        "date": "2021-06-01",
+        "roundType": "Pre-Seed",
+        "amountRaisedUsd": 100000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/turion-space"
+      }
+    ]
+  },
+  "the-nuclear-company": {
+    "clarityName": "The Nuclear Company",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2025-05-16",
+    "lastRoundValuationUsd": 265000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-05-16",
+        "roundType": "Series A",
+        "amountRaisedUsd": 51300000,
+        "valuationUsd": 265000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.caplight.com/company/thenuclearcompany",
+        "note": "reported"
+      },
+      {
+        "date": "2024-07-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 18700000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.caplight.com/company/thenuclearcompany"
+      }
+    ]
+  },
+  "cart-com": {
+    "clarityName": "Cart.com",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Growth Equity",
+    "lastRoundDate": "2026-03-04",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-03-04",
+        "roundType": "Growth Equity",
+        "amountRaisedUsd": 180000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.digitalcommerce360.com/2026/03/05/cart-com-180-million-funding-logistics-network-ai/amp/"
+      },
+      {
+        "date": "2025-05-12",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": 1600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://cart.com/newsroom/cart-com-raises-additional-50-milion"
+      },
+      {
+        "date": "2024-07-01",
+        "roundType": "Series C (extension)",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": 1200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/cart-com"
+      },
+      {
+        "date": "2023-06-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 60000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/cart-com"
+      },
+      {
+        "date": "2022-02-01",
+        "roundType": "Series B-1",
+        "amountRaisedUsd": 115000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/cart-com"
+      },
+      {
+        "date": "2021-08-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 98000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/cart-com"
+      },
+      {
+        "date": "2021-04-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/cart-com"
+      },
+      {
+        "date": "2020-11-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/cart-com"
+      }
+    ]
+  },
+  "wayve": {
+    "clarityName": "Wayve",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Employee Tender Offer",
+    "lastRoundDate": "2026-06-30",
+    "lastRoundValuationUsd": 8500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-30",
+        "roundType": "Employee Tender Offer",
+        "amountRaisedUsd": 85000000,
+        "valuationUsd": 8500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/06/30/wayve-launches-85m-employee-tender-offer-at-8-5b-valuation"
+      },
+      {
+        "date": "2026-04-15",
+        "roundType": "Series D (extension)",
+        "amountRaisedUsd": 60000000,
+        "valuationUsd": 8600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://thenextweb.com/news/wayve-60m-series-d-autonomous-driving"
+      },
+      {
+        "date": "2026-02-25",
+        "roundType": "Series D",
+        "amountRaisedUsd": 1200000000,
+        "valuationUsd": 8600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tech.eu/2026/02/25/wayve-raises-12b-at-86b-valuation-to-scale-embodied-ai-for-autonomous-driving/"
+      },
+      {
+        "date": "2024-08-29",
+        "roundType": "Strategic Investment (Uber)",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/wayve/"
+      },
+      {
+        "date": "2024-05-07",
+        "roundType": "Series C",
+        "amountRaisedUsd": 1050000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/wayve/"
+      },
+      {
+        "date": "2022-01-18",
+        "roundType": "Series B",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/wayve/"
+      },
+      {
+        "date": "2021-10-01",
+        "roundType": "Convertible Loan (Ocado)",
+        "amountRaisedUsd": 13700000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/wayve",
+        "note": "approximate"
+      },
+      {
+        "date": "2019-11-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/wayve/"
+      },
+      {
+        "date": "2017-09-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 2500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://latent.space/wiki/wayve/"
+      }
+    ]
+  },
+  "dexterity": {
+    "clarityName": "Dexterity",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Venture Round",
+    "lastRoundDate": "2025-03-11",
+    "lastRoundValuationUsd": 1650000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-03-11",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 95000000,
+        "valuationUsd": 1650000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/"
+      },
+      {
+        "date": "2021-10-13",
+        "roundType": "Series B",
+        "amountRaisedUsd": 140000000,
+        "valuationUsd": 1400000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/10/13/warehouse-robotics-firm-dexterity-raises-140m/?rand=23331"
+      },
+      {
+        "date": "2020-07-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 56200000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.therobotreport.com/?p=560612"
+      }
+    ]
+  },
+  "labelbox": {
+    "clarityName": "Labelbox",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2026-10-14",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-14",
+        "roundType": "Series E",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://unite.ai/labelbox-raises-100m-plus-series-e-at-1-25b-valuation-to-advance-rl-and-ai-agents"
+      },
+      {
+        "date": "2022-01-06",
+        "roundType": "Series D",
+        "amountRaisedUsd": 110000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://labelbox.com/blog/announcing-our-series-d",
+        "note": "reported"
+      },
+      {
+        "date": "2021-02-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/labelbox"
+      },
+      {
+        "date": "2020-02-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/labelbox"
+      },
+      {
+        "date": "2019-04-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/labelbox"
+      },
+      {
+        "date": "2018-07-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 3900000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/labelbox"
+      }
+    ]
+  },
+  "alife-health": {
+    "clarityName": "Alife Health",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2022-03-22",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2022-03-22",
+        "roundType": "Series A",
+        "amountRaisedUsd": 22000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2022/03/22/alife-a-i-fertility-startup-raises-22-million-ivf/"
+      },
+      {
+        "date": "2021-05-03",
+        "roundType": "Seed",
+        "amountRaisedUsd": 9500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/health-wellness-biotech/alife-health-aims-to-improve-ivf-outcomes-with-9-5m-seed/"
+      }
+    ]
+  },
+  "warhound": {
+    "clarityName": "Warhound",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2026-10-22",
+    "lastRoundValuationUsd": 1200000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-22",
+        "roundType": "Seed",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://magica.com/news/warhound-200-million-genetically-engineered-military-dogs",
+        "note": "reported"
+      }
+    ]
+  },
+  "eh-energy": {
+    "clarityName": "EH Energy",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Majority investment",
+    "lastRoundDate": "2026-12-07",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-12-07",
+        "roundType": "Majority investment",
+        "amountRaisedUsd": 45000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/179305-eh-energy-raises-45m-as-smart-society-capital-takes-majority-stake/",
+        "note": "reported, approximate"
+      },
+      {
+        "date": "2026-12-07",
+        "roundType": "Majority Investment",
+        "amountRaisedUsd": 45000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/179305-eh-energy-raises-45m-as-smart-society-capital-takes-majority-stake/",
+        "note": "approximate"
+      },
+      {
+        "date": "2022-01-13",
+        "roundType": "Pre-Series A",
+        "amountRaisedUsd": 5500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.startupticker.ch/en/news/over-chf-5m-raised-to-advance-eh-group-zero-emission-fuel-cell-technology",
+        "note": "approximate"
+      }
+    ]
+  },
+  "vast-data": {
+    "clarityName": "VAST Data",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Strategic Investment",
+    "lastRoundDate": "2026-10-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-01",
+        "roundType": "Strategic Investment",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/vast-data"
+      },
+      {
+        "date": "2026-04-22",
+        "roundType": "Series F",
+        "amountRaisedUsd": 1000000000,
+        "valuationUsd": 30000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.vastdata.com/press-releases/vast-series-f-financing-at-30-billion-valuation",
+        "note": "approximate"
+      },
+      {
+        "date": "2023-12-06",
+        "roundType": "Series E",
+        "amountRaisedUsd": 118000000,
+        "valuationUsd": 9100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://vastdata.com/press-releases/vast-series-e-funding-triples-valuation"
+      },
+      {
+        "date": "2021-05-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 83000000,
+        "valuationUsd": 3700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/vast-data"
+      },
+      {
+        "date": "2020-04-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 1200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/vast-data"
+      },
+      {
+        "date": "2019-02-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/vast-data"
+      },
+      {
+        "date": "2018-03-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/vast-data"
+      },
+      {
+        "date": "2016-01-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/vast-data"
+      }
+    ]
+  },
+  "moove": {
+    "clarityName": "Moove",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-08-05",
+    "lastRoundValuationUsd": 2100000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-05",
+        "roundType": "Series C",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 2100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.mubadala.com/en/news/moove-raises-250-million-at-2-1-billion-valuation-to-scale-the-global-infrastructure-layer-for-autonomous-mobility"
+      },
+      {
+        "date": "2024-03-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 750000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2680012"
+      },
+      {
+        "date": "2023-08-01",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 76000000,
+        "valuationUsd": 550000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2581676"
+      },
+      {
+        "date": "2022-03-01",
+        "roundType": "Series A2",
+        "amountRaisedUsd": 65000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/moove"
+      },
+      {
+        "date": "2021-08-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 23000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/moove"
+      },
+      {
+        "date": "2020-01-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 5200000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://multiples.vc/private-comps/moove"
+      }
+    ]
+  },
+  "boundary-stabilization-authority": {
+    "clarityName": "Boundary Stabilization Authority",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": null,
+    "lastRoundDate": null,
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": []
+  },
+  "positron-ai": {
+    "clarityName": "Positron AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-09-11",
+    "lastRoundValuationUsd": 5000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-11",
+        "roundType": "Series C",
+        "amountRaisedUsd": 875000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.verdict.co.uk/positron-raises-875m/"
+      },
+      {
+        "date": "2026-02-04",
+        "roundType": "Series B",
+        "amountRaisedUsd": 230000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20260204250472/en/Positron-AI-Raises-%24230-Million-Series-B-at-Over-%241-Billion-Valuation-to-Scale-Energy-Efficient-AI-Inference"
+      },
+      {
+        "date": "2025-07-28",
+        "roundType": "Series A",
+        "amountRaisedUsd": 51600000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20250728912387/en/Positron-AI-Secures-$51.6-Million-in-Oversubscribed-Series-A-to-Accelerate-Inference-Optimized-Hardware"
+      },
+      {
+        "date": "2025-02-12",
+        "roundType": "Seed",
+        "amountRaisedUsd": 23500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2025/02/12/ai-chip-startup-positron-raises-235-million-seed-round-to-take-on-nvidia"
+      }
+    ]
+  },
+  "trade-republic": {
+    "clarityName": "Trade Republic",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Secondary sale",
+    "lastRoundDate": "2025-12-17",
+    "lastRoundValuationUsd": 14625000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-12-17",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": 1404000000,
+        "valuationUsd": 14625000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.financemagnates.com/forex/brokers/trade-republic-hits-125-billion-valuation-in-12-billion-secondary-deal/",
+        "note": "approximate"
+      },
+      {
+        "date": "2022-06-03",
+        "roundType": "Series C extension",
+        "amountRaisedUsd": 268000000,
+        "valuationUsd": 5400000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2022-06-03/ex-merrill-banker-s-broker-app-boosts-valuation-to-5-4-billion",
+        "note": "approximate"
+      },
+      {
+        "date": "2021-05-20",
+        "roundType": "Series C",
+        "amountRaisedUsd": 900000000,
+        "valuationUsd": 5300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.nbcdfw.com/news/business/money-report/europes-answer-to-robinhood-just-raised-fresh-funds-at-a-5-3-billion-valuation/2637168"
+      },
+      {
+        "date": "2020-04-16",
+        "roundType": "Series B",
+        "amountRaisedUsd": 67000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2020/04/16/trade-republic-a-german-robinhood-raises-67m-led-by-accel-and-founders-fund/",
+        "note": "approximate"
+      }
+    ]
+  },
+  "temporal": {
+    "clarityName": "Temporal",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2026-09-14",
+    "lastRoundValuationUsd": 12550000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-14",
+        "roundType": "Series E",
+        "amountRaisedUsd": 550000000,
+        "valuationUsd": 12550000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://temporal.io/news/temporal-raises-550m-at-a-12-55b-valuation"
+      },
+      {
+        "date": "2026-02-17",
+        "roundType": "Series D",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://temporal.io/blog/temporal-raises-usd300m-series-d-at-a-usd5b-valuation"
+      },
+      {
+        "date": "2025-10-01",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": 105000000,
+        "valuationUsd": 2500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://temporal.io/blog/temporal-raises-secondary-funding"
+      },
+      {
+        "date": "2025-03-31",
+        "roundType": "Series C",
+        "amountRaisedUsd": 146000000,
+        "valuationUsd": 1720000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://temporal.io/blog/temporal-raises-secondary-funding"
+      },
+      {
+        "date": "2023-02-28",
+        "roundType": "Series B-Prime",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://temporal.io/news/temporal-investors-expand-funding-with-usd75m-round"
+      },
+      {
+        "date": "2022-02-16",
+        "roundType": "Series B",
+        "amountRaisedUsd": 103000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://sdtimes.com/temporal-io-raises-103-million-series-b-company-valuation-passes-1-5-billion/"
+      },
+      {
+        "date": "2020-10-15",
+        "roundType": "Series A",
+        "amountRaisedUsd": 18750000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20201015005371/en/Temporal-Raises-18.75M-Series-A-Increases-Total-Raised-to-25.5M"
+      }
+    ]
+  },
+  "axiom-space": {
+    "clarityName": "Axiom Space",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Venture round (final close)",
+    "lastRoundDate": "2026-06-04",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-04",
+        "roundType": "Venture round (final close)",
+        "amountRaisedUsd": 175000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/133853-axiom-space-closes-funding-round-at-over-525m-as-mufg-bank-joins-backers/"
+      },
+      {
+        "date": "2026-02-12",
+        "roundType": "Venture round (equity and debt)",
+        "amountRaisedUsd": 350000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.satellitetoday.com/finance/2026/02/13/axiom-space-raises-350m-in-a-mix-of-equity-and-debt/",
+        "note": "reported"
+      },
+      {
+        "date": "2023-08-21",
+        "roundType": "Series C",
+        "amountRaisedUsd": 350000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://axiomspace.com/news/series-c"
+      },
+      {
+        "date": "2021-02-16",
+        "roundType": "Series B",
+        "amountRaisedUsd": 130000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://axiomspace.com/release/series-b"
+      }
+    ]
+  },
+  "bugatti": {
+    "clarityName": "Bugatti",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": null,
+    "lastRoundDate": null,
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": []
+  },
+  "moldco": {
+    "clarityName": "MoldCo",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2025-09-18",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-09-18",
+        "roundType": "Seed",
+        "amountRaisedUsd": 8000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://hlth.com/insights/news/moldco-secures-8m-to-expand-telehealth-platform-for-environmental-toxin-treatment-2025-09-22"
+      },
+      {
+        "date": "2024-12-10",
+        "roundType": "Pre-Seed",
+        "amountRaisedUsd": 3000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://finsmes.com/2024/12/moldco-raises-3m-in-pre-seed-funding.html"
+      }
+    ]
+  },
+  "simile": {
+    "clarityName": "Simile",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-07-30",
+    "lastRoundValuationUsd": 2000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-07-30",
+        "roundType": "Series B",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 2000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=3148353"
+      },
+      {
+        "date": "2026-02-12",
+        "roundType": "Series A",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/02/12/ai-digital-twin-startup-simile-raises-100M-funding/"
+      }
+    ]
+  },
+  "grayscale-investments": {
+    "clarityName": "Grayscale Investments",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": null,
+    "lastRoundDate": null,
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": []
+  },
+  "ninjaone": {
+    "clarityName": "NinjaOne",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C extension (secondary)",
+    "lastRoundDate": "2026-06-09",
+    "lastRoundValuationUsd": 12300000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-09",
+        "roundType": "Series C extension (secondary)",
+        "amountRaisedUsd": 400000000,
+        "valuationUsd": 12300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.ninjaone.com/press/12-3-billion-valuation/"
+      },
+      {
+        "date": "2025-02-24",
+        "roundType": "Series C extension",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20250224242763/en/NinjaOne-Secures-5-Billion-Valuation-and-500-Million-Funding-to-Redefine-Automated-Endpoint-Management"
+      },
+      {
+        "date": "2024-02-06",
+        "roundType": "Series C",
+        "amountRaisedUsd": 231500000,
+        "valuationUsd": 1900000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/02/07/endpoint-security-startup-ninjaone-lands-231-5m-at-1-9b-valuation/amp/"
+      },
+      {
+        "date": "2020-03-12",
+        "roundType": "Growth equity",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.ninjaone.com/press/ninjarmm-raises-new-financing-round-led-by-summit-partners-to-expand-market-leadership-position-march-12-2020"
+      }
+    ]
+  },
+  "securitize": {
+    "clarityName": "Securitize",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "SPAC merger and PIPE",
+    "lastRoundDate": "2026-07-01",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-07-01",
+        "roundType": "SPAC merger and PIPE",
+        "amountRaisedUsd": 400000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/news/business/2026-06-26-tokenization-firm-securitize-july-nyse-debut-400-million-spac-deal-406396"
+      },
+      {
+        "date": "2024-05-01",
+        "roundType": "Strategic round",
+        "amountRaisedUsd": 47000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/crypto/2024/05/01/blackrock-securitize-hamilton-lane-tokenization-buidl-prometheum/"
+      },
+      {
+        "date": "2021-06-21",
+        "roundType": "Series B",
+        "amountRaisedUsd": 48000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/post/109113/morgan-stanley-invests-blockchain-securitize"
+      },
+      {
+        "date": "2018-11-26",
+        "roundType": "Series A",
+        "amountRaisedUsd": 12750000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2018/11/26/securitize-raises-12-75-million-digital-security-offering/?guccounter=1"
+      }
+    ]
+  },
+  "dunamu": {
+    "clarityName": "Dunamu",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Secondary sale",
+    "lastRoundDate": "2026-05-28",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-05-28",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": 407700000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/news/business/2026-05-28-samsung-upbit-dunamu-402838",
+        "note": "reported"
+      },
+      {
+        "date": "2026-05-14",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": 669200000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/post/401413/hana-bank-upbit-dunamu"
+      },
+      {
+        "date": "2021-09-26",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": 85300000,
+        "valuationUsd": 8700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.koreatimes.co.kr/economy/20210926/upbit-crypto-exchange-operator-dunamu-joins-ranks-of-koreas-decacorns",
+        "note": "approximate"
+      }
+    ]
+  },
+  "whatnot": {
+    "clarityName": "Whatnot",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series G",
+    "lastRoundDate": "2026-08-07",
+    "lastRoundValuationUsd": 20000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-08-07",
+        "roundType": "Series G",
+        "amountRaisedUsd": 545000000,
+        "valuationUsd": 20000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.tubefilter.com/2026/08/07/whatnot-series-g-funding-round-545-million-live-shopping"
+      },
+      {
+        "date": "2025-10-28",
+        "roundType": "Series F",
+        "amountRaisedUsd": 225000000,
+        "valuationUsd": 11500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/venture/ecommerce-unicorn-whatnot-raises-seriesf/"
+      },
+      {
+        "date": "2025-01-08",
+        "roundType": "Series E",
+        "amountRaisedUsd": 265000000,
+        "valuationUsd": 4970000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/01/08/livestream-shopping-app-whatnot-raises-265m-pinning-valuation-at-nearly-5b"
+      },
+      {
+        "date": "2022-07-21",
+        "roundType": "Series D",
+        "amountRaisedUsd": 260000000,
+        "valuationUsd": 3700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.axios.com/pro/retail-deals/2022/07/22/whatnot-raises-260m-series-d-at-37b-valuation"
+      },
+      {
+        "date": "2021-09-16",
+        "roundType": "Series C",
+        "amountRaisedUsd": 150000000,
+        "valuationUsd": 1500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/corporate/capitalg-backs-whatnot-in-150m/?format=md"
+      },
+      {
+        "date": "2021-05-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/corporate/capitalg-backs-whatnot-in-150m/?format=md"
+      },
+      {
+        "date": "2021-03-01",
+        "roundType": "Series A",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/corporate/capitalg-backs-whatnot-in-150m/?format=md",
+        "note": "approximate"
+      },
+      {
+        "date": "2020-12-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 4000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/corporate/capitalg-backs-whatnot-in-150m/?format=md"
+      }
+    ]
+  },
+  "rypplzz": {
+    "clarityName": "Rypplzz",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2023-12-14",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2023-12-14",
+        "roundType": "Seed",
+        "amountRaisedUsd": 3000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://prnewswire.com/news-releases/rypplzz-raises-3m-in-seed-funding-to-scale-its-disruptive-geospatial-technology-platform-302015192.html"
+      },
+      {
+        "date": "2023-06-28",
+        "roundType": "Pre-Seed",
+        "amountRaisedUsd": 3000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://prnewswire.com/news-releases/rypplzz-launches-from-stealth-with-pre-seed-funding-to-accelerate-adoption-of-breakthrough-geospatial-technology-301865055.html"
+      }
+    ]
+  },
+  "vulcan-elements": {
+    "clarityName": "Vulcan Elements",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2025-08-11",
+    "lastRoundValuationUsd": 250000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-08-11",
+        "roundType": "Series A",
+        "amountRaisedUsd": 65000000,
+        "valuationUsd": 250000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.tectonicdefense.com/?p=602"
+      }
+    ]
+  },
+  "fab2": {
+    "clarityName": "Fab2",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-09-09",
+    "lastRoundValuationUsd": 3700000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-09",
+        "roundType": "Series A",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 3700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/149546-formerly-atomicsemi-fab2-raises-500m-series-a-at-a-3-7b-valuation-to-mas/",
+        "note": "reported"
+      },
+      {
+        "date": "2023-01-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": 100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/149546-formerly-atomicsemi-fab2-raises-500m-series-a-at-a-3-7b-valuation-to-mas/",
+        "note": "approximate"
+      }
+    ]
+  },
+  "exowatt": {
+    "clarityName": "Exowatt",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A extension",
+    "lastRoundDate": "2025-11-13",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-11-13",
+        "roundType": "Series A extension",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/11/13/sam-atlman-backed-exowatt-wants-to-power-ai-data-centers-with-billions-of-hot-rocks"
+      },
+      {
+        "date": "2025-04-22",
+        "roundType": "Series A (equity and debt)",
+        "amountRaisedUsd": 70000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://natlawreview.com/press-releases/exowatt-closes-70-million-series-funding-deploy-and-scale-exowatt-p3"
+      },
+      {
+        "date": "2024-04-22",
+        "roundType": "Seed",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20240422640698/en"
+      }
+    ]
+  },
+  "brinc": {
+    "clarityName": "BRINC",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Venture round",
+    "lastRoundDate": "2026-07-14",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-07-14",
+        "roundType": "Venture round",
+        "amountRaisedUsd": 125000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dronelife.com/2026/07/14/brinc-public-safety-drone-maker-closes-125m-round-led-by-motorola/"
+      },
+      {
+        "date": "2025-04-08",
+        "roundType": "Series C",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/"
+      },
+      {
+        "date": "2022-06-08",
+        "roundType": "Series B",
+        "amountRaisedUsd": 55000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/"
+      },
+      {
+        "date": "2021-10-12",
+        "roundType": "Series A",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://brincdrones.com/brinc-raises-25-million-series-a-funding"
+      }
+    ]
+  },
+  "trustedrouter": {
+    "clarityName": "TrustedRouter",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2026-10-16",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-10-16",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://semafor.com/article/10/16/2026/openrouter-challenger-closes-seed-round"
+      },
+      {
+        "date": "2026-08-31",
+        "roundType": "Seed",
+        "amountRaisedUsd": 1250000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://refreshmiami.com/news/trustedrouter-lands-1-25m-to-build-a-private-gateway-to-ai/"
+      }
+    ]
+  },
+  "wintermute": {
+    "clarityName": "Wintermute",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2021-01-20",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-01-20",
+        "roundType": "Series B",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/news/ecosystems/2021-01-20-crypto-market-maker-wintermute-raises-20-million-series-b-91821"
+      },
+      {
+        "date": "2020-07-07",
+        "roundType": "Series A",
+        "amountRaisedUsd": 2800000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://theblock.co/news/markets/2020-07-07-snapchat-investor-lightspeed-venture-partners-invests-2-8-million-into-crypto-market-maker-wintermute-70551"
+      }
+    ]
+  },
+  "parasail": {
+    "clarityName": "Parasail",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-04-15",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-04-15",
+        "roundType": "Series A",
+        "amountRaisedUsd": 32000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/04/15/parasail-raises-32m-pay-per-token-inference-cloud/"
+      },
+      {
+        "date": "2025-04-02",
+        "roundType": "Seed",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20250402852180/en"
+      }
+    ]
+  },
+  "diamond-foundry": {
+    "clarityName": "Diamond Foundry",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2021-04-29",
+    "lastRoundValuationUsd": 1800000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-04-29",
+        "roundType": "Series C",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1800000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://rapaport.com/news/diamond-foundry-value-hits-1-8b-after-fundraising/"
+      }
+    ]
+  },
+  "carta": {
+    "clarityName": "Carta",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series G",
+    "lastRoundDate": "2021-08-13",
+    "lastRoundValuationUsd": 7400000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-08-13",
+        "roundType": "Series G",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 7400000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/08/13/carta-says-it-just-used-its-own-product-to-establish-a-new-and-far-higher-valuation-for-itself/"
+      },
+      {
+        "date": "2021-02-04",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": 6900000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/02/04/cartas-startup-liquidity-service-cartax-conducts-first-transactions-on-its-own-cap-table",
+        "note": "approximate"
+      },
+      {
+        "date": "2020-05-01",
+        "roundType": "Series F",
+        "amountRaisedUsd": 180000000,
+        "valuationUsd": 3100000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/corporate/carta-darts-to-500m-series-g"
+      },
+      {
+        "date": "2019-05-06",
+        "roundType": "Series E",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 1700000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://news.crunchbase.com/startups/carta-raises-300m-at-1-7b-valuation/"
+      },
+      {
+        "date": "2018-12-27",
+        "roundType": "Series D",
+        "amountRaisedUsd": 80000000,
+        "valuationUsd": 800000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2018/12/27/cap-table-management-tool-carta-valued-at-800m-with-new-funding"
+      },
+      {
+        "date": "2017-10-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 42000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Carta_(software_company)"
+      },
+      {
+        "date": "2015-08-01",
+        "roundType": "Series B",
+        "amountRaisedUsd": 17000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Carta_(software_company)"
+      }
+    ]
+  },
+  "vast-space": {
+    "clarityName": "Vast Space",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-03-05",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-03-05",
+        "roundType": "Series A",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://payloadspace.com/vast-secures-500m-including-300m-series-a/"
+      }
+    ]
+  },
+  "fuse-energy": {
+    "clarityName": "Fuse Energy",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B extension",
+    "lastRoundDate": "2026-06-04",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-04",
+        "roundType": "Series B extension",
+        "amountRaisedUsd": 30000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/133787-fuse-energy-raises-30m-series-b-extension-led-by-20vc-and-collaborative/"
+      },
+      {
+        "date": "2025-12-18",
+        "roundType": "Series B",
+        "amountRaisedUsd": 70000000,
+        "valuationUsd": 5000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.uktech.news/energy/fuse-energy-valued-at-5bn-after-50m-investment-20251218"
+      },
+      {
+        "date": "2025-07-25",
+        "roundType": "Venture round",
+        "amountRaisedUsd": 10000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.uktech.news/energy/energy-startup-fuse-enters-gas-market-with-7-4m-investment-20250725",
+        "note": "approximate"
+      },
+      {
+        "date": "2024-09-12",
+        "roundType": "Strategic round",
+        "amountRaisedUsd": 12000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://decrypt.co/248985/fuse-plugs-solana-token-energy-distribution-depin-play"
+      },
+      {
+        "date": "2022-09-07",
+        "roundType": "Seed",
+        "amountRaisedUsd": 78000000,
+        "valuationUsd": 145000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.theblock.co/post/168248/former-revolut-employees-raise-78-million-for-web3-energy-startup"
+      }
+    ]
+  },
+  "novig": {
+    "clarityName": "Novig",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-02-18",
+    "lastRoundValuationUsd": 500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-18",
+        "roundType": "Series B",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": 500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2026/02/18/sports-prediction-markets-novig-kalshi-polymarket-cftc-pantera-multicoin/"
+      },
+      {
+        "date": "2025-08-12",
+        "roundType": "Series A",
+        "amountRaisedUsd": 18000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://frontofficesports.com/article/kalshi-polymarket-competitor-novig-lands-18m-in-funding/"
+      },
+      {
+        "date": "2023-08-22",
+        "roundType": "Seed",
+        "amountRaisedUsd": 6400000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://prnewswire.com/news-releases/novig-announces-6-4m-in-seed-funding-from-leading-investors-ahead-of-launch-in-colorado-301906148.html"
+      }
+    ]
+  },
+  "eliseai": {
+    "clarityName": "EliseAI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series F",
+    "lastRoundDate": "2026-09-29",
+    "lastRoundValuationUsd": 4000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-29",
+        "roundType": "Series F",
+        "amountRaisedUsd": 350000000,
+        "valuationUsd": 4000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2026/09/29/elise-ai-4-billion-valuation-funding-round-housing-unicorn-andreessen-bessemer/"
+      },
+      {
+        "date": "2025-08-20",
+        "roundType": "Series E",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 2200000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://fortune.com/2026/09/29/elise-ai-4-billion-valuation-funding-round-housing-unicorn-andreessen-bessemer/"
+      },
+      {
+        "date": "2024-08-14",
+        "roundType": "Series D",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.businesswire.com/news/home/20240814601656/en/EliseAI-World-Leader-in-AI-Enabled-Solutions-for-Housing-Raises-75-Million-Series-D-Round-Valuing-Company-in-Excess-of-1-Billion"
+      },
+      {
+        "date": "2023-06-07",
+        "roundType": "Series C",
+        "amountRaisedUsd": 35000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/companies/meetelise/"
+      },
+      {
+        "date": "2021-12-02",
+        "roundType": "Series B",
+        "amountRaisedUsd": 23500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.vcaonline.com/news/2021120211/meetelise-the-leading-proptech-ai-leasing-software-raises-23-5m-in-series-b-funding/"
+      },
+      {
+        "date": "2020-07-21",
+        "roundType": "Series A",
+        "amountRaisedUsd": 6500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/companies/meetelise/"
+      },
+      {
+        "date": "2019-03-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 1900000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/companies/meetelise/"
+      }
+    ]
+  },
+  "ai-io": {
+    "clarityName": "ai.io",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": null,
+    "lastRoundDate": null,
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": []
+  },
+  "cylake": {
+    "clarityName": "Cylake",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Convertible note",
+    "lastRoundDate": "2026-09-08",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-09-08",
+        "roundType": "Convertible note",
+        "amountRaisedUsd": 245000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-1001554934",
+        "note": "approximate"
+      },
+      {
+        "date": "2026-03-05",
+        "roundType": "Seed",
+        "amountRaisedUsd": 45000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/03/05/cybersecurity-startup-cylake-launches-45m-build-ai-native-data-sovereignty-platform/"
+      }
+    ]
+  },
+  "apex-space": {
+    "clarityName": "Apex Space",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Growth funding",
+    "lastRoundDate": "2026-06-05",
+    "lastRoundValuationUsd": 2300000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-06-05",
+        "roundType": "Growth funding",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 2300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://apexspace.com/blog/apex-announces-additional-fundraising-at-2b-valuation-to-scale-high-rate-satellite-production-for-proliferated-constellations"
+      },
+      {
+        "date": "2025-09-12",
+        "roundType": "Series D",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.satellitetoday.com/finance/2025/09/12/apex-raises-another-200m-to-expand-satellite-bus-production-capacity/"
+      },
+      {
+        "date": "2025-04-29",
+        "roundType": "Series C",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.gunder.com/en/news-insights/client-news/point72-leads-dollar200m-series-c-of-apex"
+      },
+      {
+        "date": "2024-06-11",
+        "roundType": "Series B",
+        "amountRaisedUsd": 95000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/06/11/apex-raises-95m-to-scale-satellite-bus-production/"
+      },
+      {
+        "date": "2023-06-22",
+        "roundType": "Series A",
+        "amountRaisedUsd": 16000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2023/06/22/andreessen-horowitz-shield-capital-apex-space"
+      },
+      {
+        "date": "2022-10-24",
+        "roundType": "Seed",
+        "amountRaisedUsd": 7500000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.satellitetoday.com/manufacturing/2022/10/24/new-spacecraft-manufacturer-apex-debuts-with-7-5m-in-funding/"
+      }
+    ]
+  },
+  "xiaohongshu": {
+    "clarityName": "Xiaohongshu",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Secondary sale",
+    "lastRoundDate": "2026-02-05",
+    "lastRoundValuationUsd": 30000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-02-05",
+        "roundType": "Secondary sale",
+        "amountRaisedUsd": null,
+        "valuationUsd": 30000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://jingdaily.com/intels/2026-02/05/xiaohongshu-valued-at-usd30-billion-in-secondary-share-deal",
+        "note": "reported"
+      },
+      {
+        "date": "2021-11-08",
+        "roundType": "Venture round",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 20000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://technode.com/2021/11/09/xiaohongshu-secures-500-million-at-20-billion-valuation/"
+      },
+      {
+        "date": "2018-06-01",
+        "roundType": "Series D",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.yicaiglobal.com/news/social-e-commerce-unicorn-xiaohongshu-alibaba-backed-funding-moves-its-valuation-to-usd3-billion"
+      },
+      {
+        "date": "2016-03-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 120000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/corporate/alibaba-buys-into-xiaohongshus-300m-series-d/"
+      }
+    ]
+  },
+  "semperis": {
+    "clarityName": "Semperis",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Growth financing",
+    "lastRoundDate": "2024-06-20",
+    "lastRoundValuationUsd": 1000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-06-20",
+        "roundType": "Growth financing",
+        "amountRaisedUsd": 125000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2024/06/20/semperis-a-specialist-in-active-directory-security-now-worth-more-than-1b-raises-125m"
+      },
+      {
+        "date": "2022-05-24",
+        "roundType": "Series C",
+        "amountRaisedUsd": 200000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.securityweek.com/semperis-banks-200-million-scale-enterprise-id-protection-tech",
+        "note": "approximate"
+      },
+      {
+        "date": "2020-05-13",
+        "roundType": "Series B",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://en.globes.co.il/en/article-israeli-cybersecurity-co-semperis-raises-40m-1001328454"
+      }
+    ]
+  },
+  "bolt": {
+    "clarityName": "Bolt",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series E",
+    "lastRoundDate": "2022-01-14",
+    "lastRoundValuationUsd": 11000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2022-01-14",
+        "roundType": "Series E",
+        "amountRaisedUsd": 355000000,
+        "valuationUsd": 11000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2257873"
+      },
+      {
+        "date": "2021-10-12",
+        "roundType": "Series D",
+        "amountRaisedUsd": 393000000,
+        "valuationUsd": 6000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2021-10-12/bolt-sees-valuation-hit-6-billion-by-offering-way-to-compete-with-amazon-amzn"
+      },
+      {
+        "date": "2020-12-21",
+        "roundType": "Series C1",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2089735"
+      },
+      {
+        "date": "2020-07-01",
+        "roundType": "Series C",
+        "amountRaisedUsd": 50000000,
+        "valuationUsd": 500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2089735"
+      }
+    ]
+  },
+  "genesis-ai": {
+    "clarityName": "Genesis AI",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-11-17",
+    "lastRoundValuationUsd": 3500000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-17",
+        "roundType": "Series A",
+        "amountRaisedUsd": 500000000,
+        "valuationUsd": 3500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.robotics247.com/article/genesis-ai-announces-500m-series-a-at-3.5b-valuation"
+      },
+      {
+        "date": "2025-07-01",
+        "roundType": "Seed",
+        "amountRaisedUsd": 105000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2025/07/01/genesis-ai-launches-with-105m-seed-funding-from-eclipse-khosla-to-build-ai-models-for-robots"
+      }
+    ]
+  },
+  "emulate": {
+    "clarityName": "Emulate",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series F",
+    "lastRoundDate": "2024-03-20",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-03-20",
+        "roundType": "Series F",
+        "amountRaisedUsd": 47070000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://bouncewatch.com/company/emulate-inc",
+        "note": "reported"
+      },
+      {
+        "date": "2021-09-07",
+        "roundType": "Series E",
+        "amountRaisedUsd": 82000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2021/09/07/emulate-inc-closes-82m-series-e-to-fund-expansion-of-organ-on-a-chip-products"
+      },
+      {
+        "date": "2020-03-06",
+        "roundType": "Series D",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://bouncewatch.com/company/emulate-inc"
+      },
+      {
+        "date": "2018-06-21",
+        "roundType": "Series C",
+        "amountRaisedUsd": 36000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.biopharmadive.com/news/emulate-raises-36m-to-develop-organ-on-chip-tech/526212/"
+      },
+      {
+        "date": "2016-10-20",
+        "roundType": "Series B",
+        "amountRaisedUsd": 45000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/university/emulate-expands-series-b-to-45m/?format=md"
+      },
+      {
+        "date": "2014-07-28",
+        "roundType": "Series A",
+        "amountRaisedUsd": 12000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://globalventuring.com/university/emulate-raises-12m-in-series-a/?format=md"
+      }
+    ]
+  },
+  "nominal": {
+    "clarityName": "Nominal",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series C",
+    "lastRoundDate": "2026-11-09",
+    "lastRoundValuationUsd": 3000000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-09",
+        "roundType": "Series C",
+        "amountRaisedUsd": 240000000,
+        "valuationUsd": 3000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/11/09/ai-powered-hardware-testing-and-engineering-startup-nominal-raises-240m-at-3b-valuation/"
+      },
+      {
+        "date": "2026-03-05",
+        "roundType": "Series B-2",
+        "amountRaisedUsd": 80000000,
+        "valuationUsd": 1000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://siliconangle.com/2026/03/05/hardware-testing-startup-nominal-raises-80m-1b-valuation/"
+      },
+      {
+        "date": "2025-06-12",
+        "roundType": "Series B",
+        "amountRaisedUsd": 75000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.vcaonline.com/news/2025061209/nominal-raises-75-million-led-by-sequoia-capital-to-modernize-hardware-testing/"
+      },
+      {
+        "date": "2024-04-18",
+        "roundType": "Series A",
+        "amountRaisedUsd": 20000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://pulse2.com/nominal-27-5-million-closed-to-create-analysis-solutions-for-industrial-engineering-teams"
+      }
+    ]
+  },
+  "federato": {
+    "clarityName": "Federato",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series D",
+    "lastRoundDate": "2025-11-18",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2025-11-18",
+        "roundType": "Series D",
+        "amountRaisedUsd": 100000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://am.gs.com/en-us/advisors/news/press-release/2025/federato"
+      },
+      {
+        "date": "2024-11-20",
+        "roundType": "Series C",
+        "amountRaisedUsd": 40000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/?p=2918259"
+      },
+      {
+        "date": "2023-06-28",
+        "roundType": "Series B",
+        "amountRaisedUsd": 25000000,
+        "valuationUsd": 125000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.lifeinsuranceinternational.com/news/federato-raises-25m-in-series-b-funding-round"
+      },
+      {
+        "date": "2022-09-16",
+        "roundType": "Series A",
+        "amountRaisedUsd": 15000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2022/09/16/2399423"
+      }
+    ]
+  },
+  "sunday-robotics": {
+    "clarityName": "Sunday Robotics",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series B",
+    "lastRoundDate": "2026-03-12",
+    "lastRoundValuationUsd": 1150000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-03-12",
+        "roundType": "Series B",
+        "amountRaisedUsd": 165000000,
+        "valuationUsd": 1150000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/"
+      },
+      {
+        "date": "2025-11-19",
+        "roundType": "Venture round",
+        "amountRaisedUsd": 35000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://theaiinsider.tech/2025/11/20/sunday-emerges-from-stealth-with-35m-for-household-robot-called-memo/"
+      }
+    ]
+  },
+  "moonpay": {
+    "clarityName": "MoonPay",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2021-11-22",
+    "lastRoundValuationUsd": 3400000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2021-11-22",
+        "roundType": "Series A",
+        "amountRaisedUsd": 555000000,
+        "valuationUsd": 3400000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://ffnews.com/newsarticle/moonpay-closes-555m-in-all-equity-series-a-securing-3-4bn-valuation"
+      }
+    ]
+  },
+  "onodrim-industries": {
+    "clarityName": "Onodrim Industries",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Series A",
+    "lastRoundDate": "2026-11-09",
+    "lastRoundValuationUsd": 1300000000,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-11-09",
+        "roundType": "Series A",
+        "amountRaisedUsd": 300000000,
+        "valuationUsd": 1300000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tech.eu/2026/11/09/onodrim-industries-hits-13b-valuation-with-300m-series-a-to-strengthen-european-defence/"
+      },
+      {
+        "date": "2026-02-13",
+        "roundType": "Seed",
+        "amountRaisedUsd": 45000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://tech.eu/2026/11/09/onodrim-industries-hits-13b-valuation-with-300m-series-a-to-strengthen-european-defence/",
+        "note": "approximate"
+      }
+    ]
+  },
+  "candy-ai": {
+    "clarityName": "Candy.ai",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Seed",
+    "lastRoundDate": "2024-04-30",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2024-04-30",
+        "roundType": "Seed",
+        "amountRaisedUsd": null,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.cbinsights.com/company/everai/financials"
+      }
+    ]
+  },
+  "a24": {
+    "clarityName": "A24",
+    "latestPpsUsd": null,
+    "ppsAsOf": null,
+    "ppsChange3M": null,
+    "ppsChange6M": null,
+    "ppsChange1Y": null,
+    "lastRoundType": "Growth equity",
+    "lastRoundDate": "2026-12-07",
+    "lastRoundValuationUsd": null,
+    "clarityUrl": null,
+    "priceHistory": [],
+    "fundingRounds": [
+      {
+        "date": "2026-12-07",
+        "roundType": "Growth equity",
+        "amountRaisedUsd": 400000000,
+        "valuationUsd": null,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://dealroom.co/news/179476-a24-raises-400m-at-a-5b-valuation-as-it-expands-beyond-film/"
+      },
+      {
+        "date": "2024-06-26",
+        "roundType": "Growth equity",
+        "amountRaisedUsd": 250000000,
+        "valuationUsd": 3500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://uk.finance.yahoo.com/news/a24-raises-significant-investment-round-110000148.html",
+        "note": "reported"
+      },
+      {
+        "date": "2022-03-09",
+        "roundType": "Growth equity",
+        "amountRaisedUsd": 225000000,
+        "valuationUsd": 2500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://hypebeast.com/2022/3/a24-2-5-billion-usd-valuation-after-225-million-usd-equity-investment"
+      }
+    ]
+  }
+}

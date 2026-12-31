@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { ChartKey } from "@/components/ChartKey";
 import type { FundingRound } from "@/types/companyDetail";
 import { buildPricePoints, valueAt, formatPrice, type PricePoint } from "@/lib/pricing";
 
@@ -99,6 +100,14 @@ export function CompanyPriceChart({
           ))}
         </div>
       </div>
+
+      <ChartKey
+        items={[
+          { label: "Price per share (est.)", color: "var(--accent)", shape: "line" },
+          { label: "Funding round", color: "var(--accent)", shape: "dot" },
+          ...(allPoints.some((p) => p.isConsensus) ? [{ label: "Latest valuation", color: "var(--accent)", shape: "hollow" } as const] : []),
+        ]}
+      />
 
       <svg
         viewBox={`0 0 ${width} ${height}`}
