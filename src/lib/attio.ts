@@ -16,6 +16,7 @@ export type AttioValue = {
   locality?: string | null;
   region?: string | null;
   country_code?: string | null;
+  email_domain?: string | null;
   latitude?: string | null;
   longitude?: string | null;
   interacted_at?: string;

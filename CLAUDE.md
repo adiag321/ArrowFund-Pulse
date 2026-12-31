@@ -125,7 +125,8 @@ valuation and the last priced round's share count (hollow dots), else puts the b
 
 `/api/investors` → `src/lib/attioInvestors.ts` reads investor-type people from Attio (10-minute cache);
 `InvestorsView.tsx` lists them by city and `InvestorGlobe.tsx` draws the globe (d3-geo + world-atlas).
-City = the person's own, else their firm's. Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.
+City = the person's own, else their firm's, else one named in the Attio notes. With no city, the country (own, phone code, firm,
+email ending) is listed without a dot (`whereIs` in `attioInvestors.ts`). Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.
 Untyped Attio people (~3,900: vendors, lawyers, imported lists) are added only when `src/lib/investorRelevance.ts`
 says so: contacted by Arrow AND firm type/category, form label, title or notes show they invest or broker; edit its lists to tune.
 Everyone on the Attio list "Asian Investor List" is added too, with its own button; the key needs the List Configuration + List Entries read scopes, else it is skipped.

@@ -7,9 +7,10 @@ export type Investor = {
   checkSize: string | null;
   lastContacted: string | null; // ISO
   interests: string[]; // "OpenAI ($5M)"
-  place: string | null; // id of the InvestorPlace; null when Attio has no city for them or their firm
-  viaFirm: boolean; // the city is the firm's, not the person's own
+  place: string | null; // id of the InvestorPlace; null when no city is known for them or their firm
   country: string | null; // country code, for people with no city
+  region: string | null; // state or region, for people with no city
+  placeSource: "own" | "firm" | "notes" | "phone" | "email" | null; // where the city or country comes from
   linkedin: string | null;
   attioUrl: string | null;
 };

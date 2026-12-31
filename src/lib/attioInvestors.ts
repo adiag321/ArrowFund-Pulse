@@ -3,7 +3,7 @@
 // Set INVESTORS_ENABLED=0 to switch the tab and API off.
 
 import { isAttioConfigured, listMembers, queryAll, refs, text, type AttioRecord } from "@/lib/attio";
-import { CITY_ALIASES, CITY_COORDS, CITY_STATES } from "@/lib/cityCoords";
+import { CITY_ALIASES, CITY_COORDS, CITY_STATES, NOTE_CITIES, PLACE_COORDS, STATE_NAMES } from "@/lib/cityCoords";
 import { untypedInvestorType } from "@/lib/investorRelevance";
 import type { Investor, InvestorPlace } from "@/types/investor";
 
@@ -42,12 +42,28 @@ function cityOf(r: AttioRecord | undefined): Located | null {
   const l = r?.values.primary_location?.[0];
   if (!l) return null;
   const country = l.country_code ?? null;
-  const raw = l.locality?.trim() || (country ? CITY_STATES[country] : undefined);
+  const raw = l.locality?.trim() || CITY_ALIASES[l.region?.trim().toLowerCase() ?? ""] || (country ? CITY_STATES[country] : undefined);
   if (!raw) return null;
   const lat = l.latitude ? Number(l.latitude) : null;
   const lng = l.longitude ? Number(l.longitude) : null;
-  return { city: CITY_ALIASES[raw.toLowerCase()] ?? raw, region: l.region ?? null, country, lat, lng };
+  return { city: CITY_ALIASES[raw.toLowerCase()] ?? raw, region: STATE_NAMES[l.region ?? ""] ?? l.region ?? null, country, lat, lng };
 }
+
+// "a Dallas investment firm", "based in Monaco", "Singapore-based"; not a meeting, trip or event there.
+const NOTE_CITY = new RegExp(
+  `(?<!\\b(?:met|meet|meeting|event|events)\\b[^.]{0,30})(?:(?:\\b(?:an?|the|in)\\s|\\()(${Object.keys(NOTE_CITIES).join("|")})\\b(?! (?:meeting|trip|event|private capital))|\\b(${Object.keys(NOTE_CITIES).join("|")})-based)`
+);
+function cityInNotes(p: AttioRecord): Located | null {
+  const m = NOTE_CITY.exec(text(p, "arrow_context") ?? "");
+  const city = m?.[1] ?? m?.[2];
+  return city ? { city, region: NOTE_CITIES[city][0], country: NOTE_CITIES[city][1], lat: null, lng: null } : null;
+}
+
+// Offices everywhere: a colleague's city says nothing about the others.
+const MANY_OFFICES = /morgan|goldman|ubs|citi|barclays|merrill|wells fargo|mckinsey|raymond james|jefferies|deutsche|hsbc|blackrock/i;
+const EMAIL_COUNTRIES: Record<string, string> = { sg: "SG", hk: "HK", cn: "CN", jp: "JP", uk: "GB", fr: "FR", de: "DE", ch: "CH", it: "IT" };
+const emailCountry = (p: AttioRecord) =>
+  (p.values.email_addresses ?? []).map((v) => EMAIL_COUNTRIES[v.email_domain?.split(".").pop() ?? ""]).find(Boolean) ?? null;
 
 async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] }> {
   const [everyone, companyRecords, interestRecords, asianList] = await Promise.all([
@@ -96,7 +112,7 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
   }
 
   // Coordinates Attio gives for one record place everyone else in the same city.
-  const known = new Map<string, [number, number]>();
+  const known = new Map<string, [number, number]>(Object.entries(PLACE_COORDS));
   const placeKey = (l: Located) => {
     const listed = CITY_COORDS[l.city.toLowerCase()];
     const country = listed?.[2] ?? l.country;
@@ -125,6 +141,42 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
     return key;
   };
 
+  // A firm Attio has no city for takes the one mentioned in the notes of someone who works there.
+  const firmNoteCity = new Map<string, Located>();
+  for (const p of everyone) {
+    const firmId = refs(p, "company")[0];
+    if (MANY_OFFICES.test(companyName(firmId) ?? "")) continue;
+    const city = firmId && !firmNoteCity.has(firmId) ? cityInNotes(p) : null;
+    if (city) firmNoteCity.set(firmId, city);
+  }
+  /** City if there is one, else the state or country, with where it was found. */
+  const whereIs = (p: AttioRecord, firm: AttioRecord | undefined): Pick<Investor, "place" | "country" | "region" | "placeSource"> => {
+    const at = (place: string | null, placeSource: Investor["placeSource"]) => ({ place, country: null, region: null, placeSource });
+    const own = p.values.primary_location?.[0];
+    const ownCity = locate(cityOf(p));
+    if (ownCity) return at(ownCity, "own");
+    const firmCity = locate(cityOf(firm));
+    if (firmCity) return at(firmCity, "firm");
+    const fits = (l: Located | null | undefined) => (l && (!own?.country_code || own.country_code === l.country) ? l : null);
+    const noted = locate(fits(cityInNotes(p)));
+    if (noted) return at(noted, "notes");
+    const colleague = locate(fits(firm && firmNoteCity.get(firm.id.record_id)));
+    if (colleague) return at(colleague, "firm");
+
+    const firmAt = firm?.values.primary_location?.[0];
+    const areas = [
+      { country: own?.country_code, region: own?.region, source: "own" },
+      { country: p.values.phone_numbers?.[0]?.country_code, region: null, source: "phone" },
+      { country: firmAt?.country_code, region: firmAt?.region, source: "firm" },
+      { country: emailCountry(p), region: null, source: "email" },
+    ] as const;
+    const area = areas.find((a) => a.country);
+    if (!area?.country) return at(null, null);
+    const cityState = CITY_STATES[area.country];
+    if (cityState) return at(locate({ city: cityState, region: null, country: area.country, lat: null, lng: null }), area.source);
+    return { place: null, country: area.country, region: area.region ? (STATE_NAMES[area.region] ?? area.region) : null, placeSource: area.source };
+  };
+
   const investors: Investor[] = [];
   for (const [id, p] of people) {
     if (options(p, "tags").some((t) => EXCLUDED_TAGS.has(t))) continue;
@@ -132,8 +184,6 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
     if (!name) continue;
     const firmRecord = firmOf(p);
     const firmName = (firmRecord && text(firmRecord, "name")) || "";
-    const own = locate(cityOf(p));
-    const place = own ?? locate(cityOf(firmRecord));
     const types = new Set(options(p, "lp_fo_ria").flatMap((t) => TYPES[t] ?? []));
     if (options(p, "tags").includes("FO")) types.add("Family office");
     const inferred = inferredTypes.get(id);
@@ -150,9 +200,7 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
       checkSize: options(p, "check_size_range").join(", ") || null,
       lastContacted: typeof contacted === "string" ? contacted : null,
       interests: [...(interestsByPerson.get(id) ?? [])],
-      place,
-      viaFirm: !own && place !== null,
-      country: p.values.primary_location?.[0]?.country_code ?? null,
+      ...whereIs(p, firmRecord),
       linkedin: text(p, "linkedin"),
       attioUrl: p.web_url ?? null,
     });
