@@ -10,6 +10,7 @@ import { isAttioConfigured, namesFor, queryAll, refs } from "@/lib/attio";
 import { getAllBlocks, OFF_SITE, siteIdFor } from "@/lib/attioBlocks";
 import { isInvestorsEnabled } from "@/lib/attioInvestors";
 import { formatCompactUsd } from "@/lib/pricing";
+import { runAll } from "@/lib/wideSignals";
 import boards from "../../data/company-job-boards.json";
 import type { Article } from "@/types/article";
 import type { Company } from "@/types/company";
@@ -211,6 +212,33 @@ export const contractSignals = () =>
 // ---- Bankruptcy courts (courtlistener.com's public feed of court records) ----
 
 const COURT_DAYS = 90;
+
+/** Lawsuits filed by or against directory companies in US federal courts. */
+export const lawsuitSignals = () =>
+  orEmpty("lawsuits", async () => {
+    const list = companies.filter((c) => !AMBIGUOUS[c.id]);
+    const groups = Array.from({ length: Math.ceil(list.length / 12) }, (_, i) => list.slice(i * 12, (i + 1) * 12));
+    const from = new Date(Math.floor((Date.now() - 45 * DAY_MS) / (7 * DAY_MS)) * 7 * DAY_MS);
+    const { results } = await runAll(
+      groups.map((group) => async () => {
+        const url = new URL("https://www.courtlistener.com/feed/search/");
+        url.search = new URLSearchParams({ type: "r", q: `caseName:(${group.map((c) => `"${newsNameFor(c.id, c.name)}"`).join(" OR ")}) AND dateFiled:[${day(from.getTime())} TO *]`, order_by: "dateFiled desc" }).toString();
+        const res = await fetch(url, { next: { revalidate: 24 * HOUR }, headers: UA, signal: AbortSignal.timeout(12000) });
+        if (!res.ok) throw new Error(`courtlistener.com responded ${res.status}`);
+        const cases = new Map<string, Signal>();
+        for (const item of (await parser.parseString(await res.text())).items) {
+          const docket = item.link?.match(/\/docket\/(\d+)\//)?.[1];
+          const parties = (item.title ?? "").split(" v. ");
+          if (!docket || !item.link || !item.isoDate || parties.length < 2) continue;
+          const c = group.find((c) => parties.some((p) => isCompanyItself(p.replace(/,? et al\.?$/i, "").trim(), newsNameFor(c.id, c.name))));
+          if (c && !cases.has(docket)) cases.set(docket, signal(c, { type: "trouble", title: `Court case: ${item.title!.trim()}`, url: item.link, sourceName: (item as { author?: string }).author ?? "US court", source: "court", publishedAt: item.isoDate }, `case:${docket}`));
+        }
+        return [...cases.values()];
+      }),
+      "lawsuits"
+    );
+    return results;
+  });
 
 export const courtSignals = () =>
   orEmpty("courts", async () => {

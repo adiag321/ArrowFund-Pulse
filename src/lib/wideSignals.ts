@@ -14,13 +14,15 @@ const HOUR = 3600;
 const UA = { "User-Agent": "Mozilla/5.0 (compatible; market-signals/1.0)" };
 const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
-const PARALLEL = 3; // Google answers 429 to bigger bursts, and SEC allows 10 requests a second
+const PARALLEL = 3; // Google answers 429 to bigger bursts
+const GIVE_UP_AFTER = 6; // refusals (403, 429): asking on only makes them last longer
 
-/** Runs the jobs a few at a time; a failed one is skipped and counted. */
-export async function runAll<T>(jobs: (() => Promise<T[]>)[], label: string): Promise<{ results: T[]; failed: number }> {
+/** Runs the jobs a few at a time; a failed one is skipped and counted. `pause`: milliseconds each worker waits between jobs. */
+export async function runAll<T>(jobs: (() => Promise<T[]>)[], label: string, pause = 0): Promise<{ results: T[]; failed: number }> {
   const results: T[] = [];
   let next = 0;
   let failed = 0;
+  let refused = 0;
   await Promise.all(
     Array.from({ length: PARALLEL }, async () => {
       while (next < jobs.length) {
@@ -34,7 +36,12 @@ export async function runAll<T>(jobs: (() => Promise<T[]>)[], label: string): Pr
         } catch (err) {
           failed++;
           console.warn(`[signals] ${label}:`, (err as Error).message);
+          if (/\b(403|429)\b/.test((err as Error).message) && ++refused >= GIVE_UP_AFTER && next < jobs.length) {
+            failed += jobs.length - next;
+            next = jobs.length;
+          }
         }
+        if (pause > 0) await new Promise((r) => setTimeout(r, pause));
       }
     })
   );
@@ -72,6 +79,7 @@ const WIDE_QUERIES = [
   `(bankruptcy OR "chapter 11" OR "shutting down" OR "shuts down" OR insolvency OR "winding down") ${STARTUP} when:30d`,
   '"files for bankruptcy" OR "files for chapter 11" when:14d',
   `("new CEO" OR "appoints CEO" OR "names CEO" OR "steps down" OR "new CFO" OR "appoints CFO" OR "names CFO") ${STARTUP} when:14d`,
+  "startup (launches OR unveils OR rebrands OR pivots) when:3d",
   `(layoffs OR "lays off" OR lawsuit OR investigation) ${STARTUP} when:14d`,
   `("wins contract" OR "awarded contract" OR "FDA approval" OR "FDA clearance") ${STARTUP} when:14d`,
   `("raises" OR "seed" OR "Series A" OR "Series B") (site:x.com OR site:linkedin.com) startup when:7d`,
@@ -84,7 +92,10 @@ const WIDE_QUERIES = [
 const NOT_A_BUSINESS = /\b(charit\w+|fundrais\w+|donat\w+|nonprofit|non-profit|school|university|campaign|candidate|senat\w+|congress\w*|governor|mayor|church|hospital foundation|gofundme|for (cancer|victims|families|kids|children)|minimum wage|interest rates?|tax(es)?|bail|bond (sale|offering)|home for sale|house for sale|horses?|football|soccer|NFL|NBA|MLB|NHL|coach|quarterback|movie|film|album)\b/i;
 
 // Republishes years-old stories with today's date.
-const BAD_SOURCES = /^(TechPana|Instagram|Facebook)$/i;
+export const BAD_SOURCES = /^(TechPana|Instagram|Facebook)$/i;
+// South Korean companies are left out of the market-wide list (not of the look-up, the directory or the Attio companies).
+export const isKorean = (title: string, source: string) =>
+  /\p{Script=Hangul}/u.test(title + source) || /\b(Seoul|South Korean?|Korean?|KRW|Busan|KOSDAQ|KOSPI)\b|\b(billion|million|trillion) won\b/i.test(title) || /korea|chosun|wowtale|yonhap|joongang|\bKED\b|\baju\b|platum|maeil|hankyung/i.test(source);
 const NOT_A_STORY = /press releases$|\byear in review\b|\bbreaking news and\b|\bmarketplace Clarity\b/i;
 // The Justice Department mostly reports crimes by people; keep what is about companies.
 const COMPANY_CASE = /\b(antitrust|merger|anticompetitive|false claims|bankruptcy|inc|llc|corp|corporation|company|companies|group|bank|recalled)\b/i;
@@ -124,6 +135,23 @@ export async function wideArticles(): Promise<{ results: Article[]; failed: numb
   return { results: [...found.results, ...tab], failed: found.failed };
 }
 
+/** Companies the team follows in Attio that have no page here, searched by name. The names stay on the server. */
+export async function trackedSignals(names: string[]): Promise<{ results: Signal[]; failed: number }> {
+  const groups = Array.from({ length: Math.ceil(names.length / 10) }, (_, i) => names.slice(i * 10, (i + 1) * 10));
+  const byKey = new Map(names.map((n) => [n.toLowerCase(), n]));
+  const { results, failed } = await runAll(
+    groups.map((g) => () => search(`(${g.map((n) => `"${n.replace(/"/g, "")}"`).join(" OR ")}) (raises OR funding OR valuation OR IPO OR "tender offer" OR acquires OR CEO OR layoffs OR lawsuit OR bankruptcy OR launches) when:30d`, 3 * HOUR)),
+    "Attio companies"
+  );
+  // Many are everyday words ("Atoms", "Candle"), so the headline must have the name right where the company belongs.
+  const signals = results.flatMap((a) => {
+    const s = wideSignal(a, "news");
+    const name = s && byKey.get(s.companyName.toLowerCase());
+    return s && name && Date.parse(s.publishedAt) > Date.now() - 30 * DAY_MS ? [{ ...s, companyName: name }] : [];
+  });
+  return { results: signals, failed };
+}
+
 /** A headline that is not about a directory company. */
 export function wideSignal(a: Article, source: Signal["source"]): Signal | null {
   if (BAD_SOURCES.test(a.sourceName) || NOT_A_STORY.test(a.title) || NOT_AN_ARTICLE.test(a.title) || NOT_A_BUSINESS.test(a.title)) return null;
@@ -131,6 +159,7 @@ export function wideSignal(a: Article, source: Signal["source"]): Signal | null 
   const event = classifySignal(social ? a.title.slice(0, 120) : a.title);
   if (!event || (social && event.type !== "funding")) return null;
   if (source === "gov" && event.type !== "ma" && !COMPANY_CASE.test(a.title)) return null;
+  if (event.type === "product" && /\b(grants?|ministry|minister|MeitY|PM|government|govt|incentives?|scheme|pradesh|programme?|challenge)\b/i.test(a.title)) return null; // public programmes
   const person = event.type === "leadership" && /^(appointed|named|hired|promoted)/i.test(a.title.slice(event.start)); // "Jane Doe appointed CEO of..."
   const inquiry = /^(.{3,90}?) merger inquiry$/i.exec(a.title);
   return outside(inquiry ? inquiry[1] : person ? "" : nameIn(a.title, event.start), { type: event.type, title: a.title, url: a.url, sourceName: a.sourceName, source, publishedAt: a.publishedAt, stage: stageOf(a.title, event.type) }, a.id);
@@ -138,27 +167,30 @@ export function wideSignal(a: Article, source: Signal["source"]): Signal | null 
 
 // ---- SEC: every new Form D (private fundraises and SPVs) and IPO registration ----
 
+export const SEC_PAUSE = 600; // SEC allows 10 requests a second and blocks for a while above that
 const FORM_D_PAGES = 20; // of 100, newest first: a week or more
 type SecHit = { _id: string; _source: { file_date: string; form: string; display_names: string[]; ciks: string[]; items?: string[]; sics?: string[]; biz_locations?: string[] } };
 
 async function secPage(forms: string, days: number, from: number): Promise<SecHit[]> {
   const url = new URL("https://efts.sec.gov/LATEST/search-index");
   url.search = new URLSearchParams({ q: "", forms, dateRange: "custom", startdt: day(Date.now() - days * DAY_MS), enddt: day(Date.now()), from: String(from) }).toString();
-  const res = await fetch(url, { next: { revalidate: 3 * HOUR }, headers: UA, signal: AbortSignal.timeout(12000) });
+  const res = await fetch(url, { cache: "no-store", headers: UA, signal: AbortSignal.timeout(12000) });
   if (!res.ok) throw new Error(`SEC responded ${res.status}`);
   return ((await res.json()) as { hits?: { hits?: SecHit[] } }).hits?.hits ?? [];
 }
 
 const PROPERTY = /\b(real estate|realty|REIT|propert(y|ies)|apartments?|housing|land|mortgage|lending|storage|hotel|multifamily|oil|gas|drilling|royalt\w+|minerals?)\b/i;
 
+/** The requests are not saved one by one: the caller saves the whole result (secSignals in marketSignals.ts). */
 export async function wideFilings(): Promise<{ results: Signal[]; failed: number }> {
   const pages = Array.from({ length: FORM_D_PAGES }, (_, i) => () => secPage("D", 14, i * 100));
-  const { results: hits, failed } = await runAll([() => secPage("S-1,F-1", 30, 0), () => secPage("S-1,F-1", 30, 100), ...pages], "SEC");
+  const { results: hits, failed } = await runAll([() => secPage("S-1,F-1", 60, 0), () => secPage("S-1,F-1", 60, 100), ...pages], "SEC", SEC_PAUSE);
   const seen = new Set<string>();
   const results = hits.flatMap(({ _id, _source: s }) => {
     const accession = _id.split(":")[0];
     const filer = (s.display_names[0] ?? "").replace(/\s*\((CIK|[A-Z0-9., -]+\)).*$/, "").trim();
     const key = `${filer}:${s.form}`;
+    if (/\bSeoul\b/i.test(s.biz_locations?.join() ?? "")) return [];
     if (!filer || seen.has(key) || seen.has(accession)) return [];
     const url = `https://www.sec.gov/Archives/edgar/data/${Number(s.ciks[0])}/${accession.replace(/-/g, "")}/${accession}-index.htm`;
     const common = { url, sourceName: "SEC filing", source: "sec" as const, publishedAt: `${s.file_date}T12:00:00.000Z` };

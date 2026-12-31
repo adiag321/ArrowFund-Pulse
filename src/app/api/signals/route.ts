@@ -8,7 +8,7 @@ export const maxDuration = 60;
 export async function GET() {
   try {
     const { complete, ...data } = await getSignals();
-    return NextResponse.json(data, { headers: { "Cache-Control": `public, max-age=0, s-maxage=${complete ? 1800 : 600}, stale-while-revalidate=3600`, "X-Robots-Tag": "noindex" } });
+    return NextResponse.json(data, { headers: { "Cache-Control": `public, max-age=0, s-maxage=${complete ? 1800 : 600}, stale-while-revalidate=86400`, "X-Robots-Tag": "noindex" } });
   } catch (err) {
     console.error("[api/signals]", (err as Error).message);
     return NextResponse.json({ error: "Could not load signals" }, { status: 502, headers: { "Cache-Control": "no-store" } });

@@ -1,4 +1,4 @@
-export type SignalType = "tender" | "spv" | "funding" | "ipo" | "desk" | "hiring" | "leadership" | "sale" | "bankruptcy" | "ma" | "deal" | "trouble";
+export type SignalType = "tender" | "spv" | "funding" | "ipo" | "desk" | "hiring" | "leadership" | "sale" | "bankruptcy" | "ma" | "deal" | "trouble" | "product" | "other";
 export type SignalSource = "news" | "company" | "sec" | "attio" | "jobs" | "gov" | "court" | "social";
 
 export type SignalStage = "early" | "growth" | "late";

@@ -128,6 +128,8 @@ X/LinkedIn posts it indexes) plus SEC search (Form D filings named after a compa
 `src/lib/signalRules.ts` decides from the headline alone whether it is a signal, which type, and which company it is about, and
 merges the same story from several outlets; tune the rules there. Display-only: never written to Blob. "Your team" counts come from
 Attio (interests + Available blocks). Google answers 429 to bursts: keep `PARALLEL` low. (`market-signal` is the Companies tab's id.)
+Typing a name in the tab's search box also calls `/api/signals/company?name=` → `src/lib/companyLookup.ts`: 12 months of news, X/LinkedIn, SEC, courts and
+contracts for that one company, followed or not. Companies in Attio without a page here are searched by name too (`trackedSignals`; names never go in the repo).
 `src/lib/signalSources.ts` adds the free sources that are not news, each failing on its own: our Attio (new blocks, price moves, interests, last 14 days),
 job pages (investor relations / SOX / public-company roles; boards in `data/company-job-boards.json`, read once a day), US contracts of $1M+
 (usaspending.gov, companies in `CONTRACTORS`), bankruptcy courts (courtlistener.com) and the UK/EU merger and US Justice Department feeds.
@@ -139,7 +141,7 @@ Companies already listed must not be in the job boards file. Mutual fund reports
 
 ### Investors tab (`?section=investors`)
 
-`/api/investors` → `src/lib/attioInvestors.ts` reads investor-type people from Attio (10-minute cache);
+`/api/investors` → `src/lib/attioInvestors.ts` reads investor-type people from Attio (a ready copy, renewed in the background every 10 minutes);
 `InvestorsView.tsx` lists them by city and `InvestorGlobe.tsx` draws the globe (d3-geo + world-atlas).
 City = the person's own, else their firm's, else one named in the Attio notes. With no city, the country (own, phone code, firm,
 email ending) is listed without a dot (`whereIs` in `attioInvestors.ts`). Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.

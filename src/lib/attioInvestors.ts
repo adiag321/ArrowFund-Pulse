@@ -2,12 +2,12 @@
 // sizes, interests. The app has no sign-in, so anyone who can open the deployment can read them.
 // Set INVESTORS_ENABLED=0 to switch the tab and API off.
 
+import { unstable_cache } from "next/cache";
 import { isAttioConfigured, listMembers, queryAll, refs, text, type AttioRecord } from "@/lib/attio";
 import { CITY_ALIASES, CITY_COORDS, CITY_STATES, NOTE_CITIES, PLACE_COORDS, STATE_NAMES } from "@/lib/cityCoords";
 import { untypedInvestorType } from "@/lib/investorRelevance";
 import type { Investor, InvestorPlace } from "@/types/investor";
 
-const CACHE_MS = 10 * 60 * 1000;
 
 // Attio's "LP / FO / RIA" options that are investors or brokers, and what the page calls them. The others
 // (service providers, founders, supply) are left out.
@@ -67,8 +67,8 @@ const emailCountry = (p: AttioRecord) =>
 
 async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] }> {
   const [everyone, companyRecords, interestRecords, asianList] = await Promise.all([
-    queryAll("people"),
-    queryAll("companies"),
+    queryAll("people", undefined, 12),
+    queryAll("companies", undefined, 7),
     queryAll("interests"),
     listMembers(ASIAN_LIST.slug),
   ]);
@@ -209,15 +209,6 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
   return { investors, places: [...places.values()] };
 }
 
-let cache: { at: number; data: ReturnType<typeof load> } | null = null;
-
-export async function getInvestors() {
-  if (!cache || Date.now() - cache.at > CACHE_MS) {
-    const entry = { at: Date.now(), data: load() };
-    cache = entry;
-    entry.data.catch(() => {
-      if (cache === entry) cache = null;
-    });
-  }
-  return cache.data;
-}
+// Reading all of Attio takes 5 to 15 seconds, so everyone gets a ready copy: once it is older than ten minutes the next
+// visit still gets it at once, and it is renewed in the background.
+export const getInvestors = unstable_cache(load, ["investors-1"], { revalidate: 600 });

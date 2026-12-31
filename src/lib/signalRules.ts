@@ -37,11 +37,12 @@ const RULES: [SignalType, RegExp][] = [
     "(?:steps? down|stepping down|resigns|ousted|departs|leaves) (?:as|from)", `joins? [^.;:]{0,40}\\b(?:as (?:its |the |an? )?(?:new )?${OFFICER}|board)`, `new ${OFFICER}`)],
   ["trouble", rule(
     "lay ?offs?", "lays? off", "laid off", "job cuts?", "cuts? (?:\\d[\\d,%]*|jobs|staff|workforce|its workforce)", "sues?", "sued", "suing", "lawsuits?", "class action", "probes?", "probed", "investigat(?:es?|ed|ion|ions|ing)", "subpoena\\w*", "fined", "settlement", "indicted", "charged with", "fraud (?:charges?|case|claims?|suit)",
-    "data breach", "hacked", "recalls?", "recalled", "banned", "antitrust")],
+    "data breach", "hacked", "recalls?(?! (?:how|when|touring|being|his|her|their|the (?:time|day)))", "recalled", "banned", "antitrust")],
   ["deal", rule(
     "(?:wins?|won|awarded|lands?|secures?|signs?|signed|inks?|inked|strikes?|struck|bags?) [^.;:]{0,60}\\b(?:contract|deal|agreement|order|award|partnership)", "contract (?:win|award|worth)", `${MONEY} [^.;:]{0,30}\\b(?:contract|order)`,
     "partners? with", "partnering with", "teams? up with", "strategic partnership", "partnership with",
     "(?:FDA|FAA|FCC|CFTC|SEC) (?:approv\\w+|clear(?:s|ed|ance)|authori[sz]\\w+)", "(?:wins?|gets?|receives?|secures?) [^.;:]{0,30}(?:approval|clearance)")],
+  ["product", rule("launches", "unveils", "introduces", "debuts", "rolls out", "rebrands?(?: (?:as|to))?", "pivots?(?: (?:to|from|into))?", "(?:shifts|pivots) (?:to|into|course)", "expands (?:to|into)", "opens (?:its |a |an )?(?:first |new )*(?:office|factory|plant|headquarters)")],
 ];
 // Signals where the company may be named after the event ("lawsuit against Perplexity", "Salesforce acquires Cresta").
 const NAMED_AFTER = new Set<SignalType>(["ma", "sale", "bankruptcy", "trouble", "deal", "tender"]);

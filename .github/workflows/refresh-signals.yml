@@ -1,4 +1,4 @@
-name: Refresh Market Signals
+name: Refresh Market Signals and Investors
 
 on:
   schedule:
@@ -16,3 +16,6 @@ jobs:
       - name: Load the signals once
         run: |
           curl -sf --max-time 90 --retry 2 --retry-delay 30 -o /dev/null "${{ secrets.DEPLOYMENT_URL }}/api/signals"
+      - name: Load the investors once
+        run: |
+          curl -sf --max-time 90 --retry 2 --retry-delay 30 -o /dev/null "${{ secrets.DEPLOYMENT_URL }}/api/investors"

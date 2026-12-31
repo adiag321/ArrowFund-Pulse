@@ -17,9 +17,11 @@ const TYPES: Record<SignalType, { label: string; why: string }> = {
   bankruptcy: { label: "Bankruptcy or closing", why: "Shares may lose most or all of their value. Check any open block first." },
   leadership: { label: "Leadership", why: "A new CEO or CFO can move the price. A new CFO often comes before an IPO." },
   deal: { label: "Contract or approval", why: "Good material when you pitch the company." },
+  product: { label: "Launch or pivot", why: "A new product, market or direction can change what buyers will pay." },
   trouble: { label: "Trouble", why: "Know about layoffs, lawsuits and investigations before you offer a deal." },
+  other: { label: "Other news", why: "News about a company you searched for that is not one of the signals above." },
 };
-const SOURCES: Record<SignalSource, string> = { news: "News", company: "Company website", sec: "SEC filings", attio: "Our Attio", jobs: "Job pages", gov: "Government", court: "Bankruptcy courts", social: "X and LinkedIn" };
+const SOURCES: Record<SignalSource, string> = { news: "News", company: "Company website", sec: "SEC filings", attio: "Our Attio", jobs: "Job pages", gov: "Government", court: "Courts", social: "X and LinkedIn" };
 const STAGES: Record<SignalStage | "unknown", string> = { early: "Early (seed to Series A)", growth: "Growth (Series B, C)", late: "Late (Series D to IPO)", unknown: "Not stated" };
 const STAGE_IDS = Object.keys(STAGES) as (keyof typeof STAGES)[];
 const stageKey = (s: Signal) => s.stage ?? "unknown";
@@ -168,10 +170,35 @@ export function SignalsView() {
   }, []);
 
   const query = search.trim().toLowerCase();
+  // Typing a name also searches every source for that one company, 12 months back.
+  const [found, setFound] = useState<{ query: string; signals: Signal[] | null }>({ query: "", signals: [] });
+  useEffect(() => {
+    if (query.length < 3) return;
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const res = await fetch(`/api/signals/company?name=${encodeURIComponent(query)}`, { signal: controller.signal });
+        setFound({ query, signals: res.ok ? (await res.json()).signals : null });
+      } catch {
+        if (!controller.signal.aborted) setFound({ query, signals: null });
+      }
+    }, 900);
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [query]);
+  const lookup = query.length < 3 ? "" : found.query !== query ? "Searching 12 months of every source…" : found.signals ? "Includes 12 months from every source for this name." : "The 12-month search failed. Try again in a minute.";
+  const all = useMemo(() => {
+    const signals = data?.signals ?? [];
+    if (!found.signals?.length || found.query !== query) return signals;
+    const have = new Set(signals.flatMap((s) => [s.url, ...s.others.map((o) => o.url)]));
+    return [...signals, ...found.signals.filter((s) => !have.has(s.url))].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  }, [data, found, query]);
   // Each row of buttons counts what the other filters leave.
   const base = useMemo(
-    () => (data?.signals ?? []).filter((s) => (!listedOnly || s.companyId) && (!oursOnly || (s.companyId && teamText(data?.team[s.companyId]))) && (!query || s.companyName.toLowerCase().includes(query) || s.title.toLowerCase().includes(query))),
-    [data, listedOnly, oursOnly, query]
+    () => all.filter((s) => (!listedOnly || s.companyId) && (!oursOnly || (s.companyId && teamText(data?.team[s.companyId]))) && (!query || s.companyName.toLowerCase().includes(query) || s.title.toLowerCase().includes(query))),
+    [all, data, listedOnly, oursOnly, query]
   );
   const matches = (s: Signal, skip?: "type" | "source" | "stage") =>
     (skip === "type" || !type || s.type === type) && (skip === "source" || !source || s.source === source) && (skip === "stage" || !stage || stageKey(s) === stage);
@@ -182,7 +209,7 @@ export function SignalsView() {
   };
 
   if (failed) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Signals couldn&apos;t be loaded. Refresh the page to try again.</p>;
-  if (!data) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Checking news, filings, job pages and Attio. This can take up to 30 seconds…</p>;
+  if (!data) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Loading signals…</p>;
 
   const hasTeam = Object.values(data.team).some((t) => teamText(t));
   return (
@@ -200,6 +227,7 @@ export function SignalsView() {
           aria-label="Find a company or word"
           className="mt-4 w-full rounded-lg border border-zinc-300 bg-background px-3 py-2 text-sm text-foreground placeholder:text-zinc-500 dark:border-zinc-700"
         />
+        {lookup && <p role="status" className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">{lookup}</p>}
         <h2 className="mt-5 text-xs font-medium text-zinc-500 dark:text-zinc-400">Signal</h2>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
           {TYPE_IDS.map((t) => (
@@ -238,7 +266,7 @@ export function SignalsView() {
       </section>
       <section className="min-w-0 max-w-3xl">
         {shown.length === 0 ? (
-          <p className="text-sm text-zinc-500 dark:text-zinc-400">No signals match.</p>
+          <p className="text-sm text-zinc-500 dark:text-zinc-400">{lookup.startsWith("Searching") ? lookup : "No signals match."}</p>
         ) : (
           <ul className="-mt-5 divide-y divide-zinc-200 dark:divide-zinc-800">
             {shown.slice(0, limit).map(([s, ...rest]) => (

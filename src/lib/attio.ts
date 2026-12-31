@@ -47,13 +47,12 @@ export async function query(object: string, body: object): Promise<AttioRecord[]
   }
 }
 
-/** Every record of an object that matches `filter`, oldest first. Pages are read a few at a time. */
-export async function queryAll(object: string, filter?: object): Promise<AttioRecord[]> {
+/** Every record of an object that matches `filter`, oldest first. Pages are read a few at a time; `firstPages` saves round trips on big objects. */
+export async function queryAll(object: string, filter?: object, firstPages = 2): Promise<AttioRecord[]> {
   const all: AttioRecord[] = [];
   const page = (offset: number) =>
     query(object, { limit: PAGE_SIZE, offset, sorts: [{ attribute: "created_at", direction: "asc" }], ...(filter && { filter }) });
-  // Two pages first (enough for most objects), then five at a time.
-  for (let offset = 0, batch = 2; ; offset += batch * PAGE_SIZE, batch = MORE_PAGES) {
+  for (let offset = 0, batch = firstPages; ; offset += batch * PAGE_SIZE, batch = MORE_PAGES) {
     const pages = await Promise.all(Array.from({ length: batch }, (_, i) => page(offset + i * PAGE_SIZE)));
     all.push(...pages.flat());
     if (pages[batch - 1].length < PAGE_SIZE) return all;
