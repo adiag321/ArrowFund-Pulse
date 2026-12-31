@@ -44,8 +44,8 @@ export async function lookUp(typed: string): Promise<{ signals: Signal[]; comple
       if (at < 0 || BAD_SOURCES.test(a.sourceName) || NOT_AN_ARTICLE.test(a.title) || (company && !isAboutCompany(headline, company.id, company.name))) return [];
       const event = classifySignal(headline);
       const isSubject = event && subjectsOf(event, headline, [{ company: name, at, length: name.length }]).length > 0;
-      if (social && !isSubject) return []; // chatter that happens to use the name
-      return [{ key: a.id, type: event && isSubject ? event.type : "other", title: a.title, url: a.url, sourceName: a.sourceName, source: social ? "social" : "news", publishedAt: a.publishedAt }];
+      if (!event || !isSubject) return []; // names it in passing, or nothing that moves a deal
+      return [{ key: a.id, type: event.type, title: a.title, url: a.url, sourceName: a.sourceName, source: social ? "social" : "news", publishedAt: a.publishedAt }];
     });
 
   type SecHit = { _id: string; _source: { file_date: string; form: string; display_names: string[]; ciks: string[] } };
@@ -57,8 +57,9 @@ export async function lookUp(typed: string): Promise<{ signals: Signal[]; comple
       const filer = (s.display_names.find((d) => whole(n).test(d)) ?? "").replace(/\s*\((CIK|[A-Z0-9., -]+\)).*$/, "").trim();
       if (!filer) return [];
       const accession = _id.split(":")[0];
+      if (!/^(D(\/A)?|[SF]-1.*|SC (TO|13E).*)$/.test(s.form)) return []; // routine reports
       const formD = /^D(\/A)?$/.test(s.form);
-      const type = formD ? (starts(filer) && !/\b(SPV|fund|series|LP|L\.P\.)\b/i.test(filer) ? "funding" : "spv") : /^[SF]-1/.test(s.form) ? "ipo" : /^SC (TO|13E)/.test(s.form) ? "tender" : "other";
+      const type = formD ? (starts(filer) && !/\b(SPV|fund|series|LP|L\.P\.)\b/i.test(filer) ? "funding" : "spv") : /^[SF]-1/.test(s.form) ? "ipo" : "tender";
       const what = formD ? "reported a private raise (Form D)" : `filed a form ${s.form}`;
       return [{ key: accession, type, title: `${filer} ${what}`, url: `https://www.sec.gov/Archives/edgar/data/${Number(s.ciks[0])}/${accession.replace(/-/g, "")}/${accession}-index.htm`, sourceName: "SEC filing", source: "sec", publishedAt: `${s.file_date}T12:00:00.000Z` }];
     });
@@ -99,8 +100,8 @@ export async function lookUp(typed: string): Promise<{ signals: Signal[]; comple
     [
       () => news(`${q} when:60d`),
       () => news(`${q} (raises OR funding OR valuation OR IPO OR acquires OR acquisition OR "tender offer" OR "for sale" OR takeover OR merger) when:1y`),
-      () => news(`${q} (CEO OR CFO OR layoffs OR lawsuit OR sued OR fraud OR bankruptcy OR "shuts down" OR launches OR partnership OR pivot) when:1y`),
-      () => news(`${q} (site:x.com OR site:linkedin.com) (raises OR funding OR acquires OR CEO OR launches OR lawsuit) when:60d`),
+      () => news(`${q} (CEO OR CFO OR layoffs OR lawsuit OR sued OR fraud OR bankruptcy OR "shuts down" OR partnership OR pivot OR rebrands) when:1y`),
+      () => news(`${q} (site:x.com OR site:linkedin.com) (raises OR funding OR acquires OR CEO OR lawsuit) when:60d`),
       ...names.map((n) => () => sec(n)),
       courts,
       contracts,

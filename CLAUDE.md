@@ -129,12 +129,12 @@ X/LinkedIn posts it indexes) plus SEC search (Form D filings named after a compa
 merges the same story from several outlets; tune the rules there. Display-only: never written to Blob. "Your team" counts come from
 Attio (interests + Available blocks). Google answers 429 to bursts: keep `PARALLEL` low. (`market-signal` is the Companies tab's id.)
 Typing a name in the tab's search box also calls `/api/signals/company?name=` → `src/lib/companyLookup.ts`: 12 months of news, X/LinkedIn, SEC, courts and
-contracts for that one company, followed or not. Companies in Attio without a page here are searched by name too (`trackedSignals`; names never go in the repo).
+contracts for that one company, followed or not. Only signals are shown: general news, plain launches and routine SEC reports are left out on purpose. Companies in Attio without a page here are searched by name too (`trackedSignals`; names never go in the repo).
 `src/lib/signalSources.ts` adds the free sources that are not news, each failing on its own: our Attio (new blocks, price moves, interests, last 14 days),
 job pages (investor relations / SOX / public-company roles; boards in `data/company-job-boards.json`, read once a day), US contracts of $1M+
 (usaspending.gov, companies in `CONTRACTORS`), bankruptcy courts (courtlistener.com) and the UK/EU merger and US Justice Department feeds.
 `src/lib/wideSignals.ts` covers **every other company**, seed to IPO: wide Google News searches plus the News tab's articles (company name read from the
-headline, `companyId: null`), all new Form D filings (fundraises and SPVs), S-1/F-1s, chapter 11 cases and contracts of $10M+. Filings marked `bulk` are
+headline, `companyId: null`), all new Form D filings (fundraises and SPVs), S-1/F-1s, and chapter 11 cases. Filings marked `bulk` are
 folded into one row per day. The stage (early/growth/late) is only what the headline states; directory companies count as late.
 `.github/workflows/refresh-signals.yml` loads the API every 3 hours so the tab stays current without visitors.
 Companies already listed must not be in the job boards file. Mutual fund reports (SEC NPORT) are left out: the SEC wants a contact email in each request.

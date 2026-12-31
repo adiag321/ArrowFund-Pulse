@@ -6,7 +6,10 @@ import type { Signal, SignalType } from "@/types/signal";
 
 // Commentary, guides, data pages, interviews and questions: they talk about an event, they don't report one.
 const NOT_NEWS =
-  /\?|^(how|why|what|who|when|where|should|can|is|are|will|inside|meet|opinion|analysis|podcast|interview|watch|video|guide|review|best|top \d+)\b|\b(opinion|how to|explained|explainer|everything (you|we)|what to know|things to know|statistics|net worth|list of|funding rounds|competitors|alternatives|vs\.?|versus|predictions?|implied|odds|price target|buy (pre-ipo|shares|stock)|invest(ing)? in|investment options|timeline|history of|a look (at|back)|takeaways|lessons|roundup|recap|weekly|newsletter|here'?s|mansion|ETFs?|perpetuals?|perps?|(talent|customer|user) acquisition|makes (total )?sense|promo code|bonus|declined|tried to|haven[’']t|hasn[’']t|(stocks?|shares) (can|could|is|are|looks?|jumps?|falls?|drops?|slides?|soars?|up|down))\b|\b(CEO|CFO|founder)\b[^,;:]{0,30} on (?!track)|\b(CEO|CFO|founder|chief)\b[^;]{0,40}(\b(says|said|calls for|warns|thinks|believes|predicts)\b|:)/i;
+  /\?|^(reliving|remembering|lately|how|why|what|who|when|where|should|can|is|are|will|inside|meet|opinion|analysis|podcast|interview|watch|video|guide|review|best|top \d+)\b|\b(opinion|how to|explained|explainer|everything (you|we)|what to know|things to know|statistics|net worth|list of|funding rounds|competitors|alternatives|vs\.?|versus|predictions?|implied|odds|price target|buy (pre-ipo|shares|stock)|invest(ing)? in|investment options|timeline|history of|a look (at|back)|takeaways|lessons|roundup|recap|weekly|newsletter|here'?s|mansion|ETFs?|perpetuals?|perps?|(talent|customer|user) acquisition|makes (total )?sense|promo code|bonus|declined|tried to|haven[’']t|hasn[’']t|(stocks?|shares) (can|could|is|are|looks?|jumps?|falls?|drops?|slides?|soars?|up|down))\b|\b(CEO|CFO|founder)\b[^,;:]{0,30} on (?!track)|\b(CEO|CFO|founder|chief)\b[^;]{0,40}(\b(says|said|calls for|warns|thinks|believes|predicts)\b|:)/i;
+
+// Lawyers looking for clients, not news about the company.
+const LAWYER_AD = /\b(investors? (?:have|with|who)\b.*\b(?:opportunity|losses|lead)|shareholder alert|investor alert|lead plaintiff|law (?:firm|offices)|encourages? investors|deadline (?:alert|reminder))\b/i;
 
 const MONEY = String.raw`[$€£][\d.,]+ ?(?:bn|b|billion|t|trillion|m|mn|million)?\+?`;
 const OFFICER = String.raw`(?:CEO|CFO|COO|CTO|CRO|CMO|CPO|chief [a-z]+(?: [a-z]+)? officer|president|chair(?:man|woman)?|general counsel)`;
@@ -18,7 +21,7 @@ const NOT_A_COMPANY = String.raw`(?! [^.;:]{0,40}\b(?:shares|(?<!-)stock|stake|t
 // Order matters: the first rule that matches names the signal.
 const RULES: [SignalType, RegExp][] = [
   ["tender", rule("tender offer", "employee tender", "(?:employee |staff |fresh |secondary )?(?:share|stock) (?:sale|buyback)", "buyback", "secondary (?:sale|offering|transaction)", "(?:employees?|insiders?|staff) (?:to |can |will |could |may )?(?:sell|selling|cash out)")],
-  ["bankruptcy", rule("bankruptcy", "bankrupt", "chapter (?:7|11)", "insolven(?:t|cy)", "receivership", "liquidat(?:es?|ed|ing|ion)", "winds? down", "winding down", "shutting down", "ceases? operations", "shuts down (?:operations|business|after)", "going out of business", "runs? out of (?:cash|money)")],
+  ["bankruptcy", rule("bankruptcy", "bankrupt", "chapter (?:7|11)", "insolven(?:t|cy)", "receivership", "liquidat(?:es?|ed|ing|ion)", "winds? down", "winding down", "shutting down", "ceases? operations", "shuts down (?:operations|business|after)", "going out of business", "shutdown of its", "shuts? down its", "no longer (?:in business|operating)", "runs? out of (?:cash|money)")],
   ["sale", rule("(?:up )?for sale", "(?:explor\\w+|weigh\\w*|consider\\w*|seek\\w*|pursu\\w+|mull\\w*|plans?|in talks for) (?:an? |its |the |potential |possible )*(?:sale|buyer|strategic (?:options|alternatives|review))", "strategic (?:alternatives|review)", "talks to (?:sell itself|be (?:acquired|bought))", "looking for a buyer", "sell itself", "sells itself", "(?:takeover|buyout) (?:bid|offer|interest|talks)")],
   ["ipo", rule(
     "files? (?:confidentially |publicly )?(?:for|to) (?:an? )?(?:[$][^ ]+ )?(?:IPO|go public)", "(?:files?|filed|submits?|submitted|amends?) (?:a |its |an )?(?:confidential |draft |public )*(?:S-1|IPO|prospectus|registration)", "confidentially (?:files?|filed|submit\\w*)",
@@ -36,20 +39,21 @@ const RULES: [SignalType, RegExp][] = [
     `(?:${OFFICER}|co-?founder|founder|executive|exec) [^.;:]{0,40}\\b(?:steps? down|stepping down|resigns?|resigned|departs?|departing|leaves|leaving|exits?|out as|fired|ousted|replaced|retires?|sells? (?:shares|stock))`,
     "(?:steps? down|stepping down|resigns|ousted|departs|leaves) (?:as|from)", `joins? [^.;:]{0,40}\\b(?:as (?:its |the |an? )?(?:new )?${OFFICER}|board)`, `new ${OFFICER}`)],
   ["trouble", rule(
-    "lay ?offs?", "lays? off", "laid off", "job cuts?", "cuts? (?:\\d[\\d,%]*|jobs|staff|workforce|its workforce)", "sues?", "sued", "suing", "lawsuits?", "class action", "probes?", "probed", "investigat(?:es?|ed|ion|ions|ing)", "subpoena\\w*", "fined", "settlement", "indicted", "charged with", "fraud (?:charges?|case|claims?|suit)",
+    "lay ?offs?", "lays? off", "laid off", "job cuts?", "cuts? (?:\\d[\\d,%]*|jobs|staff|workforce|its workforce)", "sues?", "sued", "suing", "lawsuits?", "class action", "probes?", "probed", "investigat(?:es?|ed|ion|ions|ing)", "subpoena\\w*", "fined", "settlement", "indicted", "charged with", "fraud(?! (?:prevention|detection|protection|risk|tools?|test))", "fraudulent", "accused of", "accuses?", "(?:was|is|were) (?:a )?fake", "forged", "raided", "whistleblower", "breach of contract", "defaults? on",
     "data breach", "hacked", "recalls?(?! (?:how|when|touring|being|his|her|their|the (?:time|day)))", "recalled", "banned", "antitrust")],
   ["deal", rule(
     "(?:wins?|won|awarded|lands?|secures?|signs?|signed|inks?|inked|strikes?|struck|bags?) [^.;:]{0,60}\\b(?:contract|deal|agreement|order|award|partnership)", "contract (?:win|award|worth)", `${MONEY} [^.;:]{0,30}\\b(?:contract|order)`,
     "partners? with", "partnering with", "teams? up with", "strategic partnership", "partnership with",
     "(?:FDA|FAA|FCC|CFTC|SEC) (?:approv\\w+|clear(?:s|ed|ance)|authori[sz]\\w+)", "(?:wins?|gets?|receives?|secures?) [^.;:]{0,30}(?:approval|clearance)")],
-  ["product", rule("launches", "unveils", "introduces", "debuts", "rolls out", "rebrands?(?: (?:as|to))?", "pivots?(?: (?:to|from|into))?", "(?:shifts|pivots) (?:to|into|course)", "expands (?:to|into)", "opens (?:its |a |an )?(?:first |new )*(?:office|factory|plant|headquarters)")],
+  // A plain product launch is not a signal; a change of business is.
+  ["pivot", rule("rebrands?(?: (?:as|to))?", "pivots?(?: (?:to|from|into))?", "(?:shifts|pivots) (?:to|into|course)", "steps back from", "exits? (?:the )?[^.;:]{0,30}\b(?:market|business)")],
 ];
 // Signals where the company may be named after the event ("lawsuit against Perplexity", "Salesforce acquires Cresta").
 const NAMED_AFTER = new Set<SignalType>(["ma", "sale", "bankruptcy", "trouble", "deal", "tender"]);
 const NEAR = 75; // characters between the company and the event
 
 export function classifySignal(title: string): { type: SignalType; start: number; end: number } | null {
-  if (NOT_NEWS.test(title)) return null;
+  if (NOT_NEWS.test(title) || LAWYER_AD.test(title)) return null;
   for (const [type, pattern] of RULES) {
     const m = pattern.exec(title);
     if (m) return { type, start: m.index, end: m.index + m[0].length };

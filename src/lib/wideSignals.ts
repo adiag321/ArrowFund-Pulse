@@ -1,10 +1,9 @@
 // Market Signals for every company, not only the ones in the Companies tab: seed startups to IPO candidates.
 // Same rules as the rest of the tab (signalRules.ts), but the company's name is read from the headline or filing.
-// `bulk` marks lists of filings with little to read (Form D, courts, contracts); the page folds them per day.
+// `bulk` marks lists of filings with little to read (Form D, courts); the page folds them per day.
 
 import { getArticles } from "@/lib/articles";
 import { NOT_AN_ARTICLE, parser, search, SOCIAL_SOURCE } from "@/lib/liveCompanyNews";
-import { formatCompactUsd } from "@/lib/pricing";
 import { classifySignal } from "@/lib/signalRules";
 import type { Article } from "@/types/article";
 import type { Signal, SignalStage, SignalType } from "@/types/signal";
@@ -79,7 +78,6 @@ const WIDE_QUERIES = [
   `(bankruptcy OR "chapter 11" OR "shutting down" OR "shuts down" OR insolvency OR "winding down") ${STARTUP} when:30d`,
   '"files for bankruptcy" OR "files for chapter 11" when:14d',
   `("new CEO" OR "appoints CEO" OR "names CEO" OR "steps down" OR "new CFO" OR "appoints CFO" OR "names CFO") ${STARTUP} when:14d`,
-  "startup (launches OR unveils OR rebrands OR pivots) when:3d",
   `(layoffs OR "lays off" OR lawsuit OR investigation) ${STARTUP} when:14d`,
   `("wins contract" OR "awarded contract" OR "FDA approval" OR "FDA clearance") ${STARTUP} when:14d`,
   `("raises" OR "seed" OR "Series A" OR "Series B") (site:x.com OR site:linkedin.com) startup when:7d`,
@@ -96,6 +94,7 @@ export const BAD_SOURCES = /^(TechPana|Instagram|Facebook)$/i;
 // South Korean companies are left out of the market-wide list (not of the look-up, the directory or the Attio companies).
 export const isKorean = (title: string, source: string) =>
   /\p{Script=Hangul}/u.test(title + source) || /\b(Seoul|South Korean?|Korean?|KRW|Busan|KOSDAQ|KOSPI)\b|\b(billion|million|trillion) won\b/i.test(title) || /korea|chosun|wowtale|yonhap|joongang|\bKED\b|\baju\b|platum|maeil|hankyung/i.test(source);
+const PUBLIC_BODY = /\b(agency|ministry|department|council|commission|county|city of|police|university|association|federation|parliament|court|members|national|state)\b/i;
 const NOT_A_STORY = /press releases$|\byear in review\b|\bbreaking news and\b|\bmarketplace Clarity\b/i;
 // The Justice Department mostly reports crimes by people; keep what is about companies.
 const COMPANY_CASE = /\b(antitrust|merger|anticompetitive|false claims|bankruptcy|inc|llc|corp|corporation|company|companies|group|bank|recalled)\b/i;
@@ -140,7 +139,7 @@ export async function trackedSignals(names: string[]): Promise<{ results: Signal
   const groups = Array.from({ length: Math.ceil(names.length / 10) }, (_, i) => names.slice(i * 10, (i + 1) * 10));
   const byKey = new Map(names.map((n) => [n.toLowerCase(), n]));
   const { results, failed } = await runAll(
-    groups.map((g) => () => search(`(${g.map((n) => `"${n.replace(/"/g, "")}"`).join(" OR ")}) (raises OR funding OR valuation OR IPO OR "tender offer" OR acquires OR CEO OR layoffs OR lawsuit OR bankruptcy OR launches) when:30d`, 3 * HOUR)),
+    groups.map((g) => () => search(`(${g.map((n) => `"${n.replace(/"/g, "")}"`).join(" OR ")}) (raises OR funding OR valuation OR IPO OR "tender offer" OR acquires OR CEO OR layoffs OR lawsuit OR bankruptcy OR pivot) when:30d`, 3 * HOUR)),
     "Attio companies"
   );
   // Many are everyday words ("Atoms", "Candle"), so the headline must have the name right where the company belongs.
@@ -159,10 +158,13 @@ export function wideSignal(a: Article, source: Signal["source"]): Signal | null 
   const event = classifySignal(social ? a.title.slice(0, 120) : a.title);
   if (!event || (social && event.type !== "funding")) return null;
   if (source === "gov" && event.type !== "ma" && !COMPANY_CASE.test(a.title)) return null;
-  if (event.type === "product" && /\b(grants?|ministry|minister|MeitY|PM|government|govt|incentives?|scheme|pradesh|programme?|challenge)\b/i.test(a.title)) return null; // public programmes
+  if (event.type === "pivot" && /\b(grants?|ministry|minister|MeitY|PM|government|govt|incentives?|scheme|pradesh|programme?|challenge)\b/i.test(a.title)) return null; // public programmes
   const person = event.type === "leadership" && /^(appointed|named|hired|promoted)/i.test(a.title.slice(event.start)); // "Jane Doe appointed CEO of..."
   const inquiry = /^(.{3,90}?) merger inquiry$/i.exec(a.title);
-  return outside(inquiry ? inquiry[1] : person ? "" : nameIn(a.title, event.start), { type: event.type, title: a.title, url: a.url, sourceName: a.sourceName, source, publishedAt: a.publishedAt, stage: stageOf(a.title, event.type) }, a.id);
+  const name = inquiry ? inquiry[1] : person ? "" : nameIn(a.title, event.start);
+  // Without a company in it, a headline about a lawsuit, a new boss or a contract is about someone else; so is one about a public body.
+  if ((!name && ["trouble", "leadership", "deal", "pivot"].includes(event.type) && !person) || PUBLIC_BODY.test(name)) return null;
+  return outside(name, { type: event.type, title: a.title, url: a.url, sourceName: a.sourceName, source, publishedAt: a.publishedAt, stage: stageOf(a.title, event.type) }, a.id);
 }
 
 // ---- SEC: every new Form D (private fundraises and SPVs) and IPO registration ----
@@ -231,39 +233,4 @@ export async function wideCourts(): Promise<{ results: Signal[]; failed: number 
   });
   const { results, failed } = await runAll(jobs, "courts");
   return { results: [...new Map(results.map((s) => [s.id, s])).values()], failed };
-}
-
-// ---- US government contracts of $10M or more, to anyone ----
-
-type Award = { "Recipient Name": string; "Award Amount": number; Description: string | null; "Awarding Sub Agency": string; "Base Obligation Date": string; generated_internal_id: string };
-
-export async function wideContracts(): Promise<{ results: Signal[]; failed: number }> {
-  return runAll(
-    [
-      async () => {
-        const res = await fetch("https://api.usaspending.gov/api/v2/search/spending_by_award/", {
-          method: "POST",
-          next: { revalidate: 12 * HOUR },
-          headers: { "Content-Type": "application/json" },
-          signal: AbortSignal.timeout(25000),
-          body: JSON.stringify({
-            filters: { award_type_codes: ["A", "B", "C", "D"], time_period: [{ start_date: day(Date.now() - 30 * DAY_MS), end_date: day(Date.now()), date_type: "new_awards_only" }] },
-            fields: ["Recipient Name", "Award Amount", "Description", "Awarding Sub Agency", "Base Obligation Date", "generated_internal_id"],
-            sort: "Award Amount",
-            order: "desc",
-            limit: 100,
-            page: 1,
-          }),
-        });
-        if (!res.ok) throw new Error(`usaspending.gov responded ${res.status}`);
-        return ((await res.json()) as { results: Award[] }).results
-          .filter((a) => a["Award Amount"] >= 10_000_000)
-          .map((a) => {
-            const name = a["Recipient Name"];
-            return outside(name, { type: "deal", title: `${name}: ${formatCompactUsd(a["Award Amount"])} from ${a["Awarding Sub Agency"]}`, url: `https://www.usaspending.gov/award/${a.generated_internal_id}`, sourceName: "USAspending.gov", source: "gov", publishedAt: `${a["Base Obligation Date"]}T12:00:00.000Z`, bulk: true }, a.generated_internal_id);
-          });
-      },
-    ],
-    "contracts"
-  );
 }

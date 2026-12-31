@@ -14,7 +14,7 @@ import { getAllBlocks, OFF_SITE, siteIdFor } from "@/lib/attioBlocks";
 import { isInvestorsEnabled } from "@/lib/attioInvestors";
 import { unstable_cache } from "next/cache";
 import { contractSignals, courtSignals, lawsuitSignals, deskSignals, isCompanyItself, jobSignals, regulatorArticles } from "@/lib/signalSources";
-import { isKorean, runAll, SEC_PAUSE, trackedSignals, wideArticles, wideContracts, wideCourts, wideFilings, wideSignal } from "@/lib/wideSignals";
+import { isKorean, runAll, SEC_PAUSE, trackedSignals, wideArticles, wideCourts, wideFilings, wideSignal } from "@/lib/wideSignals";
 import sites from "../../data/company-sites.json";
 import type { Company } from "@/types/company";
 import type { Signal, SignalData, SignalTeam } from "@/types/signal";
@@ -82,7 +82,7 @@ async function newsSignals(): Promise<{ results: Signal[]; failed: number }> {
     const social = SOCIAL_SOURCE.test(a.sourceName);
     const headline = social ? a.title.slice(0, SOCIAL_LEAD) : a.title;
     const event = classifySignal(headline);
-    if (!event || (social && (event.type === "deal" || event.type === "product"))) continue; // posts call everything a partnership
+    if (!event || (social && (event.type === "deal" || event.type === "pivot"))) continue; // posts call everything a partnership
     // On its own site a company often leaves its name out of the headline.
     const own = companies.find((c) => [c.name, newsNameFor(c.id, c.name)].some((n) => a.sourceName === n || a.sourceName === `${n} Newsroom`));
     if (own && event.type === "trouble") continue; // help pages ("Investigating performance...")
@@ -97,7 +97,7 @@ async function newsSignals(): Promise<{ results: Signal[]; failed: number }> {
     if (subjects.length === 0 && wideIds.has(a.id) && !seen.has(a.id)) {
       seen.add(a.id);
       const other = isKorean(a.title, a.sourceName) ? null : wideSignal(a, source);
-      if (other) signals.push(other);
+      if (other && other.type !== "pivot") signals.push(other); // for companies nobody here follows, a new direction is only noise
     }
     for (const c of subjects) {
       const id = `${c.id}:${a.id}`;
@@ -196,10 +196,10 @@ async function secSignals(): Promise<{ results: Signal[]; failed: number }> {
 }
 
 async function load(): Promise<SignalData & { complete: boolean }> {
-  const [news, sec, team, courts, contracts, ...others] = await Promise.all([newsSignals(), secSignals(), loadTeam(), wideCourts(), wideContracts(), deskSignals(), jobSignals(), contractSignals(), courtSignals(), lawsuitSignals()]);
+  const [news, sec, team, courts, ...others] = await Promise.all([newsSignals(), secSignals(), loadTeam(), wideCourts(), deskSignals(), jobSignals(), contractSignals(), courtSignals(), lawsuitSignals()]);
   const ours = others.flat();
   const known = new Set(ours.map((s) => s.url)); // already listed under a directory company
-  const wide = [...sec.results, ...courts.results, ...contracts.results].filter((s) => !known.has(s.url));
+  const wide = [...sec.results, ...courts.results].filter((s) => !known.has(s.url));
   return {
     signals: [...groupStories([...news.results, ...ours, ...wide.filter((s) => !s.bulk)]), ...wide.filter((s) => s.bulk)].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
     team,

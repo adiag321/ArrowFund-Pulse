@@ -17,9 +17,8 @@ const TYPES: Record<SignalType, { label: string; why: string }> = {
   bankruptcy: { label: "Bankruptcy or closing", why: "Shares may lose most or all of their value. Check any open block first." },
   leadership: { label: "Leadership", why: "A new CEO or CFO can move the price. A new CFO often comes before an IPO." },
   deal: { label: "Contract or approval", why: "Good material when you pitch the company." },
-  product: { label: "Launch or pivot", why: "A new product, market or direction can change what buyers will pay." },
+  pivot: { label: "Change of direction", why: "A new business or name can change what buyers will pay." },
   trouble: { label: "Trouble", why: "Know about layoffs, lawsuits and investigations before you offer a deal." },
-  other: { label: "Other news", why: "News about a company you searched for that is not one of the signals above." },
 };
 const SOURCES: Record<SignalSource, string> = { news: "News", company: "Company website", sec: "SEC filings", attio: "Our Attio", jobs: "Job pages", gov: "Government", court: "Courts", social: "X and LinkedIn" };
 const STAGES: Record<SignalStage | "unknown", string> = { early: "Early (seed to Series A)", growth: "Growth (Series B, C)", late: "Late (Series D to IPO)", unknown: "Not stated" };
@@ -98,7 +97,6 @@ const BULK: Partial<Record<SignalType, [string, string]>> = {
   funding: ["private company reported raising money (SEC Form D)", "private companies reported raising money (SEC Form D)"],
   spv: ["new SPV or deal fund registered (SEC Form D)", "new SPVs and deal funds registered (SEC Form D)"],
   bankruptcy: ["company filed for chapter 11 bankruptcy", "companies filed for chapter 11 bankruptcy"],
-  deal: ["US government contract of $10M or more", "US government contracts of $10M or more"],
 };
 
 function BulkRow({ signals }: { signals: Signal[] }) {
@@ -188,7 +186,7 @@ export function SignalsView() {
       controller.abort();
     };
   }, [query]);
-  const lookup = query.length < 3 ? "" : found.query !== query ? "Searching 12 months of every source…" : found.signals ? "Includes 12 months from every source for this name." : "The 12-month search failed. Try again in a minute.";
+  const lookup = query.length < 3 ? "" : found.query !== query ? "Searching 12 months of every source…" : found.signals ? "Includes 12 months from every source for this name. Only news that can affect the company is shown." : "The 12-month search failed. Try again in a minute.";
   const all = useMemo(() => {
     const signals = data?.signals ?? [];
     if (!found.signals?.length || found.query !== query) return signals;
