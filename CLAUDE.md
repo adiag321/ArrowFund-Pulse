@@ -126,6 +126,11 @@ valuation and the last priced round's share count (hollow dots), else puts the b
 `/api/investors` → `src/lib/attioInvestors.ts` reads investor-type people from Attio (10-minute cache);
 `InvestorsView.tsx` lists them by city and `InvestorGlobe.tsx` draws the globe (d3-geo + world-atlas).
 City = the person's own, else their firm's. Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.
+Two buttons switch the globe between Attio investors (black) and company access (red). Red dots = people named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
+left out), merged to one entry per person by `src/lib/accessPeople.ts`; the company buttons filter them. Their
+city comes from `data/people-locations.json`: verified LinkedIn profile, else SEC filing address (often the
+issuer's office), else the firm's head office, else the SPV's address; all but LinkedIn are labelled. New LinkedIn URLs or filings need a
+city added there by hand, or the person lands in "No city".
 **Internal data, no sign-in:** anyone who can open the deployment can read it. Set `INVESTORS_ENABLED=0` and
 redeploy to switch the tab and API off.
 

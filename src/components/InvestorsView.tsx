@@ -1,13 +1,16 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { InvestorGlobe, type PlaceCount } from "@/components/InvestorGlobe";
 import { RelativeTime } from "@/components/RelativeTime";
-import type { Investor, InvestorData } from "@/types/investor";
+import type { AccessPerson, Investor, InvestorData } from "@/types/investor";
 
 const NO_CITY = "no-city";
 
-const plural = (n: number) => `${n} ${n === 1 ? "investor" : "investors"}`;
+type Group = "attio" | "access"; // black dots | red dots
+const plural = (n: number) => `${n} ${n === 1 ? "person" : "people"}`;
+const PLACE_SOURCE = { linkedin: "", filing: "SEC filing address", firm: "firm’s location", spv: "SPV’s address" };
 const countryName = (code: string | null) => {
   if (!code) return "";
   try {
@@ -50,11 +53,65 @@ function InvestorRow({ investor: i, city }: { investor: Investor; city: string |
   );
 }
 
+function AccessRow({ person: p, city, company }: { person: AccessPerson; city: string | null; company: string | null }) {
+  const shown = company ? p.companies.filter((c) => c.id === company) : p.companies;
+  const names = [...new Map(p.companies.map((c) => [c.id, c.name]))];
+  const vias = [...new Set(shown.map((c) => c.via))];
+  return (
+    <li className="py-4">
+      <h3 className="font-heading text-base font-semibold text-foreground">
+        <span aria-hidden className="mr-2 inline-block h-2 w-2 rounded-full bg-red-600 align-middle" />
+        {p.name}
+      </h3>
+      <p className="mt-0.5 text-sm text-zinc-600 dark:text-zinc-400">{shown[0].role}</p>
+      <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400" title={vias.join("\n")}>
+        {p.groups.includes("Institution") && !p.groups.includes("SPV") ? "At" : "Via"} {vias.slice(0, 2).join(", ")}
+        {vias.length > 2 && ` and ${vias.length - 2} more`}
+      </p>
+      <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">
+        {[p.groups.map((g) => (g === "SPV" ? "SPV related person" : "Institutional decision-maker")).join(", "), city, p.placeSource && PLACE_SOURCE[p.placeSource]].filter(Boolean).join(" · ")}
+      </p>
+      <p className="mt-1 text-sm text-foreground">
+        Named on{" "}
+        {names.map(([id, name], n) => (
+          <span key={id}>
+            {n > 0 && ", "}
+            <Link href={`/companies/${id}`} className="hover:underline">
+              {name}
+            </Link>
+          </span>
+        ))}
+      </p>
+      <p className="mt-1 text-sm">
+        <a href={p.linkedin ?? p.linkedinSearch} target="_blank" rel="noreferrer" className={p.linkedin ? "font-medium text-accent hover:underline" : "text-zinc-500 hover:underline dark:text-zinc-400"}>
+          {p.linkedin ? "LinkedIn" : "Search LinkedIn"}
+        </a>
+      </p>
+    </li>
+  );
+}
+
+function FilterButton({ active, onClick, children }: { active: boolean; onClick: () => void; children: ReactNode }) {
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={active}
+      className={`rounded-full border px-3 py-1 text-xs font-medium ${
+        active ? "border-foreground bg-foreground text-background" : "border-zinc-300 text-zinc-600 hover:border-zinc-500 hover:text-foreground dark:border-zinc-700 dark:text-zinc-400"
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
+
 export function InvestorsView() {
   const [data, setData] = useState<InvestorData | null>(null);
   const [failed, setFailed] = useState(false);
   const [search, setSearch] = useState("");
+  const [group, setGroup] = useState<Group>("attio");
   const [type, setType] = useState<string | null>(null);
+  const [company, setCompany] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
 
   useEffect(() => {
@@ -72,7 +129,7 @@ export function InvestorsView() {
   }, []);
 
   const placeById = useMemo(() => new Map(data?.places.map((p) => [p.id, p])), [data]);
-  const cityOf = (i: Investor) => (i.place ? (placeById.get(i.place)?.city ?? null) : null);
+  const cityOf = (i: Investor | AccessPerson) => (i.place ? (placeById.get(i.place)?.city ?? null) : null);
 
   const types = useMemo(() => {
     const counts = new Map<string, number>();
@@ -80,29 +137,56 @@ export function InvestorsView() {
     return [...counts].sort((a, b) => b[1] - a[1]);
   }, [data]);
 
+  const companies = useMemo(() => {
+    const byId = new Map<string, { id: string; name: string; count: number }>();
+    for (const p of data?.access ?? [])
+      for (const [id, name] of new Map(p.companies.map((c) => [c.id, c.name]))) byId.set(id, { id, name, count: (byId.get(id)?.count ?? 0) + 1 });
+    return [...byId.values()].sort((a, b) => b.count - a.count);
+  }, [data]);
+
   const query = search.trim().toLowerCase();
   const matches = useMemo(
     () =>
-      (data?.investors ?? []).filter((i) => {
+      (group === "access" ? [] : (data?.investors ?? [])).filter((i) => {
         if (type && !i.types.includes(type)) return false;
         const place = i.place ? placeById.get(i.place) : null;
         return !query || [i.name, i.firm, place?.city, countryName(place?.country ?? i.country), ...i.interests].some((v) => v?.toLowerCase().includes(query));
       }),
-    [data, type, query, placeById]
+    [data, group, type, query, placeById]
+  );
+  const accessMatches = useMemo(
+    () =>
+      (group === "attio" ? [] : (data?.access ?? [])).filter((p) => {
+        if (company && !p.companies.some((c) => c.id === company)) return false;
+        const place = p.place ? placeById.get(p.place) : null;
+        return !query || [p.name, place?.city, countryName(place?.country ?? null), ...p.companies.flatMap((c) => [c.name, c.via])].some((v) => v?.toLowerCase().includes(query));
+      }),
+    [data, group, company, query, placeById]
   );
 
   const counts: PlaceCount[] = useMemo(() => {
     const byPlace = new Map<string, number>();
-    for (const i of matches) if (i.place) byPlace.set(i.place, (byPlace.get(i.place) ?? 0) + 1);
+    for (const p of [...matches, ...accessMatches]) if (p.place) byPlace.set(p.place, (byPlace.get(p.place) ?? 0) + 1);
     return [...byPlace].map(([id, count]) => ({ place: placeById.get(id)!, count })).sort((a, b) => b.count - a.count || a.place.city.localeCompare(b.place.city));
-  }, [matches, placeById]);
+  }, [matches, accessMatches, placeById]);
 
   if (failed) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Investors couldn&apos;t be loaded from Attio. Refresh the page to try again.</p>;
   if (!data) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Loading investors from Attio…</p>;
 
-  const noCity = matches.filter((i) => !i.place);
+  const inPlace = (p: { place: string | null }) => (selected === NO_CITY ? !p.place : !selected || p.place === selected);
+  const noCity = [...matches, ...accessMatches].filter((i) => !i.place).length;
+  const total = matches.length + accessMatches.length;
+  const listing = selected !== null || query !== "" || company !== null;
+  const shown = listing ? matches.filter(inPlace) : [];
+  const shownAccess = listing ? accessMatches.filter(inPlace) : [];
+  const companyName = companies.find((c) => c.id === company)?.name;
+  const pickGroup = (g: Group) => {
+    setGroup(g);
+    setType(null);
+    setCompany(null);
+    setSelected(null);
+  };
   const place = selected && selected !== NO_CITY ? placeById.get(selected) : null;
-  const shown = selected === NO_CITY ? noCity : selected ? matches.filter((i) => i.place === selected) : query ? matches : null;
 
   return (
     <div className="grid gap-8 px-6 py-8 sm:px-10 lg:grid-cols-[24rem_1fr] lg:px-16">
@@ -112,11 +196,11 @@ export function InvestorsView() {
             ← All cities
           </button>
         )}
-        <h1 className="font-heading text-3xl font-bold tracking-tight text-foreground">{selected === NO_CITY ? "No city in Attio" : (place?.city ?? "Investors")}</h1>
+        <h1 className="font-heading text-3xl font-bold tracking-tight text-foreground">{selected === NO_CITY ? "No city" : (place?.city ?? (companyName ? `Access to ${companyName}` : group === "access" ? "Company access" : "Our investors"))}</h1>
         <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
           {selected
-            ? [plural(shown?.length ?? 0), place && countryName(place.country)].filter(Boolean).join(" · ")
-            : `${plural(matches.length)} in ${counts.length} ${counts.length === 1 ? "city" : "cities"}${noCity.length ? `, ${noCity.length} with no city` : ""}`}
+            ? [plural(shown.length + shownAccess.length), place && countryName(place.country)].filter(Boolean).join(" · ")
+            : `${plural(total)} in ${counts.length} ${counts.length === 1 ? "city" : "cities"}${noCity ? `, ${noCity} with no city` : ""}`}
         </p>
 
         <input
@@ -131,36 +215,70 @@ export function InvestorsView() {
           className="mt-4 w-full rounded-lg border border-zinc-300 bg-background px-3 py-2 text-sm text-foreground placeholder:text-zinc-500 dark:border-zinc-700"
         />
         <div className="mt-3 flex flex-wrap gap-1.5">
-          {[["All", data.investors.length] as const, ...types].map(([t, n]) => {
-            const active = t === "All" ? type === null : type === t;
-            return (
-              <button
-                key={t}
-                onClick={() => setType(t === "All" ? null : t)}
-                aria-pressed={active}
-                className={`rounded-full border px-3 py-1 text-xs font-medium ${
-                  active ? "border-foreground bg-foreground text-background" : "border-zinc-300 text-zinc-600 hover:border-zinc-500 hover:text-foreground dark:border-zinc-700 dark:text-zinc-400"
-                }`}
-              >
-                {t} {n}
-              </button>
-            );
-          })}
+          <FilterButton active={group === "attio"} onClick={() => pickGroup("attio")}>
+            <span aria-hidden className={`mr-1.5 inline-block h-2 w-2 rounded-full ${group === "attio" ? "bg-background" : "bg-foreground"}`} />
+            Our investors {data.investors.length}
+          </FilterButton>
+          <FilterButton active={group === "access"} onClick={() => pickGroup("access")}>
+            <span aria-hidden className="mr-1.5 inline-block h-2 w-2 rounded-full bg-red-600" />
+            Company access {data.access.length}
+          </FilterButton>
         </div>
+        {group === "attio" && (
+          <>
+            <h2 className="mt-4 text-xs font-medium text-zinc-500 dark:text-zinc-400">By type</h2>
+            <div className="mt-1.5 flex flex-wrap gap-1.5">
+              {types.map(([t, n]) => (
+                <FilterButton
+                  key={t}
+                  active={type === t}
+                  onClick={() => {
+                    setType(type === t ? null : t);
+                    setSelected(null);
+                  }}
+                >
+                  {t} {n}
+                </FilterButton>
+              ))}
+            </div>
+          </>
+        )}
+        {group === "access" && (
+          <>
+            <h2 className="mt-4 text-xs font-medium text-zinc-500 dark:text-zinc-400">Who has access, by company · SEC filing</h2>
+            <div className="mt-1.5 flex flex-wrap gap-1.5">
+              {companies.map((c) => (
+                <FilterButton
+                  key={c.id}
+                  active={company === c.id}
+                  onClick={() => {
+                    setCompany(company === c.id ? null : c.id);
+                    setSelected(null);
+                  }}
+                >
+                  {c.name} {c.count}
+                </FilterButton>
+              ))}
+            </div>
+          </>
+        )}
 
-        {shown ? (
-          shown.length > 0 ? (
+        {listing ? (
+          shown.length + shownAccess.length > 0 ? (
             <ul className="mt-4 divide-y divide-zinc-200 dark:divide-zinc-800">
+              {shownAccess.map((p) => (
+                <AccessRow key={p.id} person={p} city={selected ? null : (cityOf(p) ?? "No city")} company={company} />
+              ))}
               {shown.map((i) => (
                 <InvestorRow key={i.id} investor={i} city={selected ? (selected === NO_CITY ? countryName(i.country) : null) : cityOf(i)} />
               ))}
             </ul>
           ) : (
-            <p className="mt-6 text-sm text-zinc-500 dark:text-zinc-400">No investors match.</p>
+            <p className="mt-6 text-sm text-zinc-500 dark:text-zinc-400">Nobody matches.</p>
           )
         ) : (
           <ul className="mt-4 divide-y divide-zinc-200 dark:divide-zinc-800">
-            {[...counts.map(({ place: p, count }) => ({ id: p.id, city: p.city, note: countryName(p.country) === p.city ? "" : countryName(p.country), count })), ...(noCity.length ? [{ id: NO_CITY, city: "No city in Attio", note: "", count: noCity.length }] : [])].map((c) => (
+            {[...counts.map(({ place: p, count }) => ({ id: p.id, city: p.city, note: countryName(p.country) === p.city ? "" : countryName(p.country), count })), ...(noCity ? [{ id: NO_CITY, city: "No city", note: "", count: noCity }] : [])].map((c) => (
               <li key={c.id}>
                 <button onClick={() => setSelected(c.id)} className="flex w-full items-baseline justify-between gap-3 py-2.5 text-left hover:text-accent">
                   <span>
@@ -175,8 +293,8 @@ export function InvestorsView() {
       </section>
 
       <section className="order-1 min-w-0 lg:order-2">
-        <InvestorGlobe places={counts} selectedId={selected} onSelect={setSelected} />
-        <p className="mt-3 text-center text-xs text-zinc-500 dark:text-zinc-400">Bigger dots have more investors. Drag to turn, scroll to zoom, click a city to see who is there.</p>
+        <InvestorGlobe places={counts} dotClass={group === "access" ? "fill-red-600" : "fill-foreground"} selectedId={selected} onSelect={setSelected} />
+        <p className="mt-3 text-center text-xs text-zinc-500 dark:text-zinc-400">{group === "access" ? "People with access to a company." : "Our investors from Attio."} Bigger dots have more people. Drag to turn, scroll to zoom, click a city to see who is there.</p>
       </section>
     </div>
   );

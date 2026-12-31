@@ -1,0 +1,1182 @@
+{
+  "_note": "Where the people on the company pages are, for the Investors globe. linkedin: city shown on that verified LinkedIn profile (Dec 2026). filings: SEC Form D \"CITY|STATE\" as filed. firms: head office, used only when neither exists. Values are keys of places.",
+  "linkedin": {
+    "https://www.linkedin.com/in/aberkey/": "Great Falls|Virginia|US",
+    "https://www.linkedin.com/in/alan-berro-1b02a5b/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/alex-norton-2038763/": "New York|New York|US",
+    "https://www.linkedin.com/in/alighodsi/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/alison-davis-339541/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/amrita-ahuja-2402595/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/andraz-razen-b3a52133/": "London||GB",
+    "https://www.linkedin.com/in/andrew-beckman-9ba88655/": "New York|New York|US",
+    "https://www.linkedin.com/in/andrew-berlin-ceo/": "Chicago|Illinois|US",
+    "https://www.linkedin.com/in/andrew-prodromos-583a254/": "New York|New York|US",
+    "https://www.linkedin.com/in/aneelr/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/anja-manuel-26805023/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/ankur-crawford-36278b/": "New York|New York|US",
+    "https://www.linkedin.com/in/anne-marie-peterson-a531b072/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/anthony-hardy-cfa-1839226/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/anthony-minopoli-729b29a/": "New York|New York|US",
+    "https://www.linkedin.com/in/anthony-wang-59ba6b19/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/aramgreen/": "New York|New York|US",
+    "https://www.linkedin.com/in/aravind-srinivas-16051987/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/armistead-nash-8798513/": "New York|New York|US",
+    "https://www.linkedin.com/in/asethi/": "Cheyenne|Wyoming|US",
+    "https://www.linkedin.com/in/aurdea/": "New York|New York|US",
+    "https://www.linkedin.com/in/aventuraprivatewealth/": "Miami|Florida|US",
+    "https://www.linkedin.com/in/becky-baker-07683436/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/behorowitz/": "Las Vegas|Nevada|US",
+    "https://www.linkedin.com/in/benjamin-miller-b5b79a4/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/benjaminrowegray/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/bill-stein-400005172/": "Austin|Texas|US",
+    "https://www.linkedin.com/in/billy-libby-76464b1/": "Providence|Rhode Island|US",
+    "https://www.linkedin.com/in/boblongstepstone/": "Charlotte|North Carolina|US",
+    "https://www.linkedin.com/in/brad-barrett-3a66b84/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/brady-enright-054042108/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/brandon-jenkins-044ba150/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/brandontseng/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/brett-sagan/": "Seattle|Washington|US",
+    "https://www.linkedin.com/in/brian-rathjen-4ba0534/": "New York|New York|US",
+    "https://www.linkedin.com/in/brianborton/": "San Diego|California|US",
+    "https://www.linkedin.com/in/brianpsolomon/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/c7five/": "Chicago|Illinois|US",
+    "https://www.linkedin.com/in/calicott/": "Austin|Texas|US",
+    "https://www.linkedin.com/in/carl-kawaja-0285798/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/catherinedwood/": "St. Petersburg|Florida|US",
+    "https://www.linkedin.com/in/cathryn-chen-recruiter/": "Miami|Florida|US",
+    "https://www.linkedin.com/in/cbrauckmuller/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/ccavness/": "Denver|Colorado|US",
+    "https://www.linkedin.com/in/charles-kantor-7051b913/": "New York|New York|US",
+    "https://www.linkedin.com/in/chris-buchbinder-3953081a/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/chris-delap-ba591793/": "Portland|Oregon|US",
+    "https://www.linkedin.com/in/christierno/": "New York|New York|US",
+    "https://www.linkedin.com/in/clara-vydyanath-cfa-14287316/": "New York|New York|US",
+    "https://www.linkedin.com/in/clintsmithsiliconvalley/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/craig-bonn-7275b43/": "Westport|Connecticut|US",
+    "https://www.linkedin.com/in/craig-coletta-cfa-5798971bb/": "Sparta|New Jersey|US",
+    "https://www.linkedin.com/in/danchungcfa/": "New York|New York|US",
+    "https://www.linkedin.com/in/daniel-shear/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/dannyrimer/": "London||GB",
+    "https://www.linkedin.com/in/davemuni/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/david-eiswert-1305b35/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/david-s-cohen-8b103b34/": "New York|New York|US",
+    "https://www.linkedin.com/in/david-wermuth-65b31b10/": "New York|New York|US",
+    "https://www.linkedin.com/in/davidboral/": "New York|New York|US",
+    "https://www.linkedin.com/in/davidripley/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/dennis-lynch-a91b8b25/": "Rumson|New Jersey|US",
+    "https://www.linkedin.com/in/dermot-bolger-63124226/": "West Newbury|Massachusetts|US",
+    "https://www.linkedin.com/in/diane-greene-574216159/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/dominic-rizzo-554b86292/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/don-easley-60005b285/": "Clarksville|Maryland|US",
+    "https://www.linkedin.com/in/doug-mack-a65a574/": "Carson City|Nevada|US",
+    "https://www.linkedin.com/in/dougphilippone/": "Palm Beach|Florida|US",
+    "https://www.linkedin.com/in/edward-gibstein-0604297/": "Syosset|New York|US",
+    "https://www.linkedin.com/in/eglyman/": "New York|New York|US",
+    "https://www.linkedin.com/in/elenadonio/": "Bellevue|Washington|US",
+    "https://www.linkedin.com/in/eliainfascelli/": "Beverly Hills|California|US",
+    "https://www.linkedin.com/in/enriquesalem/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/eric-stern-62581719/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/eriktisrani/": "New York|New York|US",
+    "https://www.linkedin.com/in/frank-cardia-3380a838/": "New York|New York|US",
+    "https://www.linkedin.com/in/ftapia2000/": "Bellmore|New York|US",
+    "https://www.linkedin.com/in/garrettpaul/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/gasteele/": "Burlingame|California|US",
+    "https://www.linkedin.com/in/gaurav-lall-33b66477/": "New York|New York|US",
+    "https://www.linkedin.com/in/geraldstorch/": "Vero Beach|Florida|US",
+    "https://www.linkedin.com/in/gina-laversa-b27580a/": "New York|New York|US",
+    "https://www.linkedin.com/in/glenn-h-schiffman-51440521/": "New York|New York|US",
+    "https://www.linkedin.com/in/grant-bowers-8b6b764/": "San Mateo|California|US",
+    "https://www.linkedin.com/in/greg-mondre-954b643a5/": "New York|New York|US",
+    "https://www.linkedin.com/in/hilda-applbaum-8a1032190/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/hong-yi-chen-a33269134/": "London||GB",
+    "https://www.linkedin.com/in/ionstoica/": "Berkeley|California|US",
+    "https://www.linkedin.com/in/irfan-furniturewala-366735a/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/j-blair-frank-40b510110/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/james-maund-3276ba13/": "New York|New York|US",
+    "https://www.linkedin.com/in/james-stillwagon-50442233/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/jamey-seely-33923a8a/": "Denver|Colorado|US",
+    "https://www.linkedin.com/in/jared-kasner-ba3b5511/": "New York|New York|US",
+    "https://www.linkedin.com/in/jason-weiner-b7624a16/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/jasoncitron/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/jay-t-shearon-b6150944/": "Philadelphia|Pennsylvania|US",
+    "https://www.linkedin.com/in/jb-hayes-2990705/": "Portland|Oregon|US",
+    "https://www.linkedin.com/in/jb-straubel-b694981/": "Carson City|Nevada|US",
+    "https://www.linkedin.com/in/jeetilpatel/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/jeffransdell/": "Miami|Florida|US",
+    "https://www.linkedin.com/in/jeffreyrgreco/": "Wilmette|Illinois|US",
+    "https://www.linkedin.com/in/jennafernandes/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/jennifer-pruitt-cfa-964b8248/": "London||GB",
+    "https://www.linkedin.com/in/jeremyneilson/": "Salt Lake City|Utah|US",
+    "https://www.linkedin.com/in/jessepowell/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/jgrankvist/": "Burlingame|California|US",
+    "https://www.linkedin.com/in/jin-lee-956ba318/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/joannaleeshevelenko/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/joe-cope-cfp-181b482/": "Arlington|Virginia|US",
+    "https://www.linkedin.com/in/john-queen-a4708aa/": "Santa Monica|California|US",
+    "https://www.linkedin.com/in/johnbcollison/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/jon-friar-61496125/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/jonathan-chadwick-8808a6/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/jonathan-shelon/": "New York|New York|US",
+    "https://www.linkedin.com/in/jonathandgoldstein/": "Salt Lake City|Utah|US",
+    "https://www.linkedin.com/in/joseph-q-mcgowan-8653272/": "Boca Raton|Florida|US",
+    "https://www.linkedin.com/in/josephlau/": "Stanford|California|US",
+    "https://www.linkedin.com/in/julian-abdey-3ab308379/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/justin-smith-a14b034/": "New York|New York|US",
+    "https://www.linkedin.com/in/k-afemikhe/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/karimatiyeh/": "New York|New York|US",
+    "https://www.linkedin.com/in/katrina-paglia-7991538/": "New York|New York|US",
+    "https://www.linkedin.com/in/kellygraziadei/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/kmhuang/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/kunle-olukotun-80a2735/": "Stanford|California|US",
+    "https://www.linkedin.com/in/kwinslow/": "Tampa|Florida|US",
+    "https://www.linkedin.com/in/kyle-weaver-32179276/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/lanekawaoka/": "Honolulu|Hawaii|US",
+    "https://www.linkedin.com/in/lauren-shugrue-a6833711/": "Trumbull|Connecticut|US",
+    "https://www.linkedin.com/in/leonard-lenny-sokolow-989b326/": "Boca Raton|Florida|US",
+    "https://www.linkedin.com/in/linalfred/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/lip-bu-tan-284a7846/": "San Jose|California|US",
+    "https://www.linkedin.com/in/lisa-volekaert-alexander-cpa-ca-cfa-706a894a/": "George Town||KY",
+    "https://www.linkedin.com/in/lorenzo-esparza-a2b6967/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/luana-lopes-lara-3151068a/": "New York|New York|US",
+    "https://www.linkedin.com/in/lydiajett/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/mansourtarek/": "New York|New York|US",
+    "https://www.linkedin.com/in/maria-schiopu/": "Chicago|Illinois|US",
+    "https://www.linkedin.com/in/mark-caccavo-3141529/": "Princeton|New Jersey|US",
+    "https://www.linkedin.com/in/mark-carney-5b9744205/": "Ottawa|Ontario|CA",
+    "https://www.linkedin.com/in/mark-dumas/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/marklg/": "George Town||KY",
+    "https://www.linkedin.com/in/masashi-okuyama-29989265/": "Tokyo||JP",
+    "https://www.linkedin.com/in/mateizaharia/": "Berkeley|California|US",
+    "https://www.linkedin.com/in/matthew-drukker-8644265/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/matthewlemerle/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/maurits-pot-4855b320b/": "New York|New York|US",
+    "https://www.linkedin.com/in/mayurgupta77/": "Miami|Florida|US",
+    "https://www.linkedin.com/in/meghan-mcgowan-0a089862/": "Boca Raton|Florida|US",
+    "https://www.linkedin.com/in/melissa-garlough-97434b30/": "Naperville|Illinois|US",
+    "https://www.linkedin.com/in/mgnyc/": "New York|New York|US",
+    "https://www.linkedin.com/in/michael--rubin/": "New York|New York|US",
+    "https://www.linkedin.com/in/michael-conn-48255323/": "Collegeville|Pennsylvania|US",
+    "https://www.linkedin.com/in/michael-gestone-6bb85b180/": "Boca Raton|Florida|US",
+    "https://www.linkedin.com/in/michael-j-warren-b0a8526/": "Washington|District of Columbia|US",
+    "https://www.linkedin.com/in/michael-signore-100644b6/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/michelle-diamantis-139aa8277/": "Jersey City|New Jersey|US",
+    "https://www.linkedin.com/in/mikedins": "San Francisco|California|US",
+    "https://www.linkedin.com/in/mildenhall/": "West Hollywood|California|US",
+    "https://www.linkedin.com/in/mindy-grossman-a9348a85/": "New York|New York|US",
+    "https://www.linkedin.com/in/mitchlasky/": "Atherton|California|US",
+    "https://www.linkedin.com/in/mohammedkamal4/": "New York|New York|US",
+    "https://www.linkedin.com/in/monicalong/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/morganschwanke/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/mwseibel/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/narsi-ayyagari-5608271/": "Pleasanton|California|US",
+    "https://www.linkedin.com/in/nathandingler/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/nicholas-heilbut-4ab4a716/": "New York|New York|US",
+    "https://www.linkedin.com/in/nicktommarello/": "Dallas|Texas|US",
+    "https://www.linkedin.com/in/nidhi-gupta-0693607/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/nikilster/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/nikolas-costello-628899206/": "Boca Raton|Florida|US",
+    "https://www.linkedin.com/in/nirajsaran/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/olivia-gaudree-a47317a3/": "Miami|Florida|US",
+    "https://www.linkedin.com/in/patrick-kelly-7b1bb5126/": "New York|New York|US",
+    "https://www.linkedin.com/in/patrickcollison/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/paul-greene-a98a48/": "Parkton|Maryland|US",
+    "https://www.linkedin.com/in/paul-grossinger-41b82825": "New York|New York|US",
+    "https://www.linkedin.com/in/paul-grossinger-41b82825/": "New York|New York|US",
+    "https://www.linkedin.com/in/paul-wick-474a801b": "Miami|Florida|US",
+    "https://www.linkedin.com/in/peter-gusev-72771284/": "London||GB",
+    "https://www.linkedin.com/in/peter-levine-681386172/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/philippe-laffont-9516b55": "New York|New York|US",
+    "https://www.linkedin.com/in/philruvinsky/": "New York|New York|US",
+    "https://www.linkedin.com/in/pieterabbeel/": "Berkeley|California|US",
+    "https://www.linkedin.com/in/pramod-atluri-130127/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/pranesh-anthapur/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/priyanshubakshi/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/rahmansajid/": "Singapore||SG",
+    "https://www.linkedin.com/in/raman-gambhir-38414540/": "New York|New York|US",
+    "https://www.linkedin.com/in/ray-nolte-945b4a23/": "Jupiter|Florida|US",
+    "https://www.linkedin.com/in/raymond-vo-650983100/": "San Leandro|California|US",
+    "https://www.linkedin.com/in/reid-menge-a6710312/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/rick-rieder-b64336249": "New York|New York|US",
+    "https://www.linkedin.com/in/rob-g-mcintosh/": "Seattle|Washington|US",
+    "https://www.linkedin.com/in/robert-abrams-b1b730149/": "Boca Raton|Florida|US",
+    "https://www.linkedin.com/in/robert-hoffman-cfa-3a256a8/": "New York|New York|US",
+    "https://www.linkedin.com/in/rodrigo-liang/": "Palo Alto|California|US",
+    "https://www.linkedin.com/in/ron-zazworsky-jr-88b2083/": "Atlanta|Georgia|US",
+    "https://www.linkedin.com/in/roz-hongsaranagon-b2533026/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/russ-brownback-4b727a64/": "Vero Beach|Florida|US",
+    "https://www.linkedin.com/in/russ-koesterich-a035b636/": "Denver|Colorado|US",
+    "https://www.linkedin.com/in/sam-chainani-3a89393": "Manhasset|New York|US",
+    "https://www.linkedin.com/in/sandieoconnor/": "New York|New York|US",
+    "https://www.linkedin.com/in/sara-araghi-9580792a8/": "Menlo Park|California|US",
+    "https://www.linkedin.com/in/sarah-pinto-peyronel/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/sarah-thompson-cfa-7468b2134/": "New York|New York|US",
+    "https://www.linkedin.com/in/scott-berg-503227a/": "Clarksville|Maryland|US",
+    "https://www.linkedin.com/in/scott-lennon-ca-cpa-cfa-8ba66514/": "George Town||KY",
+    "https://www.linkedin.com/in/scottbulua/": "New York|New York|US",
+    "https://www.linkedin.com/in/shaynecoplan/": "New York|New York|US",
+    "https://www.linkedin.com/in/shekhar-pramanick-a5b692103/": "Menlo Park|California|US",
+    "https://www.linkedin.com/in/shiri-ben-yishai-47759622/": "New York|New York|US",
+    "https://www.linkedin.com/in/sivanwhiteley/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/smarcus/": "Los Angeles|California|US",
+    "https://www.linkedin.com/in/sohailprasad/": "Austin|Texas|US",
+    "https://www.linkedin.com/in/sonu-kalra-02a817b9/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/steller/": "New York|New York|US",
+    "https://www.linkedin.com/in/svishnevskiy/": "San Mateo|California|US",
+    "https://www.linkedin.com/in/swartzja/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/tedstiefel/": "Houston|Texas|US",
+    "https://www.linkedin.com/in/thomas-seifert-89233b141/": "Austin|Texas|US",
+    "https://www.linkedin.com/in/timothy-mccarthy-31b444101/": "Tarrytown|New York|US",
+    "https://www.linkedin.com/in/toddkesselman/": "Tel Aviv||IL",
+    "https://www.linkedin.com/in/tomoko-fortune-6744991/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/tony-kim-3150053/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/tramphi/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/tuan-tiet-55629b6b/": "Alameda|California|US",
+    "https://www.linkedin.com/in/ventioneer/": "Toronto|Ontario|CA",
+    "https://www.linkedin.com/in/veradittakit/": "San Francisco|California|US",
+    "https://www.linkedin.com/in/vimalppatel/": "Menlo Park|California|US",
+    "https://www.linkedin.com/in/vince-gubitosi-626b6314b/": "Boston|Massachusetts|US",
+    "https://www.linkedin.com/in/vivek-pattipati-37046858/": "Palo Alto|California|US",
+    "https://www.linkedin.com/in/vivek-rajeswaran-8669175/": "Baltimore|Maryland|US",
+    "https://www.linkedin.com/in/warren-fisher-cfa-tampa/": "Tampa|Florida|US",
+    "https://www.linkedin.com/in/ye-chen/": "Vancouver|British Columbia|CA",
+    "https://www.linkedin.com/in/yhiller/": "Miami Beach|Florida|US"
+  },
+  "filings": {
+    "ARLINGTON|VA": "Arlington|Virginia|US",
+    "ATLANTA|GA": "Atlanta|Georgia|US",
+    "AUSTIN|TX": "Austin|Texas|US",
+    "AVENTURA|FL": "Aventura|Florida|US",
+    "BETHESDA|MD": "Bethesda|Maryland|US",
+    "BOCA RATON|FL": "Boca Raton|Florida|US",
+    "BROOKLYN|NY": "Brooklyn|New York|US",
+    "BURLINGTON|VT": "Burlington|Vermont|US",
+    "CAMPBELL|CA": "Campbell|California|US",
+    "CANTON|TX": "Canton|Texas|US",
+    "CENTRAL|K3": "Hong Kong||HK",
+    "CHAPEL HILL|NC": "Chapel Hill|North Carolina|US",
+    "CHEYENNE|WY": "Cheyenne|Wyoming|US",
+    "CHICAGO|IL": "Chicago|Illinois|US",
+    "CINCINNATI|OH": "Cincinnati|Ohio|US",
+    "CLAYMONT|DE": "Claymont|Delaware|US",
+    "CUPERTINO|CA": "Cupertino|California|US",
+    "DELRAY BEACH|FL": "Delray Beach|Florida|US",
+    "DENVER|CO": "Denver|Colorado|US",
+    "DHAKA|C7": "Dhaka||BD",
+    "DIAMOND BAR|CA": "Diamond Bar|California|US",
+    "DOVER|DE": "Dover|Delaware|US",
+    "EASTON|MD": "Easton|Maryland|US",
+    "FAIRFAX VA|VA": "Fairfax|Virginia|US",
+    "FAIRFAX|VA": "Fairfax|Virginia|US",
+    "FOLSOM|CA": "Folsom|California|US",
+    "FRANKLIN|MA": "Franklin|Massachusetts|US",
+    "GLEN HEAD|NY": "Glen Head|New York|US",
+    "GRAND CAYMAN|E9": "George Town||KY",
+    "GRAND RAPIDS|MI": "Grand Rapids|Michigan|US",
+    "GREENWICH|CT": "Greenwich|Connecticut|US",
+    "GREENWOOD VILLAGE|CO": "Greenwood Village|Colorado|US",
+    "HACKENSACK|NJ": "Hackensack|New Jersey|US",
+    "HOUSTON|TX": "Houston|Texas|US",
+    "IRVINE|CA": "Irvine|California|US",
+    "ISELIN|NJ": "Iselin|New Jersey|US",
+    "JAKARTA|K8": "Jakarta||ID",
+    "JERUSALEM|L3": "Jerusalem||IL",
+    "LAGUNA BEACH|CA": "Laguna Beach|California|US",
+    "LAS VEGAS|NV": "Las Vegas|Nevada|US",
+    "LONDON|X0": "London||GB",
+    "LOS ALTOS HILLS|CA": "Los Altos Hills|California|US",
+    "LOS ALTOS|CA": "Los Altos|California|US",
+    "LOS ANGELES|CA": "Los Angeles|California|US",
+    "MABLETON|GA": "Mableton|Georgia|US",
+    "MELVILLE|NY": "Melville|New York|US",
+    "MENLO PARK|CA": "Menlo Park|California|US",
+    "MIAMI BEACH|FL": "Miami Beach|Florida|US",
+    "MIAMI|FL": "Miami|Florida|US",
+    "MIDDLETOWN|DE": "Middletown|Delaware|US",
+    "MILLBRAE|CA": "Millbrae|California|US",
+    "MOUNTAIN VIEW|CA": "Mountain View|California|US",
+    "NEW YORK|NY": "New York|New York|US",
+    "NEW YORK|X1": "New York|New York|US",
+    "NEWTON|MA": "Newton|Massachusetts|US",
+    "NORFOLK|VA": "Norfolk|Virginia|US",
+    "NORTH HOLLYWOOD|CA": "North Hollywood|California|US",
+    "OAKVILLE|A6": "Oakville|Ontario|CA",
+    "OYSTER BAY|NY": "Oyster Bay|New York|US",
+    "PALO ALTO|CA": "Palo Alto|California|US",
+    "PARAMUS|NJ": "Paramus|New Jersey|US",
+    "PECONIC|NY": "Peconic|New York|US",
+    "PLAINVIEW|NY": "Plainview|New York|US",
+    "PLANO|TX": "Plano|Texas|US",
+    "PLEASANTON|CA": "Pleasanton|California|US",
+    "PRINCETON|NJ": "Princeton|New Jersey|US",
+    "PROVIDENCE|RI": "Providence|Rhode Island|US",
+    "PURCHASE|NY": "Purchase|New York|US",
+    "ROAD TOWN|D8": "Road Town||VG",
+    "SALT LAKE CITY|UT": "Salt Lake City|Utah|US",
+    "SAN DIEGO|CA": "San Diego|California|US",
+    "SAN FRANCISCO|CA": "San Francisco|California|US",
+    "SAN JUAN|PR": "San Juan||PR",
+    "SAN MATEO|CA": "San Mateo|California|US",
+    "SARATOGA|CA": "Saratoga|California|US",
+    "SAUSALITO|CA": "Sausalito|California|US",
+    "SHELTON|CT": "Shelton|Connecticut|US",
+    "SHERIDAN|WY": "Sheridan|Wyoming|US",
+    "SINGAPORE|U0": "Singapore||SG",
+    "SIOUX FALLS|SD": "Sioux Falls|South Dakota|US",
+    "SOUTH SAN FRANCISCO|CA": "South San Francisco|California|US",
+    "SPARTA|NJ": "Sparta|New Jersey|US",
+    "STAMFORD|CT": "Stamford|Connecticut|US",
+    "STATEN ISLAND|NY": "Staten Island|New York|US",
+    "SYDNEY|C3": "Sydney||AU",
+    "SYOSSET|NY": "Syosset|New York|US",
+    "TAMPA|FL": "Tampa|Florida|US",
+    "TEMPE|AZ": "Tempe|Arizona|US",
+    "TIBURON|CA": "Tiburon|California|US",
+    "TORONTO|A6": "Toronto|Ontario|CA",
+    "TUSTIN|CA": "Tustin|California|US",
+    "VANCOUVER|A1": "Vancouver|British Columbia|CA",
+    "WELLESLEY|MA": "Wellesley|Massachusetts|US",
+    "WEST TIBURON|CA": "Tiburon|California|US",
+    "WESTPORT|CT": "Westport|Connecticut|US",
+    "WHITE PLAINS|NY": "White Plains|New York|US"
+  },
+  "firms": {
+    "Capital Research and Management Company": "Los Angeles|California|US",
+    "Fidelity Management & Research Company LLC": "Boston|Massachusetts|US",
+    "T. Rowe Price Associates, Inc.": "Baltimore|Maryland|US",
+    "BlackRock Advisors, LLC": "New York|New York|US",
+    "Fred Alger Management, LLC": "New York|New York|US",
+    "Franklin Advisers, Inc.": "San Mateo|California|US",
+    "Morgan Stanley Investment Management Inc.": "New York|New York|US",
+    "ClearBridge Investments, LLC": "New York|New York|US",
+    "Neuberger Berman Investment Advisers LLC": "New York|New York|US",
+    "Columbia Management Investment Advisers, LLC": "Boston|Massachusetts|US",
+    "ARK Investment Management LLC": "St. Petersburg|Florida|US",
+    "SkyBridge Capital II, LLC": "New York|New York|US",
+    "Krane Funds Advisors, LLC": "New York|New York|US",
+    "Liberty Street Advisors, Inc.": "New York|New York|US",
+    "Variant Investments, LLC": "Portland|Oregon|US",
+    "Lincoln Financial Investments Corporation": "Radnor|Pennsylvania|US",
+    "C1 Advisors LLC": "Palo Alto|California|US",
+    "Powerlaw Fund Adviser, LLC": "San Francisco|California|US",
+    "Sweater Industries LLC": "Boulder|Colorado|US",
+    "Tema ETFs LLC": "New York|New York|US"
+  },
+  "places": {
+    "Alameda|California|US": {
+      "city": "Alameda",
+      "country": "US",
+      "lat": 37.77,
+      "lng": -122.26
+    },
+    "Arlington|Virginia|US": {
+      "city": "Arlington",
+      "country": "US",
+      "lat": 38.88,
+      "lng": -77.1
+    },
+    "Atherton|California|US": {
+      "city": "Atherton",
+      "country": "US",
+      "lat": 37.46,
+      "lng": -122.2
+    },
+    "Atlanta|Georgia|US": {
+      "city": "Atlanta",
+      "country": "US",
+      "lat": 33.75,
+      "lng": -84.39
+    },
+    "Austin|Texas|US": {
+      "city": "Austin",
+      "country": "US",
+      "lat": 30.27,
+      "lng": -97.74
+    },
+    "Aventura|Florida|US": {
+      "city": "Aventura",
+      "country": "US",
+      "lat": 25.96,
+      "lng": -80.14
+    },
+    "Baltimore|Maryland|US": {
+      "city": "Baltimore",
+      "country": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "Bellevue|Washington|US": {
+      "city": "Bellevue",
+      "country": "US",
+      "lat": 47.61,
+      "lng": -122.2
+    },
+    "Bellmore|New York|US": {
+      "city": "Bellmore",
+      "country": "US",
+      "lat": 40.67,
+      "lng": -73.53
+    },
+    "Berkeley|California|US": {
+      "city": "Berkeley",
+      "country": "US",
+      "lat": 37.87,
+      "lng": -122.27
+    },
+    "Bethesda|Maryland|US": {
+      "city": "Bethesda",
+      "country": "US",
+      "lat": 38.98,
+      "lng": -77.1
+    },
+    "Beverly Hills|California|US": {
+      "city": "Beverly Hills",
+      "country": "US",
+      "lat": 34.07,
+      "lng": -118.4
+    },
+    "Boca Raton|Florida|US": {
+      "city": "Boca Raton",
+      "country": "US",
+      "lat": 26.36,
+      "lng": -80.08
+    },
+    "Boston|Massachusetts|US": {
+      "city": "Boston",
+      "country": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "Boulder|Colorado|US": {
+      "city": "Boulder",
+      "country": "US",
+      "lat": 40.01,
+      "lng": -105.27
+    },
+    "Brooklyn|New York|US": {
+      "city": "Brooklyn",
+      "country": "US",
+      "lat": 40.65,
+      "lng": -73.95
+    },
+    "Burlingame|California|US": {
+      "city": "Burlingame",
+      "country": "US",
+      "lat": 37.58,
+      "lng": -122.37
+    },
+    "Burlington|Vermont|US": {
+      "city": "Burlington",
+      "country": "US",
+      "lat": 44.48,
+      "lng": -73.21
+    },
+    "Campbell|California|US": {
+      "city": "Campbell",
+      "country": "US",
+      "lat": 37.29,
+      "lng": -121.95
+    },
+    "Canton|Texas|US": {
+      "city": "Canton",
+      "country": "US",
+      "lat": 32.56,
+      "lng": -95.86
+    },
+    "Carson City|Nevada|US": {
+      "city": "Carson City",
+      "country": "US",
+      "lat": 39.16,
+      "lng": -119.77
+    },
+    "Chapel Hill|North Carolina|US": {
+      "city": "Chapel Hill",
+      "country": "US",
+      "lat": 35.91,
+      "lng": -79.06
+    },
+    "Charlotte|North Carolina|US": {
+      "city": "Charlotte",
+      "country": "US",
+      "lat": 35.23,
+      "lng": -80.84
+    },
+    "Cheyenne|Wyoming|US": {
+      "city": "Cheyenne",
+      "country": "US",
+      "lat": 41.14,
+      "lng": -104.82
+    },
+    "Chicago|Illinois|US": {
+      "city": "Chicago",
+      "country": "US",
+      "lat": 41.85,
+      "lng": -87.65
+    },
+    "Cincinnati|Ohio|US": {
+      "city": "Cincinnati",
+      "country": "US",
+      "lat": 39.13,
+      "lng": -84.51
+    },
+    "Clarksville|Maryland|US": {
+      "city": "Clarksville",
+      "country": "US",
+      "lat": 39.21,
+      "lng": -76.94
+    },
+    "Claymont|Delaware|US": {
+      "city": "Claymont",
+      "country": "US",
+      "lat": 39.8,
+      "lng": -75.46
+    },
+    "Collegeville|Pennsylvania|US": {
+      "city": "Collegeville",
+      "country": "US",
+      "lat": 40.19,
+      "lng": -75.45
+    },
+    "Cupertino|California|US": {
+      "city": "Cupertino",
+      "country": "US",
+      "lat": 37.32,
+      "lng": -122.03
+    },
+    "Dallas|Texas|US": {
+      "city": "Dallas",
+      "country": "US",
+      "lat": 32.78,
+      "lng": -96.81
+    },
+    "Delray Beach|Florida|US": {
+      "city": "Delray Beach",
+      "country": "US",
+      "lat": 26.46,
+      "lng": -80.07
+    },
+    "Denver|Colorado|US": {
+      "city": "Denver",
+      "country": "US",
+      "lat": 39.74,
+      "lng": -104.98
+    },
+    "Dhaka||BD": {
+      "city": "Dhaka",
+      "country": "BD",
+      "lat": 23.71,
+      "lng": 90.41
+    },
+    "Diamond Bar|California|US": {
+      "city": "Diamond Bar",
+      "country": "US",
+      "lat": 34.03,
+      "lng": -117.81
+    },
+    "Dover|Delaware|US": {
+      "city": "Dover",
+      "country": "US",
+      "lat": 39.16,
+      "lng": -75.52
+    },
+    "Easton|Maryland|US": {
+      "city": "Easton",
+      "country": "US",
+      "lat": 38.77,
+      "lng": -76.08
+    },
+    "Fairfax|Virginia|US": {
+      "city": "Fairfax",
+      "country": "US",
+      "lat": 38.85,
+      "lng": -77.31
+    },
+    "Folsom|California|US": {
+      "city": "Folsom",
+      "country": "US",
+      "lat": 38.68,
+      "lng": -121.18
+    },
+    "Franklin|Massachusetts|US": {
+      "city": "Franklin",
+      "country": "US",
+      "lat": 42.08,
+      "lng": -71.4
+    },
+    "George Town||KY": {
+      "city": "George Town",
+      "country": "KY",
+      "lat": 19.29,
+      "lng": -81.37
+    },
+    "Glen Head|New York|US": {
+      "city": "Glen Head",
+      "country": "US",
+      "lat": 40.84,
+      "lng": -73.62
+    },
+    "Grand Rapids|Michigan|US": {
+      "city": "Grand Rapids",
+      "country": "US",
+      "lat": 42.96,
+      "lng": -85.67
+    },
+    "Great Falls|Virginia|US": {
+      "city": "Great Falls",
+      "country": "US",
+      "lat": 39.0,
+      "lng": -77.29
+    },
+    "Greenwich|Connecticut|US": {
+      "city": "Greenwich",
+      "country": "US",
+      "lat": 41.03,
+      "lng": -73.63
+    },
+    "Greenwood Village|Colorado|US": {
+      "city": "Greenwood Village",
+      "country": "US",
+      "lat": 39.62,
+      "lng": -104.95
+    },
+    "Hackensack|New Jersey|US": {
+      "city": "Hackensack",
+      "country": "US",
+      "lat": 40.89,
+      "lng": -74.04
+    },
+    "Hong Kong||HK": {
+      "city": "Hong Kong",
+      "country": "HK",
+      "lat": 22.32,
+      "lng": 114.17
+    },
+    "Honolulu|Hawaii|US": {
+      "city": "Honolulu",
+      "country": "US",
+      "lat": 21.31,
+      "lng": -157.86
+    },
+    "Houston|Texas|US": {
+      "city": "Houston",
+      "country": "US",
+      "lat": 29.76,
+      "lng": -95.36
+    },
+    "Irvine|California|US": {
+      "city": "Irvine",
+      "country": "US",
+      "lat": 33.67,
+      "lng": -117.82
+    },
+    "Iselin|New Jersey|US": {
+      "city": "Iselin",
+      "country": "US",
+      "lat": 40.58,
+      "lng": -74.32
+    },
+    "Jakarta||ID": {
+      "city": "Jakarta",
+      "country": "ID",
+      "lat": -6.21,
+      "lng": 106.85
+    },
+    "Jersey City|New Jersey|US": {
+      "city": "Jersey City",
+      "country": "US",
+      "lat": 40.73,
+      "lng": -74.08
+    },
+    "Jerusalem||IL": {
+      "city": "Jerusalem",
+      "country": "IL",
+      "lat": 31.77,
+      "lng": 35.22
+    },
+    "Jupiter|Florida|US": {
+      "city": "Jupiter",
+      "country": "US",
+      "lat": 26.93,
+      "lng": -80.09
+    },
+    "Laguna Beach|California|US": {
+      "city": "Laguna Beach",
+      "country": "US",
+      "lat": 33.54,
+      "lng": -117.78
+    },
+    "Las Vegas|Nevada|US": {
+      "city": "Las Vegas",
+      "country": "US",
+      "lat": 36.17,
+      "lng": -115.14
+    },
+    "London||GB": {
+      "city": "London",
+      "country": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "Los Altos Hills|California|US": {
+      "city": "Los Altos Hills",
+      "country": "US",
+      "lat": 37.38,
+      "lng": -122.14
+    },
+    "Los Altos|California|US": {
+      "city": "Los Altos",
+      "country": "US",
+      "lat": 37.39,
+      "lng": -122.11
+    },
+    "Los Angeles|California|US": {
+      "city": "Los Angeles",
+      "country": "US",
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    "Mableton|Georgia|US": {
+      "city": "Mableton",
+      "country": "US",
+      "lat": 33.82,
+      "lng": -84.58
+    },
+    "Manhasset|New York|US": {
+      "city": "Manhasset",
+      "country": "US",
+      "lat": 40.8,
+      "lng": -73.7
+    },
+    "Melville|New York|US": {
+      "city": "Melville",
+      "country": "US",
+      "lat": 40.79,
+      "lng": -73.42
+    },
+    "Menlo Park|California|US": {
+      "city": "Menlo Park",
+      "country": "US",
+      "lat": 37.45,
+      "lng": -122.18
+    },
+    "Miami Beach|Florida|US": {
+      "city": "Miami Beach",
+      "country": "US",
+      "lat": 25.79,
+      "lng": -80.13
+    },
+    "Miami|Florida|US": {
+      "city": "Miami",
+      "country": "US",
+      "lat": 25.77,
+      "lng": -80.19
+    },
+    "Middletown|Delaware|US": {
+      "city": "Middletown",
+      "country": "US",
+      "lat": 39.45,
+      "lng": -75.72
+    },
+    "Millbrae|California|US": {
+      "city": "Millbrae",
+      "country": "US",
+      "lat": 37.6,
+      "lng": -122.39
+    },
+    "Mountain View|California|US": {
+      "city": "Mountain View",
+      "country": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "Naperville|Illinois|US": {
+      "city": "Naperville",
+      "country": "US",
+      "lat": 41.79,
+      "lng": -88.15
+    },
+    "New York|New York|US": {
+      "city": "New York",
+      "country": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "Newton|Massachusetts|US": {
+      "city": "Newton",
+      "country": "US",
+      "lat": 42.34,
+      "lng": -71.21
+    },
+    "Norfolk|Virginia|US": {
+      "city": "Norfolk",
+      "country": "US",
+      "lat": 36.85,
+      "lng": -76.29
+    },
+    "North Hollywood|California|US": {
+      "city": "North Hollywood",
+      "country": "US",
+      "lat": 34.17,
+      "lng": -118.38
+    },
+    "Oakville|Ontario|CA": {
+      "city": "Oakville",
+      "country": "CA",
+      "lat": 43.45,
+      "lng": -79.68
+    },
+    "Ottawa|Ontario|CA": {
+      "city": "Ottawa",
+      "country": "CA",
+      "lat": 45.41,
+      "lng": -75.7
+    },
+    "Oyster Bay|New York|US": {
+      "city": "Oyster Bay",
+      "country": "US",
+      "lat": 40.87,
+      "lng": -73.53
+    },
+    "Palm Beach|Florida|US": {
+      "city": "Palm Beach",
+      "country": "US",
+      "lat": 26.71,
+      "lng": -80.04
+    },
+    "Palo Alto|California|US": {
+      "city": "Palo Alto",
+      "country": "US",
+      "lat": 37.44,
+      "lng": -122.14
+    },
+    "Paramus|New Jersey|US": {
+      "city": "Paramus",
+      "country": "US",
+      "lat": 40.94,
+      "lng": -74.08
+    },
+    "Parkton|Maryland|US": {
+      "city": "Parkton",
+      "country": "US",
+      "lat": 39.64,
+      "lng": -76.66
+    },
+    "Peconic|New York|US": {
+      "city": "Peconic",
+      "country": "US",
+      "lat": 41.05,
+      "lng": -72.46
+    },
+    "Philadelphia|Pennsylvania|US": {
+      "city": "Philadelphia",
+      "country": "US",
+      "lat": 39.95,
+      "lng": -75.16
+    },
+    "Plainview|New York|US": {
+      "city": "Plainview",
+      "country": "US",
+      "lat": 40.78,
+      "lng": -73.47
+    },
+    "Plano|Texas|US": {
+      "city": "Plano",
+      "country": "US",
+      "lat": 33.02,
+      "lng": -96.7
+    },
+    "Pleasanton|California|US": {
+      "city": "Pleasanton",
+      "country": "US",
+      "lat": 37.66,
+      "lng": -121.87
+    },
+    "Portland|Oregon|US": {
+      "city": "Portland",
+      "country": "US",
+      "lat": 45.52,
+      "lng": -122.68
+    },
+    "Princeton|New Jersey|US": {
+      "city": "Princeton",
+      "country": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "Providence|Rhode Island|US": {
+      "city": "Providence",
+      "country": "US",
+      "lat": 41.82,
+      "lng": -71.41
+    },
+    "Purchase|New York|US": {
+      "city": "Purchase",
+      "country": "US",
+      "lat": 41.04,
+      "lng": -73.71
+    },
+    "Radnor|Pennsylvania|US": {
+      "city": "Radnor",
+      "country": "US",
+      "lat": 40.05,
+      "lng": -75.36
+    },
+    "Road Town||VG": {
+      "city": "Road Town",
+      "country": "VG",
+      "lat": 18.43,
+      "lng": -64.62
+    },
+    "Rumson|New Jersey|US": {
+      "city": "Rumson",
+      "country": "US",
+      "lat": 40.37,
+      "lng": -74.0
+    },
+    "Salt Lake City|Utah|US": {
+      "city": "Salt Lake City",
+      "country": "US",
+      "lat": 40.76,
+      "lng": -111.89
+    },
+    "San Diego|California|US": {
+      "city": "San Diego",
+      "country": "US",
+      "lat": 32.72,
+      "lng": -117.16
+    },
+    "San Francisco|California|US": {
+      "city": "San Francisco",
+      "country": "US",
+      "lat": 37.77,
+      "lng": -122.42
+    },
+    "San Jose|California|US": {
+      "city": "San Jose",
+      "country": "US",
+      "lat": 37.34,
+      "lng": -121.89
+    },
+    "San Juan||PR": {
+      "city": "San Juan",
+      "country": "PR",
+      "lat": 18.47,
+      "lng": -66.11
+    },
+    "San Leandro|California|US": {
+      "city": "San Leandro",
+      "country": "US",
+      "lat": 37.72,
+      "lng": -122.16
+    },
+    "San Mateo|California|US": {
+      "city": "San Mateo",
+      "country": "US",
+      "lat": 37.56,
+      "lng": -122.33
+    },
+    "Santa Monica|California|US": {
+      "city": "Santa Monica",
+      "country": "US",
+      "lat": 34.02,
+      "lng": -118.49
+    },
+    "Saratoga|California|US": {
+      "city": "Saratoga",
+      "country": "US",
+      "lat": 37.26,
+      "lng": -122.02
+    },
+    "Sausalito|California|US": {
+      "city": "Sausalito",
+      "country": "US",
+      "lat": 37.86,
+      "lng": -122.49
+    },
+    "Seattle|Washington|US": {
+      "city": "Seattle",
+      "country": "US",
+      "lat": 47.61,
+      "lng": -122.33
+    },
+    "Shelton|Connecticut|US": {
+      "city": "Shelton",
+      "country": "US",
+      "lat": 41.32,
+      "lng": -73.09
+    },
+    "Sheridan|Wyoming|US": {
+      "city": "Sheridan",
+      "country": "US",
+      "lat": 44.8,
+      "lng": -106.96
+    },
+    "Singapore||SG": {
+      "city": "Singapore",
+      "country": "SG",
+      "lat": 1.37,
+      "lng": 103.8
+    },
+    "Sioux Falls|South Dakota|US": {
+      "city": "Sioux Falls",
+      "country": "US",
+      "lat": 43.54,
+      "lng": -96.73
+    },
+    "South San Francisco|California|US": {
+      "city": "South San Francisco",
+      "country": "US",
+      "lat": 37.65,
+      "lng": -122.41
+    },
+    "Sparta|New Jersey|US": {
+      "city": "Sparta",
+      "country": "US",
+      "lat": 41.03,
+      "lng": -74.64
+    },
+    "St. Petersburg|Florida|US": {
+      "city": "St. Petersburg",
+      "country": "US",
+      "lat": 27.77,
+      "lng": -82.68
+    },
+    "Stamford|Connecticut|US": {
+      "city": "Stamford",
+      "country": "US",
+      "lat": 41.05,
+      "lng": -73.54
+    },
+    "Stanford|California|US": {
+      "city": "Stanford",
+      "country": "US",
+      "lat": 37.42,
+      "lng": -122.17
+    },
+    "Staten Island|New York|US": {
+      "city": "Staten Island",
+      "country": "US",
+      "lat": 40.56,
+      "lng": -74.14
+    },
+    "Sydney||AU": {
+      "city": "Sydney",
+      "country": "AU",
+      "lat": -33.87,
+      "lng": 151.21
+    },
+    "Syosset|New York|US": {
+      "city": "Syosset",
+      "country": "US",
+      "lat": 40.83,
+      "lng": -73.5
+    },
+    "Tampa|Florida|US": {
+      "city": "Tampa",
+      "country": "US",
+      "lat": 27.95,
+      "lng": -82.46
+    },
+    "Tarrytown|New York|US": {
+      "city": "Tarrytown",
+      "country": "US",
+      "lat": 41.08,
+      "lng": -73.86
+    },
+    "Tel Aviv||IL": {
+      "city": "Tel Aviv",
+      "country": "IL",
+      "lat": 32.08,
+      "lng": 34.78
+    },
+    "Tempe|Arizona|US": {
+      "city": "Tempe",
+      "country": "US",
+      "lat": 33.41,
+      "lng": -111.91
+    },
+    "Tiburon|California|US": {
+      "city": "Tiburon",
+      "country": "US",
+      "lat": 37.87,
+      "lng": -122.46
+    },
+    "Tokyo||JP": {
+      "city": "Tokyo",
+      "country": "JP",
+      "lat": 35.69,
+      "lng": 139.69
+    },
+    "Toronto|Ontario|CA": {
+      "city": "Toronto",
+      "country": "CA",
+      "lat": 43.65,
+      "lng": -79.38
+    },
+    "Trumbull|Connecticut|US": {
+      "city": "Trumbull",
+      "country": "US",
+      "lat": 41.24,
+      "lng": -73.2
+    },
+    "Tustin|California|US": {
+      "city": "Tustin",
+      "country": "US",
+      "lat": 33.75,
+      "lng": -117.83
+    },
+    "Vancouver|British Columbia|CA": {
+      "city": "Vancouver",
+      "country": "CA",
+      "lat": 49.25,
+      "lng": -123.12
+    },
+    "Vero Beach|Florida|US": {
+      "city": "Vero Beach",
+      "country": "US",
+      "lat": 27.62,
+      "lng": -80.41
+    },
+    "Washington|District of Columbia|US": {
+      "city": "Washington",
+      "country": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "Wellesley|Massachusetts|US": {
+      "city": "Wellesley",
+      "country": "US",
+      "lat": 42.3,
+      "lng": -71.29
+    },
+    "West Hollywood|California|US": {
+      "city": "West Hollywood",
+      "country": "US",
+      "lat": 34.09,
+      "lng": -118.36
+    },
+    "West Newbury|Massachusetts|US": {
+      "city": "West Newbury",
+      "country": "US",
+      "lat": 42.8,
+      "lng": -70.99
+    },
+    "Westport|Connecticut|US": {
+      "city": "Westport",
+      "country": "US",
+      "lat": 41.14,
+      "lng": -73.36
+    },
+    "White Plains|New York|US": {
+      "city": "White Plains",
+      "country": "US",
+      "lat": 41.03,
+      "lng": -73.76
+    },
+    "Wilmette|Illinois|US": {
+      "city": "Wilmette",
+      "country": "US",
+      "lat": 42.07,
+      "lng": -87.72
+    }
+  }
+}

@@ -14,4 +14,16 @@ export type Investor = {
   attioUrl: string | null;
 };
 export type InvestorPlace = { id: string; city: string; country: string | null; lat: number; lng: number };
-export type InvestorData = { configured: boolean; investors: Investor[]; places: InvestorPlace[] };
+export type InvestorData = { configured: boolean; investors: Investor[]; access: AccessPerson[]; places: InvestorPlace[] };
+
+// Someone named on a company page: SPV Related Persons and Institutional Decision-Makers.
+export type AccessPerson = {
+  id: string;
+  name: string;
+  groups: ("SPV" | "Institution")[];
+  companies: { id: string; name: string; via: string; role: string }[]; // via = the SPV or the fund manager
+  place: string | null; // id of the InvestorPlace
+  placeSource: "linkedin" | "filing" | "firm" | "spv" | null;
+  linkedin: string | null; // verified profile only
+  linkedinSearch: string;
+};

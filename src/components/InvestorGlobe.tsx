@@ -24,6 +24,8 @@ const MAX_LABELS = 26;
 type View = { lng: number; lat: number; zoom: number };
 export type PlaceCount = { place: InvestorPlace; count: number };
 
+const countText = (n: number) => `${n} ${n === 1 ? "person" : "people"}`;
+
 const clamp = (v: number, min: number, max: number) => Math.min(max, Math.max(min, v));
 const wrapLng = (v: number) => ((((v + 180) % 360) + 360) % 360) - 180;
 
@@ -40,7 +42,7 @@ function GlobeButton({ label, onClick, children }: { label: string; onClick: () 
   );
 }
 
-export function InvestorGlobe({ places, selectedId, onSelect }: { places: PlaceCount[]; selectedId: string | null; onSelect: (id: string) => void }) {
+export function InvestorGlobe({ places, dotClass, selectedId, onSelect }: { places: PlaceCount[]; dotClass: string; selectedId: string | null; onSelect: (id: string) => void }) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>(START);
   const viewRef = useRef(view);
@@ -164,7 +166,7 @@ export function InvestorGlobe({ places, selectedId, onSelect }: { places: PlaceC
               key={d.place.id}
               role="button"
               tabIndex={0}
-              aria-label={`${d.place.city}, ${d.count} ${d.count === 1 ? "investor" : "investors"}`}
+              aria-label={`${d.place.city}, ${countText(d.count)}`}
               className="cursor-pointer outline-none [&:focus-visible>circle:first-child]:stroke-foreground"
               onMouseEnter={() => !drag.current?.moved && setHoverId(d.place.id)}
               onMouseLeave={() => setHoverId(null)}
@@ -173,8 +175,8 @@ export function InvestorGlobe({ places, selectedId, onSelect }: { places: PlaceC
               onClick={() => onSelect(d.place.id)}
               onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(d.place.id))}
             >
-              <circle cx={d.x} cy={d.y} r={d.r + 5} className={selected ? "fill-accent/30" : "fill-foreground/10"} />
-              <circle cx={d.x} cy={d.y} r={d.r} className={selected ? "fill-accent" : "fill-foreground"} />
+              <circle cx={d.x} cy={d.y} r={d.r + 5} strokeWidth={selected ? 1.5 : 0} className={selected ? "fill-foreground/20 stroke-foreground" : "fill-foreground/10"} />
+              <circle cx={d.x} cy={d.y} r={d.r} className={dotClass} />
             </g>
           );
         })}
@@ -189,7 +191,7 @@ export function InvestorGlobe({ places, selectedId, onSelect }: { places: PlaceC
                 pointerEvents="none"
                 strokeWidth={3}
                 paintOrder="stroke"
-                className={`stroke-background text-[11px] font-medium ${d.place.id === selectedId ? "fill-accent" : "fill-foreground"}`}
+                className={`fill-foreground stroke-background text-[11px] ${d.place.id === selectedId ? "font-bold" : "font-medium"}`}
               >
                 {d.place.city}
               </text>
@@ -203,7 +205,7 @@ export function InvestorGlobe({ places, selectedId, onSelect }: { places: PlaceC
           role="status"
         >
           <span className="font-semibold text-foreground">{hovered.place.city}</span>
-          <span className="text-zinc-500 dark:text-zinc-400"> · {hovered.count} {hovered.count === 1 ? "investor" : "investors"}</span>
+          <span className="text-zinc-500 dark:text-zinc-400"> · {countText(hovered.count)}</span>
         </div>
       )}
 
