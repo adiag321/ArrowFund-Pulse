@@ -117,6 +117,8 @@ async function main() {
     lrType: columnIndex(sHeader, "Last round type"),
     lrDate: columnIndex(sHeader, "Last round date"),
     lrVal: columnIndex(sHeader, "Last round valuation ($)"),
+    lrPps: columnIndex(sHeader, "Last round PPS ($)"),
+    notes: columnIndex(sHeader, "Notes"),
     url: columnIndex(sHeader, "Clarity URL"),
   };
 
@@ -142,6 +144,10 @@ async function main() {
       lastRoundType: toText(r[S.lrType]),
       lastRoundDate: toIsoDate(r[S.lrDate]),
       lastRoundValuationUsd: toNumber(r[S.lrVal]),
+      lastRoundPpsUsd: toNumber(r[S.lrPps]),
+      // The Notes column says so when the latest round has no price and an earlier one is used.
+      lastRoundPpsFrom: toText(r[S.notes])?.match(/Last round PPS is from (.+? \(\d{4}-\d{2}-\d{2}\))/)?.[1] ?? null,
+      ...(/share basis may differ/.test(toText(r[S.notes]) ?? "") ? { lastRoundPpsUnsure: true as const } : {}),
       clarityUrl: toText(r[S.url]),
       priceHistory: [],
       fundingRounds: [],

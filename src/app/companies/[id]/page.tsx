@@ -7,6 +7,11 @@ import { isAboutCompany } from "@/lib/liveCompanyNews";
 import { CompanyPriceChart } from "@/components/CompanyPriceChart";
 import { BlocksPriceChart } from "@/components/BlocksPriceChart";
 import { getClarityCompany, formatPps, formatPct } from "@/lib/clarity";
+import { getStockHistory } from "@/lib/stockPrices";
+import { ListedSummary } from "@/components/ListedSummary";
+import { StatGrid } from "@/components/StatGrid";
+import type { ClarityFundingRound } from "@/types/clarity";
+import publicRounds from "../../../../data/public-rounds.json";
 import companyAbout from "../../../../data/company-about.json";
 import { EfficiencyTabs } from "@/components/EfficiencyTabs";
 import { SpvInvestorChart } from "@/components/SpvInvestorChart";
@@ -34,11 +39,11 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
   const listing = company.publicListing;
 
   const detail = await getCompanyDetail(id);
-  // Once a company has IPO'd its chart is pre-IPO only: the news cron keeps moving the consensus
-  // valuation after the listing, so anything dated on/after the IPO pricing is left out.
-  const isPreIpo = (iso: string) => !listing || iso.slice(0, 10) < listing.pricedOn;
-  const chartRounds = detail?.fundingRounds.filter((r) => isPreIpo(r.date)) ?? [];
-  const showConsensus = !!detail && (isPreIpo(detail.consensusAsOf) || chartRounds.length === 0);
+  // A listed company shows its real share price; its rounds, listing included, are kept by hand in data/public-rounds.json
+  // because news keeps moving the old private figures. The estimates chart stops at the listing.
+  const stockHistory = listing ? await getStockHistory(listing) : [];
+  const listedRounds = listing ? ((publicRounds as Record<string, ClarityFundingRound[]>)[id] ?? []) : [];
+  const chartRounds = listing && detail ? detail.fundingRounds.filter((r) => r.date.slice(0, 10) < listing.pricedOn) : [];
   // Companies in the Clarity export (data/clarity.json) use Clarity's price, last round,
   // weekly price chart and funding table; everyone else keeps the Yahoo-based figures.
   const clarity = getClarityCompany(id);
@@ -56,7 +61,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
     (latest, a) => (!latest || a.fetchedAt > latest ? a.fetchedAt : latest),
     null
   );
-  const lastUpdatedIso = [latestNewsFetchedAt, detail?.consensusAsOf, clarity?.ppsAsOf].reduce<string | null>(
+  const lastUpdatedIso = [latestNewsFetchedAt, listing ? stockHistory.at(-1)?.date : detail?.consensusAsOf, clarity?.ppsAsOf].reduce<string | null>(
     (latest, iso) => (iso && (!latest || new Date(iso).getTime() > new Date(latest).getTime()) ? iso : latest),
     null
   );
@@ -103,8 +108,10 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
         <div className="mt-4 rounded-xl border border-zinc-200 bg-zinc-50 p-4 text-sm text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
           {listing ? (
             <>
-              <span className="font-semibold text-foreground">Public company.</span> {company.name} is publicly traded on{" "}
-              {listing.exchange} under the ticker {listing.ticker}, since {formatDate(listing.since)}.
+              <span className="font-semibold text-foreground">Public company.</span>{" "}
+              {listing.parent
+                ? `${company.name} is owned by ${listing.parent}, which is publicly traded on ${listing.exchange} under the ticker ${listing.ticker}. The merger closed on ${formatDate(listing.pricedOn)}.`
+                : `${company.name} is publicly traded on ${listing.exchange} under the ticker ${listing.ticker}, since ${formatDate(listing.since)}.`}
             </>
           ) : (
             <>
@@ -114,7 +121,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
           )}
         </div>
 
-        {!detail && !clarity ? (
+        {!detail && !clarity && !listing ? (
           <div className="mt-8 rounded-xl border border-zinc-200 p-6 text-sm text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
             <p>
               <span className="font-medium text-foreground">Region:</span> {company.region} ·{" "}
@@ -129,7 +136,9 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
         ) : (
           <>
             {/* Price summary */}
-            {clarity && (() => {
+            {listing && <ListedSummary company={company} listing={listing} history={stockHistory} rounds={listedRounds} />}
+
+            {!listing && clarity && (() => {
               const lastRoundCaption = [
                 clarity.lastRoundType,
                 clarity.lastRoundDate ? formatDate(clarity.lastRoundDate) : null,
@@ -137,6 +146,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
               ]
                 .filter(Boolean)
                 .join(" · ");
+              const lastPps = clarity.lastRoundPpsUsd;
               const change1Y = clarity.ppsChange1Y;
               const stats = [
                 {
@@ -178,7 +188,18 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   label: "Last Round Valuation",
                   value: clarity.lastRoundValuationUsd !== null ? formatCompactUsd(clarity.lastRoundValuationUsd) : "—",
                   badge: null,
-                  caption: lastRoundCaption || "Not available",
+                  caption: (
+                    <>
+                      {lastRoundCaption || "Not available"}
+                      {lastPps && (
+                        <span className="mt-1 block">
+                          <span className="font-semibold text-foreground">{formatPps(lastPps)} per share</span>
+                          {clarity.lastRoundPpsFrom && ` · from ${clarity.lastRoundPpsFrom.replace(/\((.+)\)$/, (_, d) => `(${formatDate(d)})`)}, the last round with a price`}
+                          {clarity.lastRoundPpsUnsure && " · far above today's price, so the share count may differ"}
+                        </span>
+                      )}
+                    </>
+                  ),
                 },
                 {
                   icon: (
@@ -195,36 +216,20 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                 },
               ];
               return (
-                <div className="mt-8 overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
-                  <div className="grid grid-cols-1 divide-y divide-zinc-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0 dark:divide-zinc-800">
-                    {stats.map((stat) => (
-                      <div key={stat.label} className="flex flex-col gap-2.5 p-6">
-                        <div className="flex items-center gap-2">
-                          <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent/10 text-accent">
-                            <svg viewBox="0 0 24 24" className="h-4 w-4">
-                              {stat.icon}
-                            </svg>
-                          </span>
-                          <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-                            {stat.label}
-                          </p>
-                        </div>
-                        <p className="font-heading text-3xl font-bold leading-none text-foreground">{stat.value}</p>
-                        {stat.badge}
-                        <p className="text-xs text-zinc-500 dark:text-zinc-400">{stat.caption}</p>
-                      </div>
-                    ))}
-                  </div>
-                  <p className="border-t border-zinc-200 bg-zinc-50 px-6 py-3 text-xs leading-relaxed text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
+                <StatGrid
+                  stats={stats}
+                  note={
+                    <>
                     The Illustrative Price is a model-derived estimate of price per share from secondary-market activity.
                     It is not an executed trade price or an official valuation. Last Round Valuation is the post-money
                     valuation of the most recent round.
-                  </p>
-                </div>
+                    </>
+                  }
+                />
               );
             })()}
 
-            {!clarity && detail && (() => {
+            {!listing && !clarity && detail && (() => {
               const points = buildPricePoints(detail.fundingRounds, detail.consensusValuationUsd, detail.consensusAsOf);
               const { currentPrice, pct } = computeOneYearChange(points);
               const isUp = pct >= 0;
@@ -233,14 +238,14 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   icon: (
                     <polyline points="1 15 8 8 12 12 23 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   ),
-                  label: listing ? "IPO Price" : "Illustrative Price (est.)",
+                  label: "Illustrative Price (est.)",
                   value: (
                     <>
-                      {listing?.ipoPriceUsd ? formatPps(listing.ipoPriceUsd) : formatPrice(currentPrice)}{" "}
+                      {formatPrice(currentPrice)}{" "}
                       <span className="text-sm font-normal text-zinc-500 dark:text-zinc-400">/ share</span>
                     </>
                   ),
-                  badge: listing ? null : (
+                  badge: (
                     <span
                       className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-mono text-xs font-semibold ${
                         isUp ? "bg-accent/10 text-accent" : "bg-zinc-100 text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400"
@@ -249,9 +254,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                       {isUp ? "▲" : "▼"} {Math.abs(pct).toFixed(0)}% · 1Y
                     </span>
                   ),
-                  caption: listing
-                    ? `${listing.exchange}: ${listing.ticker} · ${formatDate(listing.pricedOn)}`
-                    : `Yahoo Finance consensus · ${formatDate(detail.consensusAsOf)}`,
+                  caption: `Yahoo Finance consensus · ${formatDate(detail.consensusAsOf)}`,
                 },
                 {
                   icon: (
@@ -278,46 +281,21 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                 },
               ];
               return (
-                <div className="mt-8 overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
-                  <div className="grid grid-cols-1 divide-y divide-zinc-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0 dark:divide-zinc-800">
-                    {stats.map((stat) => (
-                      <div key={stat.label} className="flex flex-col gap-2.5 p-6">
-                        <div className="flex items-center gap-2">
-                          <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent/10 text-accent">
-                            <svg viewBox="0 0 24 24" className="h-4 w-4">
-                              {stat.icon}
-                            </svg>
-                          </span>
-                          <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-                            {stat.label}
-                          </p>
-                        </div>
-                        <p className="font-heading text-3xl font-bold leading-none text-foreground">{stat.value}</p>
-                        {stat.badge}
-                        <p className="text-xs text-zinc-500 dark:text-zinc-400">{stat.caption}</p>
-                      </div>
-                    ))}
-                  </div>
-                  <p className="border-t border-zinc-200 bg-zinc-50 px-6 py-3 text-xs leading-relaxed text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-                    {listing ? (
-                      <>
-                        The IPO Price is the price per share set at the initial public offering, not the current share price.
-                        Last Round Valuation and Total Funding are from before the IPO.
-                      </>
-                    ) : (
-                      <>
-                        The Illustrative Price is based on a separate, more recent consensus valuation (sourced from Yahoo
+                <StatGrid
+                  stats={stats}
+                  note={
+                    <>
+                    The Illustrative Price is based on a separate, more recent consensus valuation (sourced from Yahoo
                         Finance, captured {formatDate(detail.consensusAsOf)}) than the Last Round Valuation above — it can run
                         ahead of or behind the last priced funding round since no new round has priced the company in between.
-                      </>
-                    )}
-                  </p>
-                </div>
+                    </>
+                  }
+                />
               );
             })()}
 
-            {/* News-detected valuation changes feed the Yahoo-based figures, so they'd contradict Clarity's. */}
-            {!clarity && <ValuationUpdates valuationEntries={valuationUpdates} revenueEntries={revenueUpdates} />}
+            {/* News-detected valuation changes feed the Yahoo-based figures, so they'd contradict Clarity's and the share price. */}
+            {!listing && !clarity && <ValuationUpdates valuationEntries={valuationUpdates} revenueEntries={revenueUpdates} />}
 
             {/* About */}
             {aboutParagraphs.length > 0 && (
@@ -327,7 +305,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   {aboutParagraphs.map((p, i) => (
                     <p key={i}>{p}</p>
                   ))}
-                  {listing && (
+                  {listing && !listing.parent && (
                     <p>
                       {company.name} went public on {formatDate(listing.since)}, listing on {listing.exchange} under the ticker{" "}
                       {listing.ticker}{listing.ipoPriceUsd ? ` at an IPO price of ${formatPps(listing.ipoPriceUsd)} per share` : ""}.
@@ -340,7 +318,29 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
             {/* Analytics */}
             <section className="mt-10">
               <h2 className="font-heading text-lg font-bold text-foreground">Analytics</h2>
-              {clarity ? (
+              {listing ? (
+                <>
+                  <div className="mt-4">
+                    <BlocksPriceChart companyId={company.id} companyName={company.name} history={stockHistory} listed={{ split: listing.split }} />
+                  </div>
+                  <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                    Daily closing price of {listing.parent ?? company.name} on {listing.exchange} ({listing.ticker}) since{" "}
+                    {formatDate(listing.since)}, from Yahoo Finance.
+                    {listing.split &&
+                      ` Block prices from before the ${listing.split.factor}-for-1 stock split are divided by ${listing.split.factor}, so they compare with today's shares.`}
+                  </p>
+                  {chartRounds.length > 1 && detail && (
+                    <div className="mt-6 rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+                      <h3 className="mb-3 text-sm font-semibold text-foreground">Before the listing (estimates)</h3>
+                      <CompanyPriceChart fundingRounds={chartRounds} consensusValuationUsd={null} consensusAsOf={detail.consensusAsOf} />
+                      <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                        Each round&apos;s valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares. It shows the trend only: these
+                        prices can&apos;t be compared with the share price above.
+                      </p>
+                    </div>
+                  )}
+                </>
+              ) : clarity ? (
                 <>
                   <div className="mt-4">
                     <BlocksPriceChart
@@ -366,21 +366,16 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                       detail && (
                         <>
                           <div className="rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
-                            {listing && <h3 className="mb-3 text-sm font-semibold text-foreground">Pre-IPO estimates</h3>}
                             <CompanyPriceChart
-                              fundingRounds={chartRounds}
-                              consensusValuationUsd={showConsensus ? detail.consensusValuationUsd : null}
+                              fundingRounds={detail.fundingRounds}
+                              consensusValuationUsd={detail.consensusValuationUsd}
                               consensusAsOf={detail.consensusAsOf}
                             />
                           </div>
                           <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
                             Implied price (valuation ÷ an assumed {SHARES_OUTSTANDING.toLocaleString("en-US")} shares outstanding), not a
-                            real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds
-                            {!showConsensus
-                              ? "."
-                              : listing
-                                ? `; the hollow marker is the consensus valuation as of ${formatDate(detail.consensusAsOf)}.`
-                                : "; the hollow marker is today\u2019s consensus valuation."}
+                            real traded price or secondary-market quote. Filled markers are real, publicly reported funding rounds;
+                            the hollow marker is today&apos;s consensus valuation.
                           </p>
                         </>
                       )
@@ -403,7 +398,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   fundingRounds={detail?.fundingRounds ?? []}
                   consensusValuationUsd={detail?.consensusValuationUsd}
                   consensusAsOf={detail?.consensusAsOf}
-                  roundsTable={clarity?.fundingRounds}
+                  roundsTable={listing ? listedRounds : clarity?.fundingRounds}
                 />
               </div>
             </section>

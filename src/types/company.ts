@@ -7,5 +7,15 @@ export type Company = {
   region: string; // HQ country
   description: string;
   // Set by hand once the company has IPO'd (no ipoPriceUsd for a SPAC merger). pricedOn = IPO pricing date, since = first trading day (ISO dates).
-  publicListing?: { exchange: string; ticker: string; ipoPriceUsd?: number; pricedOn: string; since: string };
+  // `split`: stock split before the listing, so older private prices are divided by `factor`.
+  // `parent`: the ticker belongs to the listed company that now owns this one. Its rounds go in data/public-rounds.json.
+  publicListing?: {
+    exchange: string;
+    ticker: string;
+    ipoPriceUsd?: number;
+    pricedOn: string;
+    since: string;
+    split?: { factor: number; date: string };
+    parent?: string;
+  };
 };

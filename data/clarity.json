@@ -12,6 +12,8 @@
       "lastRoundType": "Tender Offer",
       "lastRoundDate": "2026-03-11",
       "lastRoundValuationUsd": 50000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/ripple-labs",
       "priceHistory": [
         {
@@ -1063,6 +1065,8 @@
       "lastRoundType": "Series H",
       "lastRoundDate": "2026-05-13",
       "lastRoundValuationUsd": 61000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/anduril",
       "priceHistory": [
         {
@@ -2114,6 +2118,8 @@
       "lastRoundType": "Venture Debt",
       "lastRoundDate": "2026-10-01",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 32.2746,
+      "lastRoundPpsFrom": "Series E (2025-11-18)",
       "clarityUrl": "https://app.clarity.com/companies/lambda",
       "priceHistory": [
         {
@@ -2780,6 +2786,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-12-14",
       "lastRoundValuationUsd": 35000000000,
+      "lastRoundPpsUsd": 106.9023,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/perplexity-ai",
       "priceHistory": [
         {
@@ -3494,6 +3502,8 @@
       "lastRoundType": "Secondary",
       "lastRoundDate": "2026-04-14",
       "lastRoundValuationUsd": 13300000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/kraken",
       "priceHistory": [
         {
@@ -4391,6 +4401,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-07-08",
       "lastRoundValuationUsd": 11000000000,
+      "lastRoundPpsUsd": 127.098,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/sambanova-systems",
       "priceHistory": [
         {
@@ -5256,6 +5268,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-07-16",
       "lastRoundValuationUsd": 190000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/databricks",
       "priceHistory": [
         {
@@ -6311,6 +6325,8 @@
       "lastRoundType": "Late Stage",
       "lastRoundDate": "2026-11-08",
       "lastRoundValuationUsd": 1250000000000,
+      "lastRoundPpsUsd": 992.0623,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/openai",
       "priceHistory": [],
       "fundingRounds": [
@@ -6403,6 +6419,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2024-10-16",
       "lastRoundValuationUsd": 4400000000,
+      "lastRoundPpsUsd": 80.2305,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/lightmatter",
       "priceHistory": [
         {
@@ -7149,6 +7167,8 @@
       "lastRoundType": "Grant",
       "lastRoundDate": "2026-09-08",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 41.1262,
+      "lastRoundPpsFrom": "Series E (2025-09-10)",
       "clarityUrl": "https://app.clarity.com/companies/psiquantum",
       "priceHistory": [
         {
@@ -7848,6 +7868,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2026-03-31",
       "lastRoundValuationUsd": 10100000000,
+      "lastRoundPpsUsd": 11.234,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/whoop",
       "priceHistory": [
         {
@@ -8592,6 +8614,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2025-06-10",
       "lastRoundValuationUsd": 7200000000,
+      "lastRoundPpsUsd": 49.0242,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/glean",
       "priceHistory": [
         {
@@ -9373,6 +9397,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-08-31",
       "lastRoundValuationUsd": 21000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/polymarket",
       "priceHistory": [
         {
@@ -9957,6 +9983,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2025-05-13",
       "lastRoundValuationUsd": 3250000000,
+      "lastRoundPpsUsd": 3.5571,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/addepar",
       "priceHistory": [
         {
@@ -11001,6 +11029,8 @@
       "lastRoundType": "Series I",
       "lastRoundDate": "2026-11-05",
       "lastRoundValuationUsd": 21500000000,
+      "lastRoundPpsUsd": 141.3027,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/zipline",
       "priceHistory": [
         {
@@ -12034,6 +12064,8 @@
       "lastRoundType": "Tender Offer",
       "lastRoundDate": "2026-02-24",
       "lastRoundValuationUsd": 159000000000,
+      "lastRoundPpsUsd": 63,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/stripe",
       "priceHistory": [
         {
@@ -13079,6 +13111,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2025-10-16",
       "lastRoundValuationUsd": 17300000000,
+      "lastRoundPpsUsd": 38.9166,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/deel",
       "priceHistory": [
         {
@@ -14031,6 +14065,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2025-12-11",
       "lastRoundValuationUsd": 5500000000,
+      "lastRoundPpsUsd": 25.3887,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/harness",
       "priceHistory": [
         {
@@ -14896,6 +14932,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-10-19",
       "lastRoundValuationUsd": 6200000000,
+      "lastRoundPpsUsd": 111.2277,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/tenstorrent",
       "priceHistory": [
         {
@@ -15570,6 +15608,8 @@
       "lastRoundType": "Series A",
       "lastRoundDate": "2026-02-11",
       "lastRoundValuationUsd": 5000000000,
+      "lastRoundPpsUsd": 36.9672,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/apptronik",
       "priceHistory": [
         {
@@ -16000,6 +16040,8 @@
       "lastRoundType": "Series D-X",
       "lastRoundDate": "2026-09-30",
       "lastRoundValuationUsd": 15000000000,
+      "lastRoundPpsUsd": 595.39826,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/openevidence",
       "priceHistory": [
         {
@@ -16370,6 +16412,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2022-03-15",
       "lastRoundValuationUsd": 7000000000,
+      "lastRoundPpsUsd": 140.0568,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/metamask",
       "priceHistory": [
         {
@@ -17382,6 +17426,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-09-03",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/figure-ai",
       "priceHistory": [
         {
@@ -18029,6 +18075,8 @@
       "lastRoundType": "Asset-Backed Securitization",
       "lastRoundDate": "2025-06-01",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 34.2791,
+      "lastRoundPpsFrom": "Series D-1 (2024-01-18)",
       "clarityUrl": "https://app.clarity.com/companies/dailypay",
       "priceHistory": [
         {
@@ -18862,6 +18910,8 @@
       "lastRoundType": "Growth",
       "lastRoundDate": "2026-11-05",
       "lastRoundValuationUsd": 5600000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/shield-ai",
       "priceHistory": [
         {
@@ -19941,6 +19991,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-11-17",
       "lastRoundValuationUsd": 50000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/isomorphic-labs",
       "priceHistory": [
         {
@@ -20334,6 +20386,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-06-02",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/xlight",
       "priceHistory": [
         {
@@ -20715,6 +20769,8 @@
       "lastRoundType": "Series B-X",
       "lastRoundDate": "2026-10-23",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 330.2471,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/higgsfield-ai",
       "priceHistory": [
         {
@@ -20874,6 +20930,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2025-11-20",
       "lastRoundValuationUsd": 5600000000,
+      "lastRoundPpsUsd": 271.5593,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/physical-intelligence",
       "priceHistory": [],
       "fundingRounds": [
@@ -20910,6 +20968,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2021-03-01",
       "lastRoundValuationUsd": 1460000000,
+      "lastRoundPpsUsd": 10.0685,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/the-farmers-dog",
       "priceHistory": [
         {
@@ -21581,6 +21641,9 @@
       "lastRoundType": "Seed",
       "lastRoundDate": "2026-08-05",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 653.12,
+      "lastRoundPpsFrom": null,
+      "lastRoundPpsUnsure": true,
       "clarityUrl": "https://app.clarity.com/companies/discovery-loop",
       "priceHistory": [
         {
@@ -21642,7 +21705,7 @@
           "roundType": "Seed",
           "amountRaisedUsd": null,
           "valuationUsd": null,
-          "pricePerShareUsd": null
+          "pricePerShareUsd": 653.12
         }
       ]
     },
@@ -21656,6 +21719,8 @@
       "lastRoundType": "Series E-1",
       "lastRoundDate": "2026-12-03",
       "lastRoundValuationUsd": 78000000000,
+      "lastRoundPpsUsd": 314.5903,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/cognition",
       "priceHistory": [
         {
@@ -22273,6 +22338,8 @@
       "lastRoundType": "Series E-X",
       "lastRoundDate": "2026-01-01",
       "lastRoundValuationUsd": 6125000000,
+      "lastRoundPpsUsd": 47.73586,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/redwood-materials",
       "priceHistory": [
         {
@@ -23095,6 +23162,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2021-08-18",
       "lastRoundValuationUsd": 5600000000,
+      "lastRoundPpsUsd": 70.1508,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/postman",
       "priceHistory": [
         {
@@ -24010,6 +24079,8 @@
       "lastRoundType": "Early Stage",
       "lastRoundDate": "2026-07-13",
       "lastRoundValuationUsd": 130000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/blue-origin",
       "priceHistory": [],
       "fundingRounds": [
@@ -24032,6 +24103,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2024-06-07",
       "lastRoundValuationUsd": 1550000000,
+      "lastRoundPpsUsd": 10.4354,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/huntress",
       "priceHistory": [
         {
@@ -24815,6 +24888,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-11-23",
       "lastRoundValuationUsd": 30000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/sierra",
       "priceHistory": [
         {
@@ -25221,6 +25296,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-05-20",
       "lastRoundValuationUsd": 5200000000,
+      "lastRoundPpsUsd": 17.7234,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/mercury",
       "priceHistory": [
         {
@@ -26092,6 +26169,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-04-05",
       "lastRoundValuationUsd": 9250000000,
+      "lastRoundPpsUsd": 27.445,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/saronic",
       "priceHistory": [
         {
@@ -26608,6 +26687,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-08-06",
       "lastRoundValuationUsd": 7870000000,
+      "lastRoundPpsUsd": 66.9366,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/hadrian",
       "priceHistory": [],
       "fundingRounds": [
@@ -26672,6 +26753,8 @@
       "lastRoundType": "Tender Offer",
       "lastRoundDate": "2026-09-30",
       "lastRoundValuationUsd": 22000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/elevenlabs",
       "priceHistory": [
         {
@@ -27271,6 +27354,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2026-08-25",
       "lastRoundValuationUsd": 40000000000,
+      "lastRoundPpsUsd": 1066.3801,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/kalshi",
       "priceHistory": [
         {
@@ -27802,6 +27887,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-01-14",
       "lastRoundValuationUsd": 14000000000,
+      "lastRoundPpsUsd": 64.9529,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/skild-ai",
       "priceHistory": [
         {
@@ -28358,6 +28445,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2024-08-24",
       "lastRoundValuationUsd": 1500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/placer.ai",
       "priceHistory": [
         {
@@ -29221,6 +29310,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2023-01-18",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/flexport",
       "priceHistory": [
         {
@@ -30251,6 +30342,8 @@
       "lastRoundType": "Growth",
       "lastRoundDate": "2018-10-02",
       "lastRoundValuationUsd": 6700000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/tanium",
       "priceHistory": [
         {
@@ -31233,6 +31326,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-09-30",
       "lastRoundValuationUsd": 1600000000,
+      "lastRoundPpsUsd": 20.5092,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/varda-space-industries",
       "priceHistory": [
         {
@@ -31760,6 +31855,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-01-23",
       "lastRoundValuationUsd": 2150000000,
+      "lastRoundPpsUsd": 75.7413,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/onebrief",
       "priceHistory": [
         {
@@ -32190,6 +32287,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-04-08",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/life-biosciences",
       "priceHistory": [
         {
@@ -32390,6 +32489,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2025-06-12",
       "lastRoundValuationUsd": 29000000000,
+      "lastRoundPpsUsd": 19.6448,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/scale-ai",
       "priceHistory": [
         {
@@ -33408,6 +33509,8 @@
       "lastRoundType": "Venture Debt",
       "lastRoundDate": "2026-10-08",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/waymo",
       "priceHistory": [
         {
@@ -34270,6 +34373,8 @@
       "lastRoundType": "Series A-1",
       "lastRoundDate": "2025-08-20",
       "lastRoundValuationUsd": 2000000000,
+      "lastRoundPpsUsd": 39.56,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/field-ai",
       "priceHistory": [
         {
@@ -34580,6 +34685,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2026-10-12",
       "lastRoundValuationUsd": 4000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/micro1",
       "priceHistory": [
         {
@@ -34912,6 +35019,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2024-08-27",
       "lastRoundValuationUsd": 3500000000,
+      "lastRoundPpsUsd": 3.8614,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/cribl",
       "priceHistory": [
         {
@@ -35902,6 +36011,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-09-17",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 8.2603,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/fever",
       "priceHistory": [
         {
@@ -36529,6 +36640,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2021-11-10",
       "lastRoundValuationUsd": 5700000000,
+      "lastRoundPpsUsd": 16.2486,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/workato",
       "priceHistory": [
         {
@@ -37344,6 +37457,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2022-01-27",
       "lastRoundValuationUsd": 8000000000,
+      "lastRoundPpsUsd": 22.29,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/fireblocks",
       "priceHistory": [
         {
@@ -38075,6 +38190,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2025-01-14",
       "lastRoundValuationUsd": 1000000000,
+      "lastRoundPpsUsd": 24.7735,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/loft-orbital",
       "priceHistory": [
         {
@@ -38715,6 +38832,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2021-12-16",
       "lastRoundValuationUsd": 2200000000,
+      "lastRoundPpsUsd": 11.5718,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/dialpad",
       "priceHistory": [
         {
@@ -39544,6 +39663,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-09-08",
       "lastRoundValuationUsd": 24390000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/mistral-ai",
       "priceHistory": [
         {
@@ -40233,6 +40354,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2025-11-12",
       "lastRoundValuationUsd": 2000000000,
+      "lastRoundPpsUsd": 17.9785,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/d-matrix",
       "priceHistory": [
         {
@@ -40782,6 +40905,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-07-15",
       "lastRoundValuationUsd": 17500000000,
+      "lastRoundPpsUsd": 61.65,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/fireworks-ai",
       "priceHistory": [
         {
@@ -41254,6 +41379,8 @@
       "lastRoundType": "Series C-1",
       "lastRoundDate": "2022-02-08",
       "lastRoundValuationUsd": 10200000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/alchemy",
       "priceHistory": [
         {
@@ -42250,6 +42377,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2024-02-09",
       "lastRoundValuationUsd": 22500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/epic-games",
       "priceHistory": [
         {
@@ -43264,6 +43393,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-09-09",
       "lastRoundValuationUsd": 23000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/the-boring-company",
       "priceHistory": [
         {
@@ -44132,6 +44263,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-10-21",
       "lastRoundValuationUsd": 8800000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/legora",
       "priceHistory": [
         {
@@ -44445,6 +44578,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-09-28",
       "lastRoundValuationUsd": 15750000000,
+      "lastRoundPpsUsd": 106.1389,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/modal-labs",
       "priceHistory": [
         {
@@ -44844,6 +44979,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2022-08-31",
       "lastRoundValuationUsd": 1000000000,
+      "lastRoundPpsUsd": 5.3471,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/seatgeek",
       "priceHistory": [
         {
@@ -45697,6 +45834,8 @@
       "lastRoundType": "Late Stage",
       "lastRoundDate": "2026-12-16",
       "lastRoundValuationUsd": 78000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/ramp",
       "priceHistory": [
         {
@@ -46756,6 +46895,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-07-14",
       "lastRoundValuationUsd": 3800000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/chai-discovery",
       "priceHistory": [
         {
@@ -47104,6 +47245,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2025-09-15",
       "lastRoundValuationUsd": 2300000000,
+      "lastRoundPpsUsd": 35.0017,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/divergent",
       "priceHistory": [
         {
@@ -47658,6 +47801,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-06-17",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 41.35,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/sandboxaq",
       "priceHistory": [
         {
@@ -48291,6 +48436,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-03-11",
       "lastRoundValuationUsd": 9000000000,
+      "lastRoundPpsUsd": 248.2612,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/replit",
       "priceHistory": [
         {
@@ -49128,6 +49275,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2024-01-30",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 14.3867,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/kore.ai",
       "priceHistory": [
         {
@@ -49869,6 +50018,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-11-02",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/erebor-bank",
       "priceHistory": [],
       "fundingRounds": [
@@ -49912,6 +50063,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2019-11-21",
       "lastRoundValuationUsd": 6800000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/automation-anywhere",
       "priceHistory": [
         {
@@ -50921,6 +51074,8 @@
       "lastRoundType": "Growth",
       "lastRoundDate": "2026-05-19",
       "lastRoundValuationUsd": 7000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/commure",
       "priceHistory": [
         {
@@ -51920,6 +52075,8 @@
       "lastRoundType": "Series C-2",
       "lastRoundDate": "2026-02-03",
       "lastRoundValuationUsd": 10300000000,
+      "lastRoundPpsUsd": 24.88,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/colossal-laboratories--biosciences",
       "priceHistory": [
         {
@@ -52566,6 +52723,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-12-09",
       "lastRoundValuationUsd": 7000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/exa",
       "priceHistory": [
         {
@@ -52869,6 +53028,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2025-07-30",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/motive",
       "priceHistory": [
         {
@@ -53886,6 +54047,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2023-09-19",
       "lastRoundValuationUsd": 1020000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/mapbox",
       "priceHistory": [
         {
@@ -54857,6 +55020,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-11-10",
       "lastRoundValuationUsd": 20000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/mercor",
       "priceHistory": [
         {
@@ -55299,6 +55464,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-07-01",
       "lastRoundValuationUsd": 9100000000,
+      "lastRoundPpsUsd": 206.776,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/together-ai",
       "priceHistory": [
         {
@@ -55934,6 +56101,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2025-04-24",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/dataminr",
       "priceHistory": [
         {
@@ -56978,6 +57147,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-04-22",
       "lastRoundValuationUsd": 27500000000,
+      "lastRoundPpsUsd": 83.7622,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/reflection.ai",
       "priceHistory": [
         {
@@ -57382,6 +57553,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2024-03-11",
       "lastRoundValuationUsd": 1400000000,
+      "lastRoundPpsUsd": 12.8742,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/liquid-death",
       "priceHistory": [
         {
@@ -58167,6 +58340,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2024-02-20",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 49.2662,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/tensordyne",
       "priceHistory": [
         {
@@ -58800,6 +58975,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2024-02-08",
       "lastRoundValuationUsd": 1000000000,
+      "lastRoundPpsUsd": 3.676,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/bigid",
       "priceHistory": [
         {
@@ -59656,6 +59833,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-09-24",
       "lastRoundValuationUsd": 1000000000,
+      "lastRoundPpsUsd": 7.2,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/precision-neuroscience",
       "priceHistory": [
         {
@@ -60144,6 +60323,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2023-05-01",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/kindbody",
       "priceHistory": [
         {
@@ -61093,6 +61274,8 @@
       "lastRoundType": "Series H-X",
       "lastRoundDate": "2026-09-24",
       "lastRoundValuationUsd": 15550000000,
+      "lastRoundPpsUsd": 41.8596,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/harvey",
       "priceHistory": [
         {
@@ -61808,6 +61991,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2025-12-17",
       "lastRoundValuationUsd": 1810000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/radiant",
       "priceHistory": [
         {
@@ -62296,6 +62481,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2026-06-03",
       "lastRoundValuationUsd": 7500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/alphasense",
       "priceHistory": [
         {
@@ -63255,6 +63442,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2022-01-26",
       "lastRoundValuationUsd": 1500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/veriff",
       "priceHistory": [
         {
@@ -63979,6 +64168,8 @@
       "lastRoundType": "Series D-X",
       "lastRoundDate": "2025-09-24",
       "lastRoundValuationUsd": 7000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/cohere",
       "priceHistory": [
         {
@@ -64817,6 +65008,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2023-10-03",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/stampli",
       "priceHistory": [
         {
@@ -65440,6 +65633,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2021-04-06",
       "lastRoundValuationUsd": 4000000000,
+      "lastRoundPpsUsd": 49.8433,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/patreon",
       "priceHistory": [
         {
@@ -66365,6 +66560,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2021-04-27",
       "lastRoundValuationUsd": 2300000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/greenlight",
       "priceHistory": [
         {
@@ -67052,6 +67249,8 @@
       "lastRoundType": "Venture Debt",
       "lastRoundDate": "2025-12-18",
       "lastRoundValuationUsd": 6000000000,
+      "lastRoundPpsUsd": 50,
+      "lastRoundPpsFrom": "Late Stage (2025-06-02)",
       "clarityUrl": "https://app.clarity.com/companies/tae-technologies",
       "priceHistory": [
         {
@@ -67979,6 +68178,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2016-06-22",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 13.3269,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/thrive-market",
       "priceHistory": [
         {
@@ -68825,6 +69026,8 @@
       "lastRoundType": "Tender Offer",
       "lastRoundDate": "2026-02-26",
       "lastRoundValuationUsd": 8000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/plaid",
       "priceHistory": [],
       "fundingRounds": [
@@ -68896,6 +69099,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2026-12-03",
       "lastRoundValuationUsd": 30000000000,
+      "lastRoundPpsUsd": 51.1034,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/baseten",
       "priceHistory": [
         {
@@ -69292,6 +69497,8 @@
       "lastRoundType": "Grant",
       "lastRoundDate": "2026-07-30",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 4.7049,
+      "lastRoundPpsFrom": "Seed (2023-12-04)",
       "clarityUrl": "https://app.clarity.com/companies/extropic",
       "priceHistory": [
         {
@@ -69781,6 +69988,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-06-04",
       "lastRoundValuationUsd": 10500000000,
+      "lastRoundPpsUsd": 68.9518,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/supabase",
       "priceHistory": [
         {
@@ -70278,6 +70487,8 @@
       "lastRoundType": "Series E-X",
       "lastRoundDate": "2026-09-10",
       "lastRoundValuationUsd": 3950000000,
+      "lastRoundPpsUsd": 52.2418,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/ayar-labs",
       "priceHistory": [
         {
@@ -70916,6 +71127,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2024-01-12",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 72.8831,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/1x-us-holdco",
       "priceHistory": [
         {
@@ -71336,6 +71549,8 @@
       "lastRoundType": "Venture Debt",
       "lastRoundDate": "2026-10-22",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/crusoe",
       "priceHistory": [
         {
@@ -72095,6 +72310,8 @@
       "lastRoundType": "Series F-1",
       "lastRoundDate": "2021-11-09",
       "lastRoundValuationUsd": 2000000000,
+      "lastRoundPpsUsd": 13.1041,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/neo4j",
       "priceHistory": [
         {
@@ -73139,6 +73356,8 @@
       "lastRoundType": "Seed",
       "lastRoundDate": "2026-03-09",
       "lastRoundValuationUsd": 4500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/ami-labs",
       "priceHistory": [
         {
@@ -73278,6 +73497,8 @@
       "lastRoundType": "Growth",
       "lastRoundDate": "2021-02-11",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 29.29,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/zocdoc",
       "priceHistory": [
         {
@@ -74204,6 +74425,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2025-09-30",
       "lastRoundValuationUsd": 9300000000,
+      "lastRoundPpsUsd": 200.85,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/vercel",
       "priceHistory": [
         {
@@ -75133,6 +75356,8 @@
       "lastRoundType": "Series I",
       "lastRoundDate": "2021-09-15",
       "lastRoundValuationUsd": 15000000000,
+      "lastRoundPpsUsd": 55.0624,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/discord",
       "priceHistory": [
         {
@@ -76167,6 +76392,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2024-04-10",
       "lastRoundValuationUsd": 1600000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/floqast",
       "priceHistory": [
         {
@@ -77059,6 +77286,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-09-28",
       "lastRoundValuationUsd": 10000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/instinct",
       "priceHistory": [
         {
@@ -77136,6 +77365,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2022-05-12",
       "lastRoundValuationUsd": 8600000000,
+      "lastRoundPpsUsd": 40.0167,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/chainalysis",
       "priceHistory": [
         {
@@ -78171,6 +78402,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2024-02-24",
       "lastRoundValuationUsd": 2200000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/bloomreach",
       "priceHistory": [
         {
@@ -78973,6 +79206,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2025-11-06",
       "lastRoundValuationUsd": 1000000000,
+      "lastRoundPpsUsd": 36.6969,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/synchron",
       "priceHistory": [
         {
@@ -79625,6 +79860,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2025-06-12",
       "lastRoundValuationUsd": 1250000000,
+      "lastRoundPpsUsd": 49.2664,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/gecko-robotics",
       "priceHistory": [
         {
@@ -80643,6 +80880,8 @@
       "lastRoundType": "Series C-1",
       "lastRoundDate": "2025-10-30",
       "lastRoundValuationUsd": 4210000000,
+      "lastRoundPpsUsd": 112.6116,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/kobold-metals",
       "priceHistory": [
         {
@@ -81398,6 +81637,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2021-07-13",
       "lastRoundValuationUsd": 4300000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/arctic-wolf",
       "priceHistory": [
         {
@@ -82423,6 +82664,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2024-02-14",
       "lastRoundValuationUsd": 6330000000,
+      "lastRoundPpsUsd": 25.0224,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/altos-labs",
       "priceHistory": [
         {
@@ -83097,6 +83340,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-12-14",
       "lastRoundValuationUsd": 25000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/clickhouse",
       "priceHistory": [
         {
@@ -83750,6 +83995,8 @@
       "lastRoundType": "Series D-2",
       "lastRoundDate": "2024-12-04",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 4.6851,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/public.com",
       "priceHistory": [
         {
@@ -84736,6 +84983,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2025-10-16",
       "lastRoundValuationUsd": 7300000000,
+      "lastRoundPpsUsd": 5.8776,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/upgrade",
       "priceHistory": [
         {
@@ -85722,6 +85971,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-10-01",
       "lastRoundValuationUsd": 16000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/fal.ai",
       "priceHistory": [
         {
@@ -86056,6 +86307,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-08-20",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/hark",
       "priceHistory": [
         {
@@ -86205,6 +86458,8 @@
       "lastRoundType": "Series G-X",
       "lastRoundDate": "2026-09-22",
       "lastRoundValuationUsd": 12000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/cyera",
       "priceHistory": [
         {
@@ -86843,6 +87098,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2025-01-09",
       "lastRoundValuationUsd": 3450000000,
+      "lastRoundPpsUsd": 7.385,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/innovaccer",
       "priceHistory": [
         {
@@ -87873,6 +88130,8 @@
       "lastRoundType": "Series C-3",
       "lastRoundDate": "2026-10-30",
       "lastRoundValuationUsd": 7000000000,
+      "lastRoundPpsUsd": 1929.44,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/fractile",
       "priceHistory": [
         {
@@ -88056,6 +88315,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-10-30",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/base-power",
       "priceHistory": [
         {
@@ -88474,6 +88735,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2022-01-20",
       "lastRoundValuationUsd": 5200000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/6sense",
       "priceHistory": [
         {
@@ -89368,6 +89631,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2021-07-16",
       "lastRoundValuationUsd": 5250000000,
+      "lastRoundPpsUsd": 64.4231,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/rappi",
       "priceHistory": [
         {
@@ -90354,6 +90619,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-09-08",
       "lastRoundValuationUsd": 10000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/stoke-space",
       "priceHistory": [
         {
@@ -90898,6 +91165,8 @@
       "lastRoundType": "Series A",
       "lastRoundDate": "2025-04-01",
       "lastRoundValuationUsd": 2000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/general-matter",
       "priceHistory": [
         {
@@ -91277,6 +91546,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2026-06-11",
       "lastRoundValuationUsd": 41000000000,
+      "lastRoundPpsUsd": 40.283,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/prometheus",
       "priceHistory": [],
       "fundingRounds": [
@@ -91306,6 +91577,8 @@
       "lastRoundType": "Tender Offer",
       "lastRoundDate": "2024-04-04",
       "lastRoundValuationUsd": 2000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/redis",
       "priceHistory": [
         {
@@ -92096,6 +92369,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2025-03-13",
       "lastRoundValuationUsd": 4500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/rapyd",
       "priceHistory": [
         {
@@ -92792,6 +93067,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2026-08-19",
       "lastRoundValuationUsd": 13000000000,
+      "lastRoundPpsUsd": 524.1809,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/castelion",
       "priceHistory": [
         {
@@ -93250,6 +93527,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2026-06-09",
       "lastRoundValuationUsd": 12000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/iceye",
       "priceHistory": [
         {
@@ -93833,6 +94112,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2025-06-17",
       "lastRoundValuationUsd": 15000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/applied-intuition",
       "priceHistory": [
         {
@@ -94699,6 +94980,8 @@
       "lastRoundType": "Series C",
       "lastRoundDate": "2022-04-12",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/observe.ai",
       "priceHistory": [
         {
@@ -95499,6 +95782,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2026-08-03",
       "lastRoundValuationUsd": 6000000000,
+      "lastRoundPpsUsd": 96.5077,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/valar-atomics",
       "priceHistory": [
         {
@@ -95875,6 +96160,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-10-13",
       "lastRoundValuationUsd": 1400000000,
+      "lastRoundPpsUsd": 12.8527,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/icon",
       "priceHistory": [
         {
@@ -96433,6 +96720,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2026-03-10",
       "lastRoundValuationUsd": 4200000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/nexthop-ai",
       "priceHistory": [
         {
@@ -96731,6 +97020,8 @@
       "lastRoundType": "Late Stage",
       "lastRoundDate": "2026-07-23",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/atoms",
       "priceHistory": [
         {
@@ -96859,6 +97150,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2021-03-24",
       "lastRoundValuationUsd": 7000000000,
+      "lastRoundPpsUsd": 45.6553,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/attentive",
       "priceHistory": [
         {
@@ -97873,6 +98166,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2025-11-13",
       "lastRoundValuationUsd": 4500000000,
+      "lastRoundPpsUsd": 138.9366,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/chaos",
       "priceHistory": [
         {
@@ -98117,6 +98412,8 @@
       "lastRoundType": "Series G",
       "lastRoundDate": "2026-09-01",
       "lastRoundValuationUsd": 15500000000,
+      "lastRoundPpsUsd": 179.5217,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/helion-energy",
       "priceHistory": [
         {
@@ -98865,6 +99162,8 @@
       "lastRoundType": "Series A",
       "lastRoundDate": "2026-01-01",
       "lastRoundValuationUsd": 7500000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/fluidstack",
       "priceHistory": [
         {
@@ -99124,6 +99423,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-07-13",
       "lastRoundValuationUsd": 18000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/helsing",
       "priceHistory": [],
       "fundingRounds": [
@@ -99174,6 +99475,8 @@
       "lastRoundType": null,
       "lastRoundDate": null,
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/gimlet-labs",
       "priceHistory": [],
       "fundingRounds": []
@@ -99188,6 +99491,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-08-20",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/cityblock",
       "priceHistory": [
         {
@@ -100234,6 +100539,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2021-05-20",
       "lastRoundValuationUsd": 2900000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/workrise",
       "priceHistory": [
         {
@@ -101212,6 +101519,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-06-11",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/abridge",
       "priceHistory": [
         {
@@ -101759,6 +102068,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2023-11-14",
       "lastRoundValuationUsd": 4280000000,
+      "lastRoundPpsUsd": 22.67,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/relativity-space",
       "priceHistory": [
         {
@@ -102772,6 +103083,8 @@
       "lastRoundType": "Late Stage",
       "lastRoundDate": "2026-07-30",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/commonwealth-fusion-systems",
       "priceHistory": [
         {
@@ -103466,6 +103779,8 @@
       "lastRoundType": "Series B",
       "lastRoundDate": "2026-07-13",
       "lastRoundValuationUsd": 1500000000,
+      "lastRoundPpsUsd": 85.2529,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/nous-research",
       "priceHistory": [
         {
@@ -103794,6 +104109,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2025-03-04",
       "lastRoundValuationUsd": 1000000000,
+      "lastRoundPpsUsd": 2.7747,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/epirus",
       "priceHistory": [
         {
@@ -104541,6 +104858,8 @@
       "lastRoundType": "Venture Debt",
       "lastRoundDate": "2026-11-28",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": 2.63,
+      "lastRoundPpsFrom": "Series D (2026-11-05)",
       "clarityUrl": "https://app.clarity.com/companies/harbinger",
       "priceHistory": [
         {
@@ -104808,6 +105127,8 @@
       "lastRoundType": "Strategic",
       "lastRoundDate": "2026-07-06",
       "lastRoundValuationUsd": null,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/energyx",
       "priceHistory": [
         {
@@ -105300,6 +105621,8 @@
       "lastRoundType": "Late Stage",
       "lastRoundDate": "2026-07-29",
       "lastRoundValuationUsd": 35000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/moonshot",
       "priceHistory": [],
       "fundingRounds": [
@@ -105371,6 +105694,8 @@
       "lastRoundType": "Series D",
       "lastRoundDate": "2026-01-28",
       "lastRoundValuationUsd": 4500000000,
+      "lastRoundPpsUsd": 32.07,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/decagon",
       "priceHistory": [
         {
@@ -105738,6 +106063,8 @@
       "lastRoundType": "Series E",
       "lastRoundDate": "2026-07-30",
       "lastRoundValuationUsd": 2800000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/xsight-labs",
       "priceHistory": [
         {
@@ -106339,6 +106666,8 @@
       "lastRoundType": "Series F",
       "lastRoundDate": "2022-03-09",
       "lastRoundValuationUsd": 2000000000,
+      "lastRoundPpsUsd": null,
+      "lastRoundPpsFrom": null,
       "clarityUrl": "https://app.clarity.com/companies/acorns",
       "priceHistory": [
         {

@@ -1675,72 +1675,6 @@
       }
     ]
   },
-  "spacex": {
-    "clarityName": "SpaceX",
-    "latestPpsUsd": null,
-    "ppsAsOf": null,
-    "ppsChange3M": null,
-    "ppsChange6M": null,
-    "ppsChange1Y": null,
-    "lastRoundType": "IPO",
-    "lastRoundDate": "2026-06-12",
-    "lastRoundValuationUsd": null,
-    "clarityUrl": null,
-    "priceHistory": [],
-    "fundingRounds": [
-      {
-        "date": "2026-06-12",
-        "roundType": "IPO",
-        "amountRaisedUsd": 75000000000,
-        "valuationUsd": null,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.npr.org/2026/06/12/nx-s1-5855004/stock-ai-spacex-ipo-elon-musk",
-        "note": "approximate"
-      },
-      {
-        "date": "2025-12-12",
-        "roundType": "Tender offer",
-        "amountRaisedUsd": null,
-        "valuationUsd": 800000000000,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://fortune.com/2025/12/13/spacex-ipo-plan-2026-secondary-offering-insider-share-sale-800-billion-valuation/",
-        "note": "approximate"
-      },
-      {
-        "date": "2025-07-15",
-        "roundType": "Tender offer",
-        "amountRaisedUsd": null,
-        "valuationUsd": 400000000000,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.spokesman.com/stories/2025/jul/15/spacex-plans-share-sale-that-would-value-company-a"
-      },
-      {
-        "date": "2024-12-11",
-        "roundType": "Tender offer",
-        "amountRaisedUsd": 1250000000,
-        "valuationUsd": 350000000000,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.nbcnewyork.com/news/business/money-report/spacex-valuation-surges-to-350-billion-as-company-buys-back-stock/6060508/"
-      },
-      {
-        "date": "2023-01-03",
-        "roundType": "Undisclosed round",
-        "amountRaisedUsd": 750000000,
-        "valuationUsd": 137000000000,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.foxbusiness.com/markets/spacex-raises-750-million-funding-valuation-137-billion-report",
-        "note": "reported"
-      },
-      {
-        "date": "2022-05-01",
-        "roundType": "Undisclosed round",
-        "amountRaisedUsd": 1700000000,
-        "valuationUsd": 127000000000,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.foxbusiness.com/markets/spacex-raises-750-million-funding-valuation-137-billion-report"
-      }
-    ]
-  },
   "ricursive-intelligence": {
     "clarityName": "Ricursive Intelligence",
     "latestPpsUsd": null,
@@ -4448,53 +4382,6 @@
         "valuationUsd": null,
         "pricePerShareUsd": null,
         "sourceUrl": "https://www.ninjaone.com/press/ninjarmm-raises-new-financing-round-led-by-summit-partners-to-expand-market-leadership-position-march-12-2020"
-      }
-    ]
-  },
-  "securitize": {
-    "clarityName": "Securitize",
-    "latestPpsUsd": null,
-    "ppsAsOf": null,
-    "ppsChange3M": null,
-    "ppsChange6M": null,
-    "ppsChange1Y": null,
-    "lastRoundType": "SPAC merger and PIPE",
-    "lastRoundDate": "2026-07-01",
-    "lastRoundValuationUsd": null,
-    "clarityUrl": null,
-    "priceHistory": [],
-    "fundingRounds": [
-      {
-        "date": "2026-07-01",
-        "roundType": "SPAC merger and PIPE",
-        "amountRaisedUsd": 400000000,
-        "valuationUsd": null,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.theblock.co/news/business/2026-06-26-tokenization-firm-securitize-july-nyse-debut-400-million-spac-deal-406396"
-      },
-      {
-        "date": "2024-05-01",
-        "roundType": "Strategic round",
-        "amountRaisedUsd": 47000000,
-        "valuationUsd": null,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://fortune.com/crypto/2024/05/01/blackrock-securitize-hamilton-lane-tokenization-buidl-prometheum/"
-      },
-      {
-        "date": "2021-06-21",
-        "roundType": "Series B",
-        "amountRaisedUsd": 48000000,
-        "valuationUsd": null,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://www.theblock.co/post/109113/morgan-stanley-invests-blockchain-securitize"
-      },
-      {
-        "date": "2018-11-26",
-        "roundType": "Series A",
-        "amountRaisedUsd": 12750000,
-        "valuationUsd": null,
-        "pricePerShareUsd": null,
-        "sourceUrl": "https://techcrunch.com/2018/11/26/securitize-raises-12-75-million-digital-security-offering/?guccounter=1"
       }
     ]
   },

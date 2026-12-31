@@ -30,7 +30,8 @@ export async function getAllCompanies(): Promise<Company[]> {
       const live = new Map(blobCompanies.map((c) => [c.id, c]));
       return companies.map((c) => {
         const b = live.get(c.id);
-        return b ? { ...c, valuation: b.valuation, valuationUsd: b.valuationUsd } : c;
+        // A listed company keeps the value set by hand: news would keep moving its old private valuation.
+        return b && !c.publicListing ? { ...c, valuation: b.valuation, valuationUsd: b.valuationUsd } : c;
       });
     }
   }

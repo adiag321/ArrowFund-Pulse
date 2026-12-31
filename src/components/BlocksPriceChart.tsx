@@ -29,6 +29,13 @@ function isPlottable(block: Block, history: ClarityPricePoint[]): boolean {
   return block.pps <= latest * MAX_RATIO && block.pps >= latest / MAX_RATIO;
 }
 
+// Told apart by size: a pre-split price is about `factor` times the first share price.
+function afterSplit(block: Block, history: ClarityPricePoint[], factor: number): Block {
+  if (block.pps === null || history.length === 0 || block.pps < (history[0].price * factor) / 3) return block;
+  const note = `${formatPps(block.pps)} before the ${factor}-for-1 stock split`;
+  return { ...block, pps: block.pps / factor, splitNote: note };
+}
+
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div>
@@ -52,6 +59,7 @@ function BlockDetails({ block }: { block: Block }) {
         </Field>
         <Field label="Price per share">
           {block.pps !== null ? `${block.ppsBasis ? "~" : ""}${formatPps(block.pps)}` : "Not stated"}
+          {block.splitNote && <span className="block text-xs text-zinc-500 dark:text-zinc-400">{block.splitNote}</span>}
           {block.ppsBasis && <span className="block text-xs text-zinc-500 dark:text-zinc-400">{block.ppsBasis}</span>}
           {block.priceNeedsCheck && (
             <span className="block text-xs text-zinc-500 dark:text-zinc-400">More than one price in the terms; check below</span>
@@ -85,11 +93,14 @@ export function BlocksPriceChart({
   companyName,
   history,
   fallback,
+  listed,
 }: {
   companyId: string;
   companyName: string;
   history: ClarityPricePoint[];
   fallback?: React.ReactNode;
+  // Set when `history` is the real share price of a listed company; `split` is its stock split before listing.
+  listed?: { split?: { factor: number } };
 }) {
   const [state, setState] = useState<State>({ blocks: [], failed: false, loading: true });
   const [card, setCard] = useState<Card | null>(null);
@@ -134,7 +145,10 @@ export function BlocksPriceChart({
     setCard({ ids, width, top: dot.bottom - wrap.top + 6, left: Math.max(0, Math.min(centre - width / 2, wrap.width - width)) });
   }
 
-  const { blocks, failed, loading } = state;
+  const { blocks: loaded, failed, loading } = state;
+  const factor = listed?.split?.factor;
+  // Private prices from before the split are drawn at their value after it; the card shows both.
+  const blocks = factor ? loaded.map((b) => afterSplit(b, history, factor)) : loaded;
   const selectedIds = card?.ids ?? [];
   const dots = blocks.filter((b) => isPlottable(b, history));
   const unplotted = blocks.filter((b) => !isPlottable(b, history));
@@ -142,7 +156,7 @@ export function BlocksPriceChart({
   const priced = dots.filter((b) => b.pps !== null);
   const statuses = Object.keys(BLOCK_STATUS_COLORS).filter((s) => priced.some((b) => b.status === s));
   const keyItems: KeyItem[] = [
-    ...(history.length > 0 ? [{ label: "Price per share (est.)", color: "var(--accent)", shape: "line" } as const] : []),
+    ...(history.length > 0 ? [{ label: listed ? "Share price" : "Price per share (est.)", color: "var(--accent)", shape: "line" } as const] : []),
     ...statuses.map((s) => ({ label: `${s} block`, color: BLOCK_STATUS_COLORS[s], shape: "dot" }) as const),
     ...(priced.some((b) => !BLOCK_STATUS_COLORS[b.status ?? ""]) ? [{ label: "Block, other or no status", color: blockColor(null), shape: "dot" } as const] : []),
     ...(priced.some((b) => b.ppsBasis) ? [{ label: "Hollow: price estimated from valuation", color: "#71717a", shape: "hollow" } as const] : []),
@@ -166,6 +180,7 @@ export function BlocksPriceChart({
             selectedIds={selectedIds}
             onShowBlocks={show}
             onLeaveBlocks={closeSoon}
+            title={listed ? "Share price" : undefined}
             chartKey={<ChartKey items={keyItems} />}
           />
           {dots.length > 0 && <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">Hover over a dot to see the block&apos;s details.</p>}

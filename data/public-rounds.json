@@ -1,0 +1,227 @@
+{
+ "anthropic": [
+  {
+   "date": "2026-11-18",
+   "roundType": "IPO",
+   "amountRaisedUsd": 81300000000,
+   "valuationUsd": 1500000000000,
+   "pricePerShareUsd": 83,
+   "sourceUrl": "https://coincodex.com/article/95629/anthropic-stock-priced-at-83-tops-spacex-with-record-81b-ipo/",
+   "note": "approximate"
+  },
+  {
+   "date": "2026-05-28",
+   "roundType": "Series H led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
+   "amountRaisedUsd": 65000000000,
+   "valuationUsd": 965000000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2026-02-12",
+   "roundType": "Series G led by GIC and Coatue Management",
+   "amountRaisedUsd": 30000000000,
+   "valuationUsd": 380000000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2025-09-02",
+   "roundType": "Series F led by ICONIQ, co-led by Fidelity and Lightspeed",
+   "amountRaisedUsd": 13000000000,
+   "valuationUsd": 183000000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2025-03-03",
+   "roundType": "Series E led by Lightspeed Venture Partners",
+   "amountRaisedUsd": 3500000000,
+   "valuationUsd": 61500000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2024-01-26",
+   "roundType": "Series D led by Menlo Ventures",
+   "amountRaisedUsd": 750000000,
+   "valuationUsd": 18400000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2023-05-23",
+   "roundType": "Series C led by Spark Capital, with Google and Salesforce Ventures",
+   "amountRaisedUsd": 450000000,
+   "valuationUsd": 4100000000,
+   "pricePerShareUsd": null
+  }
+ ],
+ "spacex": [
+  {
+   "date": "2026-06-11",
+   "roundType": "IPO",
+   "amountRaisedUsd": 75000000000,
+   "valuationUsd": 1770000000000,
+   "pricePerShareUsd": 135,
+   "sourceUrl": "https://www.spokesman.com/stories/2026/jun/11/spacex-prices-record-75-billion-ipo-at-135-a-share/"
+  },
+  {
+   "date": "2025-12-12",
+   "roundType": "Tender offer",
+   "amountRaisedUsd": null,
+   "valuationUsd": 800000000000,
+   "pricePerShareUsd": 421,
+   "sourceUrl": "https://fortune.com/2025/12/13/spacex-ipo-plan-2026-secondary-offering-insider-share-sale-800-billion-valuation/",
+   "note": "approximate, price before the 5-for-1 split"
+  },
+  {
+   "date": "2025-07-15",
+   "roundType": "Tender offer",
+   "amountRaisedUsd": null,
+   "valuationUsd": 400000000000,
+   "pricePerShareUsd": 212,
+   "sourceUrl": "https://www.spokesman.com/stories/2025/jul/15/spacex-plans-share-sale-that-would-value-company-a",
+   "note": "price before the 5-for-1 split"
+  },
+  {
+   "date": "2024-12-11",
+   "roundType": "Tender offer",
+   "amountRaisedUsd": 1250000000,
+   "valuationUsd": 350000000000,
+   "pricePerShareUsd": 185,
+   "sourceUrl": "https://www.nbcnewyork.com/news/business/money-report/spacex-valuation-surges-to-350-billion-as-company-buys-back-stock/6060508/",
+   "note": "price before the 5-for-1 split"
+  },
+  {
+   "date": "2023-01-03",
+   "roundType": "Undisclosed round",
+   "amountRaisedUsd": 750000000,
+   "valuationUsd": 137000000000,
+   "pricePerShareUsd": null,
+   "sourceUrl": "https://www.foxbusiness.com/markets/spacex-raises-750-million-funding-valuation-137-billion-report",
+   "note": "reported"
+  },
+  {
+   "date": "2022-05-01",
+   "roundType": "Undisclosed round",
+   "amountRaisedUsd": 1700000000,
+   "valuationUsd": 127000000000,
+   "pricePerShareUsd": null,
+   "sourceUrl": "https://www.foxbusiness.com/markets/spacex-raises-750-million-funding-valuation-137-billion-report"
+  }
+ ],
+ "securitize": [
+  {
+   "date": "2026-07-01",
+   "roundType": "SPAC merger and PIPE",
+   "amountRaisedUsd": 400000000,
+   "valuationUsd": 1250000000,
+   "pricePerShareUsd": null,
+   "sourceUrl": "https://www.davispolk.com/experience/securitize-de-spac-transaction-july-2026",
+   "note": "approximate"
+  },
+  {
+   "date": "2024-05-01",
+   "roundType": "Strategic round",
+   "amountRaisedUsd": 47000000,
+   "valuationUsd": null,
+   "pricePerShareUsd": null,
+   "sourceUrl": "https://fortune.com/crypto/2024/05/01/blackrock-securitize-hamilton-lane-tokenization-buidl-prometheum/"
+  },
+  {
+   "date": "2021-06-21",
+   "roundType": "Series B",
+   "amountRaisedUsd": 48000000,
+   "valuationUsd": null,
+   "pricePerShareUsd": null,
+   "sourceUrl": "https://www.theblock.co/post/109113/morgan-stanley-invests-blockchain-securitize"
+  },
+  {
+   "date": "2018-11-26",
+   "roundType": "Series A",
+   "amountRaisedUsd": 12750000,
+   "valuationUsd": null,
+   "pricePerShareUsd": null,
+   "sourceUrl": "https://techcrunch.com/2018/11/26/securitize-raises-12-75-million-digital-security-offering/?guccounter=1"
+  }
+ ],
+ "netskope": [
+  {
+   "date": "2025-09-17",
+   "roundType": "IPO",
+   "amountRaisedUsd": 908200000,
+   "valuationUsd": 7300000000,
+   "pricePerShareUsd": 19,
+   "sourceUrl": "https://www.morningstar.com/stocks/netskopes-listing-an-increasing-rarity-cybersecurity-sees-gains-first-day"
+  },
+  {
+   "date": "2021-07-09",
+   "roundType": "Inside/insider round led by ICONIQ Growth",
+   "amountRaisedUsd": 300000000,
+   "valuationUsd": 7500000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2020-02-11",
+   "roundType": "Series G led by Sequoia Capital Global Equities",
+   "amountRaisedUsd": 340000000,
+   "valuationUsd": 3000000000,
+   "pricePerShareUsd": null
+  }
+ ],
+ "agility-robotics": [
+  {
+   "date": "2026-11-04",
+   "roundType": "SPAC merger and PIPE",
+   "amountRaisedUsd": 465000000,
+   "valuationUsd": 2500000000,
+   "pricePerShareUsd": 10,
+   "sourceUrl": "https://www.agilityrobotics.com/content/churchill-capital-corp-xi-shareholders-approve-business-combination-with-agility-robotics",
+   "note": "approximate; price is what PIPE investors paid"
+  },
+  {
+   "date": "2025-03-31",
+   "roundType": "Series C",
+   "amountRaisedUsd": 400000000,
+   "valuationUsd": 2100000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2022-04-22",
+   "roundType": "Series B (plus Series B-X extension)",
+   "amountRaisedUsd": 150000000,
+   "valuationUsd": 607000000,
+   "pricePerShareUsd": null
+  }
+ ],
+ "tae-technologies": [
+  {
+   "date": "2026-12-16",
+   "roundType": "Merger with Trump Media",
+   "amountRaisedUsd": null,
+   "valuationUsd": null,
+   "pricePerShareUsd": 53.89,
+   "sourceUrl": "https://finviz.com/news/257045/trump-media-technology-group-to-merge-with-tae-technologies-a-premier-fusion-power-company-in-all-stock-transaction-valued-at-more-than-6-billion",
+   "note": "value per TAE share when announced, December 2025"
+  },
+  {
+   "date": "2025-06-02",
+   "roundType": "Growth round",
+   "amountRaisedUsd": 150000000,
+   "valuationUsd": null,
+   "pricePerShareUsd": 50,
+   "sourceUrl": "https://www.esgtoday.com/google-backs-fusion-tech-company-tae-technologies/",
+   "note": "price from our price data"
+  },
+  {
+   "date": "2021-04-09",
+   "roundType": "Series 10",
+   "amountRaisedUsd": 280000000,
+   "valuationUsd": 3070000000,
+   "pricePerShareUsd": null
+  },
+  {
+   "date": "2019-05-01",
+   "roundType": "Series 9",
+   "amountRaisedUsd": 154000000,
+   "valuationUsd": 2600000000,
+   "pricePerShareUsd": null
+  }
+ ]
+}

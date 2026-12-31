@@ -102,6 +102,7 @@ export function PriceHistoryChart({
   onShowBlocks,
   onLeaveBlocks,
   chartKey,
+  title = "Implied price per share (est.)",
 }: {
   history: ClarityPricePoint[];
   companyName: string;
@@ -109,6 +110,7 @@ export function PriceHistoryChart({
   selectedIds?: string[];
   onShowBlocks?: (ids: string[], anchor: Element) => void; // cursor, tap or keyboard focus on a dot
   onLeaveBlocks?: () => void;
+  title?: string; // heading when there is a price line
   chartKey?: React.ReactNode; // what the line and dots mean, shown above the plot
 }) {
   const gradientId = useId();
@@ -219,7 +221,7 @@ export function PriceHistoryChart({
       <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-foreground">
-            {points.length > 0 ? "Implied price per share (est.)" : prices.length > 0 ? "Block prices per share" : "Blocks (no price stated)"}
+            {points.length > 0 ? title : prices.length > 0 ? "Block prices per share" : "Blocks (no price stated)"}
           </h3>
           {points.length > 0 && <p className="mt-1 flex flex-wrap items-baseline gap-2">
             <span className="font-heading text-2xl font-bold text-foreground">{formatPps(endPrice)}</span>

@@ -28,6 +28,9 @@ export type ClarityCompany = {
   lastRoundType: string | null;
   lastRoundDate: string | null;
   lastRoundValuationUsd: number | null;
+  lastRoundPpsUsd?: number | null; // "Last round PPS ($)"
+  lastRoundPpsUnsure?: true; // the sheet warns that its share basis may differ from today's price
+  lastRoundPpsFrom?: string | null; // set when that price is from an earlier round, e.g. "Series E (2025-11-18)"
   clarityUrl: string | null;
   priceHistory: ClarityPricePoint[]; // chronological; empty when Clarity has no price chart
   fundingRounds: ClarityFundingRound[]; // in the Excel's order (newest first)

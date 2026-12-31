@@ -225,7 +225,7 @@ weeks by the Clarity Valuations bot) → `npm run import:clarity [-- path.xlsx]`
 Read via `src/lib/clarity.ts` (`getClarityCompany`), static: re-run the import and deploy for a
 new export. For a company in that file, `/companies/[id]` shows:
 - **Illustrative Price** = Summary "Latest Clarity PPS ($)" (+ "PPS change 1Y" badge); "—" if none (OpenAI).
-- **Last Round Valuation** = Summary "Last round valuation ($)" / type / date; **Total Funding** = "—".
+- **Last Round Valuation** = Summary "Last round valuation ($)" / type / date + "Last round PPS ($)" (from an earlier round when Notes says so); **Total Funding** = "—".
 - **Analytics chart** = `PriceHistoryChart.tsx`, every point of "Price History Weekly" (6M/1Y/3Y/All).
 - **Efficiency** = "Funding rounds" tab (all Funding Rounds sheet rows/columns, "-" for blanks)
   + Revenue tab; the Yahoo-based "Valuation history" tab and the `ValuationUpdates` panel are hidden.
@@ -234,11 +234,19 @@ The 56 export-only companies have no `company-details.json` entry: their About c
 `getAllCompanyDetails` merge Blob over the local files, so roster additions appear without a
 Blob reset. User-visible text must not mention Clarity (labels say "Price").
 **Companies added from Attio (172, on 2026-12-31):** 40 are in the export (Top 300 sheet) and need only roster + About entries. The other 132 are in
-`data/researched-companies.json`, same shape as clarity.json without prices: rounds researched on the web, each with `sourceUrl`; `note` marks reported or
+`data/researched-companies.json` (130 since SpaceX and Securitize moved to the listed layout), same shape as clarity.json without prices: rounds researched on the web, each with `sourceUrl`; `note` marks reported or
 converted figures. `getClarityCompany` falls back to it, so the export wins once it covers a company. Card valuation = latest known round, "—" when unknown or outdated.
 Attio names that differ from ours go in `ALIASES` in `attioBlocks.ts`; everyday-word names need an `AMBIGUOUS` entry in `liveCompanyNews.ts`.
 Companies not in the export keep the Yahoo-based figures above. The news cron still updates
 `company-details.json`/`companies.json` for every company (the Market Signal grid card uses it).
+
+### Listed companies (real share price)
+
+Anthropic, SpaceX, Netskope, Agility Robotics, Securitize and TAE (owned by Trump Media, DJT). `publicListing` in `data/companies.json` turns a page into
+the listed layout: `ListedSummary.tsx`, the share price line, and the rounds in `data/public-rounds.json` (newest first, the listing itself first, each new
+one with `sourceUrl`). It wins over clarity.json and company-details, and Blob no longer moves the card's valuation (= the valuation at listing).
+`src/lib/stockPrices.ts` reads daily closes from Yahoo hourly, from `since` on; `data/stock-prices.json` (`npm run update:stocks`) is the copy used when Yahoo fails.
+`split` divides older private block prices on the chart. When a company lists: add `publicListing` + its rounds, run `update:stocks`, and remove it from the job boards file.
 
 ### LinkedIn → Notion outreach sync
 

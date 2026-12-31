@@ -1385,7 +1385,7 @@
     ],
     "aboutParagraphs": [
       "Anthropic is an artificial intelligence company that develops the Claude family of large language models, with a stated mission centered on AI safety research. It was founded in January 2021 in San Francisco by Dario Amodei and Daniela Amodei, along with several other former OpenAI researchers, and operates as a public benefit corporation.",
-      "Since launching Claude in 2022, Anthropic has grown rapidly through enterprise and developer adoption, including deep partnerships with Amazon and Google, and products such as Claude Code. Its annualized revenue run-rate climbed from roughly $1 billion in early 2025 to about $65 billion by mid-2026, accompanying a string of large funding rounds that pushed its valuation from the tens of billions to near $1 trillion, and it filed confidentially for an IPO in mid-2026."
+      "Since launching Claude in 2022, Anthropic has grown rapidly through enterprise and developer adoption, including deep partnerships with Amazon and Google, and products such as Claude Code. Its annualized revenue run-rate climbed from roughly $1 billion in early 2025 to about $65 billion by mid-2026, accompanying a string of large funding rounds that pushed its valuation from the tens of billions to near $1 trillion."
     ],
     "spvFilings": [
       {
@@ -20789,7 +20789,7 @@
     "lastRoundLabel": "Series 10",
     "lastRoundDate": "2021-04-09",
     "totalFundingUsd": 1300000000,
-    "totalFundingNote": "TAE's own June 2025 release cites 'more than $1.3 billion' in cumulative private equity capital raised since 1998. The company raised additional capital in 2022 and 2025, but neither round disclosed a post-money valuation, so they are omitted from the history below. Separately, in December 2025 TAE announced a planned ~$6B all-stock merger with Trump Media & Technology Group (expected to close mid-2026); as of this app's Nov 2026 reference date that deal had not yet closed, so TAE is treated as still an independent private company here.",
+    "totalFundingNote": "TAE's own June 2025 release cites 'more than $1.3 billion' in cumulative private equity capital raised since 1998. The company raised additional capital in 2022 and 2025, but neither round disclosed a post-money valuation, so they are omitted from the history below. Separately, in December 2025 TAE announced a planned ~$6B all-stock merger with Trump Media & Technology Group, which closed on December 16, 2026.",
     "fundingRounds": [
       {
         "label": "Series 9",
@@ -20807,7 +20807,7 @@
     "revenue": [],
     "aboutParagraphs": [
       "TAE Technologies is an American nuclear fusion energy company founded in 1998 (originally as Tri Alpha Energy) by the late physicist Norman Rostoker and current CEO Michl Binderbauer, building on research begun at UC Irvine. Based in Foothill Ranch, California, TAE is developing an advanced beam-driven 'Field-Reversed Configuration' reactor designed to run on hydrogen-boron fuel, an aneutronic fusion approach the company says avoids the radioactive byproducts of conventional fusion or fission.",
-      "TAE has been backed since 2014 by Google, which has supplied AI and computational tools to optimize its reactor's plasma physics, and has since also drawn investment from Chevron Technology Ventures, Sumitomo, and New Enterprise Associates. The company has reported scientific milestones including first measurements of hydrogen-boron fusion in a magnetically confined plasma (2023). In December 2025, TAE announced a proposed roughly $6 billion all-stock merger with Trump Media & Technology Group intended to take the combined company public; the deal was expected to close in mid-2026 and had not closed as of this app's November 2026 reference date."
+      "TAE has been backed since 2014 by Google, which has supplied AI and computational tools to optimize its reactor's plasma physics, and has since also drawn investment from Chevron Technology Ventures, Sumitomo, and New Enterprise Associates. The company has reported scientific milestones including first measurements of hydrogen-boron fusion in a magnetically confined plasma (2023). In December 2025, TAE announced a proposed roughly $6 billion all-stock merger with Trump Media & Technology Group intended to take the combined company public; the deal closed on December 16, 2026."
     ]
   },
   "workato": {
