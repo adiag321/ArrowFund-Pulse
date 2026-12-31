@@ -6,10 +6,14 @@
 
 import { namesFor, queryAll, refs, text } from "@/lib/attio";
 import { companies } from "@/lib/companies";
-import { estimatePps, extractPps, extractValuation } from "@/lib/blockPricing";
+import {
+  estimatePps, extractPps, extractValuation, findRoundReference, ppsFromShareCount, priceAtOpenRound, resolveRound, sharesFromMarketPrice,
+} from "@/lib/blockPricing";
 import { getClarityCompany } from "@/lib/clarity";
 import { formatCompactUsd, formatDate } from "@/lib/pricing";
 import type { Block, BlockContact } from "@/types/block";
+import type { ClarityFundingRound } from "@/types/clarity";
+import publicRounds from "../../data/public-rounds.json";
 
 const CACHE_MS = 5 * 60 * 1000;
 
@@ -90,12 +94,9 @@ async function loadBlocks(): Promise<Map<string, Block[]>> {
     const names = (slug: string) => refs(r, slug).flatMap((id) => companyNames.get(id) ?? []).join(", ") || null;
     const name = text(r, "block_name") ?? "Untitled block";
     const terms = text(r, "terms");
+    const overview = text(r, "overview");
     const { pps, needsCheck } = extractPps(terms, name);
-    const valuationUsd = extractValuation(terms, name);
-    const estimate =
-      pps === null && valuationUsd !== null
-        ? estimatePps(valuationUsd, getClarityCompany(siteId)?.fundingRounds ?? [], r.created_at)
-        : null;
+    const valuationUsd = extractValuation(terms, name, overview);
     const size = Number(r.values.block_size?.[0]?.currency_value ?? NaN);
 
     const block: Block = {
@@ -108,16 +109,12 @@ async function loadBlocks(): Promise<Map<string, Block[]>> {
       firm: names("intermediary_firm"),
       sellerFund: names("seller_fund_link"),
       sizeUsd: Number.isFinite(size) ? size : null,
-      pps: pps ?? estimate?.pps ?? null,
-      ppsBasis: estimate
-        ? `Estimated from the valuation, using about ${Math.round(estimate.shares / 1e6).toLocaleString("en-US")}M shares ` +
-          `(${estimate.round.roundType ?? "round"}, ${formatDate(estimate.round.date!)}: ` +
-          `${formatCompactUsd(estimate.round.valuationUsd!)} at $${estimate.round.pricePerShareUsd!.toFixed(2)})`
-        : null,
+      pps,
+      ppsBasis: null,
       valuationUsd,
       priceNeedsCheck: needsCheck,
       terms,
-      overview: text(r, "overview"),
+      overview,
       statusUpdate: text(r, "status_update"),
       source: text(r, "source"),
       externalOwner: text(r, "external_owner"),
@@ -125,25 +122,90 @@ async function loadBlocks(): Promise<Map<string, Block[]>> {
     };
     bySite.set(siteId, [...(bySite.get(siteId) ?? []), block]);
   }
-  for (const blocks of bySite.values()) estimateFromPeers(blocks);
+  for (const [siteId, blocks] of bySite) estimatePrices(blocks, siteId);
   return bySite;
 }
 
-// Companies with no priced round on file: use the median share count implied by their other
-// blocks that state both a price and a valuation.
-function estimateFromPeers(blocks: Block[]) {
-  const shares = blocks
-    .filter((b) => b.pps !== null && b.ppsBasis === null && b.valuationUsd !== null)
+const cents = (n: number) => Math.round(n * 100) / 100;
+const millions = (shares: number) => `about ${Math.max(1, Math.round(shares / 1e6)).toLocaleString("en-US")}M shares`;
+
+/** Prices for the blocks that don't state one, worked out from what their notes do say: a valuation, a number of
+ *  shares, or a round ("last round price", "same price as Series B", "37.5% below the last round"). `ppsBasis` says
+ *  how. A block whose notes say nothing about price keeps pps null. */
+function estimatePrices(blocks: Block[], siteId: string) {
+  const company = getClarityCompany(siteId);
+  // A listed company's rounds are kept apart. Their prices are left out: the IPO's is after the stock split, most blocks are before it.
+  const listed = (publicRounds as Record<string, ClarityFundingRound[]>)[siteId]?.map((r) => ({ ...r, pricePerShareUsd: null }));
+  const rounds = listed ?? company?.fundingRounds ?? [];
+  // Median share count implied by the blocks that state both a price and a valuation.
+  const stated = blocks
+    .filter((b) => b.pps !== null && b.valuationUsd !== null)
     .map((b) => b.valuationUsd! / b.pps!)
     .sort((x, y) => x - y);
-  if (shares.length === 0) return;
-  const median = shares[Math.floor((shares.length - 1) / 2)];
+  const peers = stated.length > 0 ? stated[Math.floor((stated.length - 1) / 2)] : null;
+  const market = sharesFromMarketPrice(company);
+
+  const fromValuation = (valuationUsd: number, date: string): { pps: number; how: string } | null => {
+    const priced = estimatePps(valuationUsd, rounds, date);
+    if (priced) {
+      const { round, shares } = priced;
+      return {
+        pps: priced.pps,
+        how:
+          `${millions(shares)} (${round.roundType ?? "round"}, ${formatDate(round.date!)}: ` +
+          `${formatCompactUsd(round.valuationUsd!)} at $${round.pricePerShareUsd!.toFixed(2)})`,
+      };
+    }
+    if (peers)
+      return {
+        pps: cents(valuationUsd / peers),
+        how: `${millions(peers)} (from ${stated.length} other ${stated.length === 1 ? "block" : "blocks"} stating both price and valuation)`,
+      };
+    return market && { pps: cents(valuationUsd / market.shares), how: `${millions(market.shares)} (${market.how})` };
+  };
+
   for (const b of blocks) {
-    if (b.pps !== null || b.valuationUsd === null) continue;
-    b.pps = Math.round((b.valuationUsd / median) * 100) / 100;
-    b.ppsBasis =
-      `Estimated from the valuation, using about ${Math.round(median / 1e6).toLocaleString("en-US")}M shares ` +
-      `(from ${shares.length} other ${shares.length === 1 ? "block" : "blocks"} stating both price and valuation)`;
+    if (b.pps !== null) continue;
+    const perShare = ppsFromShareCount(b.terms);
+    if (perShare) {
+      b.pps = perShare;
+      b.ppsBasis = "Block size ÷ the number of shares in the terms";
+      continue;
+    }
+    if (b.valuationUsd !== null) {
+      const estimate = fromValuation(b.valuationUsd, b.date);
+      if (estimate) {
+        b.pps = estimate.pps;
+        b.ppsBasis = `Estimated from the valuation, using ${estimate.how}`;
+        continue;
+      }
+      const open = priceAtOpenRound(company, b.date);
+      if (open) {
+        b.pps = open.pps;
+        b.ppsBasis = `The market price when the ${open.round.roundType ?? "latest"} round of ${formatDate(open.round.date!)} closed; its valuation was not published`;
+      }
+      continue;
+    }
+
+    const ref = findRoundReference(b.terms, b.name, b.overview);
+    if (!ref) continue;
+    const round = resolveRound(ref, rounds, b.date);
+    const roundValuation = ref.valuationUsd ?? round?.valuationUsd ?? null;
+    let base: { pps: number; how: string | null } | null = null;
+    if (ref.valuationUsd === null && round?.pricePerShareUsd) base = { pps: round.pricePerShareUsd, how: null };
+    else if (roundValuation !== null) base = fromValuation(roundValuation, b.date);
+    if (!base) continue;
+
+    let roundName: string;
+    if (ref.valuationUsd !== null) roundName = `the ${ref.upcoming ? "upcoming" : "last"} round at ${formatCompactUsd(ref.valuationUsd)}`;
+    else {
+      const worth = round!.pricePerShareUsd ? `$${round!.pricePerShareUsd.toFixed(2)} per share` : `${formatCompactUsd(round!.valuationUsd!)} valuation`;
+      roundName = `${round!.roundType ?? "the round"} of ${formatDate(round!.date!)} (${worth})`;
+    }
+    const wording = ref.wording.length > 110 ? `${ref.wording.slice(0, 110)}…` : ref.wording;
+    const position = ref.change === 0 ? "priced at" : `${cents(Math.abs(ref.change) * 100)}% ${ref.change < 0 ? "below" : "above"}`;
+    b.pps = cents(base.pps * (1 + ref.change));
+    b.ppsBasis = `The notes say "${wording}": ${position} ${roundName}${base.how ? `, using ${base.how}` : ""}`;
   }
 }
 

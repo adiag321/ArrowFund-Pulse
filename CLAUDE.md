@@ -3,7 +3,7 @@
 # Project Reference
 
 PE/VC market intelligence app, two tabs: **News** (live article feed) and **Market Signal**
-(static directory of 156 high-valued private companies, each with a detail page).
+(static directory of 460 high-valued private companies, each with a detail page).
 
 ## Tab 1: News (removed from the site)
 
@@ -35,7 +35,7 @@ dedup/classify/tag → stored as one shared `Article[]` list.
 
 ## Tab 2: Market Signal (`?section=market-signal`)
 
-Directory of 156 companies (static profile data) → click a card → `/companies/[id]` detail
+Directory of 460 companies (static profile data) → click a card → `/companies/[id]` detail
 page (valuation chart, funding rounds, revenue, About, **and that company's own news feed**).
 
 - **Company list:** `data/companies.json` (id, name, valuation, sector, region, description —
@@ -52,12 +52,12 @@ page (valuation chart, funding rounds, revenue, About, **and that company's own 
   copy — hand-researched, no fabricated numbers). Read via `src/lib/companyDetails.ts`
   (`getCompanyDetail`, `getAllCompanyDetails`) — Blob first (`company-details.json`) if
   `BLOB_READ_WRITE_TOKEN` is set, else the local file. `consensusValuationUsd`/`consensusAsOf`
-  (→ Illustrative Price), `lastRoundValuationUsd`/`lastRoundLabel`/`lastRoundDate`, and
+  (→ Price (est.)), `lastRoundValuationUsd`/`lastRoundLabel`/`lastRoundDate`, and
   `fundingRounds` **auto-update** — see Valuation Auto-Update below. `revenue` and
   `aboutParagraphs` stay hand-researched/static (no reliable free signal for either).
 - **Company-specific news** (the part that *does* refresh) — see below.
 - **UI:** `CompanyDirectory.tsx` (grid + Industry filter + search) → `CompanyCard.tsx` →
-  `/companies/[id]/page.tsx` (`generateStaticParams` over all 156 ids, `revalidate = 3600`
+  `/companies/[id]/page.tsx` (`generateStaticParams` over all 460 ids, `revalidate = 3600`
   — ISR, so the page itself rebuilds at most hourly to pick up new company news without a
   full redeploy).
 
@@ -71,7 +71,7 @@ Three independent fetch tracks, one shared merge, because each source has a diff
 │  free, no   │   │ 100 req/day  │   │ ~13s/req,   │
 │  quota      │   │ free tier    │   │ small quota │
 │             │   │              │   │             │
-│ ALL 156     │   │ 30 companies │   │ 3 companies │
+│ ALL 460     │   │ 30 companies │   │ 3 companies │
 │ companies,  │   │ per run,     │   │ per run,    │
 │ every run   │   │ rotating     │   │ rotating    │
 │             │   │ cursor       │   │ cursor      │
@@ -92,7 +92,7 @@ Three independent fetch tracks, one shared merge, because each source has a diff
   `matchRssForCompany` (matches the shared RSS pool by company name **in the headline only**,
   so a passing mention doesn't count), `mergeAndCapArticles`.
 - **Cron route:** `src/app/api/cron/fetch-company-news/route.ts`. Runs the RSS track against
-  all 156 companies every invocation (free). Runs GNews/NYT against a batch picked from a
+  all 460 companies every invocation (free). Runs GNews/NYT against a batch picked from a
   rotating cursor stored in Blob (`company-news-cursor.json`, `company-news-nyt-cursor.json`)
   — a full GNews rotation takes ~4 daily runs, a full NYT rotation ~34 runs. Each run merges
   into whatever's already stored, so one track never erases another's results.
@@ -121,8 +121,10 @@ the GitHub schedule, which often runs hours late. Headline + link only (many out
 `ATTIO_API_KEY`, 5-minute cache); `BlocksPriceChart.tsx` draws them as hover dots. Without the key the
 charts work as before. **There is no sign-in: with the key set, anyone who can open the deployment can
 read names, prices and deal notes, so restrict access to it first.** Attio has no price field:
-`src/lib/blockPricing.ts` reads PPS/valuation from the Terms text, else estimates PPS from the
-valuation and the last priced round's share count (hollow dots), else puts the block in the "No price" row.
+`src/lib/blockPricing.ts` reads PPS/valuation from the Terms text (stated price = filled dot). Without one, `estimatePrices` in `attioBlocks.ts` works it
+out from what the notes say and draws a hollow dot whose card explains how (`ppsBasis`): size ÷ shares, a valuation ÷ the share count, or a round
+("last round price", "same price as Series B", "37.5% below the last round": `findRoundReference` + `resolveRound`). Share count = last priced round, else other
+blocks stating both, else the market price and its implied valuation. "Discount to the round" with no size, or nothing about price = the "No price" row.
 
 ### Market Signals tab (`?section=signals`)
 
@@ -224,7 +226,7 @@ weeks by the Clarity Valuations bot) → `npm run import:clarity [-- path.xlsx]`
 (name match + `ALIASES` map in the script; Clarity companies not on the website are skipped).
 Read via `src/lib/clarity.ts` (`getClarityCompany`), static: re-run the import and deploy for a
 new export. For a company in that file, `/companies/[id]` shows:
-- **Illustrative Price** = Summary "Latest Clarity PPS ($)" (+ "PPS change 1Y" badge); "—" if none (OpenAI).
+- **Price (est.)** = Summary "Latest Clarity PPS ($)" (+ "PPS change 1Y" badge); "—" if none (OpenAI).
 - **Last Round Valuation** = Summary "Last round valuation ($)" / type / date + "Last round PPS ($)" (from an earlier round when Notes says so); **Total Funding** = "—".
 - **Analytics chart** = `PriceHistoryChart.tsx`, every point of "Price History Weekly" (6M/1Y/3Y/All).
 - **Efficiency** = "Funding rounds" tab (all Funding Rounds sheet rows/columns, "-" for blanks)
@@ -233,11 +235,15 @@ The 56 export-only companies have no `company-details.json` entry: their About c
 `data/company-about.json` and the page renders from clarity.json alone. `getAllCompanies`/
 `getAllCompanyDetails` merge Blob over the local files, so roster additions appear without a
 Blob reset. User-visible text must not mention Clarity (labels say "Price").
+**Sheet companies (296):** all of the Top 300 except the two "Standard Fund" rows, the duplicate 1X row and the data provider itself.
+**Researched prices:** `data/researched-companies.json` also holds prices for the companies the sheet lacks (`priceSources`, first = the one shown: StockAnalysis with its
+weekly history, else Caplight, Nasdaq Private Market, or a Hiive/Notice/Forge quote), checked 2026-12-31; `PriceSources.tsx` shows every source and warns when they differ.
+Static: refresh by hand. Companies with no reliable price show "—". The same file fills gaps in sheet companies (chart, share count, newer round).
 **Companies added from Attio (172, on 2026-12-31):** 40 are in the export (Top 300 sheet) and need only roster + About entries. The other 132 are in
-`data/researched-companies.json` (130 since SpaceX and Securitize moved to the listed layout), same shape as clarity.json without prices: rounds researched on the web, each with `sourceUrl`; `note` marks reported or
+`data/researched-companies.json` (130 since SpaceX and Securitize moved to the listed layout), same shape as clarity.json: rounds researched on the web, each with `sourceUrl`; `note` marks reported or
 converted figures. `getClarityCompany` falls back to it, so the export wins once it covers a company. Card valuation = latest known round, "—" when unknown or outdated.
 Attio names that differ from ours go in `ALIASES` in `attioBlocks.ts`; everyday-word names need an `AMBIGUOUS` entry in `liveCompanyNews.ts`.
-Companies not in the export keep the Yahoo-based figures above. The news cron still updates
+No page uses the Yahoo-based implied price any more (all are in the export or researched). The news cron still updates
 `company-details.json`/`companies.json` for every company (the Market Signal grid card uses it).
 
 ### Listed companies (real share price)
@@ -274,7 +280,7 @@ before `?v=` in the link, not the view ID).
 data/
   news-data.json          General News tab feed (local fallback; Blob in prod)
   company-news.json       Per-company news, keyed by company id (local fallback; Blob in prod)
-  companies.json           156 companies — valuation/valuationUsd auto-sync (local fallback;
+  companies.json           460 companies — valuation/valuationUsd auto-sync (local fallback;
                             Blob in prod); id/name/sector/region/description stay static
   company-about.json       About copy for the 56 export-only companies (no company-details entry)
   company-details.json     original 100 — bootstrap snapshot (local fallback; Blob in prod,
@@ -334,7 +340,7 @@ GitHub Actions (cron)
    └─ daily  ──► /api/cron/fetch-company-news
                    ├─► companyNewsFetcher (RSS/GNews/NYT) ──► Blob: company-news.json ──► "Company News" section
                    ├─► valuationSignals (re-scans those same articles, no new API calls)
-                   │      ──► Blob: company-details.json ──► Illustrative Price / Last Round / funding timeline
+                   │      ──► Blob: company-details.json ──► Price (est.) / Last Round / funding timeline
                    │      ──► Blob: companies.json (valuationUsd/valuation synced) ──► Market Signal grid card
                    │      ├─► Blob: valuation-updates-log.json (audit trail) ──► ValuationUpdates.tsx
                    │      └─► Blob: valuation-near-misses-log.json (sanity-gate rejects, for review)

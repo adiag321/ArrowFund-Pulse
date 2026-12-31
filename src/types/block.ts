@@ -13,7 +13,7 @@ export type Block = {
   sizeUsd: number | null;
   // Read out of the free-text Terms / Block Name (Attio has no price field). null = not stated.
   pps: number | null;
-  ppsBasis: string | null; // set when pps is an estimate from the valuation: how it was worked out
+  ppsBasis: string | null; // set when pps is worked out (from a valuation, a share count or a round) rather than stated: how
   splitNote?: string; // set in the browser when pps was divided by a later stock split
   valuationUsd: number | null;
   priceNeedsCheck: boolean; // more than one price was found; `pps` is the first

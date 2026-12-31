@@ -10,6 +10,7 @@ export type ClarityFundingRound = {
   valuationUsd: number | null; // post-money, as listed by Clarity
   pricePerShareUsd: number | null;
   sourceUrl?: string; // researched companies only: the page that states these figures
+  priceSourceUrl?: string; // the page that states the price per share, when it is not `sourceUrl`
   note?: string; // "reported" (not confirmed by the company) and/or "approximate" (converted or rounded)
 };
 
@@ -34,7 +35,12 @@ export type ClarityCompany = {
   clarityUrl: string | null;
   priceHistory: ClarityPricePoint[]; // chronological; empty when Clarity has no price chart
   fundingRounds: ClarityFundingRound[]; // in the Excel's order (newest first)
+  // Researched companies only: where the price comes from (the first is the one shown) and what other sites say.
+  priceSources?: PriceSource[];
+  impliedShares?: number; // share count behind that source's price: the valuation it implies ÷ the price
 };
+
+export type PriceSource = { name: string; price: number; date: string; url: string };
 
 export type ClarityData = {
   asOf: string | null; // "Data as-of" from the About sheet

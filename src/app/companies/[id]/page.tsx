@@ -6,10 +6,11 @@ import { getCompanyNews } from "@/lib/companyNews";
 import { isAboutCompany } from "@/lib/liveCompanyNews";
 import { CompanyPriceChart } from "@/components/CompanyPriceChart";
 import { BlocksPriceChart } from "@/components/BlocksPriceChart";
-import { getClarityCompany, formatPps, formatPct } from "@/lib/clarity";
+import { getClarityCompany, isResearched, formatPps, formatPct } from "@/lib/clarity";
 import { getStockHistory } from "@/lib/stockPrices";
 import { ListedSummary } from "@/components/ListedSummary";
 import { StatGrid } from "@/components/StatGrid";
+import { PriceSources } from "@/components/PriceSources";
 import type { ClarityFundingRound } from "@/types/clarity";
 import publicRounds from "../../../../data/public-rounds.json";
 import companyAbout from "../../../../data/company-about.json";
@@ -148,12 +149,13 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                 .join(" · ");
               const lastPps = clarity.lastRoundPpsUsd;
               const change1Y = clarity.ppsChange1Y;
+              const researchedFunding = isResearched(id) ? detail : undefined;
               const stats = [
                 {
                   icon: (
                     <polyline points="1 15 8 8 12 12 23 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   ),
-                  label: "Illustrative Price (est.)",
+                  label: "Price (est.)",
                   value:
                     clarity.latestPpsUsd !== null ? (
                       <>
@@ -174,9 +176,13 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                       </span>
                     ) : null,
                   caption:
-                    clarity.latestPpsUsd !== null
-                      ? `Price${clarity.ppsAsOf ? ` · ${formatDate(clarity.ppsAsOf)}` : ""}`
-                      : `No price available for ${company.name}`,
+                    clarity.latestPpsUsd === null ? (
+                      `No price available for ${company.name}`
+                    ) : clarity.priceSources ? (
+                      <PriceSources sources={clarity.priceSources} />
+                    ) : (
+                      `Price${clarity.ppsAsOf ? ` · ${formatDate(clarity.ppsAsOf)}` : ""}`
+                    ),
                 },
                 {
                   icon: (
@@ -210,9 +216,9 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                     </>
                   ),
                   label: "Total Funding",
-                  value: "—",
+                  value: researchedFunding ? formatCompactUsd(researchedFunding.totalFundingUsd) : "—",
                   badge: null,
-                  caption: "Not available",
+                  caption: researchedFunding?.totalFundingNote ?? "Not available",
                 },
               ];
               return (
@@ -220,7 +226,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   stats={stats}
                   note={
                     <>
-                    The Illustrative Price is a model-derived estimate of price per share from secondary-market activity.
+                    The price is a model-derived estimate of price per share from secondary-market activity.
                     It is not an executed trade price or an official valuation. Last Round Valuation is the post-money
                     valuation of the most recent round.
                     </>
@@ -238,7 +244,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   icon: (
                     <polyline points="1 15 8 8 12 12 23 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   ),
-                  label: "Illustrative Price (est.)",
+                  label: "Price (est.)",
                   value: (
                     <>
                       {formatPrice(currentPrice)}{" "}
@@ -285,7 +291,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   stats={stats}
                   note={
                     <>
-                    The Illustrative Price is based on a separate, more recent consensus valuation (sourced from Yahoo
+                    The price is based on a separate, more recent consensus valuation (sourced from Yahoo
                         Finance, captured {formatDate(detail.consensusAsOf)}) than the Last Round Valuation above — it can run
                         ahead of or behind the last priced funding round since no new round has priced the company in between.
                     </>

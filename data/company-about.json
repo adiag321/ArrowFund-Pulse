@@ -912,5 +912,401 @@
   "supabase": [
     "Supabase provides an open-source platform that gives developers a PostgreSQL database and related backend services. It was founded in 2020 by Paul Copplestone, the chief executive, and Ant Wilson, the chief technology officer, and took part in Y Combinator that summer. The company works remotely, and Y Combinator lists its location as San Francisco.",
     "In October 2025 Supabase raised a $100 million Series E led by Accel and Peak XV at a $5 billion valuation. In June 2026 it announced a $500 million Series F led by GIC at a $10.5 billion post-money valuation."
+  ],
+  "olipop": [
+    "Olipop makes canned sodas that contain prebiotic plant fiber and much less sugar than regular soft drinks. It was founded in 2017 and is based in Oakland, California. Its drinks are sold in supermarkets, convenience stores and online."
+  ],
+  "whop": [
+    "Whop lets creators and small businesses open an online storefront, take payments and manage customers. Sellers offer memberships, courses, communities, software and services, and buyers find them through the Whop marketplace. It was founded in 2021."
+  ],
+  "lyten": [
+    "Lyten develops lithium-sulfur batteries built on its own form of 3D graphene. The cells are designed to be lighter than lithium-ion batteries and to avoid several critical minerals. It was founded in 2015 and is based in San Jose, California."
+  ],
+  "boom-supersonic": [
+    "Boom Supersonic is developing Overture, a passenger airliner designed to fly faster than sound, and an engine for it. Its XB-1 demonstrator first broke the sound barrier in January 2025. The company was founded in 2014 and is based in Centennial, Colorado."
+  ],
+  "fourkites": [
+    "FourKites sells software that shows shippers and carriers where freight is across road, rail, sea and air, and predicts when it will arrive. It was founded in 2013 and is based in Chicago, Illinois."
+  ],
+  "roadrunner-recycling": [
+    "Roadrunner manages waste and recycling for businesses. It uses data to plan pickups, separate materials and reduce what goes to landfill. It was founded in 2014 and is based in Pittsburgh, Pennsylvania."
+  ],
+  "algolia": [
+    "Algolia provides an API that developers use to add fast search and product recommendations to websites and apps. Online stores, media companies and software makers use it."
+  ],
+  "safe-superintelligence": [
+    "Safe Superintelligence is a research lab whose single stated goal is a superintelligent AI system that is safe. It was founded in 2024 by Ilya Sutskever, Daniel Gross and Daniel Levy, and has offices in Palo Alto and Tel Aviv. It has said it does not plan to release products before reaching that goal."
+  ],
+  "hibob": [
+    "HiBob makes Bob, a cloud platform for HR teams. It covers onboarding, time off and attendance, pay, performance and people data, and is aimed at mid-sized and multinational companies. It was founded in 2015."
+  ],
+  "tecovas": [
+    "Tecovas sells cowboy boots, Western clothing and accessories. It began in 2014 as an online direct-to-consumer brand and has since opened its own stores. It is based in Austin, Texas."
+  ],
+  "flex": [
+    "Flex lets renters divide their rent into payments that match their paydays. It pays the landlord in full when rent is due through a credit line from partner banks, and the renter pays it back over the month. It was founded in 2019 and is based in New York."
+  ],
+  "submittable": [
+    "Submittable makes software that foundations, governments, companies and publishers use to collect and review applications, run grant programs and pay out funds. It is based in Missoula, Montana."
+  ],
+  "crexi": [
+    "Crexi, short for Commercial Real Estate Exchange, is an online marketplace for buying, selling and leasing commercial property. It also offers brokers tools for managing deals and property data. It is based in Los Angeles, California."
+  ],
+  "tebra-technologies": [
+    "Tebra makes software that independent medical practices use for patient records, billing, scheduling and marketing. It was formed in 2021 through the merger of Kareo and PatientPop."
+  ],
+  "mainspring": [
+    "Mainspring Energy makes a linear generator that produces electricity on site and can switch between fuels such as natural gas, biogas and hydrogen. Customers use it for local power and grid support. It is based in Menlo Park, California."
+  ],
+  "qumulo": [
+    "Qumulo makes software for storing and managing very large amounts of file data, in a company's own data center or in the cloud. It was founded in 2012 and is based in Seattle, Washington."
+  ],
+  "mammoth-biosciences": [
+    "Mammoth Biosciences develops gene-editing systems based on very small CRISPR enzymes, aimed at treating genetic diseases inside the body. It was founded in 2017, with CRISPR pioneer Jennifer Doudna among its founders, and is based in Brisbane, California."
+  ],
+  "starcloud": [
+    "Starcloud designs and launches data centers for space, where they can use steady solar power. It argues that falling launch costs will make orbit a cheaper place to run large AI computers. It was founded in 2024 and is based in Redmond, Washington."
+  ],
+  "handshake": [
+    "Handshake connects college students and recent graduates with employers through their universities. It also runs a business that recruits experts to help train AI models. It was founded in 2014 and is based in San Francisco, California."
+  ],
+  "icapital-network": [
+    "iCapital runs a technology platform that lets financial advisers and their clients invest in alternative assets such as private equity, private credit and hedge funds. Asset managers use it to reach those investors. It was founded in 2013 and is based in New York."
+  ],
+  "drivewealth": [
+    "DriveWealth provides the technology that banks, fintech apps and digital wallets use to offer stock trading inside their own products. It is known for real-time trading of fractional shares. It was founded in 2012."
+  ],
+  "id-me": [
+    "ID.me lets people prove who they are online with one login. Government agencies, health care organizations and retailers use it to verify identity and to confirm groups such as veterans or students. It is based in McLean, Virginia."
+  ],
+  "mirendil": [
+    "Mirendil trains its own AI models and builds software in which many AI agents write code and run experiments. Its main product, Lor, has been in private testing. It was founded in 2025 and is based in San Francisco, California."
+  ],
+  "aryaka": [
+    "Aryaka sells a service that combines a private wide area network, security and monitoring in one subscription, and connects offices, data centers and remote staff. It was founded in 2009 and is based in Santa Clara, California."
+  ],
+  "kin": [
+    "Kin sells home insurance directly to homeowners, without outside agents, and focuses on areas exposed to storms and other extreme weather. It uses property data to set prices. It was founded in 2016 and is based in Chicago, Illinois."
+  ],
+  "blink-health": [
+    "Blink Health helps patients get prescription medicines at lower prices, with online ordering and home delivery. It also works with drug makers to help patients start and pay for branded medicines. It is based in New York."
+  ],
+  "calm": [
+    "Calm makes an app with guided meditations, sleep stories and music. It also sells mental health products to employers and health plans. It was founded in 2012."
+  ],
+  "ro-health": [
+    "Ro connects patients with licensed providers online, prescribes treatment and ships medicines from its own pharmacies. It covers areas such as weight loss, sexual health and skin care. It was founded in 2017 and is based in New York."
+  ],
+  "sisense": [
+    "Sisense makes tools that software teams use to add dashboards, reports and analytics to their own applications. It was founded in 2004 and is based in New York."
+  ],
+  "menlo-security": [
+    "Menlo Security protects companies from attacks that arrive through the web browser and email by opening web content in an isolated cloud environment. It was founded in 2012 and is based in Mountain View, California."
+  ],
+  "prove-identity": [
+    "Prove helps businesses confirm that customers are who they say they are, using signals from their mobile phone and phone number. Banks and other companies use it when people sign up, log in or pay. It was founded in 2008 and is based in New York."
+  ],
+  "iterable": [
+    "Iterable makes software that marketing teams use to send personalized email, text, app and push messages, and to build campaigns from live customer data. It was founded in 2013 and is based in San Francisco, California."
+  ],
+  "videoamp": [
+    "VideoAmp measures audiences across TV, streaming and digital video, so advertisers and media companies can plan, buy and value advertising. It was founded in 2014 and is based in Los Angeles, California."
+  ],
+  "pax8": [
+    "Pax8 runs a marketplace where managed service providers buy and manage cloud software for small and medium-sized businesses. Vendors include Microsoft, Google and CrowdStrike. It was founded in 2012 and is based in Colorado."
+  ],
+  "finix": [
+    "Finix provides payment processing that businesses and software platforms use to accept and manage payments under their own brand. It was founded in 2015 and is based in San Francisco, California."
+  ],
+  "oyster-hr": [
+    "Oyster lets companies hire, pay and provide benefits to staff in countries where they have no office of their own. It acts as the legal employer and handles local rules. It was founded in 2019."
+  ],
+  "stockx": [
+    "StockX runs a marketplace where people bid for and sell sneakers, streetwear, handbags, watches and collectibles. Items are checked before they reach the buyer. It was founded in 2015 and is based in Detroit, Michigan."
+  ],
+  "unconventional-ai": [
+    "Unconventional AI is developing chips and server systems that aim to run AI with far less energy than today's hardware. It was founded in 2025 by Naveen Rao, who earlier founded Nervana Systems and MosaicML."
+  ],
+  "webflow": [
+    "Webflow lets designers and marketing teams design, build and host professional websites without writing code. It includes a content management system, hosting and tools for improving pages. It was founded in 2012 and is based in San Francisco, California."
+  ],
+  "domino-data-lab": [
+    "Domino Data Lab makes a platform where data science teams at large companies build, run and manage models with the tools they prefer. It was founded in 2012 and is based in San Francisco, California."
+  ],
+  "lila-sciences": [
+    "Lila Sciences builds AI models linked to automated laboratories that plan and run experiments in biology, chemistry and materials. It was started by Flagship Pioneering in 2023 and is based in Cambridge, Massachusetts."
+  ],
+  "netradyne": [
+    "Netradyne makes AI-powered cameras for commercial vehicles. They monitor the road and the driver, warn about risks and score good driving for fleet managers. It was founded in 2015 and is based in San Diego, California."
+  ],
+  "blockchain-com": [
+    "Blockchain.com offers a crypto wallet, trading for individuals and institutions, and a widely used tool for looking up blockchain transactions. It was founded in 2011 and has long been based in London."
+  ],
+  "project44": [
+    "Project44 tracks shipments across road, sea, air and rail for large shippers and logistics companies, and helps them predict and respond to delays. It was founded in 2014 and is based in Chicago, Illinois."
+  ],
+  "fetch-rewards": [
+    "Fetch gives shoppers points for scanning receipts, which they can exchange for gift cards. Consumer brands pay to offer rewards and to learn what people buy. It was founded in 2013 in Madison, Wisconsin."
+  ],
+  "ledger": [
+    "Ledger makes small hardware devices that keep the keys to crypto assets offline, together with an app and security services for institutions. It was founded in 2014 and is based in Paris."
+  ],
+  "o9-solutions": [
+    "o9 Solutions provides an AI-powered platform that large companies use to plan demand, supply and finances together. It was founded in 2009 and is based in Dallas, Texas."
+  ],
+  "upside-foods": [
+    "Upside Foods makes cultivated meat, which is grown directly from animal cells instead of from raised animals. In 2023 it was among the first companies cleared to sell cultivated chicken in the United States. It was founded in 2015 and is based in Berkeley, California."
+  ],
+  "hermeus": [
+    "Hermeus is developing uncrewed aircraft that fly at very high speed, mainly for defense, along with the engines they need. It was founded in 2018 in Atlanta, Georgia."
+  ],
+  "blablacar": [
+    "BlaBlaCar matches drivers who have empty seats with passengers going the same way, and also sells bus and train tickets. It was founded in 2006 and is based in Paris."
+  ],
+  "shipbob": [
+    "ShipBob stores, packs and ships products for e-commerce brands from more than 60 fulfillment centers in North America, Europe and Australia. Its software connects to stores such as Shopify. It was founded in 2014 and is based in Chicago, Illinois."
+  ],
+  "snyk": [
+    "Snyk helps software teams find and fix security problems in their own code, open-source packages, containers and cloud setup, from inside the tools they already use. It was founded in 2015 and is based in Boston, Massachusetts."
+  ],
+  "pendo": [
+    "Pendo shows software companies how customers and employees use their applications, and lets them add in-app guides and collect feedback. It was founded in 2013 and is based in Raleigh, North Carolina."
+  ],
+  "orca-security": [
+    "Orca Security scans a company's cloud systems for weaknesses, exposed data and other risks without installing software on each machine. It was founded in Israel in 2019."
+  ],
+  "netlify": [
+    "Netlify lets developers connect their code and have websites built, previewed and published automatically. It helped popularize the Jamstack way of building sites. It was founded in 2014 and is based in San Francisco, California."
+  ],
+  "irregular-ai": [
+    "Irregular, formerly Pattern Labs, tests advanced AI models for security risks, including how they could be misused or attacked, and works with leading AI developers. It was founded in Israel."
+  ],
+  "atom-computing": [
+    "Atom Computing builds quantum computers that use individual atoms held in place by light. It works with partners including Microsoft on commercial systems. It was founded in 2018 and is based in Berkeley, California."
+  ],
+  "everlaw": [
+    "Everlaw makes cloud software that law firms, companies and government agencies use to search and review documents for lawsuits and investigations. It was founded in 2010 and is based in Oakland, California."
+  ],
+  "juniper-square": [
+    "Juniper Square provides software and administration services that private fund managers, especially in real estate, use to raise money, manage investors and report results. It was founded in 2014 and is based in San Francisco, California."
+  ],
+  "h2o-ai": [
+    "H2O.ai makes open-source and commercial tools that companies use to build machine learning models and generative AI applications. It is based in Mountain View, California."
+  ],
+  "deputy": [
+    "Deputy makes software that businesses with shift workers use for scheduling, clocking in, timesheets and labor rules. More than 390,000 workplaces use it. It was founded in 2008 and is based in Sydney."
+  ],
+  "tailscale": [
+    "Tailscale connects laptops, servers and other devices into one private network using the WireGuard protocol and the company's existing login system. It was founded in 2019 and is based in Toronto."
+  ],
+  "claroty": [
+    "Claroty protects the connected equipment used in factories, hospitals, utilities and buildings. It shows what is connected, finds weaknesses and controls remote access. It was founded in 2015 and is based in New York."
+  ],
+  "viz": [
+    "Viz.ai uses AI to read medical images and heart tests, flags possible conditions such as stroke, and alerts care teams quickly. It was founded in 2016 and is based in San Francisco, California."
+  ],
+  "writer": [
+    "Writer provides large companies with AI models and agents for writing and other business work, connected to their own data and rules. It is based in San Francisco, California."
+  ],
+  "branch": [
+    "Branch provides links that open the right place inside a mobile app, and measures which ads and channels bring users. It was founded in 2014 and is based in Palo Alto, California."
+  ],
+  "celigo": [
+    "Celigo makes a platform that connects business applications, such as finance, sales and e-commerce systems, and automates work between them. It is based in San Mateo, California."
+  ],
+  "locus-robotics": [
+    "Locus Robotics makes mobile robots and software that help warehouse staff pick, move and put away goods. It was founded in 2014 and is based in Wilmington, Massachusetts."
+  ],
+  "honeycomb": [
+    "Honeycomb helps software teams understand and fix problems in live systems by bringing together logs, metrics and traces. It is based in San Francisco, California."
+  ],
+  "vumedi": [
+    "VuMedi hosts lectures, surgical videos and discussions that help doctors keep up with new techniques and treatments. It is based in Oakland, California."
+  ],
+  "you-com": [
+    "You.com began as an AI-powered search engine and now provides web search and AI tools that companies and developers build into their own products. It was founded in 2020 and is based in Palo Alto, California."
+  ],
+  "sima-ai": [
+    "SiMa.ai designs chips and software that run AI directly on devices such as robots, drones, cars and industrial cameras. Its main product is the Modalix chip. It was founded in 2018 and is based in San Jose, California."
+  ],
+  "m1-finance": [
+    "M1 lets people invest, save and borrow in one app. Users build custom portfolios called Pies, and new deposits are invested automatically. It was founded in 2015 and is based in Chicago, Illinois."
+  ],
+  "zapier": [
+    "Zapier connects more than 9,000 web apps so people can automate tasks between them without writing code. It has added AI agents and other AI tools. It was founded in 2011."
+  ],
+  "jetzero": [
+    "JetZero is developing an aircraft whose wings and body form one shape, which is designed to use much less fuel than today's airliners. It was founded in 2021 and is based in Long Beach, California."
+  ],
+  "prosper-marketplace": [
+    "Prosper runs an online marketplace that connects people who want personal loans with individual and institutional investors. It also offers credit cards and home equity products. It launched in 2006 and is based in San Francisco, California."
+  ],
+  "koho": [
+    "KOHO offers Canadians spending and savings accounts, cash back and credit-building tools through an app. It is based in Toronto."
+  ],
+  "runpod": [
+    "Runpod rents GPUs on demand to developers and AI companies for training and running models, with options that scale up and down automatically. It was founded in 2022."
+  ],
+  "impact-tech": [
+    "Impact Tech, known as impact.com, makes software that brands use to run affiliate, influencer and other marketing partnerships, from finding partners to paying them. It was founded in 2008 and is based in Santa Barbara, California."
+  ],
+  "eat-just": [
+    "Eat Just makes Just Egg, an egg substitute made from mung beans, and develops cultivated chicken under the Good Meat brand. It was founded in 2011 and is based in California."
+  ],
+  "outdoorsy": [
+    "Outdoorsy lets owners rent their RVs and camper vans to travelers, and offers insurance for those trips. It was founded in 2015."
+  ],
+  "aledade": [
+    "Aledade helps independent primary care practices join accountable care organizations, which are paid for keeping patients healthy. It supplies technology, data and support. It was founded in 2014 and is based in Bethesda, Maryland."
+  ],
+  "rogo": [
+    "Rogo makes AI software that does research, analysis and document work for investment banks, private equity firms and other finance teams. It was founded in 2021 and is based in New York."
+  ],
+  "seismic": [
+    "Seismic makes software that helps sales teams find the right content, train and prepare for customer meetings. It was founded in 2010 and is based in San Diego, California."
+  ],
+  "obsidian-security": [
+    "Obsidian Security protects the online software companies use, along with the AI agents and automated accounts connected to it. It was founded in 2017 and is based in California."
+  ],
+  "phenom-people": [
+    "Phenom makes software that uses AI to help large employers attract candidates, hire them and develop employees. It was founded in 2010 and is based in Pennsylvania."
+  ],
+  "guesty": [
+    "Guesty makes software that hosts and property managers use to run short-term rentals across sites such as Airbnb and Booking.com. It was founded in 2013 in Tel Aviv."
+  ],
+  "honeybook": [
+    "HoneyBook helps freelancers and small service businesses manage clients, contracts, invoices and payments in one place. It was founded in 2013 and is based in San Francisco, California."
+  ],
+  "nextroll": [
+    "NextRoll makes advertising and marketing software, including AdRoll for online advertising and a product for business-to-business marketing. It was founded in 2006 and is based in San Francisco, California."
+  ],
+  "ultima-genomics": [
+    "Ultima Genomics makes DNA sequencing systems that read samples on round silicon wafers, which lowers the cost of large projects. It was founded in 2016 and is based in Fremont, California."
+  ],
+  "lucid": [
+    "Lucid Software makes Lucidchart for diagrams and Lucidspark for online whiteboards, which teams use to plan and explain complex work. It is based in South Jordan, Utah, and is not connected to the carmaker Lucid Motors."
+  ],
+  "minio": [
+    "MinIO makes storage software compatible with Amazon S3 that companies run on their own systems or in any cloud, often for AI and analytics. It was founded in 2014 and is based in California."
+  ],
+  "constructor-io": [
+    "Constructor runs search, browsing and recommendations for large online stores, ranking products by what shoppers click and buy. It also offers AI shopping assistants. It was founded in 2015 and is based in San Francisco, California."
+  ],
+  "carbon-robotics": [
+    "Carbon Robotics makes the LaserWeeder, a machine that uses AI cameras and lasers to kill weeds without chemicals. It was founded in 2018 and is based in Seattle, Washington."
+  ],
+  "minute-media": [
+    "Minute Media publishes sports and culture content through its own brands and provides video and publishing technology to other media companies and leagues. It was founded in 2011."
+  ],
+  "terrapower": [
+    "TerraPower develops advanced nuclear reactors. Its Natrium design pairs a 345-megawatt sodium-cooled reactor with energy storage that can raise output to 500 megawatts, and its first plant is being built in Wyoming. The company was founded in 2008 with Bill Gates and is based in Bellevue, Washington."
+  ],
+  "binance-us": [
+    "Binance.US is a crypto exchange for customers in the United States, where they can buy, sell and stake digital assets. It launched in 2019 and operates separately from the global Binance exchange."
+  ],
+  "prime-intellect": [
+    "Prime Intellect provides computing power and tools that let organizations train, deploy and improve their own AI models based on open-source models. It was founded in 2024 and is based in San Francisco, California."
+  ],
+  "incode": [
+    "Incode makes software that checks identity documents and faces to confirm a real person is opening an account or logging in, and detects deepfakes. It was founded in 2015 and is based in San Francisco, California."
+  ],
+  "altana-technologies": [
+    "Altana builds a map of global supply chains from public and private trade data. Governments and companies use it to manage trade rules, tariffs and risks. It was founded in 2018 and is based in New York."
+  ],
+  "spring-health": [
+    "Spring Health provides employers and health plans with mental health care for staff and members, including therapy, coaching and medication support. It was founded in 2016 and is based in New York."
+  ],
+  "firehawk-aerospace": [
+    "Firehawk makes rocket motors and energetic materials using 3D printing, with the aim of producing munitions faster. It was founded in 2019 and is based in Texas."
+  ],
+  "form-energy": [
+    "Form Energy builds batteries that store electricity for up to 100 hours by rusting and un-rusting iron, to back up the grid when wind and solar are low. It was founded in 2017 and is based in Somerville, Massachusetts."
+  ],
+  "horizon3-ai": [
+    "Horizon3.ai makes NodeZero, which safely attacks a customer's own network the way a real hacker would and shows what needs fixing. It was founded in 2019 and is based in San Francisco, California."
+  ],
+  "quaise-energy": [
+    "Quaise Energy is developing a way to drill very deep geothermal wells by vaporizing rock with high-power millimeter waves, a method that came out of MIT research. It was founded in 2018 and is based in Houston, Texas."
+  ],
+  "creditas": [
+    "Creditas offers loans backed by homes, cars and salaries at lower rates than unsecured credit, along with insurance. It was founded in 2012 and is based in São Paulo."
+  ],
+  "outreach": [
+    "Outreach makes software that sales teams use to contact prospects, manage deals and forecast revenue, with AI handling routine steps. It was founded in 2014 and is based in Seattle, Washington."
+  ],
+  "apollo-graph": [
+    "Apollo GraphQL makes tools that developers use to build and manage APIs with GraphQL, a way for apps to request exactly the data they need. It is based in San Francisco, California, and is a different company from Apollo.io."
+  ],
+  "sigma": [
+    "Sigma lets business users explore live data from cloud warehouses such as Snowflake and Databricks in a familiar spreadsheet layout, and build dashboards and data apps. It was founded in 2014 and is based in San Francisco, California."
+  ],
+  "picsart": [
+    "Picsart offers photo and video editing, design and AI creation tools on phones and the web for individuals and businesses. It is based in Miami Beach, Florida, with roots in Armenia."
+  ],
+  "narvar": [
+    "Narvar makes software that retailers use after a sale, for delivery tracking, updates, returns and exchanges. It is based in California."
+  ],
+  "redesign-health": [
+    "Redesign Health starts, funds and supports new health care companies, providing shared expertise and services. It was founded in 2018 and is based in New York."
+  ],
+  "conviva": [
+    "Conviva measures how well streaming video and apps work for viewers in real time, so companies can fix problems and improve results. It was founded in 2006 and is based in Foster City, California."
+  ],
+  "path-robotics": [
+    "Path Robotics builds welding systems that scan each part, find the seams and adjust the weld as they work, without manual programming. It was founded in 2018 and is based in Columbus, Ohio."
+  ],
+  "hootsuite": [
+    "Hootsuite makes software that companies use to schedule posts, answer messages and track results across social networks. It was founded in 2008 and is based in Vancouver."
+  ],
+  "astranis": [
+    "Astranis builds and operates small geostationary satellites for internet and secure communications. They weigh around 400 kilograms, far less than traditional ones. It was founded in 2015 and is based in San Francisco, California."
+  ],
+  "tonal": [
+    "Tonal makes a wall-mounted home gym that creates resistance with electromagnets instead of metal weights and guides users through workouts. It was founded in 2015 and is based in San Francisco, California."
+  ],
+  "pave": [
+    "Pave helps companies plan salaries and equity using current market data from other employers. It was founded in 2019 and is based in San Francisco, California."
+  ],
+  "betterment": [
+    "Betterment manages diversified portfolios automatically for individuals, and offers cash accounts, workplace 401(k) plans and services for advisers. It was founded in 2008 and is based in New York."
+  ],
+  "proxima-fusion": [
+    "Proxima Fusion is developing fusion power plants based on stellarators, which hold hot plasma in place with superconducting magnets. It was spun out of the Max Planck Institute for Plasma Physics in 2023 and is based in Munich."
+  ],
+  "gametime": [
+    "Gametime sells tickets to sports, concerts and shows through a mobile app, with a focus on last-minute deals. It is based in San Francisco, California."
+  ],
+  "inrix": [
+    "INRIX collects and analyzes traffic, parking and road data for governments, carmakers and businesses. It was founded in 2004 and is based in Kirkland, Washington."
+  ],
+  "affinity": [
+    "Affinity makes customer relationship software for venture capital, private equity and other deal-driven firms. It builds contact records automatically from emails and calendars. It is based in San Francisco, California."
+  ],
+  "cartesia": [
+    "Cartesia builds AI models for real-time speech that companies use in voice agents and other applications. It was founded in 2023 and is based in San Francisco, California."
+  ],
+  "pipefy": [
+    "Pipefy lets teams in HR, finance, purchasing and support build and automate workflows without code. It was founded in Brazil in 2015 and is based in San Francisco, California."
+  ],
+  "neura-robotics": [
+    "Neura Robotics builds robots designed to work next to people in factories, warehouses and other places, including robot arms and humanoid machines. It was founded in 2019 and is based in Metzingen, Germany."
+  ],
+  "wispr-flow": [
+    "Wispr Flow turns speech into clean written text in almost any app on computers and phones, removing filler words and fixing grammar. It was founded in 2021 and is based in San Francisco, California."
+  ],
+  "homelight": [
+    "HomeLight uses sales data to match home buyers and sellers with real estate agents, and offers financing and other services for moving home. It was founded in 2012."
+  ],
+  "impulse-space": [
+    "Impulse Space builds vehicles that carry satellites from where a rocket drops them to their final orbit. Its Mira vehicle has flown, and it is developing the larger Helios. It was founded in 2021 by former SpaceX engineer Tom Mueller and is based in Redondo Beach, California."
+  ],
+  "easypost": [
+    "EasyPost provides an API that businesses use to compare carrier rates, buy postage labels and track packages. It was founded in 2012."
+  ],
+  "quintoandar": [
+    "QuintoAndar runs an online platform for renting, buying and selling homes in Brazil, and owns property listing sites elsewhere in Latin America. It was founded in 2012 and is based in São Paulo."
+  ],
+  "hackerrank": [
+    "HackerRank provides coding tests and interview tools that companies use to assess software developers, and practice exercises for developers. It is based in Mountain View, California."
   ]
 }

@@ -18,15 +18,16 @@ type Card = { ids: string[]; left: number; top: number; width: number };
 const CARD_WIDTH = 420;
 const CLOSE_DELAY_MS = 250; // time to move the cursor from a dot onto its card
 
-// A dot this far from the price line is almost always a pre-split price or a typo, and would
+// A dot this far from the price line (on its own date and today) is almost always a pre-split price or a typo, and would
 // flatten the whole chart. Those blocks are listed underneath instead.
 const MAX_RATIO = 5;
 
 // Blocks with no price are always drawn, in the chart's "No price" row.
 function isPlottable(block: Block, history: ClarityPricePoint[]): boolean {
   if (block.pps === null || history.length === 0) return true;
-  const latest = history[history.length - 1].price;
-  return block.pps <= latest * MAX_RATIO && block.pps >= latest / MAX_RATIO;
+  const day = block.date.slice(0, 10);
+  const then = history.filter((p) => p.date <= day).at(-1) ?? history[0];
+  return [then, history[history.length - 1]].some(({ price }) => block.pps! <= price * MAX_RATIO && block.pps! >= price / MAX_RATIO);
 }
 
 // Told apart by size: a pre-split price is about `factor` times the first share price.
@@ -159,7 +160,7 @@ export function BlocksPriceChart({
     ...(history.length > 0 ? [{ label: listed ? "Share price" : "Price per share (est.)", color: "var(--accent)", shape: "line" } as const] : []),
     ...statuses.map((s) => ({ label: `${s} block`, color: BLOCK_STATUS_COLORS[s], shape: "dot" }) as const),
     ...(priced.some((b) => !BLOCK_STATUS_COLORS[b.status ?? ""]) ? [{ label: "Block, other or no status", color: blockColor(null), shape: "dot" } as const] : []),
-    ...(priced.some((b) => b.ppsBasis) ? [{ label: "Hollow: price estimated from valuation", color: "#71717a", shape: "hollow" } as const] : []),
+    ...(priced.some((b) => b.ppsBasis) ? [{ label: "Hollow: price worked out from the valuation or a round", color: "#71717a", shape: "hollow" } as const] : []),
     ...(dots.length > priced.length ? [{ label: "Block with no price", color: NO_PRICE_COLOR, shape: "dot" } as const] : []),
   ];
 
