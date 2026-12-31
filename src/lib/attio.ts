@@ -3,6 +3,7 @@
 
 const API = "https://api.attio.com/v2";
 const PAGE_SIZE = 500;
+const MORE_PAGES = 5;
 const ID_CHUNK = 100;
 
 export type AttioValue = {
@@ -45,15 +46,37 @@ export async function query(object: string, body: object): Promise<AttioRecord[]
   }
 }
 
-/** Every record of an object that matches `filter`, oldest first. Pages are read two at a time. */
+/** Every record of an object that matches `filter`, oldest first. Pages are read a few at a time. */
 export async function queryAll(object: string, filter?: object): Promise<AttioRecord[]> {
   const all: AttioRecord[] = [];
   const page = (offset: number) =>
     query(object, { limit: PAGE_SIZE, offset, sorts: [{ attribute: "created_at", direction: "asc" }], ...(filter && { filter }) });
-  for (let offset = 0; ; offset += 2 * PAGE_SIZE) {
-    const [a, b] = await Promise.all([page(offset), page(offset + PAGE_SIZE)]);
-    all.push(...a, ...b);
-    if (b.length < PAGE_SIZE) return all;
+  // Two pages first (enough for most objects), then five at a time.
+  for (let offset = 0, batch = 2; ; offset += batch * PAGE_SIZE, batch = MORE_PAGES) {
+    const pages = await Promise.all(Array.from({ length: batch }, (_, i) => page(offset + i * PAGE_SIZE)));
+    all.push(...pages.flat());
+    if (pages[batch - 1].length < PAGE_SIZE) return all;
+  }
+}
+
+/** Record ids on an Attio list. Empty (with a warning) while the key may not read lists: it needs the
+ *  List Configuration and List Entries read scopes. */
+export async function listMembers(list: string): Promise<Set<string>> {
+  const ids = new Set<string>();
+  for (let offset = 0; ; offset += PAGE_SIZE) {
+    const res = await fetch(`${API}/lists/${list}/entries/query`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${process.env.ATTIO_API_KEY!.trim()}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ limit: PAGE_SIZE, offset }),
+      cache: "no-store",
+    });
+    if (!res.ok) {
+      console.warn(`Attio list ${list} not read: HTTP ${res.status}`);
+      return ids;
+    }
+    const { data } = (await res.json()) as { data: { parent_record_id: string }[] };
+    for (const entry of data) ids.add(entry.parent_record_id);
+    if (data.length < PAGE_SIZE) return ids;
   }
 }
 

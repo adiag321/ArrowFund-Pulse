@@ -126,6 +126,9 @@ valuation and the last priced round's share count (hollow dots), else puts the b
 `/api/investors` → `src/lib/attioInvestors.ts` reads investor-type people from Attio (10-minute cache);
 `InvestorsView.tsx` lists them by city and `InvestorGlobe.tsx` draws the globe (d3-geo + world-atlas).
 City = the person's own, else their firm's. Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.
+Untyped Attio people (~3,900: vendors, lawyers, imported lists) are added only when `src/lib/investorRelevance.ts`
+says so: contacted by Arrow AND firm type/category, form label, title or notes show they invest or broker; edit its lists to tune.
+Everyone on the Attio list "Asian Investor List" is added too, with its own button; the key needs the List Configuration + List Entries read scopes, else it is skipped.
 Two buttons switch the globe between Attio investors (black) and company access (red). Red dots = people named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
 left out), merged to one entry per person by `src/lib/accessPeople.ts`; the company buttons filter them. Their
 city comes from `data/people-locations.json`: verified LinkedIn profile, else SEC filing address (often the

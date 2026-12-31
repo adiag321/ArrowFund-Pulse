@@ -2,14 +2,15 @@
 // sizes, interests. The app has no sign-in, so anyone who can open the deployment can read them.
 // Set INVESTORS_ENABLED=0 to switch the tab and API off.
 
-import { isAttioConfigured, queryAll, recordsByIds, refs, text, type AttioRecord } from "@/lib/attio";
+import { isAttioConfigured, listMembers, queryAll, refs, text, type AttioRecord } from "@/lib/attio";
 import { CITY_ALIASES, CITY_COORDS, CITY_STATES } from "@/lib/cityCoords";
+import { untypedInvestorType } from "@/lib/investorRelevance";
 import type { Investor, InvestorPlace } from "@/types/investor";
 
 const CACHE_MS = 10 * 60 * 1000;
 
-// Attio's "LP / FO / RIA" options that are investors, and what the page calls them. The others
-// (intermediaries, service providers, founders, supply) are left out.
+// Attio's "LP / FO / RIA" options that are investors or brokers, and what the page calls them. The others
+// (service providers, founders, supply) are left out.
 const TYPES: Record<string, string> = {
   LP: "LP",
   "Family Office": "Family office",
@@ -21,7 +22,14 @@ const TYPES: Record<string, string> = {
   "Angel Investors": "Angel",
   "Dedicated Fund": "Dedicated fund",
   "Discretionary priority": "Discretionary",
+  "Intermediary - Unlicensed": "Broker",
+  "Intermediary - Licensed Institutional": "Broker",
+  "Intermediary - Licensed Boutique": "Broker",
 };
+// Attio still lists the marketplace Hiive under the name it later took.
+const FIRM_NAMES: Record<string, string> = { Clarity: "Hiive" };
+// Everyone on this Attio list is shown, whatever their type, and gets a button of its own.
+const ASIAN_LIST = { slug: "asian_investor_list", label: "Asian investor list" };
 const EXCLUDED_TAGS = new Set(["Blacklist", "Unethical", "Sociopath"]);
 
 export const isInvestorsEnabled = () => isAttioConfigured() && process.env.INVESTORS_ENABLED !== "0";
@@ -42,22 +50,38 @@ function cityOf(r: AttioRecord | undefined): Located | null {
 }
 
 async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] }> {
-  const [tagged, interestRecords] = await Promise.all([
-    queryAll("people", { $or: [...Object.keys(TYPES).map((t) => ({ lp_fo_ria: t })), { tags: "FO" }] }),
+  const [everyone, companyRecords, interestRecords, asianList] = await Promise.all([
+    queryAll("people"),
+    queryAll("companies"),
     queryAll("interests"),
+    listMembers(ASIAN_LIST.slug),
   ]);
-
-  const people = new Map(tagged.map((p) => [p.id.record_id, p]));
+  const companies = new Map(companyRecords.map((c) => [c.id.record_id, c]));
+  const firmOf = (p: AttioRecord) => companies.get(refs(p, "company")[0] ?? "");
+  const nameOf = (p: AttioRecord) => (p.values.name?.[0]?.full_name ?? "").replace(/^['"\s]+|['"\s]+$|\s*\+\s*\d+$/g, "").replace(/\s+/g, " ");
   const contactIds = new Set(interestRecords.flatMap((i) => refs(i, "associated_contacts")));
-  const extra = await recordsByIds("people", [...contactIds].filter((id) => !people.has(id)));
-  // Someone with a recorded interest but no type at all is a buyer; typed intermediaries are not.
-  for (const p of extra) if (options(p, "lp_fo_ria").length === 0) people.set(p.id.record_id, p);
 
-  const companyIds = new Set([
-    ...[...people.values()].flatMap((p) => refs(p, "company")),
-    ...interestRecords.flatMap((i) => refs(i, "asset")),
-  ]);
-  const companies = new Map((await recordsByIds("companies", companyIds)).map((c) => [c.id.record_id, c]));
+  const people = new Map<string, AttioRecord>();
+  const inferredTypes = new Map<string, string>();
+  for (const p of everyone) {
+    const id = p.id.record_id;
+    const attioTypes = options(p, "lp_fo_ria");
+    if (attioTypes.some((t) => TYPES[t]) || options(p, "tags").includes("FO")) people.set(id, p);
+    // Someone with a recorded interest but no type at all is a buyer.
+    else if (attioTypes.length === 0 && contactIds.has(id)) people.set(id, p);
+    else if (asianList.has(id)) people.set(id, p);
+  }
+  const names = new Set([...people.values()].map((p) => nameOf(p).toLowerCase()));
+  for (const p of everyone) {
+    const [id, name] = [p.id.record_id, nameOf(p)];
+    if (!name || options(p, "lp_fo_ria").length > 0) continue;
+    const type = untypedInvestorType(p, name, firmOf(p));
+    if (!type) continue;
+    if (!people.has(id) && names.has(name.toLowerCase())) continue; // a second record of someone already in
+    names.add(name.toLowerCase());
+    people.set(id, p);
+    inferredTypes.set(id, type);
+  }
   const companyName = (id: string | undefined) => (id && companies.has(id) ? text(companies.get(id)!, "name") : null);
 
   const interestsByPerson = new Map<string, Set<string>>();
@@ -104,20 +128,24 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
   const investors: Investor[] = [];
   for (const [id, p] of people) {
     if (options(p, "tags").some((t) => EXCLUDED_TAGS.has(t))) continue;
-    const name = p.values.name?.[0]?.full_name?.trim();
+    const name = nameOf(p);
     if (!name) continue;
-    const firmRecord = companies.get(refs(p, "company")[0] ?? "");
+    const firmRecord = firmOf(p);
+    const firmName = (firmRecord && text(firmRecord, "name")) || "";
     const own = locate(cityOf(p));
     const place = own ?? locate(cityOf(firmRecord));
     const types = new Set(options(p, "lp_fo_ria").flatMap((t) => TYPES[t] ?? []));
     if (options(p, "tags").includes("FO")) types.add("Family office");
+    const inferred = inferredTypes.get(id);
+    if (types.size === 0 && inferred) types.add(inferred);
+    if (asianList.has(id)) types.add(ASIAN_LIST.label);
     if (types.size === 0) types.add("Other buyer");
     const contacted = p.values.last_contacted?.[0]?.value ?? p.values.last_interaction?.[0]?.interacted_at;
     investors.push({
       id,
       name,
-      firm: firmRecord ? text(firmRecord, "name") : null,
-      jobTitle: text(p, "job_title"),
+      firm: FIRM_NAMES[firmName] ?? (firmName || null),
+      jobTitle: text(p, "job_title")?.replace(/\s*\(now Clarity\)/i, "") ?? null,
       types: [...types],
       checkSize: options(p, "check_size_range").join(", ") || null,
       lastContacted: typeof contacted === "string" ? contacted : null,
