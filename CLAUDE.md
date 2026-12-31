@@ -5,7 +5,10 @@
 PE/VC market intelligence app, two tabs: **News** (live article feed) and **Market Signal**
 (static directory of 156 high-valued private companies, each with a detail page).
 
-## Tab 1: News (`/`, default tab)
+## Tab 1: News (removed from the site)
+
+**The tab was taken off the site on 2026-12-31; Market Signals is now the default tab (`/`).** `NewsFeed.tsx` is kept but not
+rendered. The hourly fetch below still runs because Market Signals reads its articles (`wideArticles`).
 
 General PE/VC news, continuously refreshed, same data for every visitor.
 

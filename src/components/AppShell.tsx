@@ -1,9 +1,7 @@
 "use client";
 
 import { useRouter, useSearchParams } from "next/navigation";
-import type { Article } from "@/types/article";
 import type { Company } from "@/types/company";
-import { NewsFeed } from "./NewsFeed";
 import { CompanyDirectory } from "./CompanyDirectory";
 import { InvestorsView } from "./InvestorsView";
 import { SignalsView } from "./SignalsView";
@@ -11,7 +9,6 @@ import { ThemeToggle } from "./ThemeToggle";
 import { formatDate } from "@/lib/pricing";
 
 const SECTIONS = [
-  { id: "news", label: "News" },
   { id: "signals", label: "Market Signals" },
   { id: "market-signal", label: "Companies" },
   { id: "investors", label: "Investors" },
@@ -20,12 +17,10 @@ const SECTIONS = [
 type SectionId = (typeof SECTIONS)[number]["id"];
 
 export function AppShell({
-  articles,
   companies,
   pricesAsOf,
   showInvestors,
 }: {
-  articles: Article[];
   companies: Company[];
   pricesAsOf: string; // newest price date in the data
   showInvestors: boolean; // off without an Attio key, or when switched off
@@ -34,12 +29,12 @@ export function AppShell({
   const searchParams = useSearchParams();
   // The active tab lives in the URL (?section=market-signal), not component state — so
   // following a Link back from a company detail page (which sets this query param) lands
-  // on the tab the user actually came from, instead of always resetting to News.
+  // on the tab the user actually came from, instead of always resetting to the first tab.
   const sections = SECTIONS.filter((s) => s.id !== "investors" || showInvestors);
-  const activeSection: SectionId = sections.find((s) => s.id === searchParams.get("section"))?.id ?? "news";
+  const activeSection: SectionId = sections.find((s) => s.id === searchParams.get("section"))?.id ?? "signals";
 
   const selectSection = (id: SectionId) => {
-    router.replace(id === "news" ? "/" : `/?section=${id}`, { scroll: false });
+    router.replace(id === "signals" ? "/" : `/?section=${id}`, { scroll: false });
   };
 
   return (
@@ -61,7 +56,7 @@ export function AppShell({
             <div className="flex items-center gap-3">
               <span className="hidden items-center gap-1.5 rounded-full border border-zinc-300 px-3 py-1 font-mono text-[11px] uppercase tracking-wide text-zinc-500 sm:inline-flex dark:border-zinc-700 dark:text-zinc-400">
                 <span className={`h-1.5 w-1.5 rounded-full ${activeSection !== "market-signal" ? "bg-accent" : "bg-zinc-400 dark:bg-zinc-600"}`} />
-                {activeSection === "news" || activeSection === "signals" ? "Live · Updated Hourly" : activeSection === "investors" ? "Live from Attio" : `Prices updated · ${formatDate(pricesAsOf)}`}
+                {activeSection === "signals" ? "Live · Updated Hourly" : activeSection === "investors" ? "Live from Attio" : `Prices updated · ${formatDate(pricesAsOf)}`}
               </span>
               <ThemeToggle />
             </div>
@@ -84,9 +79,7 @@ export function AppShell({
         </div>
       </header>
       <main className="bg-background">
-        {activeSection === "news" ? (
-          <NewsFeed articles={articles} />
-        ) : activeSection === "investors" ? (
+        {activeSection === "investors" ? (
           <InvestorsView />
         ) : activeSection === "signals" ? (
           <SignalsView />
