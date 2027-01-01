@@ -15,7 +15,7 @@ import type { Block, BlockContact } from "@/types/block";
 import type { ClarityFundingRound } from "@/types/clarity";
 import publicRounds from "../../data/public-rounds.json";
 
-const CACHE_MS = 5 * 60 * 1000;
+const CACHE_MS = 60 * 1000; // short, so a block deleted in Attio is gone within two minutes
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 

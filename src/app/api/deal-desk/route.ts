@@ -5,7 +5,8 @@ import type { DealDeskData } from "@/types/dealDesk";
 
 export const maxDuration = 60;
 
-const cached = { "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=86400", "X-Robots-Tag": "noindex" };
+// One minute and no older copy after that: a block deleted in Attio must not come back.
+const cached = { "Cache-Control": "public, max-age=0, s-maxage=60", "X-Robots-Tag": "noindex" };
 const headers = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" };
 
 // Shares the Investors tab's switch: both show names from Attio.

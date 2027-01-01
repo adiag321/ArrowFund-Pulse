@@ -118,7 +118,7 @@ the GitHub schedule, which often runs hours late. Headline + link only (many out
 ### Attio blocks on the price chart
 
 `/api/blocks/[companyId]` → `src/lib/attioBlocks.ts` reads the team's Attio Blocks (read-only,
-`ATTIO_API_KEY`, 5-minute cache); `BlocksPriceChart.tsx` draws them as hover dots. Without the key the
+`ATTIO_API_KEY`, 1-minute cache); `BlocksPriceChart.tsx` draws them as hover dots. Without the key the
 charts work as before. **There is no sign-in: with the key set, anyone who can open the deployment can
 read names, prices and deal notes, so restrict access to it first.** Attio has no price field:
 `src/lib/blockPricing.ts` reads PPS/valuation from the Terms text (stated price = filled dot). Without one, `estimatePrices` in `attioBlocks.ts` works it
@@ -153,12 +153,12 @@ email ending) is listed without a dot (`whereIs` in `attioInvestors.ts`). Cities
 Untyped Attio people (~3,900: vendors, lawyers, imported lists) are added only when `src/lib/investorRelevance.ts`
 says so: contacted by Arrow AND firm type/category, form label, title or notes show they invest or broker; edit its lists to tune.
 Everyone on the Attio list "Asian Investor List" is added too, with its own button; the key needs the List Configuration + List Entries read scopes, else it is skipped.
-Two buttons switch the globe between Attio investors (black) and company access (red). Red dots = people named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
-left out), merged to one entry per person by `src/lib/accessPeople.ts`; the company buttons filter them. Their
+The globe shows Attio investors (black dots). People named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
+left out), merged to one entry per person by `src/lib/accessPeople.ts`, are on the Outreach tab; here they only appear in a tour stop's "who to invite". Their
 city comes from `data/people-locations.json`: verified LinkedIn profile, else SEC filing address (often the
 issuer's office), else the firm's head office, else the SPV's address; all but LinkedIn are labelled. New LinkedIn URLs or filings need a
 city added there by hand, or the person lands in "No city".
-Third button, "2027 tour": stops and events in `src/lib/tour2027.ts` (edit dates there; Venice and Beverly Hills belong to the Los Angeles stop),
+Second button, "2027 tour": stops and events in `src/lib/tour2027.ts` (edit dates there; Venice and Beverly Hills belong to the Los Angeles stop),
 shown by `TourPanel.tsx`. A stop lists everyone whose city is within its `miles`, split by last contact (90 days).
 **Internal data, no sign-in:** anyone who can open the deployment can read it. Set `INVESTORS_ENABLED=0` and
 redeploy to switch the tab and API off.
@@ -171,7 +171,18 @@ either, so they are read from the block's name and terms). Market price = the co
 Duplicates: `src/lib/blockDuplicates.ts` shows a block once when it was logged several times. Our own team (people with an @arrowfund.co email in Attio) is never the source
 or a buyer: their post is merged into the real source, or flagged. Pairs that can only be told from the notes go in `SAME_BLOCK` (record ids, no names).
 Nothing old: blocks not added or updated (dated notes count) in 30 days are left out (`RECENT_DAYS`), and market prices older than 90 days are not used. Interests of any age count, but those older than 90 days for less (`dealDesk.ts`).
+A block deleted in Attio is gone within about two minutes (an open page re-reads every two): keep the API cache short and without `stale-while-revalidate`.
 Priority needs a price, fees, structure and a market price, so a low price with unknown fees lands in Needs information.
+Internal data, no sign-in: `INVESTORS_ENABLED=0` switches this tab off too.
+
+### Outreach tab (`?section=outreach`)
+
+`data/outreach.json`: 185 firms in 7 groups (`bank`, `early`, `growth`, `sec`, `buyout`, `fof`, `corp`), each firm in one group only, with their people most relevant first. `OutreachView.tsx` lists them next to
+`OutreachHeatMap.tsx`: one tile per firm in its group's colour, full colour = contact in the last 90 days, medium = known, light = new. Short tile names are in `SHORT` there;
+`logo: true` means `public/logos/<id>.png` exists, other firms show their initials.
+Static and picked by hand from LinkedIn search results: only people whose current job is at the firm, obvious fakes left out. Add or remove people there and change `checked`; money managed is as of `aumAsOf`.
+Kept apart from `data/linkedin-profiles.json` on purpose, so these people are not sent to the Notion outreach database.
+`/api/outreach` → `src/lib/outreach.ts` adds who we already know at each firm, live from Attio (renewed hourly). "Company access" = the people named on the company pages (`accessPeople.ts`), by company in `OutreachAccess.tsx`, and inside a firm when its funds hold our companies (`FUND_NAMES`). `ATTIO_NAMES` there holds firm names that Attio writes differently.
 Internal data, no sign-in: `INVESTORS_ENABLED=0` switches this tab off too.
 
 ### Valuation + revenue auto-update (no new API calls)

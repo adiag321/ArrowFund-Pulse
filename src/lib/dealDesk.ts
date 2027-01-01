@@ -10,7 +10,6 @@ import type { Block } from "@/types/block";
 import type { ClarityCompany } from "@/types/clarity";
 import type { DealDeskData, DeskBlock, DeskBuyer } from "@/types/dealDesk";
 
-const CACHE_MS = 5 * 60 * 1000;
 const DAY = 86_400_000;
 const BUYER_DAYS = 90; // an interest untouched for longer still counts, but for less
 const MARKET_DAYS = 90; // an older market price is not used
@@ -67,7 +66,8 @@ function jumpedSince(company: ClarityCompany | undefined, date: string): boolean
   return history.some((p, n) => n > 0 && p.date > date.slice(0, 10) && (p.price > history[n - 1].price * 2 || p.price < history[n - 1].price / 2));
 }
 
-async function load(): Promise<DealDeskData> {
+/** Not kept here: the blocks are (one minute, attioBlocks.ts) and so is the answer (one minute, the API route). */
+export async function getDealDesk(): Promise<DealDeskData> {
   const now = Date.now();
   const isTeam = await loadTeam();
   const [all, buyers] = await Promise.all([getAllBlocks(), loadBuyers(now, isTeam)]);
@@ -128,17 +128,4 @@ async function load(): Promise<DealDeskData> {
   }
   blocks.sort((a, b) => b.score - a.score || b.activeAt.localeCompare(a.activeAt));
   return { configured: true, blocks, buyers: used };
-}
-
-let cache: { at: number; data: Promise<DealDeskData> } | null = null;
-
-export async function getDealDesk(): Promise<DealDeskData> {
-  if (!cache || Date.now() - cache.at > CACHE_MS) {
-    const entry = { at: Date.now(), data: load() };
-    cache = entry;
-    entry.data.catch(() => {
-      if (cache === entry) cache = null; // don't keep serving a failed load
-    });
-  }
-  return cache.data;
 }

@@ -14,6 +14,7 @@ const GROUPS: { id: DeskGroup; label: string; why: string; dot: string }[] = [
   { id: "closed", label: "Closed", why: "Sold, reserved or withdrawn.", dot: "bg-zinc-300 dark:bg-zinc-700" },
 ];
 const groupOf = (id: DeskGroup) => GROUPS.find((g) => g.id === id)!;
+const REFRESH_MS = 2 * 60 * 1000;
 const PAGE = 40;
 const ROWS = 12;
 const EDGE = 0.5; // the chart ends at 50% below and above market
@@ -331,22 +332,34 @@ export function DealDeskView() {
 
   useEffect(() => {
     const controller = new AbortController();
-    (async () => {
+    const load = async () => {
       try {
         const res = await fetch("/api/deal-desk", { signal: controller.signal });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         setData(await res.json());
+        setFailed(false);
       } catch {
         if (!controller.signal.aborted) setFailed(true);
       }
-    })();
-    return () => controller.abort();
+    };
+    load();
+    // A page left open follows Attio too: blocks deleted there disappear here.
+    const refresh = () => {
+      if (document.visibilityState === "visible") load();
+    };
+    const timer = setInterval(refresh, REFRESH_MS);
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      controller.abort();
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", refresh);
+    };
   }, []);
 
   const query = search.trim().toLowerCase();
   const found = useMemo(() => (data?.blocks ?? []).filter((b) => !query || `${b.companyName} ${b.name} ${b.contacts.join(" ")} ${b.alsoListed.join(" ")}`.toLowerCase().includes(query)), [data, query]);
 
-  if (failed) return <p className="px-6 py-16 text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">The blocks could not be loaded from Attio. Try again in a minute.</p>;
+  if (failed && !data) return <p className="px-6 py-16 text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">The blocks could not be loaded from Attio. Try again in a minute.</p>;
   if (!data) return <p className="px-6 py-16 text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Scoring the blocks from Attio…</p>;
   if (!data.configured) return <p className="px-6 py-16 text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">This tab needs the Attio key.</p>;
 

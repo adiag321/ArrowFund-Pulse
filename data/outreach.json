@@ -1,0 +1,1463 @@
+{
+  "checked": "2027-01-01",
+  "aumAsOf": "2026-05-01",
+  "firms": [
+    {"id":"blackrock","name":"BlackRock","group":"bank","aum":"$13.9T","logo":true, "people": [
+      {"name":"Derek Krouner","title":"Managing Director, Co-Head of Secondaries & Liquidity Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/dkrouner/"},
+      {"name":"Brent Patry","title":"Managing Director, Global Head of Equity Private Markets and Co-Head of GP / LP Solutions","city":null,"linkedin":"https://www.linkedin.com/in/brent-patry-05a4849a/"},
+      {"name":"Brendan Kyne","title":"Head of Private Markets and Global Product Architecture, Global Product Group","city":"New York","linkedin":"https://www.linkedin.com/in/brendan-kyne-6380b5206/"},
+      {"name":"Rose de la Venta","title":"Managing Director, Global Co-Head of Public & Private Markets Manager Research","city":"London","linkedin":"https://www.linkedin.com/in/rose-de-la-venta-cfa-09a82a15/"},
+      {"name":"Galina Volkova","title":"Managing Director, EMEA Head of Private Markets Product","city":"London","linkedin":"https://www.linkedin.com/in/galinavolkova/"},
+      {"name":"Alex Orr","title":"Managing Director, Head of Private Markets Distribution UK & Head of Institutional Strategic Clients UK","city":"London","linkedin":"https://www.linkedin.com/in/alex-orr-26b83921/"},
+      {"name":"Jason Horn","title":"Managing Director, Head of BlackRock's Alternative Investment Strategies, Australia & New Zealand","city":"Sydney","linkedin":"https://www.linkedin.com/in/jason-horn-04999a8/"}
+    ]},
+    {"id":"vanguard","name":"Vanguard","group":"bank","aum":"~$12.0T","logo":true, "people": [
+      {"name":"Bill Stout","title":"Head of Private Markets Strategy","city":"Malvern","linkedin":"https://www.linkedin.com/in/bill-stout-2903619/"},
+      {"name":"Claudia Harper","title":"Head of Private Markets, Advice & Wealth Solutions","city":null,"linkedin":"https://www.linkedin.com/in/claudiaharper/"},
+      {"name":"Rich Powers","title":"Head of Private Equity","city":"Philadelphia","linkedin":"https://www.linkedin.com/in/rich-powers-5449676/"},
+      {"name":"Ankul Daga","title":"Head of Private Markets Portfolio Research","city":"Philadelphia","linkedin":"https://www.linkedin.com/in/ankuldaga/"},
+      {"name":"Antonio Bryant","title":"Senior Venture Investor, Strategic Business Development","city":"Philadelphia","linkedin":"https://www.linkedin.com/in/antonio-bryant-bb442a31/"}
+    ]},
+    {"id":"fidelity","name":"Fidelity Investments","group":"bank","aum":"$7.0T","logo":true, "people": [
+      {"name":"Peter Antico","title":"Head of Fidelity Private Shares","city":"Jersey City","linkedin":"https://www.linkedin.com/in/peterjantico/"},
+      {"name":"Zeke Zhou","title":"Senior Vice President, VC & growth equity","city":"San Francisco","linkedin":"https://www.linkedin.com/in/zeke-zhou-6bb954171/"},
+      {"name":"Vivian Liu","title":"Head of Private Market Portfolio Management, Multi-Asset","city":"London","linkedin":"https://www.linkedin.com/in/vivian-liu-39bb4014/"},
+      {"name":"Marianne Oar","title":"Head of Product, Private Markets","city":null,"linkedin":"https://www.linkedin.com/in/marianne-oar-9b96904/"},
+      {"name":"Bryan Schmid","title":"Head of SPS Private Market Product","city":"Boston","linkedin":"https://www.linkedin.com/in/bryan-schmid/"},
+      {"name":"Harry Wu","title":"Head of Research and Co-Portfolio Manager, Private Markets","city":"London","linkedin":"https://www.linkedin.com/in/harry-wu-cfa-85665125/"},
+      {"name":"Karen Korn","title":"Head of Alternative Product Development","city":"Boston","linkedin":"https://www.linkedin.com/in/karen-korn-18784112/"},
+      {"name":"Stacey Laverty","title":"Vice President, Private Markets Product","city":"Boston","linkedin":"https://www.linkedin.com/in/stacey-laverty-677b2a110/"}
+    ]},
+    {"id":"state-street","name":"State Street","group":"bank","aum":"$5.6T", "people": [
+      {"name":"Jesse Cole","title":"Senior Vice President, Global Head of Private Markets","city":"Chicago","linkedin":"https://www.linkedin.com/in/jesse-cole-423851204/"},
+      {"name":"Benedetta Balducci","title":"Managing Director, Head of Private Markets EMEA and APAC","city":null,"linkedin":"https://www.linkedin.com/in/benedetta-balducci-648069a/"},
+      {"name":"Robin Sarkar","title":"Global Head of Private Markets Sales","city":"Boston","linkedin":"https://www.linkedin.com/in/robinsarkar/"},
+      {"name":"Scott Carpenter","title":"Global Head of Alternatives","city":"Boston","linkedin":"https://www.linkedin.com/in/scott-carpenter-683661184/"},
+      {"name":"Sven Olaf Eggers","title":"Country Head Germany, Head of Private Markets EMEA, Global Head of Real Assets","city":"Munich","linkedin":"https://www.linkedin.com/in/sven-olaf-eggers-59a7b5102/"},
+      {"name":"Hugh Golden","title":"Head of North American Private Equity and Private Credit","city":"Stamford","linkedin":"https://www.linkedin.com/in/hughjgolden/"},
+      {"name":"Alex Popp","title":"Global Head of Private Markets, Charles River Development","city":"Boston","linkedin":"https://www.linkedin.com/in/alex-popp/"}
+    ]},
+    {"id":"jpmorgan","name":"J.P. Morgan","group":"bank","aum":"$4.8T","logo":true, "people": [
+      {"name":"Daniel Weisman","title":"Managing Director, Head of Venture Capital & Growth Equity, Alternative Investments","city":"New York","linkedin":"https://www.linkedin.com/in/dsweisman/"},
+      {"name":"Luke Sikora","title":"General Partner, Growth Equity Partners","city":"San Francisco","linkedin":"https://www.linkedin.com/in/luke-sikora-742a9b9/"},
+      {"name":"Michael Elanjian","title":"Head of Digital Private Markets","city":null,"linkedin":"https://www.linkedin.com/in/michael-elanjian-282707231/"},
+      {"name":"Courtney Wirths","title":"Head of Private Markets, J.P. Morgan Workplace Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/courtneywirths/"},
+      {"name":"John W. M. Kennelly","title":"Vice President, private equity secondaries","city":"United States","linkedin":"https://www.linkedin.com/in/john-w-m-kennelly-cfa-182ba033/"},
+      {"name":"Elyse Adamo","title":"Vice President, venture capital & growth equity","city":null,"linkedin":"https://www.linkedin.com/in/elyseadamo/"},
+      {"name":"Osei Van Horne","title":"Co-Global Head, Managing Partner of J.P. Morgan Sustainable Capital","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ovanhorne/"},
+      {"name":"Anya Schiess","title":"Co-Managing Partner, Healthcare Private Capital (venture capital)","city":"San Francisco","linkedin":"https://www.linkedin.com/in/anyaschiess/"}
+    ]},
+    {"id":"goldman-sachs","name":"Goldman Sachs","group":"bank","aum":"$3.65T","logo":true, "people": [
+      {"name":"Samantha Cantor","title":"Global Head, Private Company Investments (PCI)","city":"New York","linkedin":"https://www.linkedin.com/in/samantha-cantor-97953223/"},
+      {"name":"Brandon Collyer","title":"Vice President, Private Secondary Markets","city":"San Francisco","linkedin":"https://www.linkedin.com/in/brandon-collyer-461359225/"},
+      {"name":"Sarah Stanton","title":"Private Secondaries Group","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sarah-stanton-281a13aa/"},
+      {"name":"Jason Kreuziger","title":"Managing Director, Growth Equity","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jasonkcfa/"},
+      {"name":"Ashwin Gupta","title":"Partner, Growth Equity","city":"New York","linkedin":"https://www.linkedin.com/in/ashwin-gupta-5897156/"},
+      {"name":"Andrew Rhee","title":"Managing Director, Global Head of Co-Investment Syndication","city":"New York","linkedin":"https://www.linkedin.com/in/andrew-rhee-290286/"},
+      {"name":"Stephanie Hui","title":"Partner, Head of Private & Growth Equity in APAC","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/stephanie-hui-gs/"},
+      {"name":"Brian Resnick","title":"Managing Director, Head of Alternatives Insights and Strategy","city":"New York","linkedin":"https://www.linkedin.com/in/brian-resnick-cfa-879b165/"}
+    ]},
+    {"id":"capital-group","name":"Capital Group","group":"bank","aum":"$3.4T","logo":true, "people": [
+      {"name":"Leonard Kim","title":"Managing Partner, Asia","city":"Singapore","linkedin":"https://www.linkedin.com/in/leonard-kim-8554241a8/"},
+      {"name":"Kevin Broulette","title":"Vice President, Private Markets Investment Product Leader","city":null,"linkedin":"https://www.linkedin.com/in/kevin-broulette-cfp%C2%AE-68471a17/"},
+      {"name":"Yordanos Abebe","title":"Private Equity Partner","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/yordanos-abebe-a2701339a/"},
+      {"name":"Kiran Yang","title":"Partner and Technology Investment Cluster Head","city":null,"linkedin":"https://www.linkedin.com/in/kiran-yang-25239820b/"},
+      {"name":"Roz Hongsaranagon","title":"Partner","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/roz-hongsaranagon-b2533026/"}
+    ]},
+    {"id":"amundi","name":"Amundi","group":"bank","aum":"~$2.7T","logo":true, "people": [
+      {"name":"Serge Koniski","title":"Partner, Head of Secondaries","city":"Switzerland","linkedin":"https://www.linkedin.com/in/serge-koniski-501b4b6/"},
+      {"name":"Guy Lodewyckx","title":"Head of Private Markets Multi-Management","city":"Paris","linkedin":"https://www.linkedin.com/in/guy-lodewyckx-2503a118/"},
+      {"name":"Marie Pestalozzi","title":"Partner and Co-Head of Private Equity Investments","city":"Zurich","linkedin":"https://www.linkedin.com/in/marie-pestalozzi-729984172/"},
+      {"name":"Nicolas Tchen","title":"Managing Director, Co-Head of Private Equity","city":null,"linkedin":"https://www.linkedin.com/in/nicolas-tchen-84227111/"},
+      {"name":"Daniel Bukowiecki","title":"Head of French Partner Networks, Alternative & Private Assets Investment Specialists","city":"Paris","linkedin":"https://www.linkedin.com/in/bukowiecki/"}
+    ]},
+    {"id":"pimco","name":"PIMCO / Allianz","group":"bank","aum":"$2.27T","logo":true, "people": [
+      {"name":"Steve Beckett","title":"Head of Product Development, Alternative Credit & Private Strategies","city":"New York","linkedin":"https://www.linkedin.com/in/steve-beckett/"},
+      {"name":"Neal Reiner","title":"Executive Vice President, Alternatives Strategy and Business Development","city":"Newport Beach","linkedin":"https://www.linkedin.com/in/neal-reiner-15567853/"},
+      {"name":"Ashish Tiwari","title":"Head of Alternatives Partnerships, Asia Pacific","city":"Singapore","linkedin":"https://www.linkedin.com/in/ashishchicagogsb/"},
+      {"name":"Edoardo Battistelli","title":"Senior Vice President, Private Markets & Alternatives Distribution","city":"Milan","linkedin":"https://www.linkedin.com/in/edoardo-battistelli-cfa-51028719/"},
+      {"name":"Preeyam Gandhi","title":"Executive Vice President, Alternative Credit and Private Strategies","city":"New York","linkedin":"https://www.linkedin.com/in/preeyamgandhi/"},
+      {"name":"Robert Hoffman","title":"Senior Vice President, Alternatives","city":"New York","linkedin":"https://www.linkedin.com/in/robert-hoffman-cfa-3a256a8/"}
+    ]},
+    {"id":"invesco","name":"Invesco","group":"bank","aum":"$2.2T","logo":true, "people": [
+      {"name":"Gregory Gore","title":"Client Portfolio Manager, Head of Private Markets Specialists, US Retail","city":"New York","linkedin":"https://www.linkedin.com/in/gregory-gore-cfa/"},
+      {"name":"Richard Glenn","title":"Head of EMEA Private Markets Distribution","city":"London","linkedin":"https://www.linkedin.com/in/richard-glenn-418177b8/"},
+      {"name":"Nisha Soni","title":"Private Markets Specialist. Head of UK Family Offices, Endowments & Alternative Allocators Coverage","city":"London","linkedin":"https://www.linkedin.com/in/nishasoni-aca/"},
+      {"name":"Andreas Mittler","title":"Head of Private Markets Distribution Germany","city":"Frankfurt","linkedin":"https://www.linkedin.com/in/andreas-mittler-cfa-frm-26285222/"},
+      {"name":"Elizabeth Dowdell","title":"Director, Private Markets Product","city":"Atlanta","linkedin":"https://www.linkedin.com/in/elizabeth-dowdell-cfa-65321915/"}
+    ]},
+    {"id":"bny","name":"BNY Investments","group":"bank","aum":"$2.1T","logo":true, "people": [
+      {"name":"Paul Fleming","title":"Managing Director and Head of Alternatives","city":null,"linkedin":"https://www.linkedin.com/in/paul-fleming-cfa-7292b7b1/"},
+      {"name":"Paul Vittone","title":"Managing Director, Head of Alternative Investments","city":"New York","linkedin":"https://www.linkedin.com/in/paul-vittone-42078211/"},
+      {"name":"Lauren Flanagan","title":"Head of Strategy and Market Development, Digital Private Markets","city":"New York","linkedin":"https://www.linkedin.com/in/lauren-flanagan-7b697990/"},
+      {"name":"Jarrod Schweizer","title":"Senior Vice President, Private Markets & Alternatives, BNY Wealth Services","city":"New York","linkedin":"https://www.linkedin.com/in/jarrod-schweizer-86270289/"},
+      {"name":"Dylan Curley","title":"Managing Director & Global Head of Alternatives Client Coverage, Asset Servicing","city":"New York","linkedin":"https://www.linkedin.com/in/dylan-curley-488a874a/"},
+      {"name":"Jordan Rosenberg","title":"Director & Product Lead, Alts Bridge — Alternatives / Private Markets & Wealth Svcs. Channel","city":"New York","linkedin":"https://www.linkedin.com/in/jordan-rosenberg-pmp-33547620/"},
+      {"name":"Scott Stoveken","title":"Head of SBIC Investments","city":"New York","linkedin":"https://www.linkedin.com/in/scott-w-stoveken/"}
+    ]},
+    {"id":"ubs","name":"UBS","group":"bank","aum":"$2.1T","logo":true, "people": [
+      {"name":"Mark Mackenzie","title":"Managing Director, Private Placements","city":"New York","linkedin":"https://www.linkedin.com/in/memackenzie/"},
+      {"name":"Thomas Roche Toussaint","title":"Global Head PE Secondaries and Co-Investments, UBS UGA (AM & WM)","city":"London","linkedin":"https://www.linkedin.com/in/thomasrochetoussaint/"},
+      {"name":"Michael Wieczorek","title":"Managing Director, Head of EMEA Secondary Advisory","city":"London","linkedin":"https://www.linkedin.com/in/michael-wieczorek-cfa-31264548/"},
+      {"name":"Steve Shin","title":"Head of Private Capital Markets, North Asia","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/steve-shin-9b213846/"},
+      {"name":"Neil Cole","title":"Head of Private Markets Distribution UK","city":"London","linkedin":"https://www.linkedin.com/in/neil-cole-68815014/"},
+      {"name":"Thomas Roland-Guyot","title":"Head of Private Markets Investment Specialists, South-East Asia","city":"Singapore","linkedin":"https://www.linkedin.com/in/thomas-roland-guyot-2831ab89/"},
+      {"name":"Tobias Furrer","title":"Head of Private Market Investor Services, Unified Global Alternative (UGA)","city":"Zurich","linkedin":"https://www.linkedin.com/in/tobias-furrer-92a78678/"},
+      {"name":"Fabienne Piller","title":"Head of Europe & Global Head of Alternatives Strategy, Institutional Client Coverage","city":null,"linkedin":"https://www.linkedin.com/in/fabienne-piller-cfa/"}
+    ]},
+    {"id":"morgan-stanley","name":"Morgan Stanley","group":"bank","aum":"$1.9T","note":"Owns EquityZen, the private share marketplace.","logo":true, "people": [
+      {"name":"Atish Davda","title":"Managing Director, Head of Private Markets & EquityZen","city":"New York","linkedin":"https://www.linkedin.com/in/atishdavda/"},
+      {"name":"Emiley Jellie","title":"Managing Director, Head of Private Company Liquidity, Morgan Stanley Private Markets","city":"San Francisco","linkedin":"https://www.linkedin.com/in/emiley-jellie-0698317b/"},
+      {"name":"Shawn Murphy","title":"Managing Director, Head of Private Markets","city":"San Francisco","linkedin":"https://www.linkedin.com/in/shawn-murphy-572a462/"},
+      {"name":"Domenic Matera","title":"Head of Private Markets Transactions","city":"New York","linkedin":"https://www.linkedin.com/in/domenicmatera/"},
+      {"name":"David Salzman","title":"Executive Director, Head of Private Markets Origination","city":"New York","linkedin":"https://www.linkedin.com/in/david-salzman-14832678/"},
+      {"name":"Brianne Lynch","title":"Executive Director, Private Markets","city":"New York","linkedin":"https://www.linkedin.com/in/briannewlynch/"},
+      {"name":"Sudesh Kulkarni","title":"Head of Private Markets and EquityZen, Platforms","city":null,"linkedin":"https://www.linkedin.com/in/sudesh-kulkarni/"},
+      {"name":"Thomas Kamei","title":"Portfolio Manager: Physical AI & Tailwinds","city":"New York","linkedin":"https://www.linkedin.com/in/tkamei/"}
+    ]},
+    {"id":"geode","name":"Geode Capital Management","group":"bank","aum":"$1.88T","logo":true, "people": [
+      {"name":"Ron DePoalo","title":"President and Chief Executive Officer","city":"United States","linkedin":"https://www.linkedin.com/in/ron-depoalo-7a44756a/"},
+      {"name":"Timothy Estella","title":"Chief Investment Officer","city":"Boston","linkedin":"https://www.linkedin.com/in/timothy-estella-7922b58/"},
+      {"name":"Laura Doherty","title":"Chief Operating Officer","city":"Boston","linkedin":"https://www.linkedin.com/in/laura-doherty-90053322b/"},
+      {"name":"Erin Cleland","title":"Senior Director of Business Development","city":"Boston","linkedin":"https://www.linkedin.com/in/erincleland/"}
+    ]},
+    {"id":"t-rowe-price","name":"T. Rowe Price","group":"bank","aum":"$1.89T","logo":true, "people": [
+      {"name":"Emma Norchet","title":"Partner, Growth & Late-stage Privates","city":"San Francisco","linkedin":"https://www.linkedin.com/in/emma-norchet-b2001ba/"},
+      {"name":"Chris Graff","title":"Partner, Growth & Late-Stage Privates","city":"San Francisco","linkedin":"https://www.linkedin.com/in/chrisgraff/"},
+      {"name":"David DiPietro","title":"Head of Private Equity","city":"Baltimore","linkedin":"https://www.linkedin.com/in/david-dipietro-18821a9/"},
+      {"name":"Chase Lancaster","title":"Head of Private Investments, Capital Appreciation Strategy","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/chase-lancaster-cfa-33a3b7a0/"},
+      {"name":"Philip Colin Richards","title":"Global Growth Equity","city":"London","linkedin":"https://www.linkedin.com/in/philipcolinrichards/"},
+      {"name":"Joel Pare","title":"Global Distribution Alternative Investment Solutions Head","city":"United States","linkedin":"https://www.linkedin.com/in/joelpare/"},
+      {"name":"Lauren Kirby","title":"Investment Director, Private Markets","city":null,"linkedin":"https://www.linkedin.com/in/lauren-kirby-0bb37353/"},
+      {"name":"Jared Cohen","title":"Vice President, Alternative Investment Solutions","city":null,"linkedin":"https://www.linkedin.com/in/jaredcohen1/"}
+    ]},
+    {"id":"bnp-paribas","name":"BNP Paribas","group":"bank","aum":"~$1.8T","logo":true, "people": [
+      {"name":"Adam Terranova","title":"Managing Director & Head of US Private Placements","city":"New York","linkedin":"https://www.linkedin.com/in/adam-terranova-cfa-45a90a58/"},
+      {"name":"Matthieu Ducharme","title":"Managing Director, Head of Private Equity Secondaries","city":"London","linkedin":"https://www.linkedin.com/in/matthieu-ducharme/"},
+      {"name":"Claire Roborel de Climens","title":"Global Head of Private and Alternative Investments","city":"Paris","linkedin":"https://www.linkedin.com/in/claireroboreldeclimens/"},
+      {"name":"Marie Gwenhaelle Geffroy","title":"Head of Growth Capital & Solutions, Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/mariegwenhaellegeffroy/"},
+      {"name":"Guillaume Hervé","title":"Managing Director, Global head of Corporate Venture & Alternative Growth","city":null,"linkedin":"https://www.linkedin.com/in/guillaume-herv%C3%A9-86469354/"},
+      {"name":"Gilles Flament","title":"Global Head of BNP Paribas Wealth Management Alternative Investments","city":"Paris","linkedin":"https://www.linkedin.com/in/gilles-flament/"},
+      {"name":"Karen Gabay","title":"BNPP Asset Management Alts, Head of UK, Ireland and Global Consultants","city":"London","linkedin":"https://www.linkedin.com/in/karen-gabay-30583758/"}
+    ]},
+    {"id":"northern-trust","name":"Northern Trust","group":"bank","aum":"$1.78T","logo":true, "people": [
+      {"name":"Jaclyn Dunne","title":"Vice President, Private Markets Sr. Consultant","city":null,"linkedin":"https://www.linkedin.com/in/jaclynmdunne/"},
+      {"name":"Claire Woolston Commons","title":"Senior Portfolio Advisor, Senior Vice President","city":"Boston","linkedin":"https://www.linkedin.com/in/claire-woolston-commons-2b8b704/"},
+      {"name":"Mark Warren","title":"Senior Vice President, Global Family Office Outsourced Chief Investment Officer","city":null,"linkedin":"https://www.linkedin.com/in/markwarrencfa/"},
+      {"name":"Sebastien Sacre","title":"Senior Vice President, Head of Private Capital Administration, Americas","city":"Chicago","linkedin":"https://www.linkedin.com/in/sebsacre/"},
+      {"name":"Aisling Keane","title":"Global Head of Private Capital Administration","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/ahkeane/"}
+    ]},
+    {"id":"ameriprise","name":"Ameriprise / Columbia Threadneedle","group":"bank","aum":"$1.7T","logo":true, "people": [
+      {"name":"Hamish Mair","title":"Managing Director, Head of Private Equity","city":"Edinburgh","linkedin":"https://www.linkedin.com/in/hamish-mair-58a2892b/"},
+      {"name":"Andrew Carnwath","title":"Managing Director, Head of Private Equity & Manager of CT Private Equity Trust plc","city":"Edinburgh","linkedin":"https://www.linkedin.com/in/andrew-carnwath-bb655080/"},
+      {"name":"Stewart Bennett","title":"Global Head of Alternatives","city":"London","linkedin":"https://www.linkedin.com/in/stewart-bennett-0b648914/"},
+      {"name":"Stuart Hastie","title":"Deputy Head of Private Equity","city":"Edinburgh","linkedin":"https://www.linkedin.com/in/stuart-hastie-b3475910/"},
+      {"name":"Gurnek Singh Teja","title":"Head of Business Development & Strategy, Alternatives","city":"London","linkedin":"https://www.linkedin.com/in/gurnekteja/"},
+      {"name":"Adam Boyd","title":"Director, Private Equity","city":"Edinburgh","linkedin":"https://www.linkedin.com/in/adrboyd/"}
+    ]},
+    {"id":"franklin-templeton","name":"Franklin Templeton","group":"bank","aum":"$1.68T", "people": [
+      {"name":"Ryan Biggs","title":"Co-Head of Private Investments, Managing Director of Franklin Venture Partners","city":null,"linkedin":"https://www.linkedin.com/in/ryan-biggs-cfa-9873081a/"},
+      {"name":"James Cross","title":"Co-Director of Private Investments, Managing Director","city":"San Mateo","linkedin":"https://www.linkedin.com/in/james-cross-2319323/"},
+      {"name":"Dave Donahoo","title":"Head of Private Markets, Americas Wealth Management","city":null,"linkedin":"https://www.linkedin.com/in/dave-donahoo-cfa-39b05037/"},
+      {"name":"George Szemere","title":"Head of Private Markets, EMEA Wealth","city":"London","linkedin":"https://www.linkedin.com/in/george-szemere-caia-9206665/"},
+      {"name":"Jiun Wen Chee","title":"Head of Private Markets, APAC Wealth","city":"Singapore","linkedin":"https://www.linkedin.com/in/jiun-wen-chee-27bb4720/"},
+      {"name":"Nick Sheppard","title":"Head of Private Markets, Enterprise RIA","city":"Baltimore","linkedin":"https://www.linkedin.com/in/nickshep/"},
+      {"name":"Matthew Brancato","title":"Head of Private Markets, Sales","city":"Raleigh","linkedin":"https://www.linkedin.com/in/matthew-brancato-aams-3b48554/"}
+    ]},
+    {"id":"lazard","name":"Lazard","group":"bank","aum":"$1.64T","logo":true, "people": [
+      {"name":"Christopher Britton","title":"Managing Director, Global Head of Growth Capital Advisory","city":"London","linkedin":"https://www.linkedin.com/in/christopher-britton-2754a017/"},
+      {"name":"Amy Cozamanis","title":"Managing Director, Co-Head of North America, Venture & Growth Banking","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/amy-cozamanis-58a5a24/"},
+      {"name":"Thomas Liaudet","title":"Partner and Global Head of GP Capital Advisory","city":"London","linkedin":"https://www.linkedin.com/in/thomasliaudet/"},
+      {"name":"Derek Goodwin","title":"Senior Vice President, Private Equity","city":"New York","linkedin":"https://www.linkedin.com/in/derek-goodwin-a8833660/"},
+      {"name":"Alexis Agabriel","title":"Vice President, Private Markets","city":"London","linkedin":"https://www.linkedin.com/in/agabrielalexis/"},
+      {"name":"Tom Holmstrom","title":"Managing Director, private equity & private credit capital","city":"San Francisco","linkedin":"https://www.linkedin.com/in/tom-holmstrom-07138b38/"},
+      {"name":"Sarah Sandstrom","title":"Partner and Co-Head of North American Primary Fundraising and Private Equity Transaction Management","city":"New York","linkedin":"https://www.linkedin.com/in/sarah-sandstrom-875b173b1/"}
+    ]},
+    {"id":"natixis","name":"Natixis","group":"bank","aum":"$1.55T", "people": [
+      {"name":"Daniel Pingarron","title":"Senior Sales Manager, Head of Private Markets in Spain, Portugal and Andorra","city":"Madrid","linkedin":"https://www.linkedin.com/in/pingarron-mercados-ventas/"},
+      {"name":"Sarah Tong","title":"Director, Head of Alternatives","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/sarah-tong-cfa-5a164a8a/"},
+      {"name":"Loic Chenevier","title":"Managing Director, Head of Strategic Equity Capital Markets, France & Benelux","city":"Paris","linkedin":"https://www.linkedin.com/in/loic-chenevier-2b99582/"},
+      {"name":"Jerry Zou","title":"Managing Director, Strategic Equity Capital Markets, Asia Pacific","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/jerry-zou-23417983/"},
+      {"name":"Ray Meyer","title":"Head of Fund Finance Advisory & Origination","city":"New York","linkedin":"https://www.linkedin.com/in/ray-meyer-37577940/"}
+    ]},
+    {"id":"pgim","name":"PGIM","group":"bank","aum":"$1.43T","logo":true, "people": [
+      {"name":"Dominick Carlino","title":"Global Head of Alternative Investments","city":"Newark","linkedin":"https://www.linkedin.com/in/dominick-carlino-63219a5/"},
+      {"name":"Andrea Kaufman","title":"Managing Director & Senior Portfolio Manager, Alternatives","city":"New York","linkedin":"https://www.linkedin.com/in/andrea-kaufman-35b17a58/"},
+      {"name":"Miriam Muller","title":"Head of Alternatives Product Development (Intl)","city":"London","linkedin":"https://www.linkedin.com/in/miriammuller/"},
+      {"name":"Sean Bonanni","title":"Senior Director, Product Strategy","city":"New York","linkedin":"https://www.linkedin.com/in/sean-bonanni-cfa-388b1b25/"},
+      {"name":"Kevin Miquelon","title":"Executive Director, Equity Capital Markets","city":"New York","linkedin":"https://www.linkedin.com/in/kevin-miquelon-93366b24/"},
+      {"name":"John Kyles","title":"Head of Private Credit Secondaries, Portfolio Advisors","city":null,"linkedin":"https://www.linkedin.com/in/john-kyles-81a1ba6/"}
+    ]},
+    {"id":"tiaa","name":"TIAA / Nuveen","group":"bank","aum":"$1.40T", "people": [
+      {"name":"Jeffrey Hall","title":"Senior Managing Director, Head of Private Markets Product","city":null,"linkedin":"https://www.linkedin.com/in/jeffrey-hall-caia-2472417/"},
+      {"name":"Jason Strife","title":"Managing Director, Head of Private Equity and Junior Debt, Nuveen Private Markets","city":"Charlotte","linkedin":"https://www.linkedin.com/in/jason-strife-7b599aa/"},
+      {"name":"Clay Burns","title":"Managing Director, Private Placements","city":"Charlotte","linkedin":"https://www.linkedin.com/in/clay-burns-62147225/"},
+      {"name":"Edward de Arcos","title":"Managing Director, Alternative Investments","city":"Miami","linkedin":"https://www.linkedin.com/in/edward-de-arcos-cfa-cfp-cima-2a605114/"}
+    ]},
+    {"id":"aberdeen","name":"Aberdeen Investments","group":"bank","aum":"~$1.3T","logo":true, "people": [
+      {"name":"Nalaka De Silva","title":"Head of Private Markets Solutions","city":"Edinburgh","linkedin":"https://www.linkedin.com/in/nalaka-de-silva-b159538/"},
+      {"name":"Andrew Dennis","title":"Head of Private Placements","city":"London","linkedin":"https://www.linkedin.com/in/andrewjdennis/"},
+      {"name":"Mark Meiklejon","title":"Senior Investment Director, Private Market Solutions","city":"Edinburgh","linkedin":"https://www.linkedin.com/in/mark-meiklejon-82aa1039/"},
+      {"name":"Keenan Fishwick","title":"Head of Corporate Development","city":"London","linkedin":"https://www.linkedin.com/in/keenan-fishwick/"}
+    ]},
+    {"id":"legal-general","name":"Legal & General","group":"bank","aum":"~$1.5T","logo":true, "people": [
+      {"name":"Christopher Hopkins","title":"Head of Venture Capital","city":null,"linkedin":"https://www.linkedin.com/in/christopherhopkins2/"},
+      {"name":"Neil Meikle","title":"Head of Private Markets Distribution","city":"London","linkedin":"https://www.linkedin.com/in/nmmeikle/"},
+      {"name":"Mike Walsh","title":"Global Head of Public & Private Markets Distribution","city":null,"linkedin":"https://www.linkedin.com/in/mike-walsh-41a40b26/"},
+      {"name":"Anthony Doherty","title":"Head of Investment Solutions, Private Markets","city":"London","linkedin":"https://www.linkedin.com/in/anthony-doherty-62499781/"},
+      {"name":"Nicola Daly","title":"Head of Platform Partnerships, Private Markets","city":"London","linkedin":"https://www.linkedin.com/in/nicola-daly-2515623a/"}
+    ]},
+    {"id":"bank-of-america","name":"Bank of America","group":"bank","logo":true, "people": [
+      {"name":"Alvaro Fraguas","title":"Director, Global ECM & Head of Secondary Private Markets","city":"New York","linkedin":"https://www.linkedin.com/in/alvaro-fraguas-ba1b6616/"},
+      {"name":"Rafique Decastro","title":"Managing Director, Head of Private Markets, Chief Investment Office","city":null,"linkedin":"https://www.linkedin.com/in/rafique-decastro-871a353/"},
+      {"name":"Timothy Walker","title":"Managing Director, Private Equity & Venture Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/timothy-walker-5a162117/"},
+      {"name":"Seamus Dwyer","title":"Private Markets Specialist","city":"New York","linkedin":"https://www.linkedin.com/in/seamus-dwyer-04640111/"},
+      {"name":"Zeeshan Waris","title":"Managing Director, Head of EMEA Private Capital M&A","city":"London","linkedin":"https://www.linkedin.com/in/zeeshan-waris-53711635/"},
+      {"name":"Sam Ng","title":"Managing Director, Head of APAC Equity-linked Capital Markets","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/sam-ng-8050b512/"}
+    ]},
+    {"id":"citi","name":"Citi","group":"bank","logo":true, "people": [
+      {"name":"Eric Yi","title":"Head of Secondary Private Markets","city":"United States","linkedin":"https://www.linkedin.com/in/eric-yi-9171274/"},
+      {"name":"John Collmer","title":"Global Head of Private Capital Markets","city":"Boston","linkedin":"https://www.linkedin.com/in/john-collmer-53769610/"},
+      {"name":"Arvind Purushotham","title":"Head of Citi Ventures","city":"San Francisco","linkedin":"https://www.linkedin.com/in/arvindpurushotham/"},
+      {"name":"Jeffrey Locke","title":"Managing Director, Global Head of Private Equity and Real Estate","city":"Boston","linkedin":"https://www.linkedin.com/in/jeffrey-locke-3780514/"},
+      {"name":"Pedro Lami","title":"Managing Director, Head of EMEA Private Capital & Equity-linked solutions","city":"London","linkedin":"https://www.linkedin.com/in/pedro-lami/"},
+      {"name":"Olive Xu","title":"Vice President, Citi Ventures","city":"San Francisco","linkedin":"https://www.linkedin.com/in/tong-olive-xu/"},
+      {"name":"Marsha Sugana","title":"Vice President, Venture & Growth Technology Investing","city":"Singapore","linkedin":"https://www.linkedin.com/in/marshasugana/"},
+      {"name":"Elizabeth McElherne","title":"Managing Director, Global Head of Platform for Alternative and Traditional Investments","city":"New York","linkedin":"https://www.linkedin.com/in/elizabeth-mcelherne/"}
+    ]},
+    {"id":"wells-fargo","name":"Wells Fargo","group":"bank","logo":true, "people": [
+      {"name":"Nick Marwaha","title":"Managing Director, Principal Technology Investments","city":"New York","linkedin":"https://www.linkedin.com/in/nick-marwaha-10b4477/"},
+      {"name":"Anthony Bueno","title":"Vice President, Venture & Growth Equity Investing","city":"New York","linkedin":"https://www.linkedin.com/in/anthonybueno/"},
+      {"name":"Tim Rafalovich","title":"Managing Director, Head of Fund Investing, Strategic Capital","city":null,"linkedin":"https://www.linkedin.com/in/tim-rafalovich-ph-d-0839a75/"},
+      {"name":"Marc Squire","title":"Head of Private Equity, Executive Wealth Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/marcdsquire/"},
+      {"name":"Adam Taback","title":"Head of Private Wealth Investments, Wealth & Investment Management","city":"Charlotte","linkedin":"https://www.linkedin.com/in/adamtaback/"}
+    ]},
+    {"id":"deutsche-bank","name":"Deutsche Bank","group":"bank","logo":true, "people": [
+      {"name":"Sebastian Elsner","title":"Global Head Private Markets","city":"Germany","linkedin":"https://www.linkedin.com/in/sebastian-elsner-3b99854a/"},
+      {"name":"Karen Hui-Ying Wang","title":"Investor, Principal","city":"New York","linkedin":"https://www.linkedin.com/in/karenhuiyingwang/"},
+      {"name":"Thomas Borchers","title":"Investment Principal, Venture Capital","city":"Berlin","linkedin":"https://www.linkedin.com/in/thomas-borchers/"},
+      {"name":"Michael Ostro","title":"Head of Alternatives Specialists, Emerging Markets","city":"Singapore","linkedin":"https://www.linkedin.com/in/mikeostro/"},
+      {"name":"Havish Patel","title":"Director, Private Capital, Investment Banking","city":"London","linkedin":"https://www.linkedin.com/in/havishpatel/"}
+    ]},
+    {"id":"barclays","name":"Barclays","group":"bank","logo":true, "people": [
+      {"name":"Matthew O'Dowd","title":"Managing Director, Global Co-Head of Private Capital Markets","city":"London","linkedin":"https://www.linkedin.com/in/matthew-o-dowd-004771a7/"},
+      {"name":"Petra Milkovic","title":"Vice President, Private Capital Markets","city":"London","linkedin":"https://www.linkedin.com/in/petramilkovic/"},
+      {"name":"Kane Bayliss","title":"Head of Investments, Private Markets","city":"London","linkedin":"https://www.linkedin.com/in/kane-bayliss/"},
+      {"name":"Ege Kayan","title":"Private Markets Direct Investments & Co-Investments, Vice President","city":"London","linkedin":"https://www.linkedin.com/in/ege-kayan-cfa-a5526270/"},
+      {"name":"Gavin Chapman","title":"Managing Director, Principal Investments","city":"London","linkedin":"https://www.linkedin.com/in/gavin-chapman-12a2886/"},
+      {"name":"Babor Hussain","title":"Managing Director, Head of Strategic Partners & Financial Institutions Group","city":"London","linkedin":"https://www.linkedin.com/in/babor-hussain-62b84b8/"}
+    ]},
+    {"id":"hsbc","name":"HSBC","group":"bank","logo":true, "people": [
+      {"name":"Patrick Sixsmith","title":"Managing Director, Head of Co-Investments, GP-Led Secondaries and Venture Capital","city":null,"linkedin":"https://www.linkedin.com/in/patrick-sixsmith-b7b7625/"},
+      {"name":"Kara Kyung Wha Byun","title":"Head of Fintech, Venture & Growth Investments, Asset Management","city":"London","linkedin":"https://www.linkedin.com/in/karakwbyun/"},
+      {"name":"Gabriel Sibony","title":"Managing Director, Head of US Private Placements","city":"New York","linkedin":"https://www.linkedin.com/in/gabriel-sibony-35b33627/"},
+      {"name":"Lewis Lau","title":"Co-Head of Private Equity","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/lewis-lau-86410759/"},
+      {"name":"Emma M Cory","title":"Head of Alternatives, HSBC Private Bank UK","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/emma-m-cory-cfa-971b0815/"},
+      {"name":"Moran Levinovitz","title":"Managing Director Head of HSBC Ventures","city":"Israel","linkedin":"https://www.linkedin.com/in/moranlevinovitz/"},
+      {"name":"Jorge Huitron","title":"Head of Private Markets Investment Specialists","city":"London","linkedin":"https://www.linkedin.com/in/jorge-huitron-aa63444/"},
+      {"name":"Matthias Rubner","title":"Head of Private Markets Continental Europe","city":"Düsseldorf","linkedin":"https://www.linkedin.com/in/matthias-rubner-a28326a2/"}
+    ]},
+    {"id":"rbc","name":"RBC","group":"bank","logo":true, "people": [
+      {"name":"Manu Khanna","title":"Senior Vice President, Managing Director, Global Head Enterprise Strategy, Corporate Development and Venture Capital","city":null,"linkedin":"https://www.linkedin.com/in/manukhanna1/"},
+      {"name":"Munish Mohit Aggarwal","title":"Investor (Director)- RBC Capital Partners (Venture Capital and Funds)","city":"Toronto","linkedin":"https://www.linkedin.com/in/munishaggarwal/"},
+      {"name":"Akshanta Ajay","title":"Associate Director, Venture Capital & Private Equity (RBC Capital Partners)","city":"San Francisco","linkedin":"https://www.linkedin.com/in/akshanta-ajay/"},
+      {"name":"Summer Thomson","title":"Associate Director, Private Markets","city":"Toronto","linkedin":"https://www.linkedin.com/in/summer-thomson-a2793512a/"},
+      {"name":"Matthew Stopnik","title":"Managing Director & Co-Head, US Investment Banking","city":"New York","linkedin":"https://www.linkedin.com/in/matthew-stopnik-044070173/"}
+    ]},
+    {"id":"jefferies","name":"Jefferies","group":"bank","logo":true, "people": [
+      {"name":"Nick Laszlo","title":"Managing Director, Venture Secondaries, Private Capital Advisory","city":"San Francisco","linkedin":"https://www.linkedin.com/in/nicholaslaszlo/"},
+      {"name":"Scott Beckelman","title":"Global Co-Head of Private Capital Advisory","city":"New York","linkedin":"https://www.linkedin.com/in/scott-beckelman-8341a83/"},
+      {"name":"Todd Breeden","title":"Managing Director, Head of VC","city":"New York","linkedin":"https://www.linkedin.com/in/tpbreeden/"},
+      {"name":"Benjamin Carper","title":"Managing Director, Co-Head of Americas GP-Led Advisory","city":"New York","linkedin":"https://www.linkedin.com/in/benjamincarper/"},
+      {"name":"Jason Morris","title":"Managing Director, Co-Head of Americas GP-Led Advisory","city":"Dallas","linkedin":"https://www.linkedin.com/in/jmorris519/"},
+      {"name":"William Hayles","title":"Managing Director, Capital Formation & Investor Relations","city":"London","linkedin":"https://www.linkedin.com/in/william-hayles-12390710/"}
+    ]},
+    {"id":"evercore","name":"Evercore","group":"bank","logo":true, "people": [
+      {"name":"Lyle Schwartz","title":"Senior Managing Director, Head of EMEA ECM and Private Capital Markets","city":"London","linkedin":"https://www.linkedin.com/in/lyle-schwartz-327352a0/"},
+      {"name":"Jasmine Hunet Lamourille","title":"Private Capital Advisory, Senior Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/jasmine-hunet-lamourille-36003a14/"},
+      {"name":"Francesca Paveri","title":"Senior Managing Director, Private Capital Advisory","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/francesca-paveri-b739283/"},
+      {"name":"Mike Bynarowicz","title":"Managing Director, Private Capital Advisory","city":"London","linkedin":"https://www.linkedin.com/in/mike-bynarowicz-2a726773/"},
+      {"name":"Jane Wong","title":"Vice President, Private Funds Group","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/janecwong/"}
+    ]},
+    {"id":"william-blair","name":"William Blair","group":"bank","logo":true, "people": [
+      {"name":"Anthony Frascotti","title":"Partner, Head of Private Shares Trading","city":null,"linkedin":"https://www.linkedin.com/in/anthony-frascotti-6262a3a6/"},
+      {"name":"Charles Smead","title":"Managing Director, Private Shares","city":"San Francisco","linkedin":"https://www.linkedin.com/in/charles-smead-22823625/"},
+      {"name":"Garrett Read","title":"Managing Director, Private Shares Trading","city":"Boston","linkedin":"https://www.linkedin.com/in/garrett-read/"},
+      {"name":"Julian Gendels","title":"Managing Director, Private Shares Trading","city":"New York","linkedin":"https://www.linkedin.com/in/julian-gendels-a9963364/"},
+      {"name":"Brian Friedman","title":"Managing Director, Head of Private Capital Markets","city":"Chicago","linkedin":"https://www.linkedin.com/in/brian-friedman-456a9810/"},
+      {"name":"Evan Kornack","title":"Partner, Managing Director, Private Capital Markets","city":"Boston","linkedin":"https://www.linkedin.com/in/evan-kornack-054a1513/"},
+      {"name":"Derek Caracciola","title":"Partner, Managing Director, Private Capital Markets","city":"New York","linkedin":"https://www.linkedin.com/in/derek-caracciola/"},
+      {"name":"Luke Thomson","title":"Managing Director, Technology, Private Capital Markets","city":"London","linkedin":"https://www.linkedin.com/in/luke-thomson-9b844725/"}
+    ]},
+    {"id":"raymond-james","name":"Raymond James","group":"bank","logo":true, "people": [
+      {"name":"Ken Novak","title":"Head of Private Markets Strategy / Co-Head Alternatives Investments Group","city":"New York","linkedin":"https://www.linkedin.com/in/kennovak1/"},
+      {"name":"Jamie Stoddard","title":"Managing Director, Private Capital Markets","city":"Boston","linkedin":"https://www.linkedin.com/in/jamie-stoddard-cfa-1a341022/"},
+      {"name":"Anand Subramanian","title":"Managing Director, late-stage venture & growth equity","city":null,"linkedin":"https://www.linkedin.com/in/anand-subramanian-50151a/"},
+      {"name":"Dana Baines","title":"Head of Distribution, Private Markets Direct Investments","city":null,"linkedin":"https://www.linkedin.com/in/dana-baines-285a8342/"},
+      {"name":"Andrew Goon","title":"Director, Private Capital Advisory (Secondaries)","city":null,"linkedin":"https://www.linkedin.com/in/andrew-goon-cfa-8a98771a/"},
+      {"name":"Piero Bertone","title":"Vice President, Secondary Advisory","city":"London","linkedin":"https://www.linkedin.com/in/piero-bertone-85875995/"},
+      {"name":"Tim Bottrell","title":"Managing Director, Private Equity & Alternative Capital Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/tim-bottrell-56454661/"}
+    ]},
+    {"id":"macquarie","name":"Macquarie","group":"bank","logo":true, "people": [
+      {"name":"Joanne Spillane","title":"Executive Director, Global Head Private Capital Markets","city":"Sydney","linkedin":"https://www.linkedin.com/in/joannespillane/"},
+      {"name":"Wandy Hoh","title":"Senior Managing Director, Head of Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/wandyhoh/"},
+      {"name":"Sam Jacobson","title":"Vice President, Venture Capital","city":null,"linkedin":"https://www.linkedin.com/in/sam-jacobson-85382033/"},
+      {"name":"Laura Ferraris","title":"Managing Director, Head of Co-Investment","city":"London","linkedin":"https://www.linkedin.com/in/laura-ferraris-1003684/"},
+      {"name":"George Thomson","title":"Head of Alternatives","city":"Sydney","linkedin":"https://www.linkedin.com/in/georgebthomson/"},
+      {"name":"Adam Joseph","title":"Head of Private Equity, Senior Managing Director, Macquarie Capital Principal Finance Europe","city":"London","linkedin":"https://www.linkedin.com/in/adam-joseph-7404a5129/"}
+    ]},
+    {"id":"nomura","name":"Nomura","group":"bank","logo":true, "people": [
+      {"name":"Steven Schlow","title":"Head of Private Markets Distribution for Private Wealth","city":null,"linkedin":"https://www.linkedin.com/in/steven-schlow-cfa-a0b96418/"},
+      {"name":"Daniel Muldoon","title":"Managing Director, Head of EMEA Equity Advisory & Private Placements","city":"London","linkedin":"https://www.linkedin.com/in/daniel-muldoon-7a75a410/"},
+      {"name":"Robert Lipps","title":"Managing Director, Co-Head of Financial Sponsors Group, Americas","city":"New York","linkedin":"https://www.linkedin.com/in/robert-lipps-7765b15/"}
+    ]},
+    {"id":"julius-baer","name":"Julius Baer","group":"bank","logo":true, "people": [
+      {"name":"Martin Orbetsov","title":"Head of Private Markets Investments","city":"Zurich","linkedin":"https://www.linkedin.com/in/martin-orbetsov-2340102a/"},
+      {"name":"Liang Chee Chong","title":"Executive Director, Direct Private Investments, Asia Pacific","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/liangcheechong/"},
+      {"name":"Bjoern Wunderlich","title":"Head Private Markets Product Lifecycle","city":"Zurich","linkedin":"https://www.linkedin.com/in/bjoern-wunderlich-69a1754/"},
+      {"name":"Tamara Bjelica","title":"Director, Private Markets","city":"Zurich","linkedin":"https://www.linkedin.com/in/tbjelica/"},
+      {"name":"Ivan Iliev","title":"Managing Director Senior Advisor, Head Alternative Funds","city":"Zurich","linkedin":"https://www.linkedin.com/in/ivaniliev87/"},
+      {"name":"Michael Revensburg","title":"Executive Director, Head Private Markets Structuring","city":"Zurich","linkedin":"https://www.linkedin.com/in/michael-revensburg-29011045/"}
+    ]},
+    {"id":"pictet","name":"Pictet","group":"bank","logo":true, "people": [
+      {"name":"Edmund Buckley","title":"Head of Direct Private Equity","city":"London","linkedin":"https://www.linkedin.com/in/edmundbuckley/"},
+      {"name":"Andrzej Sokolowski","title":"Head of UK, Pictet Direct Private Equity","city":"London","linkedin":"https://www.linkedin.com/in/andrzej-sokolowski-88212116/"},
+      {"name":"Gino Jeyanayagam","title":"Head of Private Equity, Pictet Investment Office","city":"Geneva","linkedin":"https://www.linkedin.com/in/gino-jeyanayagam/"},
+      {"name":"Nathalie Krieger","title":"Private Equity Executive Director","city":"Geneva","linkedin":"https://www.linkedin.com/in/nathalie-krieger-cfa-30163a101/"},
+      {"name":"Thibaud Roulin","title":"Head of North America Private Equity","city":"Geneva","linkedin":"https://www.linkedin.com/in/thibaud-roulin-cfa-373abb28/"},
+      {"name":"Ernesto Grijalva Ortega","title":"Head of Strategy, Managing Director","city":"Geneva","linkedin":"https://www.linkedin.com/in/ernesto-grijalva-ortega-cfa-a475893a/"}
+    ]},
+    {"id":"sequoia","name":"Sequoia Capital","group":"early","logo":true, "people": [
+      {"name":"Pat Grady","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/gradypb/"},
+      {"name":"Andrew Reed","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/andrew-reed-sequoia/"},
+      {"name":"David Cahn","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/david-cahn-60150793/"},
+      {"name":"Sonya Huang","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sonyaruihuang/"},
+      {"name":"Shaun Maguire","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/shaun-maguire-c/"},
+      {"name":"Josephine Chen","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/josephine-k-chen/"},
+      {"name":"Konstantine Buhler","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/konstantinebuhler/"},
+      {"name":"Marie Klemchuk","title":"Chief Financial Officer","city":null,"linkedin":"https://www.linkedin.com/in/marieleippe/"}
+    ]},
+    {"id":"a16z","name":"Andreessen Horowitz (a16z)","group":"early","logo":true, "people": [
+      {"name":"David George","title":"General Partner, Head of Growth Fund","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/david-george-32211a6/"},
+      {"name":"Sarah Wang","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/sarah-wang-59b96a7/"},
+      {"name":"John Kettle","title":"Partner, Capital Formation & Global Partnerships","city":"San Francisco","linkedin":"https://www.linkedin.com/in/john-kettle-b2a258108/"},
+      {"name":"Steph Zhang","title":"Investment Partner","city":null,"linkedin":"https://www.linkedin.com/in/steph-zhang-9b5bb3a9/"},
+      {"name":"Chris Dixon","title":"Managing Partner, a16z Frontier","city":null,"linkedin":"https://www.linkedin.com/in/chris-dixon-9599b127b/"},
+      {"name":"Jonathan Lai","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/jlai84/"},
+      {"name":"Seema Amble","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/seema-amble-b404126/"},
+      {"name":"Ivan Makarov","title":"Partner, Venture","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/ivansmakarov/"}
+    ]},
+    {"id":"accel","name":"Accel","group":"early","logo":true, "people": [
+      {"name":"Arun Mathew","title":"Partner, growth investments","city":"San Francisco","linkedin":"https://www.linkedin.com/in/arun-mathew-accel/"},
+      {"name":"Sameer Gandhi","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/skgandhi/"},
+      {"name":"Philippe Botteri","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/philippebotteri/"},
+      {"name":"Ivan Zhou","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ivanzhou/"},
+      {"name":"Amit Kumar","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/amitkuma/"},
+      {"name":"Vas Natarajan","title":"Partner, Seed & Series A","city":null,"linkedin":"https://www.linkedin.com/in/vas-natarajan-0b09588/"},
+      {"name":"Lara Woo","title":"Partner, Investor Relations","city":"San Francisco","linkedin":"https://www.linkedin.com/in/larawoo/"},
+      {"name":"Dorothy Walter","title":"Global CFO","city":"San Francisco","linkedin":"https://www.linkedin.com/in/walterdorothy/"}
+    ]},
+    {"id":"founders-fund","name":"Founders Fund","group":"early","logo":true, "people": [
+      {"name":"Peter Thiel","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/peterthiel/"},
+      {"name":"Trae Stephens","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/trae-stephens-485a811/"},
+      {"name":"Lauren Gross","title":"Partner & COO","city":null,"linkedin":"https://www.linkedin.com/in/lauren-gross-20492032/"},
+      {"name":"John Luttig","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/luttig/"},
+      {"name":"Delian Asparouhov","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/delian-asparouhov-87447742/"},
+      {"name":"Amin Mirzadegan","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/amirzadegan/"},
+      {"name":"Ryan Beiermeister","title":"Partner","city":"United States","linkedin":"https://www.linkedin.com/in/rbeiermeister/"},
+      {"name":"Sean Liu","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sean-liu-2389a48/"}
+    ]},
+    {"id":"general-catalyst","name":"General Catalyst","group":"early","logo":true, "people": [
+      {"name":"Anita Sands","title":"Vice Chair & Head of Growth","city":null,"linkedin":"https://www.linkedin.com/in/dranitasands/"},
+      {"name":"Paul Kwan","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/paulkwan/"},
+      {"name":"Rahul Garg","title":"Partner, growth investor","city":"Bengaluru","linkedin":"https://www.linkedin.com/in/grahul/"},
+      {"name":"Chris Bischoff","title":"Managing Director & COO of GC Capital","city":null,"linkedin":"https://www.linkedin.com/in/chris-bischoff-65394828/"},
+      {"name":"Pranav Singhvi","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/pranavsinghvi/"},
+      {"name":"Marc Bhargava","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/marc-bhargava-55030311/"},
+      {"name":"Quentin Clark","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/quentin-clark/"},
+      {"name":"Ashton Rosin","title":"Vice President, Fundraising & Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/ashtonrosin/"}
+    ]},
+    {"id":"lightspeed","name":"Lightspeed Venture Partners","group":"early","logo":true, "people": [
+      {"name":"Ravi Mhatre","title":"Founder, Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/ravimhatre/"},
+      {"name":"Sebastian Duesterhoeft","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sebastian-duesterhoeft-84356b29/"},
+      {"name":"James Ephrati","title":"Growth Partner","city":"New York","linkedin":"https://www.linkedin.com/in/jamesephrati/"},
+      {"name":"Jack Fowler","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jack-fowler-b019a9/"},
+      {"name":"Sam Eisler","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/sam-eisler/"},
+      {"name":"Lisa Han","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/lisabethhan/"},
+      {"name":"Jonah Cader","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/jonah-cader/"}
+    ]},
+    {"id":"khosla","name":"Khosla Ventures","group":"early","logo":true, "people": [
+      {"name":"Samir Kaul","title":"Founding General Partner","city":null,"linkedin":"https://www.linkedin.com/in/samir-kaul-9227b64/"},
+      {"name":"Keith Rabois","title":"Managing Director","city":"United States","linkedin":"https://www.linkedin.com/in/keith/"},
+      {"name":"Jon Chu","title":"Partner","city":"United States","linkedin":"https://www.linkedin.com/in/jchu/"},
+      {"name":"Kanu Gulati","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kanugulati/"},
+      {"name":"Rajesh Swaminathan","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/rajeshswaminathan/"},
+      {"name":"Alice Brooks","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/alice-brooks-1786992a/"},
+      {"name":"Adina Tecklu","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/adinatecklu/"}
+    ]},
+    {"id":"kleiner-perkins","name":"Kleiner Perkins","group":"early","logo":true, "people": [
+      {"name":"Mamoon Hamid","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/mamoonha/"},
+      {"name":"Leigh Marie Braswell","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/leigh-marie-braswell/"},
+      {"name":"Joubin Mirzadegan","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/joubin-mirzadegan-66186854/"},
+      {"name":"Aatish Nayak","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/aatishn/"},
+      {"name":"Christian Fatoohi","title":"Operating Partner, Finance","city":"San Francisco","linkedin":"https://www.linkedin.com/in/christian-fatoohi/"},
+      {"name":"Santiago Rios","title":"VP of Finance","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/santiago-rios-94a512a0/"}
+    ]},
+    {"id":"index-ventures","name":"Index Ventures","group":"early","logo":true, "people": [
+      {"name":"Jan Hammer","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/hammerjan/"},
+      {"name":"Martin Mignot","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/martinmignot/"},
+      {"name":"Jahanvi Sardana","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jahanvi-sardana-4519a19a/"},
+      {"name":"Nina Gerson","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ninagerson/"},
+      {"name":"Sahir Azam","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/sahirazam/"},
+      {"name":"Mark Xu","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/marklxu/"},
+      {"name":"Sofia Dolfe","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sofia-dolfe-53556954/"},
+      {"name":"Adrianna Ma","title":"Operating Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/adriannama/"}
+    ]},
+    {"id":"bessemer","name":"Bessemer Venture Partners","group":"early","logo":true, "people": [
+      {"name":"Alex Yuditski","title":"Vice President, growth investor","city":"San Francisco","linkedin":"https://www.linkedin.com/in/alexandrayuditski/"},
+      {"name":"Sameer Dholakia","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sameerdholakia/"},
+      {"name":"Brian Feinstein","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/brianfeinstein/"},
+      {"name":"Anita Umarji","title":"Partner, Head of Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/anitaumarji/"},
+      {"name":"Sandy Grippo","title":"Chief Operating Officer","city":null,"linkedin":"https://www.linkedin.com/in/sandygrippo/"},
+      {"name":"Sara Byrne","title":"Partner and CFO","city":null,"linkedin":"https://www.linkedin.com/in/sara-byrne-a222174/"},
+      {"name":"Tyler Lorberbaum","title":"Vice President, Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/tyler-lorberbaum-3905aa106/"}
+    ]},
+    {"id":"greylock","name":"Greylock","group":"early","logo":true, "people": [
+      {"name":"Saam Motamedi","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/saammotamedi/"},
+      {"name":"Jerry Chen","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jerrychenprofile/"},
+      {"name":"Mike Duboe","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mikeduboe/"},
+      {"name":"Seth Rosenberg","title":"General Partner","city":"New York","linkedin":"https://www.linkedin.com/in/sethgrosenberg/"},
+      {"name":"Adam Amero","title":"Vice President Finance","city":null,"linkedin":"https://www.linkedin.com/in/adamamero/"}
+    ]},
+    {"id":"benchmark","name":"Benchmark","group":"early", "people": [
+      {"name":"Chetan Puttagunta","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/chetanputtagunta/"},
+      {"name":"Jack Altman","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jackealtman/"},
+      {"name":"Peter Fenton","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/peter-fenton-0b117/"}
+    ]},
+    {"id":"nea","name":"NEA","group":"early","logo":true, "people": [
+      {"name":"Aaron Jacobson","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/aaronejacobson/"},
+      {"name":"Carmen Chang","title":"Head of Asia","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/carmen-chang-94222211/"},
+      {"name":"Andrew Schoen","title":"Partner, Investment Committee (GP)","city":"United States","linkedin":"https://www.linkedin.com/in/andrewaschoen/"},
+      {"name":"Melissa Taunton","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/melissa-taunton-54909012/"},
+      {"name":"Blake Wu","title":"Partner, Healthcare Team","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/blake-wu-5a455616/"},
+      {"name":"Nick Kline","title":"Partner, LP Relations","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/nick-kline-a769b866/"}
+    ]},
+    {"id":"gv","name":"GV (Google Ventures)","group":"early","logo":true, "people": [
+      {"name":"Dave Munichiello","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/davemuni/"},
+      {"name":"Tom Hulme","title":"Managing Partner & Head of Europe","city":"London","linkedin":"https://www.linkedin.com/in/thulme/"},
+      {"name":"Crystal Huang","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/crystalhuang89/"},
+      {"name":"Karim Faris","title":"General Partner","city":"Mountain View","linkedin":"https://www.linkedin.com/in/karimfaris/"},
+      {"name":"Frederique Dame","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/frederiquedame/"},
+      {"name":"Vidu Shanmugarajah","title":"General Partner","city":"London","linkedin":"https://www.linkedin.com/in/vidu-shanmugarajah/"},
+      {"name":"Issi Rozen","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/issirozen4258b8/"},
+      {"name":"Elena Sakach","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/elenasakach/"}
+    ]},
+    {"id":"battery","name":"Battery Ventures","group":"early","logo":true, "people": [
+      {"name":"Dharmesh Thakker","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/dthakker/"},
+      {"name":"Michael Brown","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/michaelbrownvc/"},
+      {"name":"Chelsea Stoner","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/chelseastoner/"},
+      {"name":"Morad Elhafed","title":"General Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/morad-elhafed-01a13b3/"},
+      {"name":"Marcus Ryu","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/marcus-ryu-39259b7/"},
+      {"name":"Stephen Upham","title":"Partner, Head of Capital Markets","city":"Boston","linkedin":"https://www.linkedin.com/in/stephen-upham-0a433528/"},
+      {"name":"Roland Anderson","title":"Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/rolandfanderson/"}
+    ]},
+    {"id":"ribbit","name":"Ribbit Capital","group":"early","logo":true, "people": [
+      {"name":"Meyer \"Micky\" Malka","title":"Founder","city":null,"linkedin":"https://www.linkedin.com/in/meyermalka/"},
+      {"name":"Nikolay Kostov","title":"Team member (LinkedIn gives no title)","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/nkostov/"},
+      {"name":"Jordan Angelos","title":"Team member (LinkedIn gives no title)","city":null,"linkedin":"https://www.linkedin.com/in/jordan-angelos-54b4a216/"},
+      {"name":"Justin Saslaw","title":"Team member (LinkedIn gives no title)","city":"New York","linkedin":"https://www.linkedin.com/in/justin-saslaw-cfa-1a181312/"},
+      {"name":"Ryan Ly","title":"Team member (LinkedIn gives no title)","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/helloryanly/"},
+      {"name":"Max Ryan","title":"Team member (LinkedIn gives no title)","city":null,"linkedin":"https://www.linkedin.com/in/nicholasmaxryan/"}
+    ]},
+    {"id":"menlo","name":"Menlo Ventures","group":"early","logo":true, "people": [
+      {"name":"Mark Siegel","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/marksiegel2/"},
+      {"name":"Amy Wu Martin","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/amytongwu/"},
+      {"name":"Deedy Das","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/debarghyadas/"},
+      {"name":"Rama Sekhar","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/ramasekhar/"},
+      {"name":"Jean-Paul Sanday","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/jpsanday/"},
+      {"name":"Joff Redfern","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mejoff/"},
+      {"name":"Jordan Ormont","title":"Partner","city":"United States","linkedin":"https://www.linkedin.com/in/jordan-ormont-54a140/"},
+      {"name":"Alex Kurland","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/alex-kurland-6b792020/"}
+    ]},
+    {"id":"8vc","name":"8VC","group":"early","logo":true, "people": [
+      {"name":"Joe Lonsdale","title":"General Partner","city":"United States","linkedin":"https://www.linkedin.com/in/jtlonsdale/"},
+      {"name":"Jake Medwell","title":"Co-Founder and Partner","city":"Austin","linkedin":"https://www.linkedin.com/in/jakemedwellaustin/"},
+      {"name":"Drew Oetting","title":"Founder","city":"San Francisco","linkedin":"https://www.linkedin.com/in/drew-oetting-52463337/"},
+      {"name":"Jack Moshkovich","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/jack-moshkovich-b623ab149/"},
+      {"name":"Sebastian Caliri","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sebastiancaliri/"},
+      {"name":"Bhaskar Ghosh","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/ghoshbhaskar/"},
+      {"name":"Francisco Gimenez","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/franciscojosegimenez/"},
+      {"name":"Zachary White","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/zachary-white-584807120/"}
+    ]},
+    {"id":"spark","name":"Spark Capital","group":"early","logo":true, "people": [
+      {"name":"Yasmin Razavi","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/yasminrazavi/"},
+      {"name":"James Kuklinski","title":"General Partner","city":"New York","linkedin":"https://www.linkedin.com/in/jameskuklinski/"},
+      {"name":"Clay Fisher","title":"General Partner","city":"New York","linkedin":"https://www.linkedin.com/in/clay-fisher-4a044563/"},
+      {"name":"Alex Finkelstein","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/finkelsteinalex/"},
+      {"name":"Santo Politi","title":"Founder and General Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/santopoliti/"},
+      {"name":"Jeff Doran","title":"General Partner & Head of Investor Relations","city":"Boston","linkedin":"https://www.linkedin.com/in/jeff-doran-cfa-36713518/"}
+    ]},
+    {"id":"lux","name":"Lux Capital","group":"early","logo":true, "people": [
+      {"name":"Peter Hebert","title":"Co-Founder & Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/peter-hebert-ab4925/"},
+      {"name":"Brandon Reeves","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/brandonreeves1/"},
+      {"name":"Shahin Farshchi","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/shahinf/"},
+      {"name":"Grace Isford","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/graceisford/"},
+      {"name":"Tess van Stekelenburg","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/tess-van-stekelenburg/"},
+      {"name":"Lan Jiang","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/lanjiang9/"},
+      {"name":"Mahi Joshi","title":"Partner, Capital Formation","city":"New York","linkedin":"https://www.linkedin.com/in/mahi-joshi/"},
+      {"name":"Kyrstin Swan","title":"Partner, Capital Formation","city":"New York","linkedin":"https://www.linkedin.com/in/kyrstinswan/"}
+    ]},
+    {"id":"yc","name":"Y Combinator","group":"early","logo":true, "people": [
+      {"name":"Garry Tan","title":"President & CEO","city":"San Francisco","linkedin":"https://www.linkedin.com/in/garrytan/"},
+      {"name":"Gustaf Alströmer","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/gustafalstromer/"},
+      {"name":"Harshita Arora","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/harshita-arora11/"},
+      {"name":"Aaron Epstein","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/aaron-epstein-a97105/"},
+      {"name":"Vivian Midha Shen","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/vivianmshen/"},
+      {"name":"David Lieb","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/davidlieb/"},
+      {"name":"Raphael Schaad","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/raphaelschaad/"},
+      {"name":"Jon Xu","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/xujon/"}
+    ]},
+    {"id":"first-round","name":"First Round Capital","group":"early","logo":true, "people": [
+      {"name":"Josh Kopelman","title":"Founder and Partner","city":null,"linkedin":"https://www.linkedin.com/in/jkopelman/"},
+      {"name":"Todd Jackson","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/toddj0/"},
+      {"name":"Liz Wessel","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/elizabethwessel/"},
+      {"name":"Hayley Bay Barna","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/hbarna/"},
+      {"name":"James Century","title":"Chief Financial Officer, CFO","city":null,"linkedin":"https://www.linkedin.com/in/james-century-b0961a173/"}
+    ]},
+    {"id":"initialized","name":"Initialized Capital","group":"early","logo":true, "people": [
+      {"name":"Brett Gibson","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/brettdgibson/"},
+      {"name":"Marinda Luk","title":"Chief Financial Officer","city":"San Francisco","linkedin":"https://www.linkedin.com/in/marinda-luk-9a57498/"}
+    ]},
+    {"id":"sv-angel","name":"SV Angel","group":"early","logo":true, "people": [
+      {"name":"Topher Conway","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/topherc/"},
+      {"name":"Andrea Wang","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/andreashuyuwang/"},
+      {"name":"Mike Sho Liu","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mikesholiu/"},
+      {"name":"Zachary Miller","title":"Chief Operating Officer","city":null,"linkedin":"https://www.linkedin.com/in/millerzam/"}
+    ]},
+    {"id":"felicis","name":"Felicis","group":"early","logo":true, "people": [
+      {"name":"Aydin Senkut","title":"Founder and Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/aydins/"},
+      {"name":"Viviana Faga","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/vivianafaga/"},
+      {"name":"Tobi Coker","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/tobi-coker/"},
+      {"name":"Feyza Haskaraman","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/feyza-haskaraman-34540a69/"},
+      {"name":"Tony Shi","title":"Investment Partner","city":null,"linkedin":"https://www.linkedin.com/in/t-shi/"},
+      {"name":"Teresa Chan","title":"Chief Financial Officer, Co-Chief Operating Officer","city":"San Francisco","linkedin":"https://www.linkedin.com/in/teresa-chan-816a1444/"}
+    ]},
+    {"id":"usv","name":"Union Square Ventures","group":"early","logo":true, "people": [
+      {"name":"Rebecca Kaden","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/rebecca-kaden/"},
+      {"name":"Andy Weissman","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/andrewweissman/"},
+      {"name":"Nick Grossman","title":"General Partner","city":"New York","linkedin":"https://www.linkedin.com/in/nickgrossman/"},
+      {"name":"Fred Wilson","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/fredwilson/"},
+      {"name":"Albert Wenger","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/albertwenger/"},
+      {"name":"Michael Mignano","title":"General Partner","city":"New York","linkedin":"https://www.linkedin.com/in/mignano/"},
+      {"name":"Nikhil Raman","title":"Investment Partner","city":"New York","linkedin":"https://www.linkedin.com/in/nikhilraman2/"}
+    ]},
+    {"id":"craft","name":"Craft Ventures","group":"early","logo":true, "people": [
+      {"name":"Michael Robinson","title":"Partner, Head of Growth Investing","city":null,"linkedin":"https://www.linkedin.com/in/michael-robinson-93221659/"},
+      {"name":"David O. Sacks","title":"Founder/Partner","city":null,"linkedin":"https://www.linkedin.com/in/davidoliversacks/"},
+      {"name":"Bryan Rosenblatt","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/bryanrosenblatt/"},
+      {"name":"Lainy Painter Singh","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/elena-painter-singh/"},
+      {"name":"Mike Marg","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/michaelmarg/"},
+      {"name":"Kevin Gabura","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/kevingabura/"}
+    ]},
+    {"id":"pear","name":"Pear VC","group":"early","logo":true, "people": [
+      {"name":"Arash Afrakhteh","title":"Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/arasha/"},
+      {"name":"Ajay Kamat","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ajaykam/"},
+      {"name":"Pepe Agell","title":"Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/joseluisagell/"},
+      {"name":"Shruti Merchant","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/shrutimerchant/"},
+      {"name":"Harris Stolzenberg","title":"Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/harris-stolzenberg/"},
+      {"name":"Mark Valdez","title":"Chief Operating Officer","city":null,"linkedin":"https://www.linkedin.com/in/mark-a-valdez/"}
+    ]},
+    {"id":"redpoint","name":"Redpoint","group":"early","logo":true, "people": [
+      {"name":"Alex Bard","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/alexbard/"},
+      {"name":"Jacob Effron","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/jacobeffron/"},
+      {"name":"Scott Raney","title":"Partner/Venture Capitalist","city":null,"linkedin":"https://www.linkedin.com/in/sraney/"},
+      {"name":"Meera Clark","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/meera-clark-95b38077/"},
+      {"name":"Renee Shah","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/renee-shah-2476a151/"},
+      {"name":"Jeff Brody","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/brodyjeff/"}
+    ]},
+    {"id":"crv","name":"CRV","group":"early","logo":true, "people": [
+      {"name":"Saar Gur","title":"General Partner and Venture Capitalist","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/saargur/"},
+      {"name":"Murat Bicer","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mbicer/"},
+      {"name":"Reid Christian","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/reidchristian/"},
+      {"name":"James Green","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/james-green-201a4274/"},
+      {"name":"Brittany Walker","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/brittwalker1/"}
+    ]},
+    {"id":"foundation","name":"Foundation Capital","group":"early","logo":true, "people": [
+      {"name":"Ashu Garg","title":"General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/ashugargvc/"},
+      {"name":"Steve Vassallo","title":"General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/stevevassallo/"},
+      {"name":"Joanne Chen","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/joanne-chen-8486677/"},
+      {"name":"Charles Moldow","title":"General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/charlesmoldow/"},
+      {"name":"Sid Trivedi","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/siddhanttrivedi/"},
+      {"name":"Garry Ng","title":"Director, Capital Formation & Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/garryng/"}
+    ]},
+    {"id":"slow","name":"Slow Ventures","group":"early","logo":true, "people": [
+      {"name":"Will Quist","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/will-quist-b4b4974/"},
+      {"name":"Yoni Rechtman","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/yrechtman/"},
+      {"name":"Allison Wu","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/allisonwu/"}
+    ]},
+    {"id":"thrive","name":"Thrive Capital","group":"growth","logo":true, "people": [
+      {"name":"Joshua Kushner","title":"Founder","city":null,"linkedin":"https://www.linkedin.com/in/joshua-kushner-711b45230/"},
+      {"name":"Vince Hankes","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/vincent-hankes/"},
+      {"name":"Miles Grimshaw","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/milesgrimshaw/"},
+      {"name":"Nitin Nohria","title":"Executive Chairman and Partner","city":null,"linkedin":"https://www.linkedin.com/in/nitinnohria/"},
+      {"name":"Ashwin Budhiraja","title":"Partner, Chief Financial Officer","city":"New York","linkedin":"https://www.linkedin.com/in/ashwinbudhiraja/"},
+      {"name":"Taena Kim","title":"Head of Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/taenakim/"},
+      {"name":"Sam Teller","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/steller/"}
+    ]},
+    {"id":"iconiq","name":"ICONIQ","group":"growth","logo":true, "people": [
+      {"name":"Doug Pepper","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/dougpepper/"},
+      {"name":"Caroline Xie","title":"General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/carolinexie/"},
+      {"name":"Murali Joshi","title":"General Partner, Technology/VC Investing","city":"San Francisco","linkedin":"https://www.linkedin.com/in/muralijoshi/"},
+      {"name":"Mariano Payano","title":"Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/mjpayano/"},
+      {"name":"Teddy Richardson","title":"Senior Vice President, Capital Markets","city":null,"linkedin":"https://www.linkedin.com/in/teddyrichardson/"},
+      {"name":"Thomas Deng","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/thomas-deng-b5744940/"},
+      {"name":"Lou Thorne","title":"Chief Operating Officer","city":"San Francisco","linkedin":"https://www.linkedin.com/in/louisdthorne/"}
+    ]},
+    {"id":"insight-partners","name":"Insight Partners","group":"growth","logo":true, "people": [
+      {"name":"Teddie Wardi","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/teddie/"},
+      {"name":"George Mathew","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/gmathew/"},
+      {"name":"Kevin Hurth","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/kevin-hurth-9196437a/"},
+      {"name":"Hilary Gosher","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/hgosher/"},
+      {"name":"Michael Shephard","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/michael-shephard-b3644a88/"},
+      {"name":"Ian Sandler","title":"Chief Operating Officer","city":"New York","linkedin":"https://www.linkedin.com/in/ian-sandler-61339331/"},
+      {"name":"Sid Sapru","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/sidsapru/"},
+      {"name":"Darius Johnson","title":"Investor, early, growth & late stage","city":"New York","linkedin":"https://www.linkedin.com/in/johnsondarius/"}
+    ]},
+    {"id":"tiger-global","name":"Tiger Global","group":"growth","logo":true, "people": [
+      {"name":"Chase Coleman","title":"Founder","city":"New York","linkedin":"https://www.linkedin.com/in/chase-coleman/"},
+      {"name":"Griffin Schroeder","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/griffin-schroeder-68314018/"},
+      {"name":"Eric Lane","title":"President and Chief Operating Officer","city":"New York","linkedin":"https://www.linkedin.com/in/eric-lane-ba922a202/"},
+      {"name":"Jordan Gershuny","title":"Partner, Head of Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/jordan-gershuny-4352b142/"},
+      {"name":"Robert Fallon","title":"Partner / Head of Trading","city":null,"linkedin":"https://www.linkedin.com/in/robert-fallon-9b78702b/"},
+      {"name":"Charlie Better","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/charles-better/"},
+      {"name":"Ari Kaissar","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/ari-kaissar-4891b0b0/"},
+      {"name":"Zaahid Khan","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/zaahidkhan/"}
+    ]},
+    {"id":"coatue","name":"Coatue","group":"growth","logo":true, "people": [
+      {"name":"Lucas Swisher","title":"Co-Head of Growth Investing","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/lucasswisher/"},
+      {"name":"Colin Bryant","title":"COO of Privates, Head of Portfolio Management & General Partner","city":null,"linkedin":"https://www.linkedin.com/in/colinhbryant/"},
+      {"name":"David Schneider","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/davidschneider2/"},
+      {"name":"Spencer Peterson","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/spencermpeterson/"},
+      {"name":"Jade Lai","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/jadelai3/"},
+      {"name":"Philena Sun","title":"Growth investor","city":"San Francisco","linkedin":"https://www.linkedin.com/in/philena-sun-92303b152/"},
+      {"name":"Christopher Mazza","title":"Head of US Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/christopher-mazza-0348a662/"},
+      {"name":"Nathan Urquhart","title":"President, Head of Strategy and Chairman of CTEK","city":"New York","linkedin":"https://www.linkedin.com/in/nathan-urquhart-1a1285/"}
+    ]},
+    {"id":"capitalg","name":"CapitalG","group":"growth","logo":true, "people": [
+      {"name":"Laela Sturdy","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/laela-sturdy-376543/"},
+      {"name":"James Luo","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jamesjluo/"},
+      {"name":"Jill Chase","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jill-greenberg-chase-53747538/"},
+      {"name":"Alex Nichols","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/alexnichols/"},
+      {"name":"Jesse Wedler","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/jwedler/"},
+      {"name":"Mo Jomaa","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mojomaa0/"},
+      {"name":"Jane Alexander","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/janeelizabethalexander/"},
+      {"name":"Kristin Drew","title":"Chief Financial Officer","city":null,"linkedin":"https://www.linkedin.com/in/kristinbelanger/"}
+    ]},
+    {"id":"ivp","name":"IVP","group":"growth","logo":true, "people": [
+      {"name":"Steve Harrick","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/steve-harrick-1ba0526/"},
+      {"name":"Tom Loverro","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/tomloverro/"},
+      {"name":"Cack Wilhelm","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/cackwilhelm/"},
+      {"name":"Ajay Vashee","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ajayvashee/"},
+      {"name":"Alex Lim","title":"General Partner","city":"London","linkedin":"https://www.linkedin.com/in/alexlimbo/"},
+      {"name":"Kelly O'Kane","title":"Partner & CFO","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kelly-o-kane-b03338b/"}
+    ]},
+    {"id":"dst-global","name":"DST Global","group":"growth","logo":true, "people": [
+      {"name":"Bobby Shellworth","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/shellworth/"},
+      {"name":"Kaizad Gotla","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kaizadgotla/"},
+      {"name":"Breck Hancock","title":"Partner, Chief Operating Officer","city":"Austin","linkedin":"https://www.linkedin.com/in/breck-hancock-111aa7a0/"},
+      {"name":"Matthew Brush","title":"Managing Director, Head of Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/matthew-brush-364a9118/"},
+      {"name":"Jennifer Ngai","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jenngai/"},
+      {"name":"KP Park","title":"Principal","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/kp-park-12594918/"},
+      {"name":"Bruce Xu","title":"Vice President","city":null,"linkedin":"https://www.linkedin.com/in/bruce-xu-40034119/"},
+      {"name":"Kriti Bansal","title":"Investor","city":null,"linkedin":"https://www.linkedin.com/in/kriti-bansal-01b6714b/"}
+    ]},
+    {"id":"softbank","name":"SoftBank Vision Fund","group":"growth", "people": [
+      {"name":"Vikas Parekh","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/vikasparekh/"},
+      {"name":"Arthur Zhang","title":"Partner","city":"Beijing","linkedin":"https://www.linkedin.com/in/zitaoarthurzhang/"},
+      {"name":"Cecilia Chen","title":"Partner","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/cecilia-chen-8625b76/"},
+      {"name":"Tamar Motola","title":"Vice President","city":"San Francisco","linkedin":"https://www.linkedin.com/in/tamar-kosowsky-motola-08a700126/"},
+      {"name":"Peter Park","title":"Investment Director","city":"Tokyo","linkedin":"https://www.linkedin.com/in/peterwpark/"}
+    ]},
+    {"id":"dragoneer","name":"Dragoneer","group":"growth","logo":true, "people": [
+      {"name":"Marc Stad","title":"Founder and Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/marc-stad/"},
+      {"name":"Christian Jensen","title":"Partner, Co-Head of Private Investments","city":null,"linkedin":"https://www.linkedin.com/in/cjensen8675309/"},
+      {"name":"Pat Robertson","title":"President & Co-founder","city":"San Francisco","linkedin":"https://www.linkedin.com/in/pat-robertson-13826810/"},
+      {"name":"Kingsley Clements","title":"Partner, Head of Business Development / Investor Relations","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kingsleyclements/"},
+      {"name":"Michael Dimitruk","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/michael-dimitruk-38863854/"},
+      {"name":"Patrick Gordon","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/patrick-gordon-694baa18/"},
+      {"name":"Taylor Gilland","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/taylor-gilland-a1653221/"},
+      {"name":"Cameron Van de Graaf","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/cameronvandegraaf/"}
+    ]},
+    {"id":"general-atlantic","name":"General Atlantic","group":"growth","logo":true, "people": [
+      {"name":"Chris Kojima","title":"Global Head of Capital Solutions and Head of Liquidity Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/chriskojima/"},
+      {"name":"Pamela Fang","title":"Managing Director, APAC Head of Capital Solutions","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/pamelafang/"},
+      {"name":"Ben Newman","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/benmnewman/"},
+      {"name":"Tanzeen Syed","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/tanzeen-syed-5b23b050/"},
+      {"name":"Nolan Shun","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/nolan-shun-919530197/"},
+      {"name":"Jonathan Durham","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/jonathan-durham-b9b51917/"}
+    ]},
+    {"id":"greenoaks","name":"Greenoaks","group":"growth","logo":true, "people": [
+      {"name":"Neil Mehta","title":"Investor","city":"San Francisco","linkedin":"https://www.linkedin.com/in/neil-mehta-47623079/"},
+      {"name":"Neil Shah","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/shahneilp/"},
+      {"name":"Ben Solarz","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/ben-solarz-9877494/"},
+      {"name":"Khaled Farouki","title":"Head of International Capital Formation","city":"Dubai","linkedin":"https://www.linkedin.com/in/khaled-farouki-1643327/"},
+      {"name":"Kelly Golden","title":"Director of Investor Relations, Opus","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kelly-golden-a38a2925/"},
+      {"name":"Mary Cate Watkins","title":"Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/mary-cate-watkins-a7a05ba9/"}
+    ]},
+    {"id":"altimeter","name":"Altimeter Capital","group":"growth","logo":true, "people": [
+      {"name":"Brad Gerstner","title":"Founder & CEO","city":"Boston","linkedin":"https://www.linkedin.com/in/bradgerstner/"},
+      {"name":"Apoorv Agrawal","title":"Partner","city":"United States","linkedin":"https://www.linkedin.com/in/apoorv03/"},
+      {"name":"Pauline Yang","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/pauline-yang-9369891b/"},
+      {"name":"John Kiernan Iii","title":"Managing Partner and CFO","city":"Boston","linkedin":"https://www.linkedin.com/in/john-kiernan-iii-3bb4a18/"},
+      {"name":"Paige Whistler","title":"Director of Capital Formation","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/paigewhistler/"},
+      {"name":"Kimberly Bent","title":"Director of Capital Formation","city":"United States","linkedin":"https://www.linkedin.com/in/kimberly-beers-bent-83207063/"}
+    ]},
+    {"id":"d1","name":"D1 Capital Partners","group":"growth", "people": [
+      {"name":"Daniel Sundheim","title":"Founder & Chief Investment Officer","city":"New York","linkedin":"https://www.linkedin.com/in/daniel-sundheim-565935124/"},
+      {"name":"Jeremy Katz","title":"President & COO","city":"New York","linkedin":"https://www.linkedin.com/in/jeremy-katz-57b06bb/"},
+      {"name":"Adam Agress","title":"Investor","city":"New York","linkedin":"https://www.linkedin.com/in/adam-agress-931b393/"},
+      {"name":"Andrew Wynne","title":"Investment Partner","city":"New York","linkedin":"https://www.linkedin.com/in/andrew-wynne-56619245/"},
+      {"name":"Farah Mizrahi","title":"Managing Director, Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/farah-mizrahi/"},
+      {"name":"Tony Fox","title":"Chief Financial Officer","city":"New York","linkedin":"https://www.linkedin.com/in/tony-fox-099b184/"}
+    ]},
+    {"id":"tcv","name":"TCV","group":"growth","logo":true, "people": [
+      {"name":"Rick Kimball","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/rick-kimball-9a49629/"},
+      {"name":"Tim McAdam","title":"General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/timmcadam/"},
+      {"name":"Sudeep Jandyam","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/sjandyam/"},
+      {"name":"Alexander Yu","title":"Fundraising & Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/yu-alexander/"},
+      {"name":"Christian Hidalgo","title":"Fundraising & Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/christian-hidalgo-b7aab4168/"}
+    ]},
+    {"id":"meritech","name":"Meritech Capital","group":"growth","logo":true, "people": [
+      {"name":"Rob Ward","title":"Co-founder and General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/rob-ward-5892152a/"},
+      {"name":"Max Motschwiller","title":"General Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/maxmot/"},
+      {"name":"George Bischof","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/gbischof/"},
+      {"name":"Arsham Memarzadeh","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/arshammemarzadeh/"},
+      {"name":"Craig Sherman","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/craigsherman/"},
+      {"name":"Brianna Liu","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/briannaliu3/"},
+      {"name":"Andrew Heck","title":"Chief Operating Officer & Chief Financial Officer","city":"San Francisco","linkedin":"https://www.linkedin.com/in/andrewwheck/"}
+    ]},
+    {"id":"valor","name":"Valor Equity Partners","group":"growth", "people": [
+      {"name":"Vivek Pattipati","title":"Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/vivek-pattipati-37046858/"},
+      {"name":"Daniel Mortazavi","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/daniel-mortazavi-cfa-82b81a13/"},
+      {"name":"Tom Demery","title":"Managing Director","city":"Chicago","linkedin":"https://www.linkedin.com/in/tom-demery-7a086a1b/"},
+      {"name":"John Stanton","title":"Vice President","city":"San Francisco","linkedin":"https://www.linkedin.com/in/john-stanton-040bb099/"},
+      {"name":"Abdiel Santiago","title":"Managing Director & Head of LatAm, Sovereign & Institutional Capital","city":"New York","linkedin":"https://www.linkedin.com/in/abdielsantiago/"},
+      {"name":"Ian MacKenzie","title":"Vice President","city":"Denver","linkedin":"https://www.linkedin.com/in/ianandrewmackenzie/"}
+    ]},
+    {"id":"b-capital","name":"B Capital","group":"growth","logo":true, "people": [
+      {"name":"Gabe Greenbaum","title":"General Partner","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/gabe-greenbaum-008167/"},
+      {"name":"Ted Hill","title":"General Partner and Chief Financial Officer","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/thill/"},
+      {"name":"Ben Sheridan","title":"Co-President","city":"Singapore","linkedin":"https://www.linkedin.com/in/ben-sheridan/"},
+      {"name":"Chris Lim","title":"Vice President, Investor Relations","city":"Singapore","linkedin":"https://www.linkedin.com/in/chris-lim-892a2b86/"},
+      {"name":"Ida Girma","title":"Principal","city":null,"linkedin":"https://www.linkedin.com/in/idagirma/"},
+      {"name":"David Gasan","title":"Managing Director","city":"Sydney","linkedin":"https://www.linkedin.com/in/davidgasan/"}
+    ]},
+    {"id":"summit","name":"Summit Partners","group":"growth","logo":true, "people": [
+      {"name":"Sophia Popova","title":"Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/sophiapopova/"},
+      {"name":"Andrew Collins","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/andrew-collins-263548a/"},
+      {"name":"Jono Pagden","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/jono-pagden-3357b639/"},
+      {"name":"John Carroll","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/john-carroll-9a3b101b5/"},
+      {"name":"Malik Rong","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/malik-rong-527923b9/"},
+      {"name":"Liam Shanahan","title":"Growth Equity Investor","city":"Boston","linkedin":"https://www.linkedin.com/in/liam-shanahan-7a3682135/"}
+    ]},
+    {"id":"addition","name":"Addition","group":"growth","logo":true, "people": [
+      {"name":"Lee Fixel","title":"Investor","city":"New York","linkedin":"https://www.linkedin.com/in/leefixel/"},
+      {"name":"Glenn Ormsby","title":"Chief Financial Officer","city":"New York","linkedin":"https://www.linkedin.com/in/glenn-ormsby-a3028814/"}
+    ]},
+    {"id":"lead-edge","name":"Lead Edge Capital","group":"growth","logo":true, "people": [
+      {"name":"Nimay Mehta","title":"Managing Partner","city":"New York","linkedin":"https://www.linkedin.com/in/nimaymehta/"},
+      {"name":"Brian Lobdell","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/brianlobdell/"},
+      {"name":"Avery Rosin","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/averyrosin/"},
+      {"name":"Daniel Lynn","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/daniellynn1/"},
+      {"name":"Susan Bihler","title":"Partner, COO","city":null,"linkedin":"https://www.linkedin.com/in/susan-bihler-1ba5126/"},
+      {"name":"Josh Zirman","title":"Vice President","city":"New York","linkedin":"https://www.linkedin.com/in/josh-zirman-75472bb2/"},
+      {"name":"Hannah Sheehy","title":"Growth Equity Investor","city":"New York","linkedin":"https://www.linkedin.com/in/hannahsheehy/"}
+    ]},
+    {"id":"durable","name":"Durable Capital Partners","group":"growth","logo":true, "people": [
+      {"name":"Henry Ellenbogen","title":"Managing Partner & Chief Investment Officer","city":"Chevy Chase","linkedin":"https://www.linkedin.com/in/henry-ellenbogen-b480a036/"},
+      {"name":"Anouk Dey","title":"Founding Partner","city":"Chevy Chase","linkedin":"https://www.linkedin.com/in/anoukdey/"},
+      {"name":"David Hauser","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/davidhauser/"},
+      {"name":"Barry Henderson","title":"Partner","city":"Chevy Chase","linkedin":"https://www.linkedin.com/in/barry-henderson-b6298628/"},
+      {"name":"John K. Hill","title":"Partner","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/john-k-hill-4b19014/"},
+      {"name":"Tess Tjarksen","title":"Investor Relations","city":"Bethesda","linkedin":"https://www.linkedin.com/in/tesstjarksen/"},
+      {"name":"Andrew Liu","title":"Investor","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/andrew-liu-9453bb110/"}
+    ]},
+    {"id":"g2-venture","name":"G2 Venture Partners","group":"growth", "people": [
+      {"name":"Brook Porter","title":"Partner and Co-Founder","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/brookporter/"},
+      {"name":"David Mount","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/dbmount/"},
+      {"name":"Zach Barasz","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/zach-barasz-19b0181a/"},
+      {"name":"Neel Mehta","title":"Partner","city":"Portola Valley","linkedin":"https://www.linkedin.com/in/mehtaneel/"},
+      {"name":"Anne Fazioli-Khiari","title":"Partner & Chief Operating Officer","city":"Portola Valley","linkedin":"https://www.linkedin.com/in/annefaziolikhiari/"},
+      {"name":"Ali Blake","title":"Director of Investor Relations and Platform","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/ali-blake/"}
+    ]},
+    {"id":"lexington","name":"Lexington Partners","group":"sec","logo":true, "people": [
+      {"name":"Pål Ristvedt","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/p%C3%A5l-ristvedt-b6540/"},
+      {"name":"Matt Hodan","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/matthodan/"},
+      {"name":"Simon Oak","title":"Partner, Secondary Investments","city":"New York","linkedin":"https://www.linkedin.com/in/simon-oak-61132047/"},
+      {"name":"John Yong Suk Lee","title":"Partner","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/john-yong-suk-lee/"},
+      {"name":"Mark Andrew","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/mark-andrew-66213710/"},
+      {"name":"Philip Smelt","title":"Managing Director, Private Equity Co-Investments","city":"London","linkedin":"https://www.linkedin.com/in/philip-smelt-646a448/"},
+      {"name":"Guillaume Caulier","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/guillaume-caulier-9810b44/"}
+    ]},
+    {"id":"ardian","name":"Ardian","group":"sec","logo":true, "people": [
+      {"name":"Mark Benedetti","title":"Co-CEO","city":null,"linkedin":"https://www.linkedin.com/in/mark-benedetti-ardian/"},
+      {"name":"Jan Philipp Schmitz","title":"Executive President","city":null,"linkedin":"https://www.linkedin.com/in/jan-philipp-schmitz/"},
+      {"name":"Wilfred Small","title":"Co-Head of US Secondaries & Primaries & Senior Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/wilfred-small/"},
+      {"name":"Yan Tiegen","title":"Managing Director, Secondaries & Primaries","city":"Paris","linkedin":"https://www.linkedin.com/in/yantiegen/"},
+      {"name":"Alexis Saada","title":"Head of Growth & Senior Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/alexis-saada-978b087/"},
+      {"name":"Robert Capron","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/robert-capron/"},
+      {"name":"Christophe Kuenzler","title":"Head of Investor Relations Switzerland","city":"Zurich","linkedin":"https://www.linkedin.com/in/christophe-kuenzler-cfa-599365/"}
+    ]},
+    {"id":"coller","name":"Coller Capital","group":"sec","logo":true, "people": [
+      {"name":"Jake Elmhirst","title":"Partner","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/jake-elmhirst-72195a51/"},
+      {"name":"Martins Marnauza","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/martinsmarnauza/"},
+      {"name":"Gerald Carton","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/geraldcarton/"},
+      {"name":"Megan Leeds","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/megan-leeds-13281532/"},
+      {"name":"Kai Lin","title":"Principal","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/linkai/"},
+      {"name":"Lauren Din Ward","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/laurendin/"},
+      {"name":"Philip Gaechter","title":"Director","city":"Chicago","linkedin":"https://www.linkedin.com/in/philip-gaechter-9677576/"},
+      {"name":"Zoey Zhou","title":"Vice President","city":"London","linkedin":"https://www.linkedin.com/in/zoey-zhou-38909693/"}
+    ]},
+    {"id":"harbourvest","name":"HarbourVest Partners","group":"sec","logo":true, "people": [
+      {"name":"Dominic Goh","title":"Managing Director, Secondaries","city":"Singapore","linkedin":"https://www.linkedin.com/in/dominicgoh/"},
+      {"name":"Till Burges","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/till-burges-855186/"},
+      {"name":"Christopher Tsai","title":"Vice President","city":"Boston","linkedin":"https://www.linkedin.com/in/christopher-tsai-cfa/"},
+      {"name":"Edward Alvim","title":"Vice President","city":null,"linkedin":"https://www.linkedin.com/in/edwardalvim/"},
+      {"name":"Sean Gillespie","title":"Principal, Private Credit Secondaries","city":null,"linkedin":"https://www.linkedin.com/in/sean-gillespie-739a625b/"},
+      {"name":"Chris Hunt","title":"Principal, Credit Secondaries","city":"Boston","linkedin":"https://www.linkedin.com/in/christopher-hunt-cfa/"}
+    ]},
+    {"id":"stepstone","name":"StepStone Group","group":"sec","logo":true, "people": [
+      {"name":"Brian Borton","title":"Partner, VC & Growth Equity","city":"San Diego","linkedin":"https://www.linkedin.com/in/brianborton/"},
+      {"name":"Anthony Giambrone","title":"Partner, VC & Growth Equity","city":null,"linkedin":"https://www.linkedin.com/in/anthony-giambrone-01567415/"},
+      {"name":"J.D. Hall","title":"Managing Director, VC & Growth Equity","city":"Philadelphia","linkedin":"https://www.linkedin.com/in/j-d-hall-58b58455/"},
+      {"name":"Federico Pavoncelli","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/federico-pavoncelli-819914111/"},
+      {"name":"Jason Ment","title":"Partner, President","city":"New York","linkedin":"https://www.linkedin.com/in/jason-ment-5068b213/"},
+      {"name":"Bob Long","title":"Chief Executive Officer","city":"Charlotte","linkedin":"https://www.linkedin.com/in/boblongstepstone/"},
+      {"name":"Dylan Quesada","title":"Managing Director, Capital Formation & Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/dylan-quesada-25b00085/"}
+    ]},
+    {"id":"hamilton-lane","name":"Hamilton Lane","group":"sec","logo":true, "people": [
+      {"name":"Matt Pellini","title":"Managing Director, Secondaries / Co-Head Venture & Growth Equity","city":null,"linkedin":"https://www.linkedin.com/in/matt-pellini-48976a4/"},
+      {"name":"Miguel Luina","title":"Managing Director, Co-Head of Global Venture & Growth Equity","city":"San Francisco","linkedin":"https://www.linkedin.com/in/miguel-luina/"},
+      {"name":"Ryan Smith","title":"Managing Director, Private Equity Secondaries","city":"Philadelphia","linkedin":"https://www.linkedin.com/in/ryan-smith-4852818/"},
+      {"name":"Dennis Scharf","title":"Managing Director, Private Equity Secondary Investments","city":"Philadelphia","linkedin":"https://www.linkedin.com/in/dennis-scharf-95410638/"},
+      {"name":"Raj Chall","title":"Secondaries Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/raj-chall-34795b20/"},
+      {"name":"Nathan Ritsko","title":"Managing Director, Venture Capital & Growth Equity","city":"Boston","linkedin":"https://www.linkedin.com/in/nathanritsko/"},
+      {"name":"Jessica Weiss","title":"Vice President, Venture Capital & Growth Equity","city":"London","linkedin":"https://www.linkedin.com/in/jessicajweiss/"}
+    ]},
+    {"id":"industry-ventures","name":"Industry Ventures","group":"sec","note":"Now owned by Goldman Sachs.","logo":true, "people": [
+      {"name":"Jonathan Roosevelt","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/jroosevelt/"},
+      {"name":"Geoffrey LeMieux","title":"Managing Director, Head of Investor Relations and Capital Formation","city":"Boston","linkedin":"https://www.linkedin.com/in/geoffrey-lemieux-1790885/"},
+      {"name":"Matthew LoRusso","title":"Principal, Capital Formation & Investor Relations","city":null,"linkedin":"https://www.linkedin.com/in/matthew-lorusso-caia-2440b988/"},
+      {"name":"Kira Ivan","title":"Strategic Partnerships","city":null,"linkedin":"https://www.linkedin.com/in/kiraivan/"}
+    ]},
+    {"id":"g-squared","name":"G Squared","group":"sec","logo":true, "people": [
+      {"name":"Larry Aschebrook","title":"Managing Partner","city":"Chicago","linkedin":"https://www.linkedin.com/in/larry-aschebrook-54724629/"},
+      {"name":"Tom Hoban","title":"Chief Operating Officer","city":"United States","linkedin":"https://www.linkedin.com/in/tom-hoban-3394226/"},
+      {"name":"Metodi Shopnikolov","title":"Director","city":"Zurich","linkedin":"https://www.linkedin.com/in/metodi-shopnikolov/"},
+      {"name":"Lianne Strother","title":"Venture + Growth","city":"Chicago","linkedin":"https://www.linkedin.com/in/lianne-strother/"},
+      {"name":"Nick Surdo","title":"Venture + Growth Investing","city":"Chicago","linkedin":"https://www.linkedin.com/in/nick-surdo/"},
+      {"name":"Gabriela Pierce","title":"Strategic Partnerships","city":"Chicago","linkedin":"https://www.linkedin.com/in/gabrielapierce/"},
+      {"name":"Ben Brown","title":"Investor","city":"Chicago","linkedin":"https://www.linkedin.com/in/benjamin-m-brown/"}
+    ]},
+    {"id":"mvp","name":"Manhattan Venture Partners","group":"sec","logo":true, "people": [
+      {"name":"Cody Capps","title":"Partner & Head of Private Shares Trading","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/cody-capps-49562068/"},
+      {"name":"Nicholas Gupta","title":"Partner, direct secondary transactions","city":"New York","linkedin":"https://www.linkedin.com/in/nicholasgupta/"},
+      {"name":"Bradley Fishman","title":"Managing Partner","city":"New York","linkedin":"https://www.linkedin.com/in/bradleyfishman/"},
+      {"name":"William L. Barkow","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/william-l-barkow-4543a822/"},
+      {"name":"SooMan Wolffs","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/soomanwolffs/"},
+      {"name":"Adam Ingram","title":"Chief Operating Officer","city":null,"linkedin":"https://www.linkedin.com/in/adam-ingram/"},
+      {"name":"David James","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/davidcharlesjames/"}
+    ]},
+    {"id":"adams-street","name":"Adams Street Partners","group":"sec","logo":true, "people": [
+      {"name":"Jeff Akers","title":"Partner & Head of Secondary Investments","city":null,"linkedin":"https://www.linkedin.com/in/jeff-akers-a55191/"},
+      {"name":"Joe Goldrick","title":"Partner, Secondary Investments","city":"Chicago","linkedin":"https://www.linkedin.com/in/joegoldrick/"},
+      {"name":"Ali Lauer Cliff","title":"Partner, Growth Investments","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ali-lauer-cliff-144baa1a/"},
+      {"name":"Troy Barnett","title":"Partner","city":"Chicago","linkedin":"https://www.linkedin.com/in/troy-barnett-68529a5/"},
+      {"name":"Fred Wang","title":"General Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/wangfred/"},
+      {"name":"Michael Taylor","title":"Partner and Co-Head of Co-Investments","city":"New York","linkedin":"https://www.linkedin.com/in/michael-taylor-418a9663/"},
+      {"name":"Gary Fencik","title":"Partner & Head of Business Development","city":"Chicago","linkedin":"https://www.linkedin.com/in/gary-fencik-67921aa/"},
+      {"name":"Justine Huang Burns","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/justinehuang/"}
+    ]},
+    {"id":"pantheon","name":"Pantheon","group":"sec","logo":true, "people": [
+      {"name":"Kyle Martino","title":"Vice President, PE Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/kyle-martino-188040134/"},
+      {"name":"Sophia Nessow","title":"Principal, Head of Investment Structuring, PE Secondaries","city":"London","linkedin":"https://www.linkedin.com/in/sophia-nessow-a81499b4/"},
+      {"name":"Kunal Sood","title":"Partner","city":"Singapore","linkedin":"https://www.linkedin.com/in/kunal-sood-9582494/"},
+      {"name":"Brad Mitchell","title":"Head of Capital Markets","city":"London","linkedin":"https://www.linkedin.com/in/brad-mitchell-a2003242/"},
+      {"name":"Cecile Ross","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/cecilearo/"},
+      {"name":"Akitoshi Yamada","title":"Partner","city":"Tokyo","linkedin":"https://www.linkedin.com/in/akitoshi-yamada-92157a74/"}
+    ]},
+    {"id":"137-ventures","name":"137 Ventures","group":"sec","logo":true, "people": [
+      {"name":"Justin Fishner-Wolfson","title":"Co-Founder & Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/justinfw/"},
+      {"name":"Christian Garrett","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/christiangarrett15/"},
+      {"name":"Nick Procaccini","title":"Investment Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/nick-procaccini-1b863411/"},
+      {"name":"James L. Pardee IV","title":"Investment Partner","city":"United States","linkedin":"https://www.linkedin.com/in/jameslpardee/"},
+      {"name":"Andrew Hansen","title":"Partner, CFO & COO","city":"San Francisco","linkedin":"https://www.linkedin.com/in/andrewhansen1/"},
+      {"name":"Dorothy Sumption","title":"Head of Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/dorothy-sumption-23a82028/"}
+    ]},
+    {"id":"newview","name":"NewView Capital","group":"sec","logo":true, "people": [
+      {"name":"Ravi Viswanathan","title":"Founder & Managing Partner","city":"Burlingame","linkedin":"https://www.linkedin.com/in/raviswanathan/"},
+      {"name":"Nick Bunick","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/nicholasbunick/"},
+      {"name":"Ankit Sud","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sudankit/"},
+      {"name":"Jamie Quinn","title":"Principal","city":"Burlingame","linkedin":"https://www.linkedin.com/in/jamie-quinn-94b44b55/"},
+      {"name":"Cormac Dunn","title":"Principal","city":"Burlingame","linkedin":"https://www.linkedin.com/in/cormac-dunn/"},
+      {"name":"Bessie Wu","title":"Chief Financial Officer","city":null,"linkedin":"https://www.linkedin.com/in/bessiew/"}
+    ]},
+    {"id":"founders-circle","name":"Founders Circle Capital","group":"sec","logo":true, "people": [
+      {"name":"Mike Jung","title":"Partner and Co-Founder","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mkjung1/"},
+      {"name":"Owen Van Arsdale","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/owenvanarsdale/"},
+      {"name":"Marilu Martin Livermore","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/marilulivermore/"},
+      {"name":"Frank Luo","title":"Investor","city":"San Francisco","linkedin":"https://www.linkedin.com/in/frankluo8/"},
+      {"name":"Anthony Matusich","title":"Chief Financial Officer","city":"United States","linkedin":"https://www.linkedin.com/in/anthonymatusich/"}
+    ]},
+    {"id":"akkadian","name":"Akkadian Ventures","group":"sec","note":"Also runs Powerlaw, a listed fund of private companies.","logo":true, "people": [
+      {"name":"Peter Smith","title":"Co-Founder and Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/peter-smith-1689541b/"},
+      {"name":"Mike Dinsdale","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mikedins/"},
+      {"name":"Angela Stanley","title":"Partner and Chief Operating Officer","city":"San Francisco","linkedin":"https://www.linkedin.com/in/angela-stanley-96109124/"},
+      {"name":"Dan Kennedy","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/danielkennedy4/"}
+    ]},
+    {"id":"w-capital","name":"W Capital Partners","group":"sec","note":"Now part of AXA IM Prime (BNP Paribas).","logo":true, "people": [
+      {"name":"David Wachter","title":"Chief Executive Officer","city":"New York","linkedin":"https://www.linkedin.com/in/david-wachter-4b838/"},
+      {"name":"Katie Stitch","title":"Partner and Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/katie-stitch-b535b8a0/"},
+      {"name":"Todd Miller","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/todd-miller-b2590913/"},
+      {"name":"Robert Migliorino","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/robert-migliorino-16b20811/"},
+      {"name":"Stephen Wertheimer","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/stephen-wertheimer-8238aa20/"}
+    ]},
+    {"id":"dawson","name":"Dawson Partners","group":"sec","logo":true, "people": [
+      {"name":"Nadeem Kheraj","title":"Co-Head of Secondaries Solutions","city":"Toronto","linkedin":"https://www.linkedin.com/in/nadeem-kheraj-2533ba28/"},
+      {"name":"Jamie Tucker","title":"Co-Head of Secondaries Solutions","city":"Toronto","linkedin":"https://www.linkedin.com/in/jamie-tucker-a3276119/"},
+      {"name":"Joshua Booth","title":"Partner","city":"Toronto","linkedin":"https://www.linkedin.com/in/joshua-booth-86a96863/"},
+      {"name":"Alex Hong","title":"Principal","city":"Toronto","linkedin":"https://www.linkedin.com/in/hongalex/"},
+      {"name":"Matthew Wong","title":"Principal, GP Solutions","city":"London","linkedin":"https://www.linkedin.com/in/matthew-wong-2531b4a7/"},
+      {"name":"Rachel Guan","title":"Senior Principal & Head of Asia Institutional","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/rachel-guan-cfa-4a108015/"}
+    ]},
+    {"id":"pinegrove","name":"Pinegrove Venture Partners","group":"sec","logo":true, "people": [
+      {"name":"Prateek Bhide","title":"General Partner & Co-Chief Investment Officer","city":"New York","linkedin":"https://www.linkedin.com/in/prateek-bhide-46593841/"},
+      {"name":"Gaurav Mathur","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/gauravmathur11/"},
+      {"name":"Thorben Hett","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/thorben-hett-484703/"},
+      {"name":"Dave Mullen","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/dave-mullen-3b34a355/"},
+      {"name":"Dan Allen","title":"Managing Director","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/dan-allen/"},
+      {"name":"Tyler Dietrich","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/aldentylerdietrich/"}
+    ]},
+    {"id":"icg","name":"ICG","group":"sec","logo":true, "people": [
+      {"name":"Ryan Levitt","title":"Co-Head, LP Secondaries & Portfolio Manager, Core Private Equity","city":"New York","linkedin":"https://www.linkedin.com/in/ryan-levitt/"},
+      {"name":"Vivien Blossier","title":"Head of European LP Secondaries","city":"London","linkedin":"https://www.linkedin.com/in/vivien-blossier-197b7725/"},
+      {"name":"Nicholas Hayes","title":"Vice President, LP Secondaries","city":"London","linkedin":"https://www.linkedin.com/in/nicholas-hayes-37184460/"},
+      {"name":"Franz Burda","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/franz-burda-7b48b1a3/"},
+      {"name":"Alan Isenberg","title":"Senior Managing Director, Global Head of the Client Solutions Group","city":"New York","linkedin":"https://www.linkedin.com/in/alan-isenberg-cfa-b330687/"}
+    ]},
+    {"id":"lgt","name":"LGT Capital Partners","group":"sec","logo":true, "people": [
+      {"name":"Nate Leung","title":"Managing Director, venture & growth","city":null,"linkedin":"https://www.linkedin.com/in/nleung/"},
+      {"name":"Martha Heitmann","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/martha-heitmann-b0b8943/"},
+      {"name":"Sandro Basso","title":"Principal Private Equity Secondaries","city":"Zurich","linkedin":"https://www.linkedin.com/in/sandro-basso-1671878/"},
+      {"name":"Giovanni Fracchia","title":"Principal, Private Equity Secondary","city":"New York","linkedin":"https://www.linkedin.com/in/giovanni-fracchia-9b687b2a/"},
+      {"name":"Thomas Griffin","title":"Associate Director, venture capital","city":"Zurich","linkedin":"https://www.linkedin.com/in/thomas-griffin-46332590/"},
+      {"name":"Felix Janssen","title":"Partner","city":"Pfäffikon SZ","linkedin":"https://www.linkedin.com/in/felix-janssen-37b25810/"},
+      {"name":"Nathan Pensabene","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/nathan-pensabene-889b637/"}
+    ]},
+    {"id":"portfolio-advisors","name":"Portfolio Advisors (FS Investments)","group":"sec","logo":true, "people": [
+      {"name":"Justin Lux","title":"Managing Director, Co-Head of LP Secondaries","city":"Darien","linkedin":"https://www.linkedin.com/in/justin-lux-136a611a/"},
+      {"name":"Jorge Rossello","title":"Managing Director, Private Equity Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/jorge-rossello-65689b37/"},
+      {"name":"Cameron Dewey","title":"Vice President, Private Equity Secondaries","city":"Darien","linkedin":"https://www.linkedin.com/in/cameron-dewey/"},
+      {"name":"Geoffrey Kelleman","title":"Managing Director & Co-Head of Primaries","city":"Darien","linkedin":"https://www.linkedin.com/in/geoffrey-kelleman-2998bb25/"},
+      {"name":"Dirk Lienemann","title":"Managing Director","city":"Zurich","linkedin":"https://www.linkedin.com/in/dirk-lienemann-cfa/"},
+      {"name":"Greg Garrett","title":"Managing Director & Co-Head of Primaries","city":"Darien","linkedin":"https://www.linkedin.com/in/greg-garrett-4987271a/"}
+    ]},
+    {"id":"northleaf","name":"Northleaf Capital Partners","group":"sec", "people": [
+      {"name":"Shane Feeney","title":"Managing Director, Global Head of Secondaries","city":"Toronto","linkedin":"https://www.linkedin.com/in/shane-feeney-920640224/"},
+      {"name":"Thomas Petty","title":"Managing Director, Private Equity","city":"New York","linkedin":"https://www.linkedin.com/in/thpetty/"},
+      {"name":"Nick Doktor","title":"Vice President, Private Equity","city":"New York","linkedin":"https://www.linkedin.com/in/nick-doktor-177a6562/"},
+      {"name":"Kristin Shearer","title":"Managing Director","city":"Toronto","linkedin":"https://www.linkedin.com/in/kristin-shearer-2548769/"},
+      {"name":"Jenn Tran","title":"Vice President, Private Equity Investor Relations","city":"Toronto","linkedin":"https://www.linkedin.com/in/jenn-tran-666b2a110/"},
+      {"name":"Chris O'Connor","title":"Managing Director, Business Development","city":"Sydney","linkedin":"https://www.linkedin.com/in/chrisoco/"}
+    ]},
+    {"id":"banner-ridge","name":"Banner Ridge Partners","group":"sec","logo":true, "people": [
+      {"name":"C.J. Driessen","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/c-j-driessen-62966346/"},
+      {"name":"Eric Vanderhye","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/eric-vanderhye-cfa-b6859a5/"},
+      {"name":"Matthew Brewer","title":"Head of Capital Formation","city":"New York","linkedin":"https://www.linkedin.com/in/matthew-brewer-73788911/"},
+      {"name":"Andrew Wu","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/andrew-wu-cfa-3ba32884/"},
+      {"name":"Tony Caccomo","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/tony-caccomo-cfa-78622a92/"},
+      {"name":"Daniel Kim","title":"Vice President","city":"New York","linkedin":"https://www.linkedin.com/in/danieldongminkim/"}
+    ]},
+    {"id":"blackstone","name":"Blackstone","group":"buyout","logo":true, "people": [
+      {"name":"Verdun Perry","title":"Global Head of Blackstone Strategic Partners","city":"New York","linkedin":"https://www.linkedin.com/in/verdun-perry/"},
+      {"name":"Vincent Letteri","title":"Senior Managing Director, Blackstone Growth (BXG)","city":"San Francisco","linkedin":"https://www.linkedin.com/in/vincent-letteri/"},
+      {"name":"Zachary Beck","title":"Managing Director, Blackstone Strategic Partners","city":"New York","linkedin":"https://www.linkedin.com/in/zachary-beck-4a955639/"},
+      {"name":"Mathilde Gault","title":"Managing Director, Blackstone Growth","city":"London","linkedin":"https://www.linkedin.com/in/mathilde-gault-31300a77/"},
+      {"name":"Michael Staub","title":"Senior Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/michael-staub-686ba610/"},
+      {"name":"Sara Slater","title":"Managing Director and Chief Administrative Officer (CAO), Strategic Partners","city":"New York","linkedin":"https://www.linkedin.com/in/sara-slater-404606211/"}
+    ]},
+    {"id":"kkr","name":"KKR","group":"buyout","logo":true, "people": [
+      {"name":"Dave Welsh","title":"Partner and Head of Technology Growth Equity","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/dave-welsh-903b0a8/"},
+      {"name":"Stephen Shanley","title":"Partner, Head of Tech Growth Equity, Europe","city":"London","linkedin":"https://www.linkedin.com/in/sshanley/"},
+      {"name":"Lauren Hahn","title":"Managing Director, Head of Global Private Equity Product Strategy","city":"New York","linkedin":"https://www.linkedin.com/in/lauren-hahn-6ab31a78/"},
+      {"name":"Elliot Bell","title":"Director, Tech Growth Investor","city":"London","linkedin":"https://www.linkedin.com/in/elliot-bell-10592395/"},
+      {"name":"Susan Grant","title":"Director, Technology Growth Investing","city":"United States","linkedin":"https://www.linkedin.com/in/susan-grant-7950b115/"},
+      {"name":"Ryan Kim","title":"Tech Growth Equity","city":"New York","linkedin":"https://www.linkedin.com/in/ryankim119/"}
+    ]},
+    {"id":"apollo","name":"Apollo","group":"buyout","logo":true, "people": [
+      {"name":"Konnin Tam","title":"Partner, Co-Head of S3 Sponsor & Secondary Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/konnin-tam-b66825131/"},
+      {"name":"Steve Lessar","title":"Partner, S3 Sponsor & Secondary Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/steve-lessar-ba76543/"},
+      {"name":"Eric Hanno","title":"Partner, Co-head of Apollo Aligned Alternatives (\"AAA\")","city":null,"linkedin":"https://www.linkedin.com/in/eric-hanno-cfa-2436738/"},
+      {"name":"Kevin Spark","title":"Principal, S3 Sponsor & Secondary Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/kevin-b-spark/"},
+      {"name":"Chris Jahrmarkt","title":"Managing Director, Apollo Capital Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/chris-jahrmarkt-93b66b4/"}
+    ]},
+    {"id":"carlyle","name":"Carlyle","group":"buyout","logo":true, "people": [
+      {"name":"Chris Perriello","title":"Partner, Global Head of Secondaries","city":null,"linkedin":"https://www.linkedin.com/in/chris-perriello-4481232b/"},
+      {"name":"Michael Hacker","title":"Partner, AlpInvest Secondaries & Portfolio Finance","city":"New York","linkedin":"https://www.linkedin.com/in/michaelhacker/"},
+      {"name":"Eric Anton","title":"Partner, Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/eric-anton-9542a118/"},
+      {"name":"Ruulke Bagijn","title":"Global Head of Carlyle AlpInvest","city":"New York","linkedin":"https://www.linkedin.com/in/ruulke-bagijn/"},
+      {"name":"Pieter Egberts","title":"Vice President, Secondaries","city":"London","linkedin":"https://www.linkedin.com/in/pieter-egberts-414b3b9a/"}
+    ]},
+    {"id":"ares","name":"Ares Management","group":"buyout","logo":true, "people": [
+      {"name":"Nate Walton","title":"Partner, Head of Private Equity Secondaries","city":"United States","linkedin":"https://www.linkedin.com/in/nate-walton/"},
+      {"name":"David Herbers","title":"Partner, PE Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/david-herbers-2108195/"},
+      {"name":"Sebastien Burdel","title":"Partner, Ares Secondaries","city":"London","linkedin":"https://www.linkedin.com/in/sebastien-burdel-8678b52/"},
+      {"name":"Tina St. Pierre","title":"Partner and Chief Operating Officer, Secondaries","city":"United States","linkedin":"https://www.linkedin.com/in/tina-st-pierre-44025291/"},
+      {"name":"Dave Schwartz","title":"Partner & Head of Credit Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/dave-schwartz-ares/"}
+    ]},
+    {"id":"tpg","name":"TPG","group":"buyout","logo":true, "people": [
+      {"name":"Matt Jones","title":"Co-Managing Partner","city":"London","linkedin":"https://www.linkedin.com/in/matt-jones-6366b114/"},
+      {"name":"Roy Kim","title":"Partner","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/roy-kim-505a511a/"},
+      {"name":"Julie Hong","title":"Partner, Global Co-Head of Client and Capital Formation","city":"New York","linkedin":"https://www.linkedin.com/in/julie-hong-35a9b833/"},
+      {"name":"Zhengjie Chen","title":"Partner, Head of Asia, Client and Capital Formation","city":"Hong Kong","linkedin":"https://www.linkedin.com/in/jjzhengjiechen/"},
+      {"name":"Ankur Thadani","title":"Partner","city":"India","linkedin":"https://www.linkedin.com/in/ankurthadani/"}
+    ]},
+    {"id":"partners-group","name":"Partners Group","group":"buyout","logo":true, "people": [
+      {"name":"Adam Howarth","title":"Partner","city":"Denver","linkedin":"https://www.linkedin.com/in/adam-howarth-8262604/"},
+      {"name":"Nicolas Petitjean","title":"Co-Head Private Equity Partnership Investments","city":"Zug","linkedin":"https://www.linkedin.com/in/nicolas-petitjean-41354aa/"},
+      {"name":"Francis Xi","title":"Senior Vice President","city":"Singapore","linkedin":"https://www.linkedin.com/in/francis-xi-5889bb31/"},
+      {"name":"Martin Liew","title":"Managing Director, Head Private Equity Integrated Investments Asia","city":"Singapore","linkedin":"https://www.linkedin.com/in/martin-liew-a289883/"},
+      {"name":"Charles Rees","title":"Senior Vice President, Private Equity Direct Investments","city":"Zug","linkedin":"https://www.linkedin.com/in/charles-rees-12258423/"},
+      {"name":"Todd Miller","title":"Partner & Global Head of Total Return Strategy, Private Equity","city":"Denver","linkedin":"https://www.linkedin.com/in/todd-miller-6507ab4/"}
+    ]},
+    {"id":"neuberger","name":"Neuberger Berman","group":"buyout","logo":true, "people": [
+      {"name":"Anthony Tutrone","title":"Global Head of Neuberger Private Markets","city":null,"linkedin":"https://www.linkedin.com/in/anthony-tutrone-3a410734/"},
+      {"name":"David Morse","title":"Managing Director, Global Co-Head of Equity Co-Investment","city":"New York","linkedin":"https://www.linkedin.com/in/david-morse-11a9812a/"},
+      {"name":"Frank LaTorraca","title":"Managing Director, Head of Private Placements","city":null,"linkedin":"https://www.linkedin.com/in/frank-latorraca-443aa710/"},
+      {"name":"Victor Ko","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/victor-ko-2a856224/"},
+      {"name":"Brandon Glick","title":"Vice President, Private Equity","city":"New York","linkedin":"https://www.linkedin.com/in/brandonglick/"},
+      {"name":"Yoshiyuki Yagisawa","title":"Managing Director / Head of Private Markets Japan Coverage","city":"New York","linkedin":"https://www.linkedin.com/in/yoshiyuki-yagisawa-4038a9a8/"}
+    ]},
+    {"id":"thoma-bravo","name":"Thoma Bravo","group":"buyout","logo":true, "people": [
+      {"name":"Ross Devor","title":"Partner, Thoma Bravo Growth","city":"Miami","linkedin":"https://www.linkedin.com/in/ross-devor-2a9907b/"},
+      {"name":"Scott Crabill","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/scott-crabill-19a17499/"},
+      {"name":"A.J. Rohde","title":"Senior Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ajrohde/"},
+      {"name":"Erwin Mock","title":"Managing Director, Head of Capital Markets","city":"San Francisco","linkedin":"https://www.linkedin.com/in/erwinmock/"},
+      {"name":"Elizabeth Yates","title":"Managing Director, Investor Relations","city":"San Francisco","linkedin":"https://www.linkedin.com/in/elizabeth-yates-73995b4/"},
+      {"name":"Peter Feldstein","title":"Vice President, Capital Markets","city":"London","linkedin":"https://www.linkedin.com/in/peter-feldstein-12a334bb/"}
+    ]},
+    {"id":"vista","name":"Vista Equity Partners","group":"buyout","logo":true, "people": [
+      {"name":"Monti Saroya","title":"Senior Managing Director and Co-Head of Flagship Fund","city":"United States","linkedin":"https://www.linkedin.com/in/monti-saroya/"},
+      {"name":"Ben Benson","title":"Managing Director","city":"Austin","linkedin":"https://www.linkedin.com/in/bentbenson/"},
+      {"name":"Mike McMullan","title":"Vice President, growth investor","city":"United States","linkedin":"https://www.linkedin.com/in/mmcmullan123/"},
+      {"name":"Kevin Sofield","title":"Managing Director & Head of Capital Markets","city":"Austin","linkedin":"https://www.linkedin.com/in/kevin-sofield-05b8977/"},
+      {"name":"Daniel Heffernan","title":"Managing Director, Global Head of Institutional Capital Formation","city":"New York","linkedin":"https://www.linkedin.com/in/daniel-heffernan-b11201149/"},
+      {"name":"Dan Parant","title":"Senior Managing Director, Global Head of Private Wealth Solutions and Co-President of VistaOne","city":"New York","linkedin":"https://www.linkedin.com/in/dan-parant-79407320/"},
+      {"name":"Chris J. Livingston","title":"Managing Director, Endeavor Fund","city":"San Francisco","linkedin":"https://www.linkedin.com/in/christopherjlivingston/"}
+    ]},
+    {"id":"silver-lake","name":"Silver Lake","group":"buyout","logo":true, "people": [
+      {"name":"Lee Wittlinger","title":"Managing Director","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/lee-wittlinger-86321726/"},
+      {"name":"Christian Lucas","title":"Managing Partner","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/christian-lucas-ab1625b/"},
+      {"name":"Dan Hoevel","title":"Managing Director, Head of Fundraising & Investor Relations","city":"New York","linkedin":"https://www.linkedin.com/in/dan-hoevel-9a867813/"},
+      {"name":"Stuart Sim","title":"Global Head of AI and Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/stuartsim/"},
+      {"name":"Harrison Wardle","title":"Vice President","city":"New York","linkedin":"https://www.linkedin.com/in/harrisonwardle/"}
+    ]},
+    {"id":"warburg","name":"Warburg Pincus","group":"buyout","logo":true, "people": [
+      {"name":"Brian Chang","title":"Managing Director and Partner","city":"New York","linkedin":"https://www.linkedin.com/in/bchang111/"},
+      {"name":"Lauren Zletz","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/lauren-zletz-34390768/"},
+      {"name":"Andrew Sibbald","title":"Managing Director and Head of Europe","city":"London","linkedin":"https://www.linkedin.com/in/andrew-sibbald-a45832149/"},
+      {"name":"Katherine Bessey","title":"Vice President, Co-Investments","city":"New York","linkedin":"https://www.linkedin.com/in/katherinebessey/"},
+      {"name":"Jeffrey Goldfaden","title":"Managing Director, Head of Industrials and Member of Executive Management Group","city":"New York","linkedin":"https://www.linkedin.com/in/jeffrey-goldfaden-4979b865/"}
+    ]},
+    {"id":"bain-capital","name":"Bain Capital","group":"buyout","logo":true, "people": [
+      {"name":"Max de Groen","title":"Partner, Co-Head of Technology, North America Private Equity","city":"Boston","linkedin":"https://www.linkedin.com/in/max-de-groen/"},
+      {"name":"Saanya Ojha","title":"Partner, Bain Capital Ventures, growth-stage investments","city":"San Francisco","linkedin":"https://www.linkedin.com/in/saanyaojha/"},
+      {"name":"David Humphrey","title":"Partner & Co-Head North America Private Equity","city":"Boston","linkedin":"https://www.linkedin.com/in/david-humphrey-963a0312/"},
+      {"name":"Alex Goins","title":"Managing Director & Head of Strategic Capital","city":"Tokyo","linkedin":"https://www.linkedin.com/in/alexgoins/"},
+      {"name":"Rama Naageswaran","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/rama-naageswaran-2a43105/"},
+      {"name":"Anupam Behura","title":"Partner","city":"Singapore","linkedin":"https://www.linkedin.com/in/anupam-behura/"}
+    ]},
+    {"id":"advent","name":"Advent International","group":"buyout","logo":true, "people": [
+      {"name":"Bryan Taylor","title":"Managing Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/bryan-taylor-a047b2172/"},
+      {"name":"Alan Gardner","title":"Head of Public Capital Strategies and Partner","city":null,"linkedin":"https://www.linkedin.com/in/alan-gardner-a77a8325/"},
+      {"name":"Ken Prince","title":"Head of Capital Markets","city":"New York","linkedin":"https://www.linkedin.com/in/kenprince/"},
+      {"name":"Hadrien de Bardies","title":"Managing Director","city":"Paris","linkedin":"https://www.linkedin.com/in/hadrien-de-bardies-44061323/"},
+      {"name":"Annie Zhuo","title":"Vice President Capital Market","city":"London","linkedin":"https://www.linkedin.com/in/annie-zhuo-1ba44268/"},
+      {"name":"Gagan Joshi","title":"Director Private Equity","city":"Mumbai","linkedin":"https://www.linkedin.com/in/gagan-joshi-98276610/"}
+    ]},
+    {"id":"cvc","name":"CVC Capital Partners","group":"buyout","logo":true, "people": [
+      {"name":"Soren Vestergaard-Poulsen","title":"Chief Investment Officer","city":"London","linkedin":"https://www.linkedin.com/in/soren-vestergaard-poulsen-18819821/"},
+      {"name":"John Clark","title":"Managing Partner","city":"New York","linkedin":"https://www.linkedin.com/in/john-clark-a619569a/"},
+      {"name":"Lisa Abruzzese","title":"Investment Director, technology buyout & growth","city":"London","linkedin":"https://www.linkedin.com/in/lisa-abruzzese-f-a0536350/"},
+      {"name":"Jay Bryant","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/jay-bryant-5a84938/"},
+      {"name":"Siddharth T. Patel","title":"Managing Partner","city":"Singapore","linkedin":"https://www.linkedin.com/in/spatelcvc/"},
+      {"name":"Daniel Williamson","title":"Managing Director","city":"Milan","linkedin":"https://www.linkedin.com/in/danielwilliamson1/"}
+    ]},
+    {"id":"eqt","name":"EQT","group":"buyout","logo":true, "people": [
+      {"name":"Carolina Brochado","title":"Head of EQT Ventures","city":"United States","linkedin":"https://www.linkedin.com/in/carolina-brochado-3b4b2814/"},
+      {"name":"Dominik Stein","title":"Partner","city":"Munich","linkedin":"https://www.linkedin.com/in/dominik-stein-b03122/"},
+      {"name":"Patrick McBride","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/patrick-mcbride-1bb70233/"},
+      {"name":"Teia Merring","title":"Partner, Global Head of Strategic Partnership Solutions","city":"London","linkedin":"https://www.linkedin.com/in/teiamerring/"},
+      {"name":"Janice Leow","title":"Partner, Head of Southeast Asia, Co-Head of Services & Tech Services, Member of the PPR Committee","city":"Singapore","linkedin":"https://www.linkedin.com/in/janice-leow-6a69861b/"},
+      {"name":"Chris Popp","title":"Private Equity Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/christopherjpopp/"}
+    ]},
+    {"id":"hf","name":"Hellman & Friedman","group":"buyout","logo":true, "people": [
+      {"name":"Blake Kleinman","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/blake-kleinman-48989951/"},
+      {"name":"Jeffrey Goldstein","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/goldstein-jeffrey-9355ab7/"},
+      {"name":"Lauren Cummings","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/lauren-cummings-96a5b29/"},
+      {"name":"Sri Srinivasan","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/srisrinivasan1/"},
+      {"name":"Adrien Motte","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/adrienmotte/"},
+      {"name":"Adam Laursen","title":"Managing Director, Investor Relations","city":"San Francisco","linkedin":"https://www.linkedin.com/in/adam-laursen-157b0855/"},
+      {"name":"William Packwood","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/william-packwood-12830122/"}
+    ]},
+    {"id":"permira","name":"Permira","group":"buyout","logo":true, "people": [
+      {"name":"Brian Ruder","title":"Co-Managing Partner and Co-CEO","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/brian-ruder-86710b22/"},
+      {"name":"Dipan Patel","title":"Co-Managing Partner & Co-CEO","city":"London","linkedin":"https://www.linkedin.com/in/dipan-patel-b2003929/"},
+      {"name":"Dominik Pozny","title":"Managing Director, technology growth","city":"Frankfurt","linkedin":"https://www.linkedin.com/in/dominik-pozny-3053466/"},
+      {"name":"Andres Rebuelta Melgarejo","title":"Managing Director, private equity & growth","city":"Madrid","linkedin":"https://www.linkedin.com/in/andres-rebuelta-melgarejo-6a8bb445/"},
+      {"name":"Mike Hoffmann","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/mike-hoffmann-5566479/"},
+      {"name":"Alberto Riva","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/alberto-riva-5b8055a/"},
+      {"name":"Sebastien Floch","title":"Managing Director, Head of France","city":"Paris","linkedin":"https://www.linkedin.com/in/sebastien-floch-6b8863/"}
+    ]},
+    {"id":"francisco","name":"Francisco Partners","group":"buyout","logo":true, "people": [
+      {"name":"Jason Brein","title":"Co-President","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jasonbrein/"},
+      {"name":"Brian Decker","title":"Partner and Co-Chief Investment Officer","city":"San Francisco","linkedin":"https://www.linkedin.com/in/brianjdecker/"},
+      {"name":"Karl Shum","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/karl-shum-576b9410a/"},
+      {"name":"Charlie Oberrender","title":"Vice President, Capital Markets","city":"New York","linkedin":"https://www.linkedin.com/in/charlie-oberrender-10b910101/"}
+    ]},
+    {"id":"leonard-green","name":"Leonard Green & Partners","group":"buyout","logo":true, "people": [
+      {"name":"Garrett Hall","title":"Partner and Co-Head of Sage Fund","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/garrett-hall-9b81493/"},
+      {"name":"Suhair Pasta","title":"Partner","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/suhair-pasta/"},
+      {"name":"Nadhii Zubeyri","title":"Partner","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/nadhii-zubeyri-31678a347/"},
+      {"name":"Adam Levyn","title":"Partner","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/adam-levyn-6728684/"},
+      {"name":"Mike Greenman","title":"Partner","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/mike-greenman-4b3a264/"},
+      {"name":"Taida Smailhodzic","title":"Head of Capital Markets","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/taida-smailhodzic-38100b213/"}
+    ]},
+    {"id":"top-tier","name":"Top Tier Capital Partners","group":"fof","logo":true, "people": [
+      {"name":"David York","title":"Chairman and Founder","city":null,"linkedin":"https://www.linkedin.com/in/david-york-2407295/"},
+      {"name":"Sean Engel","title":"General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/seanengel/"},
+      {"name":"Eric Fitzgerald","title":"General Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/ericfitzgerald/"},
+      {"name":"Will Brokaw","title":"Vice President, direct investments & secondaries","city":"San Francisco","linkedin":"https://www.linkedin.com/in/will-brokaw-cfa-b5b026b4/"},
+      {"name":"Katie Duval","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/katiekellyduval/"},
+      {"name":"Promit Bhattacharya","title":"Partner, COO & CFO","city":"San Francisco","linkedin":"https://www.linkedin.com/in/promit/"},
+      {"name":"Kirk Oliver","title":"Vice President, Fundraising","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kirk-oliver5/"}
+    ]},
+    {"id":"cendana","name":"Cendana Capital","group":"fof","logo":true, "people": [
+      {"name":"Michael Kim","title":"Founder","city":"San Francisco","linkedin":"https://www.linkedin.com/in/michael-kim-cendana-capital/"},
+      {"name":"Kelli Fontaine","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kellitrent/"},
+      {"name":"Thomas Ikeda","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/thomas-ikeda-429392b9/"}
+    ]},
+    {"id":"sapphire-partners","name":"Sapphire Partners","group":"fof","logo":true, "people": [
+      {"name":"Ralph DeBernardo","title":"Partner, Head of Capital Formation & IR","city":"Austin","linkedin":"https://www.linkedin.com/in/ralph-debernardo/"},
+      {"name":"Casber Wang","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/casberwang/"},
+      {"name":"Steve Abbott","title":"Partner","city":"Menlo Park","linkedin":"https://www.linkedin.com/in/steve-abbott-676b/"},
+      {"name":"Andreas Weiskam","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/andreasweiskam/"}
+    ]},
+    {"id":"horsley-bridge","name":"Horsley Bridge","group":"fof", "people": [
+      {"name":"Josh Freeman","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/josh-freeman-a36a88b/"},
+      {"name":"Kathryn Mayne","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/kathrynmayne/"},
+      {"name":"Ryan Doyle","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ryan-doyle-aa298521/"},
+      {"name":"Kate Murphy","title":"Managing Director/COO","city":null,"linkedin":"https://www.linkedin.com/in/kate-murphy-54929b6a/"},
+      {"name":"Andrew Forrester","title":"Director, Investor Relations","city":"San Francisco","linkedin":"https://www.linkedin.com/in/abforrester/"}
+    ]},
+    {"id":"accolade","name":"Accolade Partners","group":"fof","logo":true, "people": [
+      {"name":"Joelle Kayden","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/joelle-kayden-938a708/"},
+      {"name":"Aram Verdiyan","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/aram-verdiyan-8099186/"},
+      {"name":"Meera Patel","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/meera-patel-cfa-408a6a26/"},
+      {"name":"Andrew Salembier","title":"Partner / COO","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/andrew-salembier-146b991/"},
+      {"name":"William Alvord","title":"Vice President","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/william-alvord-a48107190/"},
+      {"name":"Andrew Brennan","title":"Vice President","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/andrew-brennan-/"}
+    ]},
+    {"id":"truebridge","name":"TrueBridge Capital","group":"fof","logo":true, "people": [
+      {"name":"Mel Williams","title":"Co-Founding General Partner","city":null,"linkedin":"https://www.linkedin.com/in/mel-williams-00584a5/"},
+      {"name":"Andrew Winslow","title":"Partner","city":"Chapel Hill","linkedin":"https://www.linkedin.com/in/andrew-winslow-94a3431a/"},
+      {"name":"Yael Tzur","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/yael-tzur-5117793/"},
+      {"name":"Krish Parikh","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/krishparikh/"},
+      {"name":"R. Joseph Gebert","title":"Investor, VC & VC secondaries","city":"Chapel Hill","linkedin":"https://www.linkedin.com/in/r-joseph-gebert-4205a847/"},
+      {"name":"Robert Templeton","title":"Vice President","city":"Chapel Hill","linkedin":"https://www.linkedin.com/in/robert-templeton-1ba40059/"},
+      {"name":"Kanishk Malhotra","title":"Vice President","city":"Chapel Hill","linkedin":"https://www.linkedin.com/in/kanishk-malhotra-1932a595/"}
+    ]},
+    {"id":"vintage","name":"Vintage Investment Partners","group":"fof","logo":true, "people": [
+      {"name":"Abe Finkelstein","title":"Co-Managing Partner","city":"United States","linkedin":"https://www.linkedin.com/in/abe-finkelstein/"},
+      {"name":"Asaf Horesh","title":"Managing Partner","city":"Israel","linkedin":"https://www.linkedin.com/in/asaf-horesh-4221a14/"},
+      {"name":"Amit Frenkel","title":"General Partner","city":null,"linkedin":"https://www.linkedin.com/in/amit-frenkel-bba26b2a/"},
+      {"name":"Leyla Holterud","title":"Partner","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/leyla-holterud-6636b217/"},
+      {"name":"Brachie Sprung","title":"Chief Investor Relations Officer","city":"Tel Aviv","linkedin":"https://www.linkedin.com/in/brachiesprung/"},
+      {"name":"David Chiodo","title":"Investor","city":"New York","linkedin":"https://www.linkedin.com/in/david-chiodo1/"}
+    ]},
+    {"id":"commonfund","name":"Commonfund Capital","group":"fof","logo":true, "people": [
+      {"name":"Mark Radville","title":"Managing Director","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/markradville/"},
+      {"name":"Julia Mord","title":"Chief Investment Officer, Commonfund OCIO","city":"Wilton","linkedin":"https://www.linkedin.com/in/julia-mord-4463964/"},
+      {"name":"Anthony Peretore","title":"Managing Director","city":"Wilton","linkedin":"https://www.linkedin.com/in/anthonyperetore/"},
+      {"name":"Tim Hickey","title":"Managing Director","city":"Wilton","linkedin":"https://www.linkedin.com/in/tim-hickey-034169153/"}
+    ]},
+    {"id":"abbott","name":"Abbott Capital","group":"fof","logo":true, "people": [
+      {"name":"Wolf Witt","title":"Managing Director, PE Secondaries","city":"New York","linkedin":"https://www.linkedin.com/in/wolf-witt-5399687/"},
+      {"name":"Leonard Pangburn","title":"Managing Director, President","city":"New York","linkedin":"https://www.linkedin.com/in/leonard-pangburn-61030511b/"},
+      {"name":"Young Lee","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/young-lee-44727/"},
+      {"name":"Jonathan Tubiana","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/jonathan-tubiana-10a07812/"},
+      {"name":"Meredith Rerisi","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/meredith-rerisi-0142652/"},
+      {"name":"Moritz Johannes Turck","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/moritz-johannes-turck-1b105643/"},
+      {"name":"Tim Maloney","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/tim-maloney-32b8983b/"}
+    ]},
+    {"id":"mesirow","name":"Mesirow","group":"fof","logo":true, "people": [
+      {"name":"Ryan Fedronich","title":"Senior Managing Director, Private Equity","city":"Chicago","linkedin":"https://www.linkedin.com/in/ryan-fedronich-320542192/"},
+      {"name":"Kristina Pierce","title":"Senior Managing Director, Private Equity","city":"Chicago","linkedin":"https://www.linkedin.com/in/kristina-pierce-cfa-88359b6/"},
+      {"name":"Billy Taki","title":"Senior Vice President, Private Equity","city":"Chicago","linkedin":"https://www.linkedin.com/in/williamtaki/"},
+      {"name":"Matthew Scherer","title":"Vice President Private Equity","city":"Chicago","linkedin":"https://www.linkedin.com/in/matthew-scherer-7435a7117/"}
+    ]},
+    {"id":"bessemer-trust","name":"Bessemer Trust","group":"fof","logo":true, "people": [
+      {"name":"Lisa Corcoran","title":"Head of Private Markets","city":"New York","linkedin":"https://www.linkedin.com/in/lisa-corcoran-41429b9/"},
+      {"name":"Bryant Seaman","title":"Managing Director, Head of Private Asset Group","city":"New York","linkedin":"https://www.linkedin.com/in/bryant-seaman-b3a49217/"},
+      {"name":"Michael Kagan","title":"Director of Private Equity","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/michael-kagan-2a2a705/"},
+      {"name":"Kyle Engle","title":"Director of Private Equity","city":"New York","linkedin":"https://www.linkedin.com/in/kylesengle/"},
+      {"name":"Anthony Liparidis","title":"Managing Director, Private Markets, Real Assets","city":"New York","linkedin":"https://www.linkedin.com/in/anthony-liparidis-90a7ba57/"},
+      {"name":"Brian Yu","title":"Partner, family office & private investments","city":"United States","linkedin":"https://www.linkedin.com/in/brian-yu-0a4b50116/"}
+    ]},
+    {"id":"rockefeller","name":"Rockefeller Capital Management","group":"fof","logo":true, "people": [
+      {"name":"Chris Kirk","title":"Head of Investment & Client Solutions and Head of Rockefeller Private Investments","city":"New York","linkedin":"https://www.linkedin.com/in/christopherkirkcfa/"},
+      {"name":"Francisco Mato","title":"Vice President, Direct Investments & M&A","city":"New York","linkedin":"https://www.linkedin.com/in/francisco-mato-93926aa7/"},
+      {"name":"Burt Mills","title":"Head of Client Solutions, Rockefeller Global Investment Management, Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/burt-mills-917bb781/"},
+      {"name":"Michael Anderson","title":"Team Chief Investment Officer, Global Family Office","city":"New York","linkedin":"https://www.linkedin.com/in/michael-anderson-cfa-caia-09172aa/"}
+    ]},
+    {"id":"bdt-msd","name":"BDT & MSD Partners","group":"fof","logo":true, "people": [
+      {"name":"Casey D. Whalen","title":"Partner & Chief Investment Officer, Investment Advisory Solutions","city":"New York","linkedin":"https://www.linkedin.com/in/casey-d-whalen-cfa-1984304/"},
+      {"name":"Greg Olafson","title":"President, Co-Head of Global Credit, Co-Chief Investment Officer BDT & MSD Partners","city":"New York","linkedin":"https://www.linkedin.com/in/greg-olafson-85a2a0200/"},
+      {"name":"Mike Lewis","title":"Managing Director, Head of BDT & MSD Endurance","city":"Santa Monica","linkedin":"https://www.linkedin.com/in/mlewis1/"},
+      {"name":"Sarah Giovanna","title":"Partner and Head of Europe","city":"London","linkedin":"https://www.linkedin.com/in/sarah-giovanna-3103431a/"},
+      {"name":"Jeff Brodsky","title":"Managing Director","city":"Chicago","linkedin":"https://www.linkedin.com/in/jeff-brodsky-12078216/"},
+      {"name":"Joshua Segel","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/joshua-segel-25520328/"}
+    ]},
+    {"id":"emerson","name":"Emerson Collective","group":"fof","logo":true, "people": [
+      {"name":"Steve McDermid","title":"Managing Director","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/stevemcdermid/"},
+      {"name":"Armen Berjikly","title":"Partner, Venture","city":"San Francisco","linkedin":"https://www.linkedin.com/in/armenb/"},
+      {"name":"Julien Barber","title":"Partner, Venture Capital","city":"San Francisco","linkedin":"https://www.linkedin.com/in/julienbarber/"},
+      {"name":"Joanna Lichter","title":"Director, Venture Capital","city":"San Francisco","linkedin":"https://www.linkedin.com/in/joannalichter/"},
+      {"name":"Gabe Kleinman","title":"Operating Partner, Venture Investing","city":"San Francisco","linkedin":"https://www.linkedin.com/in/gabe-kleinman-7a52a862/"},
+      {"name":"Elka Chamberlin","title":"Director, Venture Success, Venture Investing","city":"San Francisco","linkedin":"https://www.linkedin.com/in/elkachamberlin/"}
+    ]},
+    {"id":"cascade","name":"Cascade Asset Management (Gates)","group":"fof", "people": [
+      {"name":"Michael Larson","title":"Chief Investment Officer","city":"Seattle","linkedin":"https://www.linkedin.com/in/michael-larson-6899275/"}
+    ]},
+    {"id":"hillspire","name":"Hillspire (Eric Schmidt)","group":"fof", "people": [
+      {"name":"Marc Schwartz","title":"Chief Investment Officer","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/marc-schwartz-03067610a/"},
+      {"name":"Noah Scholnick","title":"Investor","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/noahscholnick/"},
+      {"name":"Chris Davenport","title":"Investor","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/chrisdavenp/"},
+      {"name":"Harrison Reinisch","title":"Director","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/harrison-reinisch-18a51314/"}
+    ]},
+    {"id":"willett","name":"Willett Advisors (Bloomberg)","group":"fof","logo":true, "people": [
+      {"name":"Peter Krow","title":"Managing Director, Principal Investing","city":"New York","linkedin":"https://www.linkedin.com/in/peterkrow/"},
+      {"name":"Yuting Zeng","title":"Director, Principal Investments","city":"New York","linkedin":"https://www.linkedin.com/in/yuting-zeng-3bb60613/"},
+      {"name":"Steven Rattner","title":"Chairman and Chief Executive Officer","city":"New York","linkedin":"https://www.linkedin.com/in/srattner/"},
+      {"name":"Kenneth S. Choi","title":"Managing Director, Portfolio Management & Due Diligence","city":null,"linkedin":"https://www.linkedin.com/in/kenneth-s-choi-cpa-98b183b/"},
+      {"name":"Neil Shah","title":"Managing Director","city":"United States","linkedin":"https://www.linkedin.com/in/neil-shah-sf/"},
+      {"name":"Georges Hermes","title":"Director","city":"New York","linkedin":"https://www.linkedin.com/in/georges-hermes-41253878/"},
+      {"name":"Dylan Gorman","title":"Director","city":"New York","linkedin":"https://www.linkedin.com/in/dylan-gorman-a7094842/"}
+    ]},
+    {"id":"premji","name":"Premji Invest","group":"fof","logo":true, "people": [
+      {"name":"Sandesh Patnam","title":"Managing Partner, US private investments","city":null,"linkedin":"https://www.linkedin.com/in/sandeshpatnam/"},
+      {"name":"Tk Kurien","title":"Chief Executive Officer and Managing Partner","city":"Bengaluru","linkedin":"https://www.linkedin.com/in/tk-kurien-2b456a5/"},
+      {"name":"Prakash Chellam","title":"Managing Director","city":"Bengaluru","linkedin":"https://www.linkedin.com/in/prakash-chellam-098a135/"},
+      {"name":"Saravanan Nattanmai","title":"Partner","city":"Bengaluru","linkedin":"https://www.linkedin.com/in/saravanan-nattanmai-270b9410/"},
+      {"name":"Aayush Singhal","title":"Principal","city":null,"linkedin":"https://www.linkedin.com/in/aayush-singhal-8112b643/"}
+    ]},
+    {"id":"soros","name":"Soros Fund Management","group":"fof","logo":true, "people": [
+      {"name":"Grant Lin","title":"Private Equity Investments","city":"New York","linkedin":"https://www.linkedin.com/in/grant-lin-5516071/"},
+      {"name":"Eric Siegel","title":"CIO, Family Accounts. Head of External Manager Selection.","city":"New York","linkedin":"https://www.linkedin.com/in/eric-siegel-72363b6/"},
+      {"name":"Lacey Vigmostad Giliberto","title":"Chief Operating Officer of Investments","city":"United States","linkedin":"https://www.linkedin.com/in/lacey-vigmostad-giliberto-94817426/"}
+    ]},
+    {"id":"cercano","name":"Cercano Management","group":"fof", "people": [
+      {"name":"Arthur King","title":"Private Markets","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/arthur-ad-king-68651a14/"},
+      {"name":"Minjie Yu","title":"Managing Director, venture capital","city":"Singapore","linkedin":"https://www.linkedin.com/in/minjie-mj-yu/"},
+      {"name":"Chris Orndorff","title":"Chief Executive Officer and Chief Investment Officer","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/chris-orndorff-2ba3a010/"},
+      {"name":"YB Choi","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/choiyb/"},
+      {"name":"Joel Shoop","title":"Partner, Chief Operating Officer","city":"Minneapolis","linkedin":"https://www.linkedin.com/in/joel-shoop/"},
+      {"name":"Eric Rothlisberger","title":"Investor","city":"Washington, DC","linkedin":"https://www.linkedin.com/in/eric-rothlisberger-cfa-09a53528/"}
+    ]},
+    {"id":"tao-capital","name":"Tao Capital Partners","group":"fof", "people": [
+      {"name":"Joby Pritzker","title":"Managing Director of Investments","city":null,"linkedin":"https://www.linkedin.com/in/jobypritzker/"}
+    ]},
+    {"id":"waycrosse","name":"Waycrosse","group":"fof", "people": [
+      {"name":"Kyle Swenson","title":"Investment Director","city":null,"linkedin":"https://www.linkedin.com/in/kyles2/"},
+      {"name":"Michael Shay","title":"Investment Director","city":"Minneapolis","linkedin":"https://www.linkedin.com/in/michael-shay-48066211/"},
+      {"name":"Tina Milligan","title":"Director","city":null,"linkedin":"https://www.linkedin.com/in/tina-milligan-48b7a06/"}
+    ]},
+    {"id":"wildcat","name":"Wildcat Capital Management","group":"fof","logo":true, "people": [
+      {"name":"Len Potter","title":"President and Chief Investment Officer","city":null,"linkedin":"https://www.linkedin.com/in/len-potter-55985313/"},
+      {"name":"Jeffrey Messer","title":"Managing Director","city":"New York","linkedin":"https://www.linkedin.com/in/jeffrey-messer-8a2259a/"},
+      {"name":"Alan Xie","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/alanxie/"},
+      {"name":"Ross Barlow","title":"Vice President","city":"New York","linkedin":"https://www.linkedin.com/in/rossbarlow/"},
+      {"name":"Samantha Ketai","title":"Director of Business Development","city":"New York","linkedin":"https://www.linkedin.com/in/samantha-tutelman-ketai-5a62a4100/"}
+    ]},
+    {"id":"nvidia","name":"NVIDIA (NVentures)","group":"corp","logo":true, "people": [
+      {"name":"Sid Siddeek","title":"Corporate Vice President, Head of NVentures","city":"Santa Clara","linkedin":"https://www.linkedin.com/in/sid-siddeek-0b1718132/"},
+      {"name":"John Wesley","title":"Senior Director, NVentures","city":"Santa Clara","linkedin":"https://www.linkedin.com/in/john-wesley-68a18b/"},
+      {"name":"Artem Barsukov","title":"Senior Director, NVentures","city":null,"linkedin":"https://www.linkedin.com/in/artem-barsukov-a4725337/"},
+      {"name":"Aishwarya Nadgauda","title":"Director, NVentures","city":"San Francisco","linkedin":"https://www.linkedin.com/in/aishwarya-nadgauda-54a272139/"},
+      {"name":"Christina Buchanan","title":"Principal, NVentures","city":"Santa Clara","linkedin":"https://www.linkedin.com/in/christinabuchanan1/"},
+      {"name":"Vega Shah","title":"NVentures, Head of Platform & Portfolio Management","city":"Santa Clara","linkedin":"https://www.linkedin.com/in/vegashah/"},
+      {"name":"Sydney Sykes","title":"Global Head of Venture Capital Alliance","city":"San Francisco","linkedin":"https://www.linkedin.com/in/sydney-l-sykes/"}
+    ]},
+    {"id":"m12","name":"Microsoft (M12)","group":"corp","logo":true, "people": [
+      {"name":"Michael Stewart","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/mpstewart/"},
+      {"name":"Todd Graham","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/todd-graham-720276/"},
+      {"name":"Peter Lenke","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/plenke/"},
+      {"name":"Cheryl Cheng","title":"Managing Partner","city":null,"linkedin":"https://www.linkedin.com/in/chengcheryl/"},
+      {"name":"James Wu","title":"Partner, M12","city":"San Francisco","linkedin":"https://www.linkedin.com/in/james-wu-69bb2b4b/"},
+      {"name":"Alessandro Levi","title":"Investment Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/alessandro-levi-83287016/"},
+      {"name":"Álvaro Ruiz","title":"Investment Principal, EMEA","city":"Madrid","linkedin":"https://www.linkedin.com/in/%C3%A1lvaro-ruiz-79114b427/"}
+    ]},
+    {"id":"intel-capital","name":"Intel Capital","group":"corp","logo":true, "people": [
+      {"name":"Jim McCall","title":"Managing Director","city":"Burlingame","linkedin":"https://www.linkedin.com/in/jim-mccall-b114467/"},
+      {"name":"Lisa Cohen","title":"Investment Director","city":"Tel Aviv","linkedin":"https://www.linkedin.com/in/lisa-cohen-05936119/"},
+      {"name":"Alexandra Owen","title":"Venture Capital Investor","city":"San Francisco","linkedin":"https://www.linkedin.com/in/alexandra-farmer/"},
+      {"name":"Gerald Chen","title":"Investment Director","city":"Beijing","linkedin":"https://www.linkedin.com/in/gerald-chen-62205b5/"}
+    ]},
+    {"id":"salesforce-ventures","name":"Salesforce Ventures","group":"corp","logo":true, "people": [
+      {"name":"Emily Zhao","title":"Managing Director","city":"United States","linkedin":"https://www.linkedin.com/in/emilyyangzhao/"},
+      {"name":"Katie Thiry","title":"Managing Director","city":"San Francisco","linkedin":"https://www.linkedin.com/in/katie-thiry-75686b54/"},
+      {"name":"Nowi Kallen","title":"Partner","city":"London","linkedin":"https://www.linkedin.com/in/kallennowi/"},
+      {"name":"Ken Asada","title":"Partner, Head of Japan, Salesforce Ventures","city":"Tokyo","linkedin":"https://www.linkedin.com/in/kenasada/"},
+      {"name":"Mahmoud Abdullah","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/mahmoud-abdullah-57a387399/"},
+      {"name":"Zak Kokosa","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/zak-kokosa/"},
+      {"name":"Derek Asbun","title":"Head of Portfolio Development","city":"San Francisco","linkedin":"https://www.linkedin.com/in/derek-asbun-7522a923/"}
+    ]},
+    {"id":"cisco-investments","name":"Cisco Investments","group":"corp", "people": [
+      {"name":"Janey Hoe","title":"Vice President, Cisco Investments & Corporate Development","city":null,"linkedin":"https://www.linkedin.com/in/janeyhoe/"},
+      {"name":"Prasad Parthasarathi","title":"Vice President, Corporate Development & Cisco Investments","city":"San Francisco","linkedin":"https://www.linkedin.com/in/prasad-parthasarathi/"},
+      {"name":"Jon Koplin","title":"Managing Director EMEA, Cisco Investments and Corporate Development","city":"London","linkedin":"https://www.linkedin.com/in/jkoplin/"},
+      {"name":"Jon Harms","title":"Senior Director, Cisco Investments","city":"San Francisco","linkedin":"https://www.linkedin.com/in/joharms/"}
+    ]},
+    {"id":"qualcomm-ventures","name":"Qualcomm Ventures","group":"corp","logo":true, "people": [
+      {"name":"Albert Wang","title":"Senior Investment Director","city":"San Diego","linkedin":"https://www.linkedin.com/in/albertwang/"},
+      {"name":"Deepak Prasad","title":"Director, Qualcomm Ventures","city":"Mountain View","linkedin":"https://www.linkedin.com/in/deepakprasadcbs/"},
+      {"name":"Richard Tapalaga","title":"Director, Qualcomm Ventures","city":"San Diego","linkedin":"https://www.linkedin.com/in/richard-tapalaga/"},
+      {"name":"Anirvan Chowdhury","title":"Investment Director, Qualcomm Ventures","city":"Bengaluru","linkedin":"https://www.linkedin.com/in/anirvan-chowdhury-871a9513/"},
+      {"name":"Amandeep Anand","title":"Senior Director Corporate Development","city":"San Francisco","linkedin":"https://www.linkedin.com/in/amandeepanand/"}
+    ]},
+    {"id":"samsung","name":"Samsung (NEXT & Catalyst Fund)","group":"corp","logo":true, "people": [
+      {"name":"Ian Clow","title":"Investment Director, Samsung Catalyst Fund","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ian-clow-640a6113/"},
+      {"name":"Raghuram Madabushi","title":"Investment Director","city":"San Jose","linkedin":"https://www.linkedin.com/in/raghumadabushi/"},
+      {"name":"Gil Rotenberg","title":"Investment Principal, Samsung Catalyst Fund","city":null,"linkedin":"https://www.linkedin.com/in/gil-rotenberg/"},
+      {"name":"Michael Shim","title":"Investment Director","city":"Seoul","linkedin":"https://www.linkedin.com/in/mwshim/"}
+    ]},
+    {"id":"amazon","name":"Amazon (corporate development)","group":"corp","logo":true, "people": [
+      {"name":"Dan Grossman","title":"Vice President, Worldwide Corporate Development","city":"Seattle","linkedin":"https://www.linkedin.com/in/dangrossman/"},
+      {"name":"Katherine Chen","title":"Director, Corporate Development","city":"Seattle","linkedin":"https://www.linkedin.com/in/katherinecchen/"},
+      {"name":"Adiari Vazquez","title":"Investment Partner, Climate Pledge Fund","city":null,"linkedin":"https://www.linkedin.com/in/adiarivazquez/"},
+      {"name":"Ronak Sandil","title":"Director, Investments & Corporate Development","city":"India","linkedin":"https://www.linkedin.com/in/ronak-sandil-06b13820/"},
+      {"name":"Kevin Chau","title":"Venture Investor","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kevinchau0612/"},
+      {"name":"Abhijeet Muzumdar","title":"Head of Amazon Smbhav Venture Fund","city":null,"linkedin":"https://www.linkedin.com/in/abhijeetmuzumdar/"}
+    ]},
+    {"id":"dell-capital","name":"Dell Technologies Capital","group":"corp","logo":true, "people": [
+      {"name":"Deepak Jeevankumar","title":"Managing Director","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/deepakjeevankumar/"},
+      {"name":"Yair Snir","title":"Managing Director","city":"London","linkedin":"https://www.linkedin.com/in/yairsnir/"},
+      {"name":"Elana Lian","title":"Partner","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/elanalian/"},
+      {"name":"Barrel Kfir","title":"Partner","city":null,"linkedin":"https://www.linkedin.com/in/barrel-kfir-1597a8a6/"},
+      {"name":"Chris Hillock","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/chrishillock/"},
+      {"name":"Scott Bevan","title":"Senior Director","city":"Palo Alto","linkedin":"https://www.linkedin.com/in/scottbevan/"},
+      {"name":"Nina Lu","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/ninajlu/"},
+      {"name":"Chris Falloon","title":"Head of Portfolio Development","city":"North Vancouver","linkedin":"https://www.linkedin.com/in/chrisfalloon/"}
+    ]},
+    {"id":"amd-ventures","name":"AMD Ventures","group":"corp", "people": [
+      {"name":"Gordon Parker","title":"Corporate Vice President & Head of M&A, Corporate Development","city":"San Francisco","linkedin":"https://www.linkedin.com/in/gordon-parker-b7622668/"},
+      {"name":"Patrick Rundell","title":"Investment Director, AMD Ventures","city":null,"linkedin":"https://www.linkedin.com/in/patrick-rundell-97320034/"}
+    ]},
+    {"id":"comcast-ventures","name":"Comcast Ventures","group":"corp","logo":true, "people": [
+      {"name":"Allison Goldberg","title":"Senior Vice President, & Managing Partner, Comcast Ventures and Startup Engagement","city":"New York","linkedin":"https://www.linkedin.com/in/goldbergallison/"},
+      {"name":"Mike Shapiro","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/michaelsshapiro/"},
+      {"name":"Marc Silberman","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/marcsilberman/"},
+      {"name":"Michelle Derr","title":"Partner","city":"New York","linkedin":"https://www.linkedin.com/in/michellecderr/"},
+      {"name":"Arjun Kapur","title":"Managing Director","city":null,"linkedin":"https://www.linkedin.com/in/arjunkapur/"},
+      {"name":"Ryan Z. Lee","title":"Principal","city":"New York","linkedin":"https://www.linkedin.com/in/leeryanz/"}
+    ]},
+    {"id":"sony","name":"Sony Ventures","group":"corp","logo":true, "people": [
+      {"name":"Aadit Parikh","title":"Investment Director","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/aadit-parikh/"},
+      {"name":"Scott Shane","title":"Senior Investment Director, Sony Innovation Fund","city":"Los Angeles","linkedin":"https://www.linkedin.com/in/scott-shane-1a1b1322/"},
+      {"name":"Tony Seeff","title":"Senior Investment Director, Sony Ventures","city":"Tel Aviv","linkedin":"https://www.linkedin.com/in/tonyseeff/"},
+      {"name":"Gustaf Åkerman","title":"Investment Director","city":"Stockholm","linkedin":"https://www.linkedin.com/in/gustafakerman/"},
+      {"name":"Yoko Fukata","title":"Director / Head of Sony Ventures India","city":"Bengaluru","linkedin":"https://www.linkedin.com/in/yoko-fukata-94633a173/"},
+      {"name":"Hiroshi Matsushima","title":"Senior Investment Director","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/hiroshi-matsushima-70b4b01b9/"}
+    ]},
+    {"id":"toyota-ventures","name":"Toyota Ventures","group":"corp","logo":true, "people": [
+      {"name":"Jim Adler","title":"Founder & General Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/jimadler/"},
+      {"name":"Natalie Fonseca Licciardi","title":"Managing Partner & Chief Operating Officer","city":null,"linkedin":"https://www.linkedin.com/in/natalie-fonseca-licciardi/"},
+      {"name":"Chris Abshire","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/chrisrabshire/"},
+      {"name":"David Sokolic","title":"Partner, Frontier Fund","city":"Tel Aviv","linkedin":"https://www.linkedin.com/in/davidsokolic/"},
+      {"name":"Lisa Coca","title":"Partner, Climate Fund","city":"Los Altos","linkedin":"https://www.linkedin.com/in/lisabcoca/"},
+      {"name":"Ethan Sohn","title":"Principal, Climate Fund","city":null,"linkedin":"https://www.linkedin.com/in/ethan-m-sohn/"}
+    ]},
+    {"id":"bmw-i-ventures","name":"BMW i Ventures","group":"corp","logo":true, "people": [
+      {"name":"Kasper Sage","title":"Managing Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/kaspersage/"},
+      {"name":"Marcus Behrendt","title":"Managing Partner","city":"Munich","linkedin":"https://www.linkedin.com/in/marcus-behrendt-bmwiventures/"},
+      {"name":"Baris Guzel","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/baris/"},
+      {"name":"Samantha Huang","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/samantha-huang-10375b106/"},
+      {"name":"Scott Walbrun","title":"Principal","city":"San Francisco","linkedin":"https://www.linkedin.com/in/scottwalbrun/"}
+    ]},
+    {"id":"lockheed","name":"Lockheed Martin Ventures","group":"corp", "people": [
+      {"name":"Chris Moran","title":"Vice President & General Manager, Lockheed Martin Ventures","city":"Bethesda","linkedin":"https://www.linkedin.com/in/jcmoran/"},
+      {"name":"Sam Stonberg","title":"Director, Lockheed Martin Ventures Europe","city":"London","linkedin":"https://www.linkedin.com/in/samstonberg/"},
+      {"name":"Rathik Patel","title":"Director, Portfolio Development","city":null,"linkedin":"https://www.linkedin.com/in/rathik/"},
+      {"name":"Kaija Gisolfi-McCready","title":"Investor","city":"United States","linkedin":"https://www.linkedin.com/in/kaija-gisolfi-mccready/"},
+      {"name":"Jamie Morvis","title":"Director, Global Corporate Development","city":"Bethesda","linkedin":"https://www.linkedin.com/in/jamiemorvis/"}
+    ]},
+    {"id":"rtx","name":"RTX Ventures","group":"corp","logo":true, "people": [
+      {"name":"Roman Mueller","title":"Executive Director, RTX Ventures","city":"Boston","linkedin":"https://www.linkedin.com/in/romancmueller/"},
+      {"name":"Will Yeatts","title":"Director, Investments, RTX Ventures","city":null,"linkedin":"https://www.linkedin.com/in/will-yeatts-41377326/"},
+      {"name":"Erik Paisley","title":"Director, RTX Ventures","city":null,"linkedin":"https://www.linkedin.com/in/erik-paisley-5619455/"},
+      {"name":"David Rausen","title":"Executive Director, Corporate Strategy and Development","city":null,"linkedin":"https://www.linkedin.com/in/david-rausen/"}
+    ]},
+    {"id":"coinbase-ventures","name":"Coinbase Ventures","group":"corp","note":"Coinbase's own fund and deal team.","logo":true, "people": [
+      {"name":"Aklil Ibssa","title":"Vice President, Head of Corporate Development","city":"San Francisco","linkedin":"https://www.linkedin.com/in/aklilibssa/"},
+      {"name":"Erin Li","title":"Principal, Coinbase Ventures","city":"California","linkedin":"https://www.linkedin.com/in/erin-li-993209122/"},
+      {"name":"Felix Garcia Murillo","title":"Director, Corporate Development & Ventures","city":null,"linkedin":"https://www.linkedin.com/in/felix-garcia-murillo-720a1b46/"}
+    ]},
+    {"id":"snowflake","name":"Snowflake Ventures","group":"corp","logo":true, "people": [
+      {"name":"Harsha Kapre","title":"Director, Snowflake Ventures","city":"San Francisco","linkedin":"https://www.linkedin.com/in/harsha-kapre-133a7210/"},
+      {"name":"Stefan Williams","title":"Vice President, Corporate & Business Development","city":null,"linkedin":"https://www.linkedin.com/in/stefan-williams-16495b15/"},
+      {"name":"Kent Diep","title":"Director, Corporate Development & Snowflake Ventures","city":"San Mateo","linkedin":"https://www.linkedin.com/in/kentdiep/"}
+    ]},
+    {"id":"servicenow","name":"ServiceNow Ventures","group":"corp","logo":true, "people": [
+      {"name":"Yolanda Wong","title":"Head of ServiceNow Ventures","city":"Orange County","linkedin":"https://www.linkedin.com/in/yolandacwong/"},
+      {"name":"Andrej Todosic","title":"Vice President, Emerging Tech and AI Ventures","city":"San Francisco","linkedin":"https://www.linkedin.com/in/andrejtodosic/"},
+      {"name":"Yoni Douek","title":"Head of Corporate Development & Ventures, Israel","city":"Israel","linkedin":"https://www.linkedin.com/in/yonidouek/"}
+    ]},
+    {"id":"bosch","name":"Bosch Ventures","group":"corp","logo":true, "people": [
+      {"name":"Jan Westerhues","title":"Investment Partner","city":"Frankfurt","linkedin":"https://www.linkedin.com/in/janwesterhues/"},
+      {"name":"Nicholas Wheeler","title":"Partner","city":"San Francisco","linkedin":"https://www.linkedin.com/in/nicholasmwheeler/"},
+      {"name":"Adam Jackson","title":"Partner","city":"Boston","linkedin":"https://www.linkedin.com/in/adam-l-jackson/"},
+      {"name":"Yuan Liu","title":"Investment Director","city":"Boston","linkedin":"https://www.linkedin.com/in/yuanliurbvc/"},
+      {"name":"Heribert Uhl","title":"Senior Investment Director","city":"Stuttgart","linkedin":"https://www.linkedin.com/in/heribert-uhl/"},
+      {"name":"Chris Ferle","title":"Investment Director Enabling Technologies","city":"Stuttgart","linkedin":"https://www.linkedin.com/in/chris-ferle/"}
+    ]},
+    {"id":"temasek","name":"Temasek","group":"corp","logo":true, "people": [
+      {"name":"Aftab Mathur","title":"Managing Director","city":"Singapore","linkedin":"https://www.linkedin.com/in/aftab-mathur-635a309/"},
+      {"name":"Zhi Wei Yeo","title":"Director, Growth Investments","city":"Singapore","linkedin":"https://www.linkedin.com/in/zhi-wei-yeo-47744742/"},
+      {"name":"Tee Yew Hong","title":"Vice President, growth investing","city":"Singapore","linkedin":"https://www.linkedin.com/in/teeyh/"},
+      {"name":"Yi-Lin Khoo","title":"Director","city":"Singapore","linkedin":"https://www.linkedin.com/in/yilinkhoo/"},
+      {"name":"Guillaume Kemlin","title":"Director, Direct Investments","city":"Paris","linkedin":"https://www.linkedin.com/in/gkemlin/"},
+      {"name":"Casancia Khoo","title":"Director, Temasek Singapore (Capital Markets)","city":"Singapore","linkedin":"https://www.linkedin.com/in/casancia-khoo-8b091025/"}
+    ]},
+    {"id":"gic","name":"GIC","group":"corp", "people": [
+      {"name":"Hwee Loo Tan","title":"Head, Private Equity Asia","city":"Singapore","linkedin":"https://www.linkedin.com/in/hwee-loo-tan-023b601b/"},
+      {"name":"Chloe Breider","title":"Vice President, venture & growth funds","city":"San Francisco","linkedin":"https://www.linkedin.com/in/chloe-breider-phoenix/"},
+      {"name":"Loretta Lau","title":"Managing Director, Head Investment & Deal Execution Global, Head Business Strategy & Management, GIS","city":"Singapore","linkedin":"https://www.linkedin.com/in/lorettalau/"},
+      {"name":"Chow Kiat Lim","title":"Chief Executive Officer","city":"Singapore","linkedin":"https://www.linkedin.com/in/limchowkiat/"}
+    ]},
+    {"id":"mubadala","name":"Mubadala","group":"corp", "people": [
+      {"name":"Ibrahim Ajami","title":"Head of Ventures","city":"United Kingdom","linkedin":"https://www.linkedin.com/in/ibrahim-ajami-17925456/"},
+      {"name":"Luke Nicklin","title":"Partner, Mubadala Capital Ventures","city":"San Francisco","linkedin":"https://www.linkedin.com/in/luke-nicklin-5308b65/"},
+      {"name":"Muhra AlMulla","title":"Senior Vice President, Head of MENA Ventures","city":"United Arab Emirates","linkedin":"https://www.linkedin.com/in/muhra-almulla-90884487/"},
+      {"name":"Faris Sohail Al Mazrui","title":"Head of Technology","city":"Abu Dhabi","linkedin":"https://www.linkedin.com/in/faris-sohail-al-mazrui-b0547520b/"},
+      {"name":"Antoun Ghanem","title":"Partner, Mubadala Capital Private Equity","city":null,"linkedin":"https://www.linkedin.com/in/antoun-ghanem-a6192638/"}
+    ]},
+    {"id":"qia","name":"Qatar Investment Authority","group":"corp","logo":true, "people": [
+      {"name":"Mooza Al-Suwaidi","title":"VC & Growth Funds Director","city":"Doha","linkedin":"https://www.linkedin.com/in/mooza-al-suwaidi-cfa-8b26a8146/"},
+      {"name":"Casey Simmons","title":"Director, Technology, Media and Telecom (TMT)","city":"New York","linkedin":"https://www.linkedin.com/in/casey-simmons-2ab5123/"},
+      {"name":"Mohamed Al-Thani","title":"Private Equity & Infrastructure Funds Director","city":"Doha","linkedin":"https://www.linkedin.com/in/mohamed-al-thani-9075bb90/"},
+      {"name":"Mubarak Al-Khulaifi","title":"Head of Europe & North America, Strategic Partnerships","city":"Qatar","linkedin":"https://www.linkedin.com/in/mubarak-al-khulaifi-b860a072/"},
+      {"name":"Nasser Al-Attiyah","title":"Head of Asia & Africa","city":"Doha","linkedin":"https://www.linkedin.com/in/nasser-al-attiyah-180b8265/"},
+      {"name":"Haya Al Ghanim","title":"Qatar Funds Director","city":"Doha","linkedin":"https://www.linkedin.com/in/haya-al-ghanim-244b0913/"}
+    ]}
+  ]
+}
