@@ -6,7 +6,8 @@ import { InvestorGlobe, type PlaceCount } from "@/components/InvestorGlobe";
 import { RelativeTime } from "@/components/RelativeTime";
 import { TourCalendar, TourStopEvents } from "@/components/TourPanel";
 import { CONTACT, contactOf, isNear, TOUR, TOUR_EVENTS, type Contact } from "@/lib/tour2027";
-import type { AccessPerson, Investor, InvestorData } from "@/types/investor";
+import { formatDate } from "@/lib/pricing";
+import { PRIORITY_LABEL, type AccessPerson, type Investor, type InvestorData } from "@/types/investor";
 
 const NO_CITY = "no-city"; // nothing known
 const AREA = "area:"; // + country code: country known, city not
@@ -15,6 +16,7 @@ const INVESTOR_SOURCE = { own: "", firm: "firm’s location", notes: "from Attio
 type Group = "attio" | "tour"; // black dots | orange dots
 type TourFilter = Contact | "access";
 const ROUTE = TOUR_EVENTS.map((e) => e.stop).filter((s, n, all) => s !== all[n - 1]); // the stops in the order we travel
+const RECENT_MS = 30 * 86_400_000; // "added in the last 30 days"
 const plural = (n: number) => `${n} ${n === 1 ? "person" : "people"}`;
 const PLACE_SOURCE = { linkedin: "", filing: "SEC filing address", firm: "firm’s location", spv: "SPV’s address" };
 const countryName = (code: string | null) => {
@@ -31,21 +33,28 @@ const areaName = (i: { country: string | null; region: string | null }) => [i.re
 /** The row someone without a city is listed under */
 const areaOf = (p: Investor) => (p.country ? AREA + p.country : NO_CITY);
 
-function InvestorRow({ investor: i, city }: { investor: Investor; city: string | null }) {
+function InvestorRow({ investor: i, city, now }: { investor: Investor; city: string | null; now: number }) {
   const role = [i.jobTitle, i.firm].filter(Boolean).join(", ");
   return (
     <li className="py-4">
       <div className="flex items-baseline justify-between gap-3">
-        <h3 className="font-heading text-base font-semibold text-foreground">{i.name}</h3>
-        {i.lastContacted && (
-          <span className="shrink-0 text-xs text-zinc-500 dark:text-zinc-400">
-            Last contact <RelativeTime iso={i.lastContacted} />
-          </span>
-        )}
+        <h3 className="font-heading text-base font-semibold text-foreground">
+          {i.name}
+          {now - Date.parse(i.added) <= RECENT_MS && <span className="ml-2 rounded-full bg-accent/15 px-2 py-0.5 align-middle font-sans text-[11px] font-semibold text-foreground">New</span>}
+        </h3>
+        <span className="shrink-0 text-xs text-zinc-500 dark:text-zinc-400">
+          {i.lastContacted ? (
+            <>
+              Last contact <RelativeTime iso={i.lastContacted} />
+            </>
+          ) : (
+            "No contact yet"
+          )}
+        </span>
       </div>
       {role && <p className="mt-0.5 text-sm text-zinc-600 dark:text-zinc-400">{role}</p>}
       <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">
-        {[i.types.join(", "), i.checkSize && `Check size ${i.checkSize}`, city, i.placeSource && INVESTOR_SOURCE[i.placeSource]].filter(Boolean).join(" · ")}
+        {[i.types.join(", "), i.checkSize && `Check size ${i.checkSize}`, `Added ${formatDate(i.added)}`, city, i.placeSource && INVESTOR_SOURCE[i.placeSource]].filter(Boolean).join(" · ")}
       </p>
       {i.interests.length > 0 && <p className="mt-1 text-sm text-foreground">Interested in {i.interests.join(", ")}</p>}
       <p className="mt-1 flex gap-4 text-sm">
@@ -121,6 +130,7 @@ export function InvestorsView() {
   const [search, setSearch] = useState("");
   const [group, setGroup] = useState<Group>("attio");
   const [type, setType] = useState<string | null>(null);
+  const [recent, setRecent] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const [tourFilter, setTourFilter] = useState<TourFilter | null>(null);
   const [now] = useState(() => Date.now());
@@ -145,7 +155,7 @@ export function InvestorsView() {
   const types = useMemo(() => {
     const counts = new Map<string, number>();
     for (const i of data?.investors ?? []) for (const t of i.types) counts.set(t, (counts.get(t) ?? 0) + 1);
-    return [...counts].sort((a, b) => b[1] - a[1]);
+    return [...counts].sort((a, b) => Number(b[0] === PRIORITY_LABEL) - Number(a[0] === PRIORITY_LABEL) || b[1] - a[1]);
   }, [data]);
 
   const query = search.trim().toLowerCase();
@@ -153,10 +163,11 @@ export function InvestorsView() {
     () =>
       (data?.investors ?? []).filter((i) => {
         if (type && !i.types.includes(type)) return false;
+        if (recent && now - Date.parse(i.added) > RECENT_MS) return false;
         const place = i.place ? placeById.get(i.place) : null;
         return !query || [i.name, i.firm, place?.city, countryName(place?.country ?? i.country), i.region, ...i.interests].some((v) => v?.toLowerCase().includes(query));
       }),
-    [data, type, query, placeById]
+    [data, type, recent, now, query, placeById]
   );
   const counts: PlaceCount[] = useMemo(() => {
     const byPlace = new Map<string, number>();
@@ -189,7 +200,7 @@ export function InvestorsView() {
   const stop = group === "tour" ? TOUR.find((s) => s.id === selected) : undefined;
   const nearby = stop && tour.byStop.get(stop.id)!;
   const today = new Date(now).toLocaleDateString("en-CA"); // YYYY-MM-DD
-  const listing = selected !== null || query !== "";
+  const listing = selected !== null || query !== "" || recent;
   const shown = nearby
     ? nearby.investors.filter((i) => !tourFilter || contactOf(i.lastContacted, now) === tourFilter)
     : listing
@@ -199,6 +210,7 @@ export function InvestorsView() {
   const pickGroup = (g: Group) => {
     setGroup(g);
     setType(null);
+    setRecent(false);
     setSelected(null);
     setSearch("");
     setTourFilter(null);
@@ -254,6 +266,17 @@ export function InvestorsView() {
         </div>
         {group === "attio" && (
           <>
+            <div className="mt-3">
+              <FilterButton
+                active={recent}
+                onClick={() => {
+                  setRecent(!recent);
+                  setSelected(null);
+                }}
+              >
+                Added in the last 30 days {data.investors.filter((i) => now - Date.parse(i.added) <= RECENT_MS).length}
+              </FilterButton>
+            </div>
             <h2 className="mt-4 text-xs font-medium text-zinc-500 dark:text-zinc-400">By type</h2>
             <div className="mt-1.5 flex flex-wrap gap-1.5">
               {types.map(([t, n]) => (
@@ -291,12 +314,12 @@ export function InvestorsView() {
         ) : listing ? (
           shown.length + shownAccess.length > 0 ? (
             <ul className="mt-4 divide-y divide-zinc-200 dark:divide-zinc-800">
-              {nearby && shown.map((i) => <InvestorRow key={i.id} investor={i} city={cityOf(i)} />)}
+              {nearby && shown.map((i) => <InvestorRow key={i.id} investor={i} city={cityOf(i)} now={now} />)}
               {shownAccess.map((p) => (
                 <AccessRow key={p.id} person={p} city={cityOf(p)} />
               ))}
               {!nearby && shown.map((i) => (
-                <InvestorRow key={i.id} investor={i} city={selected && !(area && i.region) ? null : (cityOf(i) ?? areaName(i))} />
+                <InvestorRow key={i.id} investor={i} now={now} city={selected && !(area && i.region) ? null : (cityOf(i) ?? areaName(i))} />
               ))}
             </ul>
           ) : (

@@ -5,8 +5,8 @@
 import { unstable_cache } from "next/cache";
 import { isAttioConfigured, listMembers, queryAll, refs, text, type AttioRecord } from "@/lib/attio";
 import { CITY_ALIASES, CITY_COORDS, CITY_STATES, NOTE_CITIES, PLACE_COORDS, STATE_NAMES } from "@/lib/cityCoords";
-import { untypedInvestorType } from "@/lib/investorRelevance";
-import type { Investor, InvestorPlace } from "@/types/investor";
+import { isUnsortedAddition, untypedInvestorType, wasContacted } from "@/lib/investorRelevance";
+import { PRIORITY_LABEL, type Investor, type InvestorPlace } from "@/types/investor";
 
 
 // Attio's "LP / FO / RIA" options that are investors or brokers, and what the page calls them. The others
@@ -30,6 +30,15 @@ const TYPES: Record<string, string> = {
 const FIRM_NAMES: Record<string, string> = { Clarity: "Hiive" };
 // Everyone on this Attio list is shown, whatever their type, and gets a button of its own.
 const ASIAN_LIST = { slug: "asian_investor_list", label: "Asian investor list" };
+// The same for the team's own priority lists, as one button.
+const PRIORITY_LISTS = {
+  // A list's slug or its id
+  slugs: ["priority_distributions_gps_lps_fos_rias_vcs_angel_investors", "12303879-eec6-4d72-b6b8-804289eb6437", "tier_one_lp_list", "discretionary_fund_distribution_list"],
+  label: PRIORITY_LABEL,
+};
+// Added by hand lately and contacted, with only a name on file: shown, so new contacts are never missed.
+const UNSORTED = "Type not set";
+const RECENT_MS = 90 * 86_400_000;
 const EXCLUDED_TAGS = new Set(["Blacklist", "Unethical", "Sociopath"]);
 
 export const isInvestorsEnabled = () => isAttioConfigured() && process.env.INVESTORS_ENABLED !== "0";
@@ -66,16 +75,19 @@ const emailCountry = (p: AttioRecord) =>
   (p.values.email_addresses ?? []).map((v) => EMAIL_COUNTRIES[v.email_domain?.split(".").pop() ?? ""]).find(Boolean) ?? null;
 
 async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] }> {
-  const [everyone, companyRecords, interestRecords, asianList] = await Promise.all([
+  const [everyone, companyRecords, interestRecords, asianList, ...priorityLists] = await Promise.all([
     queryAll("people", undefined, 12),
     queryAll("companies", undefined, 7),
     queryAll("interests"),
     listMembers(ASIAN_LIST.slug),
+    ...PRIORITY_LISTS.slugs.map(listMembers),
   ]);
   const companies = new Map(companyRecords.map((c) => [c.id.record_id, c]));
   const firmOf = (p: AttioRecord) => companies.get(refs(p, "company")[0] ?? "");
   const nameOf = (p: AttioRecord) => (p.values.name?.[0]?.full_name ?? "").replace(/^['"\s]+|['"\s]+$|\s*\+\s*\d+$/g, "").replace(/\s+/g, " ");
   const contactIds = new Set(interestRecords.flatMap((i) => refs(i, "associated_contacts")));
+
+  const priority = new Set(priorityLists.flatMap((list) => [...list]));
 
   const people = new Map<string, AttioRecord>();
   const inferredTypes = new Map<string, string>();
@@ -85,13 +97,14 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
     if (attioTypes.some((t) => TYPES[t]) || options(p, "tags").includes("FO")) people.set(id, p);
     // Someone with a recorded interest but no type at all is a buyer.
     else if (attioTypes.length === 0 && contactIds.has(id)) people.set(id, p);
-    else if (asianList.has(id)) people.set(id, p);
+    else if (asianList.has(id) || priority.has(id)) people.set(id, p);
   }
   const names = new Set([...people.values()].map((p) => nameOf(p).toLowerCase()));
   for (const p of everyone) {
     const [id, name] = [p.id.record_id, nameOf(p)];
-    if (!name || options(p, "lp_fo_ria").length > 0) continue;
-    const type = untypedInvestorType(p, name, firmOf(p));
+    if (!name || options(p, "lp_fo_ria").length > 0 || !wasContacted(p)) continue;
+    const recent = Date.now() - Date.parse(p.created_at) < RECENT_MS;
+    const type = untypedInvestorType(p, name, firmOf(p)) ?? (recent && isUnsortedAddition(p, name) ? UNSORTED : null);
     if (!type) continue;
     if (!people.has(id) && names.has(name.toLowerCase())) continue; // a second record of someone already in
     names.add(name.toLowerCase());
@@ -189,6 +202,7 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
     const inferred = inferredTypes.get(id);
     if (types.size === 0 && inferred) types.add(inferred);
     if (asianList.has(id)) types.add(ASIAN_LIST.label);
+    if (priority.has(id)) types.add(PRIORITY_LISTS.label);
     if (types.size === 0) types.add("Other buyer");
     const contacted = p.values.last_contacted?.[0]?.value ?? p.values.last_interaction?.[0]?.interacted_at;
     investors.push({
@@ -199,16 +213,17 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
       types: [...types],
       checkSize: options(p, "check_size_range").join(", ") || null,
       lastContacted: typeof contacted === "string" ? contacted : null,
+      added: p.created_at,
       interests: [...(interestsByPerson.get(id) ?? [])],
       ...whereIs(p, firmRecord),
       linkedin: text(p, "linkedin"),
       attioUrl: p.web_url ?? null,
     });
   }
-  investors.sort((a, b) => a.name.localeCompare(b.name));
+  investors.sort((a, b) => b.added.localeCompare(a.added)); // newest first
   return { investors, places: [...places.values()] };
 }
 
 // Reading all of Attio takes 5 to 15 seconds, so everyone gets a ready copy: once it is older than ten minutes the next
 // visit still gets it at once, and it is renewed in the background.
-export const getInvestors = unstable_cache(load, ["investors-1"], { revalidate: 600 });
+export const getInvestors = unstable_cache(load, ["investors-4"], { revalidate: 600 });

@@ -14,6 +14,7 @@ export type AttioValue = {
   status?: { title?: string };
   option?: { title?: string };
   target_record_id?: string;
+  referenced_actor_type?: string; // who created it: "workspace-member", "system" (email sync)...
   locality?: string | null;
   region?: string | null;
   country_code?: string | null;

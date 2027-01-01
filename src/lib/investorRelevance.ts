@@ -37,17 +37,38 @@ const BROKER_FIRMS = /\b(securities|cantor|capital markets|lafferty|delmorgan|ci
 const NOT_BROKER_FIRMS = /^acre investment/i; // marked as a source in Attio, but a fund
 
 const NOT_AN_INVESTOR_ROLE =
-  /\b(sales|marketing|business development|recruit\w*|talent|human resources|hr|people|assistant|p\.?a|e\.?a|counsel|attorney|lawyer|paralegal|legal|compliance|account(ing|ant)?|bookkeeper|controller|operations|support|customer|client (service|success)\w*|engineer\w*|developer|technology officer|cto|design\w*|product|events?|communications?|public relations|office manager|investor relations|intern|editor|journalist|physician|student)\b/i;
+  /\b(sales|marketing|business development|recruit\w*|talent|human resources|hr|people|assistant|p\.?a|e\.?a|counsel|attorney|lawyer|paralegal|legal|compliance|account(ing|ant)?|bookkeeper|controller|operations|support|customer|client (service|success)\w*|engineer\w*|developer|technology officer|cto|design\w*|product|events?|communications?|public relations|office manager|land manager|investor relations|intern|editor|journalist|physician|student)\b/i;
 const INVESTOR_TITLE = /\b(investor|general partner|portfolio manager|chief investment officer|cio|private equity|venture capital|family office)\b/i;
 const INVESTS = /\b(family office|angel investor|-based investor|buy interest|looking to buy|wants to buy|buyer|investor at)\b/i;
 const MIDDLEMAN = /\b(intermediary|broker|placement agent)\b/i;
+const PLACEHOLDER = /\b(form|LPs)$/; // "LP form": a note, not a person
 const MAILBOX = /\b(admin|info|team|support|no-?reply|newsletter|events?|invest|investors|investor relations|notifications?|hello|contact|office|opportunities|ops|project|services)\b/i;
+
+// An unsorted firm that invests, going by its name or its email domain
+const FUND_NAME = /\b(capital|ventures?|vc|family office|private equity|equity partners|asset management|investments?|investment (management|group|ag)|wealth management)\b/i;
+const FUND_DOMAIN = /(capital|ventures|familyoffice|equity)(partners|group)?\.|vc\.com$|\.(vc|capital)$/i;
+const NOT_FUND_NAME = /\b(arrow|tax|audio|av|studio|insurance|law|llp|media|marketplace|software|platform|consult\w*|recruit\w*|events?|summit|association|institute|university|real estate|realty|club|podcast|news)\b/i;
+const FREE_MAIL = /^(gmail|yahoo|outlook|hotmail|icloud|aol|me|live|protonmail|proton)\./i;
+const fundName = (firmName: string, domain: string) =>
+  !NOT_FUND_NAME.test(firmName) && (FUND_NAME.test(firmName) || (!FREE_MAIL.test(domain) && FUND_DOMAIN.test(domain)));
+
+/** Any trace of contact in Attio: an email, a meeting, a call or WhatsApp. */
+export const wasContacted = (person: AttioRecord) =>
+  ["last_contacted", "last_interaction"].some((slug) => person.values[slug]?.length) || Number(person.values.whatsapp_messages_sent?.[0]?.value ?? 0) > 0;
+
+/** Added by hand (not by the email sync), and what is on file is nothing yet or is about investing. */
+export function isUnsortedAddition(person: AttioRecord, name: string): boolean {
+  const byHand = person.values.created_by?.[0]?.referenced_actor_type !== "system";
+  if (!byHand || name.includes("@") || plain(name).length < 3 || MAILBOX.test(name) || PLACEHOLDER.test(name)) return false;
+  const about = ["job_title", "description", "arrow_context"].map((slug) => text(person, slug) ?? "").join(" ");
+  if (NOT_AN_INVESTOR_ROLE.test(text(person, "job_title") ?? "")) return false;
+  return about.trim() ? /\b(secondar(y|ies)|co-invest\w*|financing|investors?|lazard|private bank)\b/i.test(about) : !refs(person, "company").length;
+}
 
 const plain = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 /** Investor type for an untyped person, or null when they should be left out. */
 export function untypedInvestorType(person: AttioRecord, name: string, firm: AttioRecord | undefined): string | null {
-  if (!person.values.last_interaction?.length && !person.values.last_contacted?.length) return null;
   const firmName = (firm && text(firm, "name")) || "";
   if (name.includes("@") || plain(name).length < 3 || MAILBOX.test(name) || VENDORS.test(firmName)) return null;
   const shortFirm = plain(firmName.replace(/\s*&\s*co\b\.?$/i, ""));
@@ -84,8 +105,11 @@ export function untypedInvestorType(person: AttioRecord, name: string, firm: Att
   if (categories.includes("Investment Banking") && !NOT_A_FUND.some((c) => categories.includes(c))) return "Broker";
 
   const notes = text(person, "arrow_context") ?? "";
+  const domain = person.values.email_addresses?.[0]?.email_domain ?? "";
   if (MIDDLEMAN.test(notes) || MIDDLEMAN.test(about)) return "Broker";
   if (/family office/i.test(notes) || /family office/i.test(title)) return "Family office";
   if (INVESTS.test(notes) || (refs(person, "company").length === 0 && (INVESTOR_TITLE.test(title) || INVESTS.test(about)))) return "Other buyer";
+  if (categories.some((c) => NOT_A_FUND.includes(c))) return null;
+  if (fundName(firmName, domain)) return /\b(ventures?|vc)\b/i.test(`${firmName} ${domain}`) || /ventures|vc\.com/i.test(domain) ? "VC" : "Investment firm";
   return null;
 }

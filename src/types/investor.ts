@@ -1,3 +1,6 @@
+/** The button for everyone on the team's priority lists in Attio; it comes first. */
+export const PRIORITY_LABEL = "Priority list";
+
 export type Investor = {
   id: string;
   name: string;
@@ -6,6 +9,7 @@ export type Investor = {
   types: string[]; // "LP", "Family office"...
   checkSize: string | null;
   lastContacted: string | null; // ISO
+  added: string; // ISO, when they were added to Attio
   interests: string[]; // "OpenAI ($5M)"
   place: string | null; // id of the InvestorPlace; null when no city is known for them or their firm
   country: string | null; // country code, for people with no city

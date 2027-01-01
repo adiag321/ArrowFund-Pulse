@@ -150,8 +150,11 @@ Companies already listed must not be in the job boards file. Mutual fund reports
 `InvestorsView.tsx` lists them by city and `InvestorGlobe.tsx` draws the globe (d3-geo + world-atlas).
 City = the person's own, else their firm's, else one named in the Attio notes. With no city, the country (own, phone code, firm,
 email ending) is listed without a dot (`whereIs` in `attioInvestors.ts`). Cities Attio has no coordinates for are in `src/lib/cityCoords.ts`.
-Untyped Attio people (~3,900: vendors, lawyers, imported lists) are added only when `src/lib/investorRelevance.ts`
-says so: contacted by Arrow AND firm type/category, form label, title or notes show they invest or broker; edit its lists to tune.
+Untyped Attio people (~3,200: vendors, lawyers, imported lists) are added only when `src/lib/investorRelevance.ts`
+says so and Attio shows we have been in touch: firm type/category, form label, title, notes, or a firm name / email domain that is clearly a fund; edit its lists to tune.
+The ~780 people of the Attio list "HeyReach Events" (a LinkedIn campaign) are left out on purpose: only people we contacted are added.
+Anyone contacted and added by hand in the last 90 days with only a name on file is shown as "Type not set". Newest additions come first and have a 30-day button and "New" tag.
+Everyone on the four priority lists (`PRIORITY_LISTS`) is added, whatever their type, with the button "Priority list"; people tagged Blacklist, Unethical or Sociopath never are.
 Everyone on the Attio list "Asian Investor List" is added too, with its own button; the key needs the List Configuration + List Entries read scopes, else it is skipped.
 The globe shows Attio investors (black dots). People named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
 left out), merged to one entry per person by `src/lib/accessPeople.ts`, are on the Outreach tab; here they only appear in a tour stop's "who to invite". Their
