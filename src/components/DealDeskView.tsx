@@ -147,6 +147,10 @@ function PriceMap({ blocks, buyers, onPick }: { blocks: DeskBlock[]; buyers: Rec
                       <span className="mt-1 block text-zinc-600 dark:text-zinc-400">
                         Score {b.score} · {groupOf(b.group).label}
                       </span>
+                      <span className="mt-1 block text-zinc-600 dark:text-zinc-400">
+                        Added {formatDate(b.addedAt)}
+                        {b.activeAt.slice(0, 10) > b.addedAt.slice(0, 10) && <span className="block">Updated {formatDate(b.activeAt)}</span>}
+                      </span>
                     </span>
                   )}
                 </button>
