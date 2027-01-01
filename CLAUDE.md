@@ -163,6 +163,17 @@ shown by `TourPanel.tsx`. A stop lists everyone whose city is within its `miles`
 **Internal data, no sign-in:** anyone who can open the deployment can read it. Set `INVESTORS_ENABLED=0` and
 redeploy to switch the tab and API off.
 
+### Deal Desk tab (`?section=deal-desk`)
+
+`/api/deal-desk` → `src/lib/dealDesk.ts` scores the recent Attio blocks out of 100 and sorts it into Priority, Worth a look, Needs information, Pass or Closed;
+`DealDeskView.tsx` shows them. Read-only. Points, limits and the wordings for structure and fees are in `src/lib/blockScore.ts` (Attio has no fields for
+either, so they are read from the block's name and terms). Market price = the company's latest price, else its last round's. Buyers = Attio interests that are not closed.
+Duplicates: `src/lib/blockDuplicates.ts` shows a block once when it was logged several times. Our own team (people with an @arrowfund.co email in Attio) is never the source
+or a buyer: their post is merged into the real source, or flagged. Pairs that can only be told from the notes go in `SAME_BLOCK` (record ids, no names).
+Nothing old: blocks not added or updated (dated notes count) in 30 days are left out (`RECENT_DAYS`), and market prices older than 90 days are not used. Interests of any age count, but those older than 90 days for less (`dealDesk.ts`).
+Priority needs a price, fees, structure and a market price, so a low price with unknown fees lands in Needs information.
+Internal data, no sign-in: `INVESTORS_ENABLED=0` switches this tab off too.
+
 ### Valuation + revenue auto-update (no new API calls)
 
 At the end of every `fetch-company-news` cron run, each company's full (already-fetched)

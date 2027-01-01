@@ -7,6 +7,7 @@ const MORE_PAGES = 5;
 const ID_CHUNK = 100;
 
 export type AttioValue = {
+  active_from?: string; // when this value was set
   value?: unknown;
   currency_value?: number | string;
   full_name?: string;
@@ -16,6 +17,7 @@ export type AttioValue = {
   locality?: string | null;
   region?: string | null;
   country_code?: string | null;
+  email_address?: string;
   email_domain?: string | null;
   latitude?: string | null;
   longitude?: string | null;
