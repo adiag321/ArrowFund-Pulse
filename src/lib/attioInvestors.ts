@@ -4,9 +4,11 @@
 
 import { unstable_cache } from "next/cache";
 import { isAttioConfigured, listMembers, queryAll, refs, text, type AttioRecord } from "@/lib/attio";
+import { OFF_SITE, siteIdFor } from "@/lib/attioBlocks";
+import { companies as siteCompanies } from "@/lib/companies";
 import { CITY_ALIASES, CITY_COORDS, CITY_STATES, NOTE_CITIES, PLACE_COORDS, STATE_NAMES } from "@/lib/cityCoords";
 import { isUnsortedAddition, untypedInvestorType, wasContacted } from "@/lib/investorRelevance";
-import { PRIORITY_LABEL, type Investor, type InvestorPlace } from "@/types/investor";
+import { PRIORITY_LABEL, type Investor, type InvestorPlace, type Want } from "@/types/investor";
 
 
 // Attio's "LP / FO / RIA" options that are investors or brokers, and what the page calls them. The others
@@ -39,12 +41,13 @@ const PRIORITY_LISTS = {
 // Added by hand lately and contacted, with only a name on file: shown, so new contacts are never missed.
 const UNSORTED = "Type not set";
 const RECENT_MS = 90 * 86_400_000;
+const BUYS = ["LP", "Family office", "Institutional", "GP", "VC", "RIA", "Angel"]; // may buy for themselves, even when also a broker
 const EXCLUDED_TAGS = new Set(["Blacklist", "Unethical", "Sociopath"]);
 
 export const isInvestorsEnabled = () => isAttioConfigured() && process.env.INVESTORS_ENABLED !== "0";
 
 const options = (r: AttioRecord, slug: string) => (r.values[slug] ?? []).flatMap((v) => v.option?.title ?? []);
-const compactUsd = (n: number) => `$${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n)}`;
+const siteNames = new Map(siteCompanies.map((c) => [c.id, c.name]));
 
 type Located = { city: string; region: string | null; country: string | null; lat: number | null; lng: number | null };
 function cityOf(r: AttioRecord | undefined): Located | null {
@@ -113,15 +116,39 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
   }
   const companyName = (id: string | undefined) => (id && companies.has(id) ? text(companies.get(id)!, "name") : null);
 
-  const interestsByPerson = new Map<string, Set<string>>();
+  // What each person wants: interests they are linked to or brought in, and the companies noted on their own record.
+  const wantsByPerson = new Map<string, Map<string, Want>>();
+  const addWant = (personId: string, assetId: string | undefined, want: Pick<Want, "sizeUsd" | "forBuyer" | "at">) => {
+    const asset = companyName(assetId);
+    if (!asset) return;
+    const key = siteIdFor(asset) ?? `${OFF_SITE}${asset}`;
+    const wants = wantsByPerson.get(personId) ?? new Map<string, Want>();
+    const old = wants.get(key);
+    const newest = !old || want.at > old.at ? want : old;
+    wants.set(key, {
+      key,
+      name: siteNames.get(key) ?? asset,
+      sizeUsd: newest.sizeUsd ?? old?.sizeUsd ?? want.sizeUsd,
+      forBuyer: want.forBuyer && (old?.forBuyer ?? true),
+      at: newest.at,
+    });
+    wantsByPerson.set(personId, wants);
+  };
   for (const i of interestRecords) {
-    const asset = companyName(refs(i, "asset")[0]);
-    if (!asset || i.values.status?.[0]?.status?.title === "Closed Passed") continue;
+    if (i.values.status?.[0]?.status?.title?.startsWith("Closed")) continue;
     const size = Number(i.values.allocation_size?.[0]?.currency_value ?? 0);
-    for (const id of refs(i, "associated_contacts")) {
-      const set = interestsByPerson.get(id) ?? new Set();
-      interestsByPerson.set(id, set.add(size > 0 ? `${asset} (${compactUsd(size)})` : asset));
+    const title = (text(i, "name") ?? "").toLowerCase();
+    const buyers = new Set(refs(i, "associated_contacts"));
+    for (const id of new Set([...buyers, ...refs(i, "intermediary")])) {
+      const person = people.get(id);
+      if (!person) continue;
+      // "Jane Doe - Databricks": she is the buyer, also when only filed as the intermediary.
+      const own = buyers.has(id) || title.startsWith(nameOf(person).toLowerCase());
+      for (const asset of refs(i, "asset")) addWant(id, asset, { sizeUsd: size > 0 ? size : null, forBuyer: !own, at: i.created_at });
     }
+  }
+  for (const [id, p] of people) {
+    for (const v of p.values.companies_of_interest ?? []) addWant(id, v.target_record_id, { sizeUsd: null, forBuyer: false, at: v.active_from ?? p.created_at });
   }
 
   // Coordinates Attio gives for one record place everyone else in the same city.
@@ -214,7 +241,10 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
       checkSize: options(p, "check_size_range").join(", ") || null,
       lastContacted: typeof contacted === "string" ? contacted : null,
       added: p.created_at,
-      interests: [...(interestsByPerson.get(id) ?? [])],
+      wants: [...(wantsByPerson.get(id)?.values() ?? [])]
+        .map((w) => (types.has("Broker") && !BUYS.some((t) => types.has(t)) ? { ...w, forBuyer: true } : w)) // brokers buy for others
+        .sort((a, b) => b.at.localeCompare(a.at)),
+      sectors: options(p, "sector_of_interest"),
       ...whereIs(p, firmRecord),
       linkedin: text(p, "linkedin"),
       attioUrl: p.web_url ?? null,
@@ -226,4 +256,4 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
 
 // Reading all of Attio takes 5 to 15 seconds, so everyone gets a ready copy: once it is older than ten minutes the next
 // visit still gets it at once, and it is renewed in the background.
-export const getInvestors = unstable_cache(load, ["investors-4"], { revalidate: 600 });
+export const getInvestors = unstable_cache(load, ["investors-6"], { revalidate: 600 });

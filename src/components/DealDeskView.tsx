@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { SearchInput } from "@/components/SearchInput";
 import { formatCompactUsd, formatDate } from "@/lib/pricing";
@@ -321,8 +322,11 @@ function BlockRow({ block: b, buyers, open, onToggle }: { block: DeskBlock; buye
 export function DealDeskView() {
   const [data, setData] = useState<DealDeskData | null>(null);
   const [failed, setFailed] = useState(false);
-  const [group, setGroup] = useState<DeskGroup>("priority");
-  const [search, setSearch] = useState("");
+  const [pickedGroup, setGroup] = useState<DeskGroup | null>(null);
+  const asked = useSearchParams().get("q") ?? ""; // ?q= comes from the Investors tab
+  const [search, setSearch] = useState(asked);
+  const results = useRef<HTMLDivElement>(null);
+  const loaded = data !== null;
   const [open, setOpen] = useState<string | null>(null);
   const [limit, setLimit] = useState(PAGE);
   const [picked, setPicked] = useState<{ id: string } | null>(null); // the block clicked in the chart
@@ -356,6 +360,11 @@ export function DealDeskView() {
     };
   }, []);
 
+  // Coming for one company: straight to its blocks, below the chart.
+  useEffect(() => {
+    if (loaded && asked) results.current?.scrollIntoView();
+  }, [loaded, asked]);
+
   const query = search.trim().toLowerCase();
   const found = useMemo(() => (data?.blocks ?? []).filter((b) => !query || `${b.companyName} ${b.name} ${b.contacts.join(" ")} ${b.alsoListed.join(" ")}`.toLowerCase().includes(query)), [data, query]);
 
@@ -363,6 +372,8 @@ export function DealDeskView() {
   if (!data) return <p className="px-6 py-16 text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Scoring the blocks from Attio…</p>;
   if (!data.configured) return <p className="px-6 py-16 text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">This tab needs the Attio key.</p>;
 
+  // Until someone picks a group: the best one that has anything to show.
+  const group = pickedGroup ?? (["priority", "consider", "info", "pass", "closed"] as const).find((g) => found.some((b) => b.group === g)) ?? "priority";
   const inGroup = found.filter((b) => b.group === group);
   const pick = (b: DeskBlock) => {
     setGroup(b.group);
@@ -381,7 +392,7 @@ export function DealDeskView() {
         </p>
       </div>
       <PriceMap blocks={data.blocks} buyers={data.buyers} onPick={pick} />
-      <div>
+      <div ref={results} className="scroll-mt-36">
         <div className="flex flex-wrap items-center gap-3">
           {GROUPS.map((g) => (
             <button

@@ -1,6 +1,15 @@
 /** The button for everyone on the team's priority lists in Attio; it comes first. */
 export const PRIORITY_LABEL = "Priority list";
 
+/** A company someone wants to buy, or has a buyer for. */
+export type Want = {
+  key: string; // our company id, or "attio:" + name when it has no page here; the same as in the Deal Desk
+  name: string;
+  sizeUsd: number | null;
+  forBuyer: boolean; // they bring the buyer (brokers, introducers) rather than buy themselves
+  at: string; // ISO, newest record
+};
+
 export type Investor = {
   id: string;
   name: string;
@@ -10,7 +19,8 @@ export type Investor = {
   checkSize: string | null;
   lastContacted: string | null; // ISO
   added: string; // ISO, when they were added to Attio
-  interests: string[]; // "OpenAI ($5M)"
+  wants: Want[]; // newest first
+  sectors: string[]; // "Fintech", "Defense"...
   place: string | null; // id of the InvestorPlace; null when no city is known for them or their firm
   country: string | null; // country code, for people with no city
   region: string | null; // state or region, for people with no city

@@ -154,6 +154,8 @@ Untyped Attio people (~3,200: vendors, lawyers, imported lists) are added only w
 says so and Attio shows we have been in touch: firm type/category, form label, title, notes, or a firm name / email domain that is clearly a fund; edit its lists to tune.
 The ~780 people of the Attio list "HeyReach Events" (a LinkedIn campaign) are left out on purpose: only people we contacted are added.
 Anyone contacted and added by hand in the last 90 days with only a name on file is shown as "Type not set". Newest additions come first and have a 30-day button and "New" tag.
+`wants` = the companies someone wants: interests they are linked to or brought in (`intermediary`, shown as "Has buyers for" unless the record carries their own name), plus
+"companies of interest" on their record. The buttons "Companies they want" follow the chosen city; a green dot = the Deal Desk has blocks worth offering (not Pass or Closed), linked with `?section=deal-desk&q=`.
 Everyone on the four priority lists (`PRIORITY_LISTS`) is added, whatever their type, with the button "Priority list"; people tagged Blacklist, Unethical or Sociopath never are.
 Everyone on the Attio list "Asian Investor List" is added too, with its own button; the key needs the List Configuration + List Entries read scopes, else it is skipped.
 The globe shows Attio investors (black dots). People named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
