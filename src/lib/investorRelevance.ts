@@ -65,6 +65,12 @@ export function isUnsortedAddition(person: AttioRecord, name: string): boolean {
   return about.trim() ? /\b(secondar(y|ies)|co-invest\w*|financing|investors?|lazard|private bank)\b/i.test(about) : !refs(person, "company").length;
 }
 
+const NO_PERSON = /^(?:(?:no-?reply|do-?not-?reply|admin|info|team|support|newsletter|notifications?|hello|contact|office|sales|billing|accounts?|invoices?|marketing|events?|press|help|service|mail|updates?|news|alerts?)\b|[\w.+-]*(?:no-?reply|notification|calendar-|unsubscribe|bounce)[\w.+-]*@)/i;
+export const isVendor = (firmName: string) => VENDORS.test(firmName);
+
+/** A shared address or a machine, not a person. */
+export const isMailbox = (nameOrEmail: string) => !nameOrEmail.trim() || /\bvia\b|on behalf of|^project\b|escrow|paying agent/i.test(nameOrEmail) || NO_PERSON.test(nameOrEmail) || PLACEHOLDER.test(nameOrEmail);
+
 const plain = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 /** Investor type for an untyped person, or null when they should be left out. */

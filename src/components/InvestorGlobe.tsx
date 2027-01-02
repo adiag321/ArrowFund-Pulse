@@ -50,6 +50,18 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
   const [hoverId, setHoverId] = useState<string | null>(null);
   const drag = useRef<{ x: number; y: number; from: View; moved: boolean } | null>(null);
   const frame = useRef(0);
+  const fingers = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<{ distance: number; zoom: number } | null>(null);
+
+  // On a phone the drawing shrinks to half its size; text, dots and tap areas grow by `k` to stay readable.
+  const [drawn, setDrawn] = useState(SIZE);
+  useEffect(() => {
+    if (!svgRef.current) return;
+    const watch = new ResizeObserver(([entry]) => setDrawn(Math.min(entry.contentRect.width, entry.contentRect.height) || SIZE));
+    watch.observe(svgRef.current);
+    return () => watch.disconnect();
+  }, []);
+  const k = clamp(SIZE / drawn, 1, 2.4);
 
   useEffect(() => {
     viewRef.current = view;
@@ -75,6 +87,12 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
     frame.current = requestAnimationFrame(step);
     return () => cancelAnimationFrame(frame.current);
   }, [targetLng, targetLat]);
+
+  const release = (e: React.PointerEvent) => {
+    fingers.current.delete(e.pointerId);
+    if (fingers.current.size < 2) pinch.current = null;
+    drag.current = null;
+  };
 
   const zoomBy = (factor: number) => {
     cancelAnimationFrame(frame.current);
@@ -112,18 +130,18 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
       if (geoDistance([place.lng, place.lat], [view.lng, view.lat]) > Math.PI / 2 - 0.02) return [];
       const xy = projection([place.lng, place.lat]);
       if (!xy || xy[0] < 0 || xy[0] > SIZE || xy[1] < 0 || xy[1] > SIZE) return [];
-      return [{ place, count, x: xy[0], y: xy[1], r: isTour ? 4 + Math.sqrt(count) * 0.4 : 2.5 + Math.sqrt(count) * 1.35 }];
+      return [{ place, count, x: xy[0], y: xy[1], r: (isTour ? 4 + Math.sqrt(count) * 0.4 : 2.5 + Math.sqrt(count) * 1.35) * Math.sqrt(k) }];
     });
     visible.sort((a, b) => b.count - a.count);
 
     // Biggest cities get their name first; a label that would cover another one is left out.
     const boxes: { x: number; y: number; w: number }[] = [];
     const labelled = visible.map((d) => {
-      const w = d.place.city.length * 6.4;
+      const w = d.place.city.length * 6.4 * k;
       const right = { x: d.x + d.r + 4, y: d.y, w };
-      const options = isTour ? [right, { x: d.x - w / 2, y: d.y - d.r - 10, w }, { x: d.x - w / 2, y: d.y + d.r + 11, w }] : [right];
-      const box = options.find((o) => o.x + w < SIZE && boxes.every((b) => Math.abs(b.y - o.y) > 13 || o.x > b.x + b.w || b.x > o.x + o.w));
-      const free = box !== undefined && boxes.length < MAX_LABELS;
+      const options = isTour ? [right, { x: d.x - w / 2, y: d.y - d.r - 10 * k, w }, { x: d.x - w / 2, y: d.y + d.r + 11 * k, w }] : [right];
+      const box = options.find((o) => o.x + w < SIZE && boxes.every((b) => Math.abs(b.y - o.y) > 13 * k || o.x > b.x + b.w || b.x > o.x + o.w));
+      const free = box !== undefined && boxes.length < MAX_LABELS / k;
       if (free) boxes.push(box);
       return { ...d, label: free, labelX: (box ?? right).x, labelY: (box ?? right).y };
     });
@@ -133,7 +151,7 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
     });
     const line = route.length > 1 ? (path({ type: "LineString", coordinates: route.map((p) => [p.lng, p.lat]) }) ?? "") : "";
     return { specks, paths: { line, land: path(LAND) ?? "", borders: path(BORDERS) ?? "", graticule: path(GRATICULE) ?? "" }, dots: labelled };
-  }, [places, backdrop, route, scale, view.lng, view.lat]);
+  }, [places, backdrop, route, scale, view.lng, view.lat, k]);
 
   const hovered = dots.find((d) => d.place.id === hoverId);
 
@@ -142,14 +160,28 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
       <svg
         ref={svgRef}
         viewBox={`0 0 ${SIZE} ${SIZE}`}
-        className="mx-auto block max-h-[calc(100vh-11rem)] w-full cursor-grab touch-none select-none active:cursor-grabbing"
+        className="mx-auto block max-h-[max(calc(100vh-11rem),20rem)] w-full cursor-grab touch-pan-y select-none active:cursor-grabbing"
         role="group"
-        aria-label="Globe of investor locations. Drag to turn, scroll to zoom."
+        aria-label="Globe of investor locations. Drag to turn, pinch or scroll to zoom."
         onPointerDown={(e) => {
           cancelAnimationFrame(frame.current);
+          fingers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          if (fingers.current.size === 2) {
+            const [a, b] = [...fingers.current.values()];
+            pinch.current = { distance: Math.hypot(a.x - b.x, a.y - b.y) || 1, zoom: view.zoom };
+            drag.current = null;
+            return;
+          }
           drag.current = { x: e.clientX, y: e.clientY, from: view, moved: false };
         }}
         onPointerMove={(e) => {
+          if (fingers.current.has(e.pointerId)) fingers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          if (pinch.current) {
+            const { distance, zoom } = pinch.current;
+            const [a, b] = [...fingers.current.values()];
+            if (b) setView((v) => ({ ...v, zoom: clamp((zoom * Math.hypot(a.x - b.x, a.y - b.y)) / distance, MIN_ZOOM, MAX_ZOOM) }));
+            return;
+          }
           const d = drag.current;
           if (!d) return;
           const dx = e.clientX - d.x;
@@ -158,11 +190,12 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
           if (!d.moved) e.currentTarget.setPointerCapture(e.pointerId); // only once it is a drag, so clicks still reach the dots
           d.moved = true;
           setHoverId(null);
-          const degrees = ((SIZE / e.currentTarget.getBoundingClientRect().width) * 180) / Math.PI / scale;
+          const degrees = ((SIZE / drawn) * 180) / Math.PI / scale;
           setView({ ...d.from, lng: wrapLng(d.from.lng - dx * degrees), lat: clamp(d.from.lat + dy * degrees, -85, 85) });
         }}
-        onPointerUp={() => (drag.current = null)}
-        onPointerCancel={() => (drag.current = null)}
+        onPointerUp={release}
+        onPointerCancel={release}
+        onPointerLeave={release}
       >
         <circle cx={SIZE / 2} cy={SIZE / 2} r={scale} className="fill-zinc-50 stroke-zinc-300 dark:fill-zinc-950 dark:stroke-zinc-600" />
         <path d={paths.graticule} fill="none" strokeWidth={0.5} className="stroke-zinc-200 dark:stroke-zinc-800" />
@@ -190,8 +223,9 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
               onClick={() => onSelect(d.place.id)}
               onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(d.place.id))}
             >
-              <circle cx={d.x} cy={d.y} r={d.r + 5} strokeWidth={selected ? 1.5 : 0} className={selected ? "fill-foreground/20 stroke-foreground" : "fill-foreground/10"} />
+              <circle cx={d.x} cy={d.y} r={d.r + 5 * k} strokeWidth={selected ? 1.5 : 0} className={selected ? "fill-foreground/20 stroke-foreground" : "fill-foreground/10"} />
               <circle cx={d.x} cy={d.y} r={d.r} className={dotClass} />
+              {k > 1.3 && <circle cx={d.x} cy={d.y} r={Math.max(d.r + 5 * k, 11 * k)} fill="transparent" />}
             </g>
           );
         })}
@@ -204,9 +238,10 @@ export function InvestorGlobe({ places, dotClass, backdrop = NO_PLACES, route = 
                 y={d.labelY}
                 dominantBaseline="middle"
                 pointerEvents="none"
-                strokeWidth={3}
+                strokeWidth={3 * k}
+                fontSize={11 * k}
                 paintOrder="stroke"
-                className={`fill-foreground stroke-background text-[11px] ${d.place.id === selectedId ? "font-bold" : "font-medium"}`}
+                className={`fill-foreground stroke-background ${d.place.id === selectedId ? "font-bold" : "font-medium"}`}
               >
                 {d.place.city}
               </text>

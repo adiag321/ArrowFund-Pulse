@@ -85,7 +85,7 @@ function SignalRow({ signal: s, team }: { signal: Signal; team: SignalTeam | und
       </p>
       {ours && (
         <p className="mt-2 text-sm text-foreground">
-          <span className="text-zinc-500 dark:text-zinc-400">Your team:</span> {ours}
+          <span className="text-zinc-500 dark:text-zinc-400">Our team:</span> {ours}
         </p>
       )}
     </li>
@@ -227,7 +227,7 @@ export function SignalsView() {
         />
         {lookup && <p role="status" className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">{lookup}</p>}
         <h2 className="mt-5 text-xs font-medium text-zinc-500 dark:text-zinc-400">Signal</h2>
-        <div className="mt-1.5 flex flex-wrap gap-1.5">
+        <div className="chip-row mt-1.5 gap-1.5">
           {TYPE_IDS.map((t) => (
             <Chip key={t} active={type === t} onClick={() => change(() => setType(type === t ? null : t))}>
               {TYPES[t].label} {base.filter((s) => s.type === t && matches(s, "type")).length}
@@ -236,7 +236,7 @@ export function SignalsView() {
         </div>
         {type && <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">{TYPES[type].why}</p>}
         <h2 className="mt-5 text-xs font-medium text-zinc-500 dark:text-zinc-400">Stage</h2>
-        <div className="mt-1.5 flex flex-wrap gap-1.5">
+        <div className="chip-row mt-1.5 gap-1.5">
           {STAGE_IDS.map((id) => (
             <Chip key={id} active={stage === id} onClick={() => change(() => setStage(stage === id ? null : id))}>
               {STAGES[id]} {base.filter((s) => stageKey(s) === id && matches(s, "stage")).length}
@@ -244,7 +244,7 @@ export function SignalsView() {
           ))}
         </div>
         <h2 className="mt-5 text-xs font-medium text-zinc-500 dark:text-zinc-400">Source</h2>
-        <div className="mt-1.5 flex flex-wrap gap-1.5">
+        <div className="chip-row mt-1.5 gap-1.5">
           {SOURCE_IDS.map((id) => (
             <Chip key={id} active={source === id} onClick={() => change(() => setSource(source === id ? null : id))}>
               {SOURCES[id]} {base.filter((s) => s.source === id && matches(s, "source")).length}

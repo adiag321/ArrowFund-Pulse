@@ -28,6 +28,16 @@ export type Investor = {
   linkedin: string | null;
   attioUrl: string | null;
 };
+/** Someone in Our Network: investors and brokers, and also founders, advisers, insiders and friends. */
+export type NetworkPerson = Pick<Investor, "id" | "name" | "firm" | "jobTitle" | "types" | "lastContacted" | "linkedin" | "attioUrl"> & {
+  wants: Want[];
+  emails: string[];
+  phones: string[];
+  where: string | null; // city, or the country when no city is known
+  area: Area | null;
+};
+export type Area = "Asia" | "Middle East" | "Europe" | "Americas" | "Elsewhere";
+export type NetworkData = { configured: boolean; people: NetworkPerson[] };
 export type InvestorPlace = { id: string; city: string; country: string | null; lat: number; lng: number };
 export type InvestorData = { configured: boolean; investors: Investor[]; access: AccessPerson[]; places: InvestorPlace[] };
 

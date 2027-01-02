@@ -7,9 +7,10 @@ import { isAttioConfigured, listMembers, queryAll, refs, text, type AttioRecord 
 import { OFF_SITE, siteIdFor } from "@/lib/attioBlocks";
 import { companies as siteCompanies } from "@/lib/companies";
 import { CITY_ALIASES, CITY_COORDS, CITY_STATES, NOTE_CITIES, PLACE_COORDS, STATE_NAMES } from "@/lib/cityCoords";
-import { isUnsortedAddition, untypedInvestorType, wasContacted } from "@/lib/investorRelevance";
+import { isMailbox, isUnsortedAddition, untypedInvestorType, wasContacted } from "@/lib/investorRelevance";
+import { networkType } from "@/lib/networkRelevance";
 import { PRIORITY_LABEL, type Investor, type InvestorPlace, type Want } from "@/types/investor";
-
+import lookedUp from "../../data/network-types.json";
 
 // Attio's "LP / FO / RIA" options that are investors or brokers, and what the page calls them. The others
 // (service providers, founders, supply) are left out.
@@ -77,7 +78,13 @@ const EMAIL_COUNTRIES: Record<string, string> = { sg: "SG", hk: "HK", cn: "CN", 
 const emailCountry = (p: AttioRecord) =>
   (p.values.email_addresses ?? []).map((v) => EMAIL_COUNTRIES[v.email_domain?.split(".").pop() ?? ""]).find(Boolean) ?? null;
 
-async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] }> {
+export const ASIAN_LABEL = ASIAN_LIST.label;
+/** Bucket by Attio record id, for people whose LinkedIn headline was looked up because Attio has no title for them. */
+const LOOKED_UP = lookedUp as Record<string, string>;
+type Contact = { emails: string[]; phones: string[] };
+
+/** Investors only, or with `wide` also founders, advisers, insiders and friends (Our Network, networkRelevance.ts), with their email addresses and phone numbers in `contacts`. */
+export async function loadPeople(wide: boolean): Promise<{ investors: Investor[]; places: InvestorPlace[]; contacts: Map<string, Contact> }> {
   const [everyone, companyRecords, interestRecords, asianList, ...priorityLists] = await Promise.all([
     queryAll("people", undefined, 12),
     queryAll("companies", undefined, 7),
@@ -114,6 +121,16 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
     people.set(id, p);
     inferredTypes.set(id, type);
   }
+  if (wide)
+    for (const p of everyone) {
+      const id = p.id.record_id;
+      const mails = p.values.email_addresses ?? [];
+      if (people.has(id) || mails.some((m) => /^arrowfund\./.test(m.email_domain ?? "")) || isMailbox(nameOf(p) || mails[0]?.email_address || "")) continue;
+      const type = (options(p, "lp_fo_ria").length ? null : untypedInvestorType(p, nameOf(p), firmOf(p))) ?? networkType(p, firmOf(p)) ?? LOOKED_UP[id];
+      if (!type) continue;
+      people.set(id, p);
+      inferredTypes.set(id, type);
+    }
   const companyName = (id: string | undefined) => (id && companies.has(id) ? text(companies.get(id)!, "name") : null);
 
   // What each person wants: interests they are linked to or brought in, and the companies noted on their own record.
@@ -218,10 +235,13 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
   };
 
   const investors: Investor[] = [];
+  const contacts = new Map<string, Contact>();
   for (const [id, p] of people) {
     if (options(p, "tags").some((t) => EXCLUDED_TAGS.has(t))) continue;
-    const name = nameOf(p);
+    const emails = [...new Set((p.values.email_addresses ?? []).flatMap((v) => (v.email_address && !/no-?reply|notification/i.test(v.email_address) ? v.email_address : [])))];
+    const name = nameOf(p) || (wide ? emails[0] : "");
     if (!name) continue;
+    if (wide) contacts.set(id, { emails, phones: [...new Set((p.values.phone_numbers ?? []).flatMap((v) => v.phone_number ?? []))] });
     const firmRecord = firmOf(p);
     const firmName = (firmRecord && text(firmRecord, "name")) || "";
     const types = new Set(options(p, "lp_fo_ria").flatMap((t) => TYPES[t] ?? []));
@@ -251,9 +271,12 @@ async function load(): Promise<{ investors: Investor[]; places: InvestorPlace[] 
     });
   }
   investors.sort((a, b) => b.added.localeCompare(a.added)); // newest first
-  return { investors, places: [...places.values()] };
+  return { investors, places: [...places.values()], contacts };
 }
 
 // Reading all of Attio takes 5 to 15 seconds, so everyone gets a ready copy: once it is older than ten minutes the next
 // visit still gets it at once, and it is renewed in the background.
-export const getInvestors = unstable_cache(load, ["investors-6"], { revalidate: 600 });
+export const getInvestors = unstable_cache(async () => {
+  const { investors, places } = await loadPeople(false);
+  return { investors, places };
+}, ["investors-6"], { revalidate: 600 });

@@ -1,11 +1,49 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+/* Zoomed in or a phone on its side: too low for anything to stay stuck to the top. */
+@custom-variant short (@media (height <= 31.25rem));
+/* Wide and high enough for a list that scrolls by itself. */
+@custom-variant roomy (@media (width >= 64rem) and (height >= 40rem));
+
+/* Filter buttons: one line to swipe through on a phone, as many lines as needed from tablets up. */
+@utility chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  @media (width < 48rem) {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-block: 2px;
+    padding-inline-end: 2rem;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+    & > * {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+  }
+}
 
 :root {
   --background: #fafaf9;
   --foreground: #0a0a0b;
   --accent: #ff4d23;
+  --header-h: 5.75rem; /* height of the header in AppShell, for everything that sticks or scrolls to below it */
+}
+@media (width >= 48rem) {
+  :root {
+    --header-h: 4rem;
+  }
+}
+@media (width >= 64rem) {
+  :root {
+    --header-h: 7rem;
+  }
+}
+@media (height <= 31.25rem) {
+  :root {
+    --header-h: 0rem;
+  }
 }
 
 @theme inline {
@@ -27,4 +65,13 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), -apple-system, "system-ui", sans-serif;
+}
+
+/* iPhones zoom the page in when a field with smaller text is tapped. */
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
 }

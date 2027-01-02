@@ -96,7 +96,7 @@ function FirmRow({ firm: f, contacts, open, onToggle }: { firm: OutreachFirm; co
     </>
   );
   return (
-    <li data-firm={f.id} className="scroll-mt-52">
+    <li data-firm={f.id} className="scroll-mt-[calc(var(--header-h)+1rem)]">
       <button onClick={onToggle} aria-expanded={open} className="flex w-full cursor-pointer items-center gap-3 py-3 text-left hover:bg-zinc-100/70 dark:hover:bg-zinc-900/70">
         {head}
       </button>
@@ -238,9 +238,9 @@ export function OutreachView() {
           <OutreachHeatMap firms={onMap} groups={GROUPS} selectedId={openFirm} onSelect={pick} />
         </section>
 
-        <section className="min-w-0 self-start lg:sticky lg:top-32 lg:flex lg:max-h-[calc(100vh-9rem)] lg:flex-col">
+        <section className="min-w-0 self-start roomy:sticky roomy:top-32 roomy:flex roomy:max-h-[calc(100vh-9rem)] roomy:flex-col">
           <SearchInput value={search} onChange={setSearch} placeholder="Search firm, person, role or city" />
-          <div className="mt-4 flex flex-wrap gap-2">
+          <div className="chip-row mt-4 gap-2">
             {[{ id: "all" as const, short: "All", color: null }, ...GROUPS].map((g) => (
               <button key={g.id} onClick={() => setGroup(g.id)} aria-pressed={group === g.id} className={`${chip(group === g.id)} inline-flex items-center gap-1.5`}>
                 {g.color && <span className="h-2 w-2 rounded-full" style={{ backgroundColor: g.color }} aria-hidden />}
@@ -249,7 +249,7 @@ export function OutreachView() {
             ))}
           </div>
           {contacts?.configured && (
-            <div className="mt-2 flex flex-wrap gap-2">
+            <div className="chip-row mt-2 gap-2">
               {TIERS.map((t) => (
                 <button key={t.id} onClick={() => setTier(tier === t.id ? "all" : t.id)} aria-pressed={tier === t.id} title={t.why} className={chip(tier === t.id)}>
                   {t.label} {found.filter((f) => inGroup(f, group) && inTier(f, t.id)).length}
@@ -264,7 +264,7 @@ export function OutreachView() {
             {failed && ". Attio could not be read, so people we already know are not marked. Try again in a minute."}
           </p>
           {firms.length ? (
-            <ul ref={list} className="mt-2 divide-y divide-zinc-200 border-y border-zinc-200 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-3 dark:divide-zinc-800 dark:border-zinc-800">
+            <ul ref={list} className="mt-2 divide-y divide-zinc-200 border-y border-zinc-200 roomy:min-h-0 roomy:flex-1 roomy:overflow-y-auto roomy:pr-3 dark:divide-zinc-800 dark:border-zinc-800">
               {firms.map((f) => (
                 <FirmRow key={f.id} firm={f} contacts={contacts} open={openFirm === f.id || (!!query && firms.length <= 5)} onToggle={() => setOpenFirm(openFirm === f.id ? null : f.id)} />
               ))}

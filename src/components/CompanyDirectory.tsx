@@ -11,6 +11,7 @@ import { formatDate } from "@/lib/pricing";
 export function CompanyDirectory({ companies }: { companies: Company[] }) {
   const [selectedSectors, setSelectedSectors] = useState<Set<string>>(new Set());
   const [query, setQuery] = useState("");
+  const [showSectors, setShowSectors] = useState(false); // phones and tablets: the list opens on tap
 
   const sectors = useMemo(() => Array.from(new Set(companies.map((c) => c.sector))).sort(), [companies]);
 
@@ -41,11 +42,20 @@ export function CompanyDirectory({ companies }: { companies: Company[] }) {
       </div>
 
       <div className="flex w-full flex-col lg:flex-row">
-        <aside className="w-full shrink-0 border-b border-zinc-200 px-6 py-6 lg:w-72 lg:border-b-0 lg:border-r lg:px-8 dark:border-zinc-800">
-          <div className="flex flex-col gap-6 lg:sticky lg:top-[88px]">
+        <aside className="w-full shrink-0 border-b border-zinc-200 px-6 py-3 lg:w-72 lg:py-6 lg:border-b-0 lg:border-r lg:px-8 dark:border-zinc-800">
+          <div className="flex flex-col gap-6 roomy:sticky roomy:top-[calc(var(--header-h)+1rem)]">
             <div>
-              <Eyebrow>Industry</Eyebrow>
-              <div className="flex max-h-96 flex-col gap-0.5 overflow-y-auto pr-1">
+              <div className="hidden lg:block">
+                <Eyebrow>Industry</Eyebrow>
+              </div>
+              <button onClick={() => setShowSectors(!showSectors)} aria-expanded={showSectors} className="flex w-full items-center justify-between gap-3 py-1.5 text-left text-sm lg:hidden">
+                <span className="min-w-0 truncate">
+                  <span className="text-zinc-500 dark:text-zinc-400">Industry:</span>{" "}
+                  <span className="font-medium text-foreground">{selectedSectors.size ? [...selectedSectors].join(", ") : "All"}</span>
+                </span>
+                <span aria-hidden className={`text-zinc-400 transition-transform ${showSectors ? "-rotate-90" : "rotate-90"}`}>›</span>
+              </button>
+              <div className={`${showSectors ? "flex" : "hidden"} mt-1 max-h-96 flex-col gap-0.5 overflow-y-auto pr-1 lg:mt-0 lg:flex`}>
                 <CheckboxRow
                   checked={selectedSectors.size === 0}
                   label="All"
@@ -65,7 +75,7 @@ export function CompanyDirectory({ companies }: { companies: Company[] }) {
         </aside>
 
         <div className="min-w-0 flex-1">
-          <div className="sticky top-[72px] z-10 border-b border-zinc-200 bg-background/90 px-6 py-4 backdrop-blur sm:px-8 dark:border-zinc-800">
+          <div className="sticky top-(--header-h) z-10 border-b border-zinc-200 bg-background/90 px-6 py-3 short:static lg:py-4 backdrop-blur sm:px-8 dark:border-zinc-800">
             <SearchInput value={query} onChange={setQuery} placeholder="Search companies…" />
             <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">Valuations as of {formatDate(COMPANIES_AS_OF)}, or the latest known round valuation for newer additions.</p>
           </div>

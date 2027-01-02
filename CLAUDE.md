@@ -155,7 +155,7 @@ says so and Attio shows we have been in touch: firm type/category, form label, t
 The ~780 people of the Attio list "HeyReach Events" (a LinkedIn campaign) are left out on purpose: only people we contacted are added.
 Anyone contacted and added by hand in the last 90 days with only a name on file is shown as "Type not set". Newest additions come first and have a 30-day button and "New" tag.
 `wants` = the companies someone wants: interests they are linked to or brought in (`intermediary`, shown as "Has buyers for" unless the record carries their own name), plus
-"companies of interest" on their record. The buttons "Companies they want" follow the chosen city; a green dot = the Deal Desk has blocks worth offering (not Pass or Closed), linked with `?section=deal-desk&q=`.
+"companies of interest" on their record. Shown in Our Network, not here.
 Everyone on the four priority lists (`PRIORITY_LISTS`) is added, whatever their type, with the button "Priority list"; people tagged Blacklist, Unethical or Sociopath never are.
 Everyone on the Attio list "Asian Investor List" is added too, with its own button; the key needs the List Configuration + List Entries read scopes, else it is skipped.
 The globe shows Attio investors (black dots). People named on the company pages (SPV Related Persons + Institutional Decision-Makers, entities
@@ -168,15 +168,35 @@ shown by `TourPanel.tsx`. A stop lists everyone whose city is within its `miles`
 **Internal data, no sign-in:** anyone who can open the deployment can read it. Set `INVESTORS_ENABLED=0` and
 redeploy to switch the tab and API off.
 
+### Our Network tab (`?section=network`)
+
+`/api/network` → `src/lib/attioNetwork.ts`: everyone in Attio who has to do with our deals, contacted or not, with email and phone; the same loader as the Investors tab (`loadPeople(true)`). Investors and brokers come first; the rest
+is sorted by `networkType` in `src/lib/networkRelevance.ts` from the job title, bio, firm and notes in Attio (founder, investment firm, company insider, adviser, friend) and left out when nothing fits: vendors (Gusto, DocuSign, sales reps), mailboxes,
+our own team, people with no details at all, and the tags Blacklist, Unethical, Sociopath. `data/network-types.json` = the bucket by Attio record id for people without a title in Attio, from their LinkedIn headline (looked up with the search API, only
+when it is the exact profile linked in Attio; no names in the file, this repo is public). Two records of one person are merged. `area` = Asia (also everyone on the Asian list), Middle East, Europe, Americas.
+"Companies they want" is here (`Wants.tsx`), no longer on the Investors tab: green dot = the Deal Desk has blocks worth offering (not Pass or Closed), linked with `?section=deal-desk&q=`.
+Never cached at the CDN. **Emails and phone numbers are only sent with `NETWORK_CONTACTS=1`** (set locally, not on Vercel: the live site has no sign-in, so restrict access to it first). `NetworkView.tsx` draws everyone around ArrowFund, closer to the middle = more recent last contact (`RINGS`), in slices by kind (`KINDS`, one per person: the first that fits),
+orange = on a priority list. Attio's last contact covers the whole team; it does not say who on the team.
+
 ### Deal Desk tab (`?section=deal-desk`)
 
 `/api/deal-desk` → `src/lib/dealDesk.ts` scores the recent Attio blocks out of 100 and sorts it into Priority, Worth a look, Needs information, Pass or Closed;
 `DealDeskView.tsx` shows them. Read-only. Points, limits and the wordings for structure and fees are in `src/lib/blockScore.ts` (Attio has no fields for
-either, so they are read from the block's name and terms). Market price = the company's latest price, else its last round's. Buyers = Attio interests that are not closed.
+either, so they are read from the block's name and terms). Buyers = Attio interests that are not closed.
 Duplicates: `src/lib/blockDuplicates.ts` shows a block once when it was logged several times. Our own team (people with an @arrowfund.co email in Attio) is never the source
 or a buyer: their post is merged into the real source, or flagged. Pairs that can only be told from the notes go in `SAME_BLOCK` (record ids, no names).
 Nothing old: blocks not added or updated (dated notes count) in 30 days are left out (`RECENT_DAYS`), and market prices older than 90 days are not used. Interests of any age count, but those older than 90 days for less (`dealDesk.ts`).
 A block deleted in Attio is gone within about two minutes (an open page re-reads every two): keep the API cache short and without `stale-while-revalidate`.
+The picture on top is `PriceMap.tsx`: one dot per company (its best block) in lanes of industries (`LANES`), against the market price or the newest round. Pointing at a company shows a small card; a click scrolls down by itself to
+that company (`CompanyBlocks.tsx`, in place of the list of all blocks): its blocks in a short list, the best one first and already open with score, buyers, price check and terms (`BlockDetail.tsx`). No wide comparison table: it was too much at once. The line height follows the screen so the whole picture fits a laptop; companies that are only a Pass are hidden until "Show pass" is clicked.
+Last round = the newest round with a valuation or share price (`lastPricedRound` in `dealDesk.ts`): loans and grants are skipped. Newer rounds than the sheet's go in `data/researched-companies.json` with their source.
+Without any other price, the last round's share price is the market price for 180 days.
+Market price = `src/lib/marketPrice.ts`: the middle of every source not older than 90 days (our sheet or the researched sources, plus `data/market-prices.json`: Nasdaq Private Market and
+Caplight, read by `npm run update:prices`, about 3 minutes; run it every two weeks with the sheet). A source more than 1.4x away from the others is left out; without a majority the price is marked unsure and the block goes to Needs information. StockAnalysis, Hiive, Forge and Notice refuse automatic reading: don't work around that.
+**Price rules** (`call` in `blockScore.ts`): the market price and the newest round (120 days, or stated in the notes) are compared one by one and never mixed into one number. Good = at or below both, close = at most 15% above,
+too expensive = more than that above both (Pass), check = they disagree, only an unconfirmed round, or the sites are more than 2x apart (`marketRange`: "Price unclear: sites say $X to $Y", no percentage) → Needs information. Other sellers only give the rank. Discounts to primary / the last round are read from the notes (`findRoundReference`, `statedPrimary` in `blockPricing.ts`). `offer` ranks the sellers of one company and names the best.
+`data/price-checks.json` is looked up by hand every two weeks: `prices` = second opinions where sources are missing or disagree, `reported` = rounds in the press that have not closed (dropped after 90 days; once closed, move them to
+`researched-companies.json`). A share count that is off makes a valuation look dear: `impliedShares` there fixes it.
 Priority needs a price, fees, structure and a market price, so a low price with unknown fees lands in Needs information.
 Internal data, no sign-in: `INVESTORS_ENABLED=0` switches this tab off too.
 
@@ -300,6 +320,13 @@ Finding new URLs: `npx tsx scripts/find-linkedin-candidates.ts` searches LinkedI
 Runs via `.github/workflows/sync-linkedin-to-notion.yml` on pushes to main that change
 `data/linkedin-profiles.json`. Env: `NOTION_API_KEY`, `NOTION_DATABASE_ID` (the database ID
 before `?v=` in the link, not the view ID).
+
+## Phones and zoom
+
+`globals.css` holds the shared rules: `--header-h` (header height per screen size; everything sticky or scrolled to uses it, so change it with the
+header), `chip-row` (filter buttons: one swipeable line on phones), `short:` (very low screens: nothing sticks), `roomy:` (side lists that scroll by
+themselves) and 16px fields on touch screens (smaller text makes iPhones zoom in). Charts measure their own width so text stays readable, and let the page
+scroll under a finger (`touch-pan-y`). Check a change at 390, 768 and 1400 px wide: nothing may be wider than the screen.
 
 ## File Map
 

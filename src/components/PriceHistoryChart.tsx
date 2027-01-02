@@ -267,7 +267,7 @@ export function PriceHistoryChart({
         <svg
           viewBox={`0 0 ${width} ${height}`}
           width="100%"
-          className="block h-auto touch-none select-none"
+          className="block h-auto touch-pan-y touch-pinch-zoom select-none"
           onMouseMove={(e) => onMove(e.clientX, e.currentTarget.getBoundingClientRect())}
           onMouseLeave={() => setHoverIndex(null)}
           onTouchStart={(e) => onMove(e.touches[0].clientX, e.currentTarget.getBoundingClientRect())}
@@ -387,7 +387,7 @@ export function PriceHistoryChart({
               cy={dotY(d)}
               r={DOT_HIT_R}
               fill="transparent"
-              className="cursor-pointer outline-none focus-visible:stroke-foreground"
+              className="cursor-pointer stroke-transparent outline-none focus-visible:stroke-foreground pointer-coarse:stroke-[10px]" // a fingertip needs a wider area
               role="button"
               tabIndex={0}
               aria-label={`${d.name}, ${

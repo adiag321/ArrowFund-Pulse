@@ -2341,7 +2341,7 @@
     "ppsChange1Y": null,
     "lastRoundType": "Series E",
     "lastRoundDate": "2025-03-04",
-    "lastRoundValuationUsd": null,
+    "lastRoundValuationUsd": 262140000,
     "clarityUrl": null,
     "priceHistory": [],
     "fundingRounds": [
@@ -2349,9 +2349,10 @@
         "date": "2025-03-04",
         "roundType": "Series E",
         "amountRaisedUsd": 96000000,
-        "valuationUsd": null,
+        "valuationUsd": 262140000,
         "pricePerShareUsd": null,
-        "sourceUrl": "https://dailycoffeenews.com/2025/03/06/coffee-shop-software-provider-odeko-nears-300-million-in-funding"
+        "sourceUrl": "https://forgeglobal.com/odeko_stock/",
+        "note": "approximate"
       },
       {
         "date": "2023-04-18",
@@ -2398,9 +2399,8 @@
         "roundType": "Series C",
         "amountRaisedUsd": 200000000,
         "valuationUsd": 1600000000,
-        "pricePerShareUsd": 17.2,
-        "sourceUrl": "https://siliconangle.com/2026/09/23/hubble-network-raises-200m-to-bring-global-coverage-to-all-bluetooth-le-devices/",
-        "priceSourceUrl": "https://forgeglobal.com/hubble-network_ipo/"
+        "pricePerShareUsd": 17.19,
+        "sourceUrl": "https://siliconangle.com/2026/09/23/hubble-network-raises-200m-to-bring-global-coverage-to-all-bluetooth-le-devices/"
       },
       {
         "date": "2025-09-24",
@@ -2421,7 +2421,7 @@
         "priceSourceUrl": "https://forgeglobal.com/hubble-network_ipo/"
       }
     ],
-    "lastRoundPpsUsd": 17.2
+    "lastRoundPpsUsd": 17.19
   },
   "playr1": {
     "clarityName": "PLAYR1",
@@ -12477,9 +12477,10 @@
         "roundType": "Employee Share Sale",
         "amountRaisedUsd": null,
         "valuationUsd": 42000000000,
-        "pricePerShareUsd": null,
+        "pricePerShareUsd": 1646.14,
         "sourceUrl": "https://news.bloomberglaw.com/antitrust/canva-begins-share-sale-at-42-billion-valuation-in-road-to-ipo",
-        "note": "approximate"
+        "note": "approximate",
+        "priceSourceUrl": "https://fortune.com/2025/08/22/canva-billionaire-founders-minting-overnight-millionaires-employee-share-sale/"
       },
       {
         "date": "2024-10-01",
@@ -24906,7 +24907,7 @@
     "ppsChange1Y": null,
     "lastRoundType": "Growth equity",
     "lastRoundDate": "2026-12-07",
-    "lastRoundValuationUsd": null,
+    "lastRoundValuationUsd": 5000000000,
     "clarityUrl": null,
     "priceHistory": [],
     "fundingRounds": [
@@ -24914,9 +24915,10 @@
         "date": "2026-12-07",
         "roundType": "Growth equity",
         "amountRaisedUsd": 400000000,
-        "valuationUsd": null,
+        "valuationUsd": 5000000000,
         "pricePerShareUsd": null,
-        "sourceUrl": "https://dealroom.co/news/179476-a24-raises-400m-at-a-5b-valuation-as-it-expands-beyond-film/"
+        "sourceUrl": "https://finance.yahoo.com/media-advertising/articles/a24-raises-400-million-5-191604740.html",
+        "note": "reported"
       },
       {
         "date": "2024-06-26",
@@ -40285,12 +40287,60 @@
     "impliedShares": 669115442
   },
   "mistral-ai": {
-    "impliedShares": 292374728
+    "impliedShares": 552555448
   },
   "waymo": {
     "impliedShares": 376789452
   },
   "blue-origin": {
     "impliedShares": 589681010
+  },
+  "physical-intelligence": {
+    "fundingRounds": [
+      {
+        "date": "2026-12-16",
+        "roundType": "Venture Round",
+        "amountRaisedUsd": 1500000000,
+        "valuationUsd": 20600000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+        "note": "reported"
+      },
+      {
+        "date": "2026-05-21",
+        "roundType": "Series C",
+        "amountRaisedUsd": 1050000000,
+        "valuationUsd": 11000000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://www.revenuememo.com/p/physical-intelligence-funding",
+        "note": "reported"
+      }
+    ],
+    "impliedShares": 22832291
+  },
+  "cohere": {
+    "fundingRounds": [
+      {
+        "date": "2026-10-29",
+        "roundType": "Series E",
+        "amountRaisedUsd": null,
+        "valuationUsd": 25500000000,
+        "pricePerShareUsd": null,
+        "sourceUrl": "https://aimagazine.com/news/cohere-hits-us-25bn-as-canada-nvidia-fund-sovereign-ai",
+        "note": "approximate"
+      }
+    ]
+  },
+  "onebrief": {
+    "fundingRounds": [
+      {
+        "date": "2026-07-31",
+        "roundType": "Series E",
+        "amountRaisedUsd": null,
+        "valuationUsd": 3110000000,
+        "pricePerShareUsd": 94.33,
+        "sourceUrl": "https://forgeglobal.com/onebrief_ipo/"
+      }
+    ]
   }
 }

@@ -5,6 +5,21 @@ export type DeskBuyer = { name: string; status: string | null; active: boolean; 
 /** `got` out of `max` points, with the reason in plain words. */
 export type DeskScore = { label: string; got: number; max: number; why: string };
 
+/** What a share trades for, from every source we have. */
+export type MarketPrice = {
+  price: number;
+  sources: { name: string; price: number; date: string; url: string | null; used: boolean }[]; // not used = too far from the others
+  unsure: boolean; // the sources don't agree
+};
+
+/** What the price is worth, by simple rules (blockScore.ts). close = within 15%; check = the prices we have disagree or can't be relied on. */
+export type PriceCall = "good" | "close" | "check" | "expensive" | "none";
+
+/** Every price this block was held against, and what that says. */
+export type PriceCheck = { verdict: string; refs: { name: string; what: string; diff: number | null; url: string | null; date: string | null }[] };
+/** Among the sellers of the same company. rank 1 = cheapest; best = the one to go for. */
+export type Offer = { rank: number; of: number; overCheapest: number; best: boolean };
+
 export type DeskBlock = {
   id: string;
   name: string;
@@ -22,6 +37,12 @@ export type DeskBlock = {
   costPps: number | null; // pps plus the upfront fee
   marketPps: number | null;
   vsMarket: number | null; // costPps against marketPps: -0.1 = 10% cheaper
+  vsRound: number | null; // the same against the newest round, or the discount to it that the notes state
+  roundCounts: boolean; // that round is recent enough to judge the price by
+  marketRange: { low: number; high: number } | null; // the sites are too far apart: no percentage, show what they say
+  call: PriceCall;
+  priceCheck: PriceCheck | null;
+  offer: Offer | null; // null when it is the only seller with a price
   structure: string | null;
   fees: string | null;
   sizeUsd: number | null;
@@ -34,8 +55,13 @@ export type DeskBlock = {
   attioUrl: string | null;
 };
 
+export type DeskRound = { label: string; date: string | null; valuationUsd: number | null; pps: number | null; estimated: boolean; reported: boolean; url: string | null }; // reported: in the press, not closed; estimated: valuation ÷ share count
+
 export type DealDeskData = {
   configured: boolean;
   blocks: DeskBlock[]; // best score first
+  market: Record<string, MarketPrice>; // by companyKey
+  rounds: Record<string, DeskRound>; // the newest round with a price, by companyKey
+  sectors: Record<string, string>; // by companyKey
   buyers: Record<string, DeskBuyer[]>; // by companyKey, recent ones first
 };

@@ -56,7 +56,7 @@ export function OutreachAccess({ contacts }: { contacts: OutreachContacts }) {
 
   return (
     <div className="grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_24rem]">
-      <section className="min-w-0 self-start lg:sticky lg:top-28">
+      <section className="min-w-0 self-start roomy:sticky roomy:top-[calc(var(--header-h)+1rem)]">
         <h2 className="font-heading text-lg font-semibold text-foreground">Who has access, by company</h2>
         <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-xs text-zinc-600 dark:text-zinc-400">
           {KINDS.map((k) => (
@@ -87,7 +87,7 @@ export function OutreachAccess({ contacts }: { contacts: OutreachContacts }) {
         </ul>
       </section>
 
-      <section ref={people} className="min-w-0 scroll-mt-60 lg:scroll-mt-32">
+      <section ref={people} className="min-w-0 scroll-mt-[calc(var(--header-h)+1rem)]">
         <SearchInput
           value={search}
           onChange={(value) => {
@@ -96,7 +96,7 @@ export function OutreachAccess({ contacts }: { contacts: OutreachContacts }) {
           }}
           placeholder="Search person, SPV, fund or city"
         />
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="chip-row mt-4 gap-2">
           <button onClick={() => setKind("all")} aria-pressed={kind === "all"} className={chip(kind === "all")}>
             All {found.length}
           </button>

@@ -7,7 +7,7 @@
 import { namesFor, queryAll, refs, text } from "@/lib/attio";
 import { companies } from "@/lib/companies";
 import {
-  estimatePps, extractPps, extractValuation, findRoundReference, ppsFromShareCount, priceAtOpenRound, resolveRound, sharesFromMarketPrice,
+  estimatePps, extractPps, extractValuation, findRoundReference, ppsFromShareCount, priceAtOpenRound, resolveRound, sharesFromMarketPrice, statedPrimary,
 } from "@/lib/blockPricing";
 import { getClarityCompany } from "@/lib/clarity";
 import { formatCompactUsd, formatDate } from "@/lib/pricing";
@@ -147,7 +147,9 @@ function estimatePrices(blocks: Block[], siteId: string) {
 
   const fromValuation = (valuationUsd: number, date: string): { pps: number; how: string } | null => {
     const priced = estimatePps(valuationUsd, rounds, date);
-    if (priced) {
+    // A newer round has issued shares since: the count behind today's price is closer, when a site gives it.
+    const diluted = priced && company?.impliedShares && rounds.some((r) => r.date! > priced.round.date! && r.valuationUsd);
+    if (priced && !diluted) {
       const { round, shares } = priced;
       return {
         pps: priced.pps,
@@ -156,7 +158,7 @@ function estimatePrices(blocks: Block[], siteId: string) {
           `${formatCompactUsd(round.valuationUsd!)} at $${round.pricePerShareUsd!.toFixed(2)})`,
       };
     }
-    if (peers)
+    if (peers && !diluted)
       return {
         pps: cents(valuationUsd / peers),
         how: `${millions(peers)} (from ${stated.length} other ${stated.length === 1 ? "block" : "blocks"} stating both price and valuation)`,
@@ -165,6 +167,11 @@ function estimatePrices(blocks: Block[], siteId: string) {
   };
 
   for (const b of blocks) {
+    // "$55B + 20% premium": the premium is part of the price.
+    const premium = b.valuationUsd !== null && `${b.terms ?? ""}\n${b.name}`.match(/\$\s*\d[\d.,]*\s*(?:bn?|billion)\s*\+\s*(\d+(?:\.\d+)?)\s*%\s*premium/i);
+    if (premium) b.valuationUsd! *= 1 + Number(premium[1]) / 100;
+    b.toRound = findRoundReference(b.terms, b.name, null)?.change ?? null;
+    b.primaryUsd = statedPrimary(b.terms, b.name, b.valuationUsd);
     if (b.pps !== null) continue;
     const perShare = ppsFromShareCount(b.terms);
     if (perShare) {

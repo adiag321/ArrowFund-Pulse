@@ -16,6 +16,8 @@ export type Block = {
   ppsBasis: string | null; // set when pps is worked out (from a valuation, a share count or a round) rather than stated: how
   splitNote?: string; // set in the browser when pps was divided by a later stock split
   valuationUsd: number | null;
+  toRound?: number | null; // what the notes say against a round: -0.1 = "10% discount to primary", 0 = at the round's price
+  primaryUsd?: number | null; // what the notes say the round itself is worth
   priceNeedsCheck: boolean; // more than one price was found; `pps` is the first
   terms: string | null;
   overview: string | null;

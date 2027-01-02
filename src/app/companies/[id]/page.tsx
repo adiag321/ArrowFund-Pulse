@@ -69,8 +69,8 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
 
   return (
     <div className="min-h-screen bg-background">
-      <header className="sticky top-0 z-20 border-b border-zinc-200 bg-background/90 backdrop-blur dark:border-zinc-800">
-        <div className="flex items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
+      <header className="sticky top-0 z-20 short:static border-b border-zinc-200 bg-background/90 backdrop-blur dark:border-zinc-800">
+        <div className="flex items-center justify-between px-6 py-3 sm:px-10 lg:py-5 lg:px-16">
           <Link href="/" className="flex items-center gap-3">
             <span className="h-2.5 w-2.5 rounded-full bg-accent" />
             <span className="font-heading text-xl font-bold uppercase leading-none tracking-tight text-foreground">
@@ -358,7 +358,7 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
                   {clarity.priceHistory.length > 0 && (
                     <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
                       Weekly price (Friday close; the last point is the latest day). A model-derived estimate from
-                      secondary-market activity, not an executed trade price. Hover the chart for the price on any week.
+                      secondary-market activity, not an executed trade price. Hover over or tap the chart for the price on any week.
                     </p>
                   )}
                 </>
@@ -393,9 +393,9 @@ export default async function CompanyDetailPage({ params }: { params: Promise<{ 
 
             {/* Efficiency */}
             <section className="mt-10">
-              <h2 className="font-heading text-lg font-bold text-foreground">Efficiency</h2>
+              <h2 className="font-heading text-lg font-bold text-foreground">Funding rounds and revenue</h2>
               <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-                Key metrics dynamic — see the performance of {company.name}&apos;s key metrics, based on real market data.
+                {company.name}&apos;s funding rounds, and its reported revenue where we have it.
               </p>
 
               <div className="mt-4">

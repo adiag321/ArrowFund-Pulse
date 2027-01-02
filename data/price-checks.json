@@ -1,0 +1,109 @@
+{
+ "checked": "2027-01-01",
+ "prices": {
+  "saronic": [
+   {
+    "name": "Forge",
+    "price": 70.0,
+    "date": "2026-12-31",
+    "url": "https://forgeglobal.com/saronic_stock/"
+   },
+   {
+    "name": "AXEVIL",
+    "price": 56.78,
+    "date": "2026-12-15",
+    "url": "https://axevil.com/company/saronic"
+   }
+  ],
+  "the-farmers-dog": [
+   {
+    "name": "Forge",
+    "price": 21.85,
+    "date": "2026-12-08",
+    "url": "https://forgeglobal.com/the-farmer-s-dog_ipo/"
+   }
+  ],
+  "physical-intelligence": [
+   {
+    "name": "Next Round",
+    "price": 919.75,
+    "date": "2026-12-25",
+    "url": "https://nextroundcap.com/companies/physical-intelligence"
+   }
+  ],
+  "neuralink": [
+   {
+    "name": "Next Round",
+    "price": 276.29,
+    "date": "2026-12-27",
+    "url": "https://nextroundcap.com/companies/neuralink"
+   },
+   {
+    "name": "AXEVIL",
+    "price": 267.26,
+    "date": "2026-11-10",
+    "url": "https://axevil.com/company/neuralink"
+   }
+  ],
+  "anaconda": [
+   {
+    "name": "Caplight (via Harvest)",
+    "price": 29.5,
+    "date": "2026-11-29",
+    "url": "https://useharvest.com/company/anaconda"
+   },
+   {
+    "name": "Hiive",
+    "price": 12.42,
+    "date": "2026-12-03",
+    "url": null
+   }
+  ],
+  "mistral-ai": [
+   {
+    "name": "AXEVIL",
+    "price": 51.85,
+    "date": "2026-12-02",
+    "url": "https://axevil.com/company/mistral-ai"
+   }
+  ]
+ },
+ "reported": {
+  "higgsfield-ai": {
+   "label": "Series B extension",
+   "date": "2026-12-07",
+   "valuationUsd": 15000000000,
+   "url": "https://qz.com/higgsfield-ai-video-valuation-15-billion-funding-120726"
+  },
+  "databricks": {
+   "label": "New round",
+   "date": "2026-12-02",
+   "valuationUsd": 232000000000,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding"
+  },
+  "fireworks-ai": {
+   "label": "New round",
+   "date": "2026-12-16",
+   "valuationUsd": 32000000000,
+   "url": "https://www.gplpcn.com/2026/12/16/fireworks-ai-in-talks-for-funding-at-32-billion-valuation/"
+  },
+  "elevenlabs": {
+   "label": "New round",
+   "date": "2026-11-27",
+   "valuationUsd": 33000000000,
+   "url": "https://thenextweb.com/news/elevenlabs-33bn-valuation-funding-talks-2027"
+  },
+  "anduril-industries": {
+   "label": "New round, low end",
+   "date": "2026-12-17",
+   "valuationUsd": 105000000000,
+   "url": "https://www.andurilnews.com/news/2026/12/anduril-expects-to-be-valued-above-105-billion-in-upcoming-funding/"
+  },
+  "lambda": {
+   "label": "Pre-IPO round",
+   "date": "2026-10-06",
+   "valuationUsd": 14500000000,
+   "url": "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo/"
+  }
+ }
+}

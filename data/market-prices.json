@@ -1,0 +1,1896 @@
+{
+ "1x": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 340.19,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/1x/"
+  }
+ ],
+ "6sense": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.44,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/6sense/"
+  }
+ ],
+ "abridge": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 172.62,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/abridge/"
+  }
+ ],
+ "acorns": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.14,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/acorns/"
+  }
+ ],
+ "addepar": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.61,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/addepar/"
+  }
+ ],
+ "aledade": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 30.14,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/aledade/"
+  }
+ ],
+ "algolia": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 9.44,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/algolia/"
+  }
+ ],
+ "altana-technologies": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 34.06,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/altana/"
+  }
+ ],
+ "altos-labs": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 15.52,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/altos-labs/"
+  }
+ ],
+ "anchorage-digital": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 20.23,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/anchorage-digital/"
+  }
+ ],
+ "anduril-industries": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 118.77,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/anduril/"
+  }
+ ],
+ "apollo-graph": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1.69,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/apollo-graph/"
+  }
+ ],
+ "applied-intuition": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 224.59,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/applied-intuition/"
+  }
+ ],
+ "apptronik": [
+  {
+   "name": "Caplight",
+   "price": 33.45,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/apptronik"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 35.02,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/apptronik/"
+  }
+ ],
+ "arctic-wolf": [
+  {
+   "name": "Caplight",
+   "price": 5.93,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/arcticwolf"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.28,
+   "date": "2026-12-17",
+   "url": "https://www.nasdaqprivatemarket.com/company/arctic-wolf/"
+  }
+ ],
+ "armada": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 17.24,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/armada/"
+  }
+ ],
+ "astranis": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 20.32,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/astranis/"
+  }
+ ],
+ "attentive": [
+  {
+   "name": "Caplight",
+   "price": 7.55,
+   "date": "2026-08-11",
+   "url": "https://www.caplight.com/company/attentive"
+  }
+ ],
+ "automation-anywhere": [
+  {
+   "name": "Caplight",
+   "price": 4.95,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/automation-anywhere"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.94,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/automation-anywhere/"
+  }
+ ],
+ "aviatrix": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.01,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/aviatrix/"
+  }
+ ],
+ "axiom-space": [
+  {
+   "name": "Caplight",
+   "price": 116.83,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/axiomspace"
+  }
+ ],
+ "ayar-labs": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 87.73,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/ayar-labs/"
+  }
+ ],
+ "base-power": [
+  {
+   "name": "Caplight",
+   "price": 44.05,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/base-power"
+  }
+ ],
+ "baseten": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 55.27,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/baseten/"
+  }
+ ],
+ "betterment": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 9.23,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/betterment/"
+  }
+ ],
+ "bigid": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1.49,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/bigid/"
+  }
+ ],
+ "blink-health": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 39.94,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/blink-health/"
+  }
+ ],
+ "blockchain-com": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 9.11,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/blockchain-com/"
+  }
+ ],
+ "bloomreach": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 7.22,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/bloomreach/"
+  }
+ ],
+ "bolt": [
+  {
+   "name": "Caplight",
+   "price": 230.59,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/bolt"
+  }
+ ],
+ "boom-supersonic": [
+  {
+   "name": "Caplight",
+   "price": 3,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/boomsupersonic"
+  }
+ ],
+ "branch": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 11.08,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/branch/"
+  }
+ ],
+ "bytedance": [
+  {
+   "name": "Caplight",
+   "price": 300.28,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/bytedance"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 330.85,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/bytedance/"
+  }
+ ],
+ "calm": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.44,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/calm/"
+  }
+ ],
+ "canva": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1142.63,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/canva/"
+  }
+ ],
+ "cart-com": [
+  {
+   "name": "Caplight",
+   "price": 16.9,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/cart"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 23.46,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/cart-com/"
+  }
+ ],
+ "castelion": [
+  {
+   "name": "Caplight",
+   "price": 653.31,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/castelion"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 471.22,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/castelion/"
+  }
+ ],
+ "cato-networks": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 45.09,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/cato-networks/"
+  }
+ ],
+ "chainalysis": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.36,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/chainalysis/"
+  }
+ ],
+ "chaos-industries": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 143.84,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/chaos-industries/"
+  }
+ ],
+ "clickhouse": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 261.24,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/clickhouse/"
+  }
+ ],
+ "cohere": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 316.63,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/cohere/"
+  }
+ ],
+ "commonwealth-fusion-systems": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 207.02,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/commonwealth-fusion-systems/"
+  }
+ ],
+ "consensys": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 24.07,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/consensys/"
+  }
+ ],
+ "cresta": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.46,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/cresta/"
+  }
+ ],
+ "crexi": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.64,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/crexi/"
+  }
+ ],
+ "cribl": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.63,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/cribl/"
+  }
+ ],
+ "crusoe": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 205.93,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/crusoe/"
+  }
+ ],
+ "cyera": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 17.24,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/cyera/"
+  }
+ ],
+ "dailypay": [
+  {
+   "name": "Caplight",
+   "price": 24.57,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/dailypay"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 30.84,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/dailypay/"
+  }
+ ],
+ "databricks": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 263.57,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/databricks/"
+  }
+ ],
+ "dataminr": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 7.24,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/dataminr/"
+  }
+ ],
+ "datarobot": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.04,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/datarobot/"
+  }
+ ],
+ "deel": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 28.28,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/deel/"
+  }
+ ],
+ "dialpad": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.24,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/dialpad/"
+  }
+ ],
+ "diamond-foundry": [
+  {
+   "name": "Caplight",
+   "price": 55.94,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/diamond-foundry"
+  }
+ ],
+ "discord": [
+  {
+   "name": "Caplight",
+   "price": 23.3,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/discord"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 30.21,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/discord/"
+  }
+ ],
+ "dragos": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 26.72,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/dragos/"
+  }
+ ],
+ "drivewealth": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 9.34,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/drivewealth/"
+  }
+ ],
+ "eat-just": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.11,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/eat-just/"
+  }
+ ],
+ "elevenlabs": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 83.69,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/eleven-labs/"
+  }
+ ],
+ "eliseai": [
+  {
+   "name": "Caplight",
+   "price": 235.34,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/eliseai"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 209.14,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/eliseai/"
+  }
+ ],
+ "epic-games": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 191.37,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/epic-games/"
+  }
+ ],
+ "epirus": [
+  {
+   "name": "Caplight",
+   "price": 2.46,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/epirus"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.66,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/epirus/"
+  }
+ ],
+ "exa": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 91.91,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/exa/"
+  }
+ ],
+ "fanatics": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 50.78,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/fanatics/"
+  }
+ ],
+ "fever": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 7.45,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/fever/"
+  }
+ ],
+ "fieldai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 34.57,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/field-ai/"
+  }
+ ],
+ "fireblocks": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.01,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/fireblocks/"
+  }
+ ],
+ "firestorm-labs": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 18.79,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/firestorm/"
+  }
+ ],
+ "fireworks-ai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 74.12,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/fireworks-ai/"
+  }
+ ],
+ "flexport": [
+  {
+   "name": "Caplight",
+   "price": 2.22,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/flexport"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.83,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/flexport/"
+  }
+ ],
+ "floqast": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.99,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/floqast/"
+  }
+ ],
+ "fluidstack": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 175.06,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/fluidstack/"
+  }
+ ],
+ "form-energy": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 10.21,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/form-energy/"
+  }
+ ],
+ "fourkites": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.62,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/fourkites/"
+  }
+ ],
+ "gecko-robotics": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 41.58,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/gecko-robotics/"
+  }
+ ],
+ "glean": [
+  {
+   "name": "Caplight",
+   "price": 38.18,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/glean"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 38.61,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/glean/"
+  }
+ ],
+ "h2o-ai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.82,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/h2o-ai/"
+  }
+ ],
+ "hadrian": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 85.21,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/hadrian/"
+  }
+ ],
+ "handshake": [
+  {
+   "name": "Caplight",
+   "price": 78.17,
+   "date": "2026-09-07",
+   "url": "https://www.caplight.com/company/handshake"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 49.45,
+   "date": "2026-12-17",
+   "url": "https://www.nasdaqprivatemarket.com/company/handshake/"
+  }
+ ],
+ "harness": [
+  {
+   "name": "Caplight",
+   "price": 19.74,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/harness"
+  }
+ ],
+ "harvey": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 41.06,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/harvey/"
+  }
+ ],
+ "hebbia": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 28.42,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/hebbia/"
+  }
+ ],
+ "helion-energy": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 160.16,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/helion/"
+  }
+ ],
+ "hermeus": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 20.56,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/hermeus/"
+  }
+ ],
+ "higgsfield-ai": [
+  {
+   "name": "Caplight",
+   "price": 497.54,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/higgsfield"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 351.78,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/higgsfield/"
+  }
+ ],
+ "honeybook": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.17,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/honeybook/"
+  }
+ ],
+ "huntress": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 15.69,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/huntress/"
+  }
+ ],
+ "icapital-network": [
+  {
+   "name": "Caplight",
+   "price": 11.95,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/icapital"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 11.84,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/icapital/"
+  }
+ ],
+ "id-me": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1.26,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/id-me/"
+  }
+ ],
+ "impossible-foods": [
+  {
+   "name": "Caplight",
+   "price": 1.99,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/impossible-foods"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1.62,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/impossible-foods/"
+  }
+ ],
+ "impulse-space": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 93.39,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/impulse-space/"
+  }
+ ],
+ "innovaccer": [
+  {
+   "name": "Caplight",
+   "price": 2.81,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/innovaccer"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.19,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/innovaccer/"
+  }
+ ],
+ "instabase": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.36,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/instabase/"
+  }
+ ],
+ "iterable": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 10.16,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/iterable/"
+  }
+ ],
+ "kalshi": [
+  {
+   "name": "Caplight",
+   "price": 929.71,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/kalshi"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 959.54,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/kalshi/"
+  }
+ ],
+ "kin": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 60.56,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/kin/"
+  }
+ ],
+ "kobold-metals": [
+  {
+   "name": "Caplight",
+   "price": 93.61,
+   "date": "2026-11-24",
+   "url": "https://www.caplight.com/company/koboldmetals"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 83.19,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/kobold-metals/"
+  }
+ ],
+ "kraken": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 23.42,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/kraken/"
+  }
+ ],
+ "lambda": [
+  {
+   "name": "Caplight",
+   "price": 54.5,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/lambda"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 49.48,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/lambda/"
+  }
+ ],
+ "leolabs": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.36,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/leolabs/"
+  }
+ ],
+ "lightmatter": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 80.31,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/lightmatter/"
+  }
+ ],
+ "lila-sciences": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 12.29,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/lila-sciences/"
+  }
+ ],
+ "liquid-death": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.64,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/liquid-death/"
+  }
+ ],
+ "locus-robotics": [
+  {
+   "name": "Caplight",
+   "price": 31.5,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/locusrobotics"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 31.31,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/locus-robotics/"
+  }
+ ],
+ "loft-orbital": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 18.69,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/loft-orbital/"
+  }
+ ],
+ "lovable": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 123.64,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/lovable/"
+  }
+ ],
+ "lyten": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 12.01,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/lyten/"
+  }
+ ],
+ "mach-industries": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.52,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/mach-industries/"
+  }
+ ],
+ "mainspring": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.73,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/mainspring/"
+  }
+ ],
+ "mammoth-biosciences": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.46,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/mammoth-biosciences/"
+  }
+ ],
+ "mapbox": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 13.39,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/mapbox/"
+  }
+ ],
+ "matx": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 148.71,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/matx/"
+  }
+ ],
+ "mercor": [
+  {
+   "name": "Caplight",
+   "price": 1320.73,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/mercor"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1179.83,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/mercor/"
+  }
+ ],
+ "mercury": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 15.38,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/mercury/"
+  }
+ ],
+ "micro1": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 107.95,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/micro1/"
+  }
+ ],
+ "mistral-ai": [
+  {
+   "name": "Caplight",
+   "price": 48.14,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/mistral"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 45.21,
+   "date": "2026-12-14",
+   "url": "https://www.nasdaqprivatemarket.com/company/mistral-ai/"
+  }
+ ],
+ "modal": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 94.74,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/modal/"
+  }
+ ],
+ "moonpay": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 224.94,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/moonpay/"
+  }
+ ],
+ "motive": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 12.53,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/motive/"
+  }
+ ],
+ "neo4j": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 7.86,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/neo4j/"
+  }
+ ],
+ "netlify": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 25.93,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/netlify/"
+  }
+ ],
+ "netradyne": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.18,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/netradyne/"
+  }
+ ],
+ "neuralink": [
+  {
+   "name": "Caplight",
+   "price": 275.78,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/neuralink"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 361.05,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/neuralink/"
+  }
+ ],
+ "newsela": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.23,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/newsela/"
+  }
+ ],
+ "notion": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 49.03,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/notion/"
+  }
+ ],
+ "nous-research": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 103.03,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/nous-research/"
+  }
+ ],
+ "nuro": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 8.24,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/nuro/"
+  }
+ ],
+ "olipop": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 28.62,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/olipop/"
+  }
+ ],
+ "onebrief": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 49.82,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/onebrief/"
+  }
+ ],
+ "openai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 794.12,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/open-ai/"
+  }
+ ],
+ "openevidence": [
+  {
+   "name": "Caplight",
+   "price": 511.21,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/openevidence"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 552.76,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/openevidence/"
+  }
+ ],
+ "outreach": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.67,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/outreach/"
+  }
+ ],
+ "perplexity": [
+  {
+   "name": "Caplight",
+   "price": 74.88,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/perplexity"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 76.51,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/perplexity/"
+  }
+ ],
+ "physical-intelligence": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 80.26,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/physical-intelligence/"
+  }
+ ],
+ "plaid": [
+  {
+   "name": "Caplight",
+   "price": 239.14,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/plaid"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 210.44,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/plaid/"
+  }
+ ],
+ "podium": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 12.15,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/podium-corporation/"
+  }
+ ],
+ "polymarket": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 128.33,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/polymarket/"
+  }
+ ],
+ "positron-ai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 80.01,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/positron/"
+  }
+ ],
+ "postman": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.86,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/postman/"
+  }
+ ],
+ "project44": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.17,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/project44/"
+  }
+ ],
+ "prometheus": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 54.81,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/prometheus/"
+  }
+ ],
+ "prove-identity": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 8.35,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/prove-identity/"
+  }
+ ],
+ "psiquantum": [
+  {
+   "name": "Caplight",
+   "price": 28.3,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/psiquantum"
+  }
+ ],
+ "qonto": [
+  {
+   "name": "Caplight",
+   "price": 170.2,
+   "date": "2025-09-30",
+   "url": "https://www.caplight.com/company/qonto"
+  }
+ ],
+ "quince": [
+  {
+   "name": "Caplight",
+   "price": 358.08,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/quince"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 259.07,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/quince/"
+  }
+ ],
+ "qumulo": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 10.38,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/qumulo/"
+  }
+ ],
+ "radiant": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 36.08,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/radiant/"
+  }
+ ],
+ "ramp": [
+  {
+   "name": "Caplight",
+   "price": 183.25,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/ramp"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 201.04,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/ramp/"
+  }
+ ],
+ "rappi": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 18.94,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/rappi/"
+  }
+ ],
+ "rapyd": [
+  {
+   "name": "Caplight",
+   "price": 22.73,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/rapyd"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 34.43,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/rapyd/"
+  }
+ ],
+ "redis": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 15.29,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/redis/"
+  }
+ ],
+ "redwood-materials": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 38.08,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/redwood-materials/"
+  }
+ ],
+ "relativity-space": [
+  {
+   "name": "Caplight",
+   "price": 36.86,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/relativityspace"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 9.18,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/relativity-space/"
+  }
+ ],
+ "republic": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 20.99,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/republic/"
+  }
+ ],
+ "revolut": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 1920.59,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/revolut/"
+  }
+ ],
+ "ripple": [
+  {
+   "name": "Caplight",
+   "price": 77.97,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/ripple"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 87.27,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/ripple/"
+  }
+ ],
+ "rippling": [
+  {
+   "name": "Caplight",
+   "price": 48.91,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/rippling"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 45.07,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/rippling/"
+  }
+ ],
+ "rogo": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 80.87,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/rogo/"
+  }
+ ],
+ "sambanova": [
+  {
+   "name": "Caplight",
+   "price": 97.87,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/sambanova"
+  }
+ ],
+ "sandboxaq": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 35.63,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/sandboxaq/"
+  }
+ ],
+ "saronic": [
+  {
+   "name": "Caplight",
+   "price": 44.33,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/saronic"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 23.11,
+   "date": "2026-12-14",
+   "url": "https://www.nasdaqprivatemarket.com/company/saronic/"
+  }
+ ],
+ "scale-ai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 10.96,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/scale-ai/"
+  }
+ ],
+ "seatgeek": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.99,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/seatgeek/"
+  }
+ ],
+ "shield-ai": [
+  {
+   "name": "Caplight",
+   "price": 239.46,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/shield-ai"
+  }
+ ],
+ "shipbob": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 22.95,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/shipbob/"
+  }
+ ],
+ "signifyd": [
+  {
+   "name": "Caplight",
+   "price": 14.12,
+   "date": "2024-10-03",
+   "url": "https://www.caplight.com/company/signifyd"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 9.02,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/signifyd/"
+  }
+ ],
+ "sila-nanotechnologies": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 16.54,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/sila-nanotechnologies/"
+  }
+ ],
+ "sisense": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.78,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/sisense/"
+  }
+ ],
+ "skild-ai": [
+  {
+   "name": "Caplight",
+   "price": 72.32,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/skild-ai"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 67.57,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/skild-ai/"
+  }
+ ],
+ "snorkel-ai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 29.26,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/snorkel-ai/"
+  }
+ ],
+ "snyk": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.15,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/snyk/"
+  }
+ ],
+ "socure": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 10.86,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/socure/"
+  }
+ ],
+ "spring-health": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 52.01,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/spring-health/"
+  }
+ ],
+ "starcloud": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 57.72,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/starcloud/"
+  }
+ ],
+ "stockx": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 45.07,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/stockx/"
+  }
+ ],
+ "stoke-space": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 108.45,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/stoke-space/"
+  }
+ ],
+ "strava": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 14.03,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/strava/"
+  }
+ ],
+ "stripe": [
+  {
+   "name": "Caplight",
+   "price": 73.15,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/stripe"
+  }
+ ],
+ "supabase": [
+  {
+   "name": "Caplight",
+   "price": 62.91,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/supabase"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 76.11,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/supabase/"
+  }
+ ],
+ "synchron": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 36.94,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/synchron/"
+  }
+ ],
+ "tealium": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.47,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/tealium/"
+  }
+ ],
+ "tecovas": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 16.73,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/tecovas/"
+  }
+ ],
+ "temporal": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 54.33,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/temporal-technologies/"
+  }
+ ],
+ "tenstorrent": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 103.73,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/tenstorrent/"
+  }
+ ],
+ "the-farmers-dog": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 21.24,
+   "date": "2026-12-14",
+   "url": "https://www.nasdaqprivatemarket.com/company/the-farmers-dog/"
+  }
+ ],
+ "thoughtspot": [
+  {
+   "name": "Caplight",
+   "price": 7.84,
+   "date": "2026-04-17",
+   "url": "https://www.caplight.com/company/thoughtspot"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 2.71,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/thoughtspot/"
+  }
+ ],
+ "together-ai": [
+  {
+   "name": "Caplight",
+   "price": 187.45,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/together-ai"
+  }
+ ],
+ "tradingview": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4278.86,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/tradingview/"
+  }
+ ],
+ "turo": [
+  {
+   "name": "Caplight",
+   "price": 9.43,
+   "date": "2026-11-05",
+   "url": "https://www.caplight.com/company/turo"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 6.39,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/turo/"
+  }
+ ],
+ "upgrade": [
+  {
+   "name": "Caplight",
+   "price": 3.37,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/upgrade"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 3.79,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/upgrade/"
+  }
+ ],
+ "valar-atomics": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 93.63,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/valar-atomics/"
+  }
+ ],
+ "vast-data": [
+  {
+   "name": "Caplight",
+   "price": 50.19,
+   "date": "2026-11-30",
+   "url": "https://www.caplight.com/company/vastdata"
+  },
+  {
+   "name": "Nasdaq Private Market",
+   "price": 52.55,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/vast-data/"
+  }
+ ],
+ "vectra-ai": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 4.27,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/vectra/"
+  }
+ ],
+ "vercel": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 180.63,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/vercel/"
+  }
+ ],
+ "verkada": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 11.21,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/verkada/"
+  }
+ ],
+ "whatnot": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 118.67,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/whatnot/"
+  }
+ ],
+ "whoop": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 7.24,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/whoop/"
+  }
+ ],
+ "workato": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.83,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/workato/"
+  }
+ ],
+ "workrise": [
+  {
+   "name": "Caplight",
+   "price": 204.89,
+   "date": "2025-12-23",
+   "url": "https://www.caplight.com/company/workrise"
+  }
+ ],
+ "writer": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 31.65,
+   "date": "2026-12-16",
+   "url": "https://www.nasdaqprivatemarket.com/company/writer/"
+  }
+ ],
+ "you-com": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 5.42,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/you-com/"
+  }
+ ],
+ "zapier": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 88.66,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/zapier/"
+  }
+ ],
+ "zipline-international": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 122.49,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/zipline/"
+  }
+ ],
+ "zocdoc": [
+  {
+   "name": "Nasdaq Private Market",
+   "price": 11.63,
+   "date": "2026-12-15",
+   "url": "https://www.nasdaqprivatemarket.com/company/zocdoc/"
+  }
+ ]
+}

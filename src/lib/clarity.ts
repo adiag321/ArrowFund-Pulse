@@ -33,6 +33,8 @@ export function getClarityCompany(id: string): ClarityCompany | undefined {
       lastRoundType: newer.roundType,
       lastRoundDate: newer.date,
       lastRoundValuationUsd: newer.valuationUsd,
+      lastRoundPpsUsd: newer.pricePerShareUsd,
+      lastRoundPpsFrom: null,
     }),
     priceHistory: exported.priceHistory.length > 0 ? exported.priceHistory : (extra.priceHistory ?? []),
     impliedShares: extra.impliedShares,

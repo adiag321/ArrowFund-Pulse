@@ -148,6 +148,8 @@ const CHANGE_FROM_ROUND = [
   new RegExp(String.raw`\b${ROUND}[^\n;.]{0,20}\bat\s+an?\s+${PERCENT}\s*(discount|premium)`, "i"),
   new RegExp(String.raw`(-)\s*${PERCENT}\s*from\s+(?:the\s+)?(?:last|current|latest)\s+round`, "i"),
 ];
+// "Discount: 36% net to the Series E"
+const DISCOUNT_FIRST = new RegExp(String.raw`\b(discount|premium)\s*(?:of|:)?\s*[~≈]?\s*${PERCENT}[^\n;%]{0,20}?\bto\b[^\n;%]{0,20}?\b${ROUND}`, "i");
 const AT_ROUND = [
   /\bpps\s*:\s*at par\b|\bat par\b/i,
   /\bsame (?:price|pps|terms|valuation)[^\n;.]{0,25}\bas\b[^\n;.]{0,25}\b(?:round|series [a-n]|lead)\b/i,
@@ -192,6 +194,11 @@ export function findRoundReference(terms: string | null, name: string, overview:
       const size = (Number(from[1]) + Number(from[2] ?? from[1])) / 200;
       return build(s, /discount|below|under/i.test(from[3]) ? -size : size);
     }
+    const first = s.match(DISCOUNT_FIRST);
+    if (first) {
+      const size = (Number(first[2]) + Number(first[3] ?? first[2])) / 200;
+      return build(s, /discount/i.test(first[1]) ? -size : size);
+    }
     const minus = s.match(CHANGE_FROM_ROUND[2]);
     if (minus) return build(s, -Number(minus[2]) / 100);
   }
@@ -199,6 +206,22 @@ export function findRoundReference(terms: string | null, name: string, overview:
   if (own.some((s) => /\bdiscount\b/i.test(s) && !/\d\s*%/.test(s) && /\bround\b/i.test(s))) return null;
   for (const s of sentences) if (AT_ROUND.some((p) => p.test(s))) return build(s, 0);
   for (const s of own) if (PRIMARY_IN_SERIES.some((p) => p.test(s))) return { ...build(s, 0), valuationUsd: null, primary: true };
+  return null;
+}
+
+/** What the notes say the new round itself is worth ("14.3% discount to $15B primary", "final primary valuation $15B"). Only believed near the block's own valuation: "$1B primary" is a size. */
+export function statedPrimary(terms: string | null, name: string, valuationUsd: number | null): number | null {
+  if (valuationUsd === null) return null;
+  const patterns = [
+    new RegExp(String.raw`\$\s*${NUM}\s*${BIG_UNIT}\s*(?:primary|round)\b`, "gi"),
+    new RegExp(String.raw`\b(?:primary|new|current|last|latest)\s+(?:round\s+)?(?:valuation|round|price)[^\n$\d]{0,12}\$\s*${NUM}\s*${BIG_UNIT}`, "gi"),
+    new RegExp(String.raw`\bseries\s+[a-n]\b[^\n$\d]{0,8}\$\s*${NUM}\s*${BIG_UNIT}`, "gi"),
+  ];
+  for (const pattern of patterns)
+    for (const m of `${terms ?? ""}\n${name}`.matchAll(pattern)) {
+      const value = toNumber(m[1]) * SCALE[m[2].toLowerCase()];
+      if (value >= valuationUsd / 2 && value <= valuationUsd * 2.5) return value;
+    }
   return null;
 }
 

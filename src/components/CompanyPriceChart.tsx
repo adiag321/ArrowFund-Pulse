@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ChartKey } from "@/components/ChartKey";
 import type { FundingRound } from "@/types/companyDetail";
 import { buildPricePoints, valueAt, formatPrice, type PricePoint } from "@/lib/pricing";
@@ -51,8 +51,16 @@ export function CompanyPriceChart({
     return boundaryPoint ? [boundaryPoint, ...inWindow] : inWindow;
   }, [allPoints, range, today]);
 
-  const width = 640;
-  const height = 220;
+  // Drawn at its real width, so the text keeps its size on a phone.
+  const wrap = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState(640);
+  useEffect(() => {
+    if (!wrap.current) return;
+    const watch = new ResizeObserver(([entry]) => setWidth(Math.max(260, Math.round(entry.contentRect.width))));
+    watch.observe(wrap.current);
+    return () => watch.disconnect();
+  }, []);
+  const height = Math.min(320, Math.max(220, Math.round(width * 0.34)));
   const padding = { top: 16, right: 16, bottom: 28, left: 56 };
   const plotWidth = width - padding.left - padding.right;
   const plotHeight = height - padding.top - padding.bottom;
@@ -81,8 +89,8 @@ export function CompanyPriceChart({
   const yTicks = [minPrice, minPrice + priceSpan / 2, maxPrice];
 
   return (
-    <div>
-      <div className="mb-3 flex items-center justify-between">
+    <div ref={wrap}>
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-foreground">Implied price per share (est.)</h3>
         <div className="flex gap-1">
           {RANGES.map((r) => (
@@ -111,7 +119,7 @@ export function CompanyPriceChart({
 
       <svg
         viewBox={`0 0 ${width} ${height}`}
-        className="w-full touch-none"
+        className="w-full touch-pan-y touch-pinch-zoom"
         onMouseMove={(e) => {
           const rect = e.currentTarget.getBoundingClientRect();
           const x = ((e.clientX - rect.left) / rect.width) * width;
@@ -145,7 +153,7 @@ export function CompanyPriceChart({
               y={yScale(price)}
               textAnchor="end"
               dominantBaseline="middle"
-              className="fill-zinc-500 text-[10px] dark:fill-zinc-400"
+              className="fill-zinc-500 text-[11px] dark:fill-zinc-400"
             >
               {formatPrice(price)}
             </text>
@@ -189,10 +197,10 @@ export function CompanyPriceChart({
           </>
         )}
 
-        <text x={padding.left} y={height - 8} className="fill-zinc-500 text-[10px] dark:fill-zinc-400">
+        <text x={padding.left} y={height - 8} className="fill-zinc-500 text-[11px] dark:fill-zinc-400">
           {formatDate(minDate)}
         </text>
-        <text x={width - padding.right} y={height - 8} textAnchor="end" className="fill-zinc-500 text-[10px] dark:fill-zinc-400">
+        <text x={width - padding.right} y={height - 8} textAnchor="end" className="fill-zinc-500 text-[11px] dark:fill-zinc-400">
           {formatDate(maxDate)}
         </text>
       </svg>

@@ -69,12 +69,12 @@ export function SpvInvestorChart({ filings }: { filings: SpvFiling[] }) {
             return (
               <div
                 key={d.name}
-                className="flex items-center gap-3"
+                className="flex flex-wrap items-center gap-x-3 gap-y-1 sm:flex-nowrap"
                 onMouseEnter={() => setHovered(d.name)}
                 onMouseLeave={() => setHovered(null)}
               >
                 <p
-                  className="w-56 shrink-0 truncate text-right text-xs text-zinc-600 dark:text-zinc-400"
+                  className="w-full shrink-0 truncate sm:w-56 sm:text-right text-xs text-zinc-600 dark:text-zinc-400"
                   title={d.name}
                 >
                   {d.name}
@@ -85,7 +85,7 @@ export function SpvInvestorChart({ filings }: { filings: SpvFiling[] }) {
                     style={{ width: `${widthPct}%` }}
                   />
                 </div>
-                <div className="w-32 shrink-0 text-xs text-zinc-500 dark:text-zinc-400">
+                <div className="w-24 shrink-0 sm:w-32 text-xs text-zinc-500 dark:text-zinc-400">
                   <span className="font-semibold text-foreground">{d.investors}</span> investor{d.investors === 1 ? "" : "s"}
                   {isHovered && d.spvCount > 1 && (
                     <span className="ml-1 text-zinc-400 dark:text-zinc-500">· {d.spvCount} filings</span>

@@ -106,6 +106,7 @@ export function BlocksPriceChart({
   const [state, setState] = useState<State>({ blocks: [], failed: false, loading: true });
   const [card, setCard] = useState<Card | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
@@ -124,9 +125,13 @@ export function BlocksPriceChart({
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setCard(null);
+    // A finger never "leaves" a dot: tapping anywhere else closes the card.
+    const onTap = (e: PointerEvent) => e.pointerType === "touch" && !cardRef.current?.contains(e.target as Node) && setCard(null);
     window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onTap);
     return () => {
       window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onTap);
       clearTimeout(closeTimer.current);
     };
   }, []);
@@ -184,7 +189,7 @@ export function BlocksPriceChart({
             title={listed ? "Share price" : undefined}
             chartKey={<ChartKey items={keyItems} />}
           />
-          {dots.length > 0 && <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">Hover over a dot to see the block&apos;s details.</p>}
+          {dots.length > 0 && <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">Hover over or tap a dot to see the block&apos;s details.</p>}
         </div>
       )}
       {failed && <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">Blocks couldn&apos;t be loaded from Attio.</p>}
@@ -215,6 +220,7 @@ export function BlocksPriceChart({
 
       {card && selected.length > 0 && (
         <div
+          ref={cardRef}
           role="dialog"
           aria-label="Block details"
           onMouseEnter={keepOpen}
