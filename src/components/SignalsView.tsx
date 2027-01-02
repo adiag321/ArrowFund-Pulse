@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { useDeskCounts } from "@/components/useDeskCounts";
 import { RelativeTime } from "@/components/RelativeTime";
-import type { Signal, SignalData, SignalSource, SignalStage, SignalTeam, SignalType } from "@/types/signal";
+import type { Signal, SignalData, SignalSource, SignalStage, SignalType } from "@/types/signal";
 
 const TYPES: Record<SignalType, { label: string; why: string }> = {
-  desk: { label: "Our desk", why: "What changed in your own Attio: new blocks, prices moving, more investor interest." },
   tender: { label: "Tender offer", why: "A live price for the shares, and employees may be selling." },
   spv: { label: "New SPV", why: "Someone set up a fund to buy into this company. They may be a buyer, a seller or a competitor." },
   funding: { label: "Funding", why: "A new round or valuation changes what your blocks are worth." },
@@ -20,17 +20,16 @@ const TYPES: Record<SignalType, { label: string; why: string }> = {
   pivot: { label: "Change of direction", why: "A new business or name can change what buyers will pay." },
   trouble: { label: "Trouble", why: "Know about layoffs, lawsuits and investigations before you offer a deal." },
 };
-const SOURCES: Record<SignalSource, string> = { news: "News", company: "Company website", sec: "SEC filings", attio: "Our Attio", jobs: "Job pages", gov: "Government", court: "Courts", social: "X and LinkedIn" };
+const SOURCES: Record<SignalSource, string> = { news: "News", company: "Company website", sec: "SEC filings", jobs: "Job pages", gov: "Government", court: "Courts", social: "X and LinkedIn" };
 const STAGES: Record<SignalStage | "unknown", string> = { early: "Early (seed to Series A)", growth: "Growth (Series B, C)", late: "Late (Series D to IPO)", unknown: "Not stated" };
 const STAGE_IDS = Object.keys(STAGES) as (keyof typeof STAGES)[];
 const stageKey = (s: Signal) => s.stage ?? "unknown";
 const TYPE_IDS = Object.keys(TYPES) as SignalType[];
 const SOURCE_IDS = Object.keys(SOURCES) as SignalSource[];
 const PAGE = 40;
+const OURS_FIRST = 8; // shown in "Affects our deals" until opened
 
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
-const teamText = (t: SignalTeam | undefined) =>
-  t ? [t.interests > 0 && count(t.interests, "investor interest", "investor interests"), t.openBlocks > 0 && count(t.openBlocks, "block open", "blocks open")].filter(Boolean).join(", ") : "";
 
 function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
@@ -46,8 +45,7 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
   );
 }
 
-function SignalRow({ signal: s, team }: { signal: Signal; team: SignalTeam | undefined }) {
-  const ours = teamText(team);
+function SignalRow({ signal: s }: { signal: Signal }) {
   return (
     <li className="py-5">
       <p className="flex flex-wrap items-baseline gap-x-2 text-sm">
@@ -83,11 +81,6 @@ function SignalRow({ signal: s, team }: { signal: Signal; team: SignalTeam | und
           </>
         )}
       </p>
-      {ours && (
-        <p className="mt-2 text-sm text-foreground">
-          <span className="text-zinc-500 dark:text-zinc-400">Our team:</span> {ours}
-        </p>
-      )}
     </li>
   );
 }
@@ -96,6 +89,7 @@ function SignalRow({ signal: s, team }: { signal: Signal; team: SignalTeam | und
 const BULK: Partial<Record<SignalType, [string, string]>> = {
   funding: ["private company reported raising money (SEC Form D)", "private companies reported raising money (SEC Form D)"],
   spv: ["new SPV or deal fund registered (SEC Form D)", "new SPVs and deal funds registered (SEC Form D)"],
+  ipo: ["company filed to sell shares to the public (SEC S-1 or F-1)", "companies filed to sell shares to the public (SEC S-1 or F-1)"],
   bankruptcy: ["company filed for chapter 11 bankruptcy", "companies filed for chapter 11 bankruptcy"],
 };
 
@@ -152,6 +146,9 @@ export function SignalsView() {
   const [oursOnly, setOursOnly] = useState(false);
   const [search, setSearch] = useState("");
   const [limit, setLimit] = useState(PAGE);
+  const [allOurs, setAllOurs] = useState(false);
+  const counts = useDeskCounts();
+  const deskOf = useCallback((s: Signal) => counts[s.companyId ?? `attio:${s.companyName}`], [counts]); // in Attio but without a page here: by name
 
   useEffect(() => {
     const controller = new AbortController();
@@ -195,12 +192,16 @@ export function SignalsView() {
   }, [data, found, query]);
   // Each row of buttons counts what the other filters leave.
   const base = useMemo(
-    () => all.filter((s) => (!listedOnly || s.companyId) && (!oursOnly || (s.companyId && teamText(data?.team[s.companyId]))) && (!query || s.companyName.toLowerCase().includes(query) || s.title.toLowerCase().includes(query))),
-    [all, data, listedOnly, oursOnly, query]
+    () => all.filter((s) => (!listedOnly || s.companyId) && (!oursOnly || deskOf(s)) && (!query || s.companyName.toLowerCase().includes(query) || s.title.toLowerCase().includes(query))),
+    [all, deskOf, listedOnly, oursOnly, query]
   );
   const matches = (s: Signal, skip?: "type" | "source" | "stage") =>
     (skip === "type" || !type || s.type === type) && (skip === "source" || !source || s.source === source) && (skip === "stage" || !stage || stageKey(s) === stage);
-  const shown = toRows(base.filter((s) => matches(s)));
+  const matching = base.filter((s) => matches(s));
+  // On top: what happened at companies the team is working on.
+  const isOurs = (s: Signal) => !oursOnly && !s.bulk && !!deskOf(s);
+  const ours = matching.filter(isOurs);
+  const shown = toRows(matching.filter((s) => !isOurs(s)));
   const change = (apply: () => void) => {
     apply();
     setLimit(PAGE);
@@ -209,7 +210,7 @@ export function SignalsView() {
   if (failed) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Signals couldn&apos;t be loaded. Refresh the page to try again.</p>;
   if (!data) return <p className="px-6 py-16 text-sm text-zinc-500 sm:px-10 lg:px-16 dark:text-zinc-400">Loading signals…</p>;
 
-  const hasTeam = Object.values(data.team).some((t) => teamText(t));
+  const hasDesk = Object.keys(counts).length > 0;
   return (
     <div className="grid gap-8 px-6 py-8 sm:px-10 lg:grid-cols-[20rem_1fr] lg:px-16">
       <section className="min-w-0">
@@ -255,20 +256,37 @@ export function SignalsView() {
           <input type="checkbox" checked={listedOnly} onChange={(e) => change(() => setListedOnly(e.target.checked))} className="accent-accent" />
           Only companies in our Companies tab
         </label>
-        {hasTeam && (
+        {hasDesk && (
           <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm text-foreground">
             <input type="checkbox" checked={oursOnly} onChange={(e) => change(() => setOursOnly(e.target.checked))} className="accent-accent" />
-            Only companies with our interests or blocks
+            Only companies we are working on
           </label>
         )}
       </section>
       <section className="min-w-0 max-w-3xl">
-        {shown.length === 0 ? (
+        {ours.length > 0 && (
+          <div className="mb-10">
+            <h2 className="font-heading text-xl font-bold text-foreground">Affects our deals</h2>
+            <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{count(ours.length, "signal", "signals")} about companies we are working on, newest first.</p>
+            <ul className="divide-y divide-zinc-200 dark:divide-zinc-800">
+              {ours.slice(0, allOurs ? undefined : OURS_FIRST).map((s) => (
+                <SignalRow key={s.id} signal={s} />
+              ))}
+            </ul>
+            {ours.length > OURS_FIRST && (
+              <button onClick={() => setAllOurs(!allOurs)} className="cursor-pointer text-sm font-medium text-accent hover:underline">
+                {allOurs ? "Show fewer" : `Show all ${ours.length}`}
+              </button>
+            )}
+            {shown.length > 0 && <h2 className="mt-10 mb-5 border-t border-zinc-200 pt-8 font-heading text-xl font-bold text-foreground dark:border-zinc-800">Everything else</h2>}
+          </div>
+        )}
+        {shown.length === 0 && ours.length > 0 ? null : shown.length === 0 ? (
           <p className="text-sm text-zinc-500 dark:text-zinc-400">{lookup.startsWith("Searching") ? lookup : "No signals match."}</p>
         ) : (
           <ul className="-mt-5 divide-y divide-zinc-200 dark:divide-zinc-800">
             {shown.slice(0, limit).map(([s, ...rest]) => (
-              s.bulk ? <BulkRow key={s.id} signals={[s, ...rest]} /> : <SignalRow key={s.id} signal={s} team={s.companyId ? data.team[s.companyId] : undefined} />
+              s.bulk ? <BulkRow key={s.id} signals={[s, ...rest]} /> : <SignalRow key={s.id} signal={s} />
             ))}
           </ul>
         )}

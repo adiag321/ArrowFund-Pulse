@@ -63,10 +63,12 @@ export async function queryAll(object: string, filter?: object, firstPages = 2):
   }
 }
 
-/** Record ids on an Attio list. Empty (with a warning) while the key may not read lists: it needs the
+export type ListEntry = { parent_record_id: string; entry_values: Record<string, AttioValue[] | undefined> };
+
+/** The entries of an Attio list. Empty (with a warning) while the key may not read lists: it needs the
  *  List Configuration and List Entries read scopes. */
-export async function listMembers(list: string): Promise<Set<string>> {
-  const ids = new Set<string>();
+export async function listEntries(list: string): Promise<ListEntry[]> {
+  const all: ListEntry[] = [];
   for (let offset = 0; ; offset += PAGE_SIZE) {
     const res = await fetch(`${API}/lists/${list}/entries/query`, {
       method: "POST",
@@ -76,13 +78,16 @@ export async function listMembers(list: string): Promise<Set<string>> {
     });
     if (!res.ok) {
       console.warn(`Attio list ${list} not read: HTTP ${res.status}`);
-      return ids;
+      return all;
     }
-    const { data } = (await res.json()) as { data: { parent_record_id: string }[] };
-    for (const entry of data) ids.add(entry.parent_record_id);
-    if (data.length < PAGE_SIZE) return ids;
+    const { data } = (await res.json()) as { data: ListEntry[] };
+    all.push(...data);
+    if (data.length < PAGE_SIZE) return all;
   }
 }
+
+/** Record ids on an Attio list. */
+export const listMembers = async (list: string) => new Set((await listEntries(list)).map((e) => e.parent_record_id));
 
 export async function recordsByIds(object: string, ids: Iterable<string>): Promise<AttioRecord[]> {
   const list = [...ids];

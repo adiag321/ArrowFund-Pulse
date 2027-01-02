@@ -22,8 +22,8 @@ const GROUPS: HeatGroup[] = [
 const groupOf = (id: OutreachGroup) => GROUPS.find((g) => g.id === id)!;
 const TIERS: { id: Tier; label: string; why: string }[] = [
   { id: 0, label: "In touch", why: "contact in the last 90 days" },
-  { id: 1, label: "Known", why: "older contact, or only saved in Attio" },
-  { id: 2, label: "New to us", why: "nobody in Attio yet" },
+  { id: 1, label: "Known", why: "older contact, or connected on LinkedIn" },
+  { id: 2, label: "No contact yet", why: "we have not been in touch with anyone there" },
 ];
 const RECENT_MS = 90 * 86_400_000;
 const SHOWN_CONTACTS = 5;
@@ -33,16 +33,18 @@ const findMore = (firm: string) =>
   `https://www.google.com/search?q=${encodeURIComponent(`site:linkedin.com/in "${firm.replace(/ \(.*| \/.*/, "")}" ("private markets" OR secondaries OR "growth equity")`)}`;
 const trillions = (f: OutreachFirm) => Number(f.aum?.replace(/[^0-9.]/g, "") ?? 0);
 const LARGEST = Math.max(...FIRMS.map(trillions));
-function KnownThere({ contacts }: { contacts: KnownContact[] }) {
-  const [open, setOpen] = useState(false);
+const contactLine = (c: KnownContact) =>
+  [c.lastContact && `Last contact ${formatDate(c.lastContact)}`, c.linkedinSince && `connected on LinkedIn since ${formatDate(c.linkedinSince)}`].filter(Boolean).join(", ").replace(/^c/, "C");
+
+/** People at the firm who are in our Attio, behind a button. */
+function InAttio({ title, contacts, strong }: { title: string; contacts: KnownContact[]; strong: boolean }) {
+  const [open, setOpen] = useState(strong);
   const [all, setAll] = useState(false);
   return (
-    <div className="mt-3">
-      <button onClick={() => setOpen(!open)} aria-expanded={open} className="flex cursor-pointer items-center gap-1.5 text-left text-sm font-medium text-foreground">
-        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
-        <span className="underline underline-offset-4">
-          We know {contacts.length} {contacts.length === 1 ? "person" : "people"} here
-        </span>
+    <div className="mt-4">
+      <button onClick={() => setOpen(!open)} aria-expanded={open} className={`flex cursor-pointer items-center gap-1.5 text-left text-sm ${strong ? "font-medium text-foreground" : "text-zinc-600 dark:text-zinc-400"}`}>
+        {strong && <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />}
+        <span className="underline underline-offset-4">{title}</span>
       </button>
       {open && (
         <ul className="mt-2 space-y-2">
@@ -51,9 +53,7 @@ function KnownThere({ contacts }: { contacts: KnownContact[] }) {
               <a href={c.attioUrl ?? undefined} target="_blank" rel="noopener noreferrer" className="text-foreground hover:underline">
                 {c.name}
               </a>
-              <span className="block text-xs text-zinc-500 dark:text-zinc-400">
-                {c.title && `${c.title} · `}Last contact {formatDate(c.lastContact!)}
-              </span>
+              <span className="block break-words text-xs text-zinc-500 dark:text-zinc-400">{[c.title, contactLine(c)].filter(Boolean).join(" · ")}</span>
             </li>
           ))}
           {contacts.length > SHOWN_CONTACTS && (
@@ -72,6 +72,7 @@ function KnownThere({ contacts }: { contacts: KnownContact[] }) {
 function FirmRow({ firm: f, contacts, open, onToggle }: { firm: OutreachFirm; contacts: OutreachContacts | null; open: boolean; onToggle: () => void }) {
   const [allHolders, setAllHolders] = useState(false);
   const known = contacts?.firms[f.id] ?? [];
+  const saved = contacts?.saved[f.id] ?? [];
   const listed = new Set(f.people.map((p) => p.linkedin));
   const holders = (contacts?.access ?? []).filter((p) => p.firmIds.includes(f.id) && !listed.has(p.linkedin ?? ""));
   const group = groupOf(f.group);
@@ -81,7 +82,7 @@ function FirmRow({ firm: f, contacts, open, onToggle }: { firm: OutreachFirm; co
       <span className="min-w-0 flex-1">
         <span className="block font-heading text-base font-semibold text-foreground">{f.name}</span>
         <span className="block text-xs text-zinc-500 dark:text-zinc-400">
-          {[f.aum ? `Manages ${f.aum.replace("~", "about ")}` : group.label, peopleText(f.people.length)].join(" · ")}
+          {[f.aum ? `Manages ${f.aum.replace("~", "about ")}` : group.label, f.people.length > 0 && `${peopleText(f.people.length)} to contact`].filter(Boolean).join(" · ")}
           {known.length > 0 && <span className="font-medium text-foreground"> · We know {known.length}</span>}
         </span>
         {f.aum && (
@@ -103,6 +104,8 @@ function FirmRow({ firm: f, contacts, open, onToggle }: { firm: OutreachFirm; co
       {open && (
         <div className="pb-5 pl-4">
           {f.note && <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">{f.note}</p>}
+          {known.length > 0 && <InAttio title={`We know ${peopleText(known.length)} here`} contacts={known} strong />}
+          {f.people.length > 0 && known.length > 0 && <h3 className="mt-5 mb-3 text-sm font-semibold text-foreground">Who to contact</h3>}
           <ul className="grid gap-4">
             {f.people.map((p) => (
               <Person key={p.linkedin} name={p.name} href={p.linkedin} lines={[[p.title, p.city].filter(Boolean).join(" · ")]} known={contacts?.people[p.linkedin]} />
@@ -123,7 +126,7 @@ function FirmRow({ firm: f, contacts, open, onToggle }: { firm: OutreachFirm; co
               )}
             </>
           )}
-          {known.length > 0 && <KnownThere contacts={known} />}
+          {saved.length > 0 && <InAttio title={`${peopleText(saved.length)} saved in Attio, no contact yet`} contacts={saved} strong={false} />}
           <a href={findMore(f.name)} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm text-zinc-600 underline underline-offset-4 hover:text-foreground dark:text-zinc-400">
             Find more people on Google
           </a>
@@ -172,9 +175,9 @@ export function OutreachView() {
     () =>
       new Map<string, Tier>(
         FIRMS.map((f) => {
-          const last = contacts?.firms[f.id]?.[0]?.lastContact;
-          if (last && readAt - Date.parse(last) <= RECENT_MS) return [f.id, 0];
-          return [f.id, last || f.people.some((p) => contacts?.people[p.linkedin]) ? 1 : 2];
+          const known = contacts?.firms[f.id] ?? [];
+          if (known.some((c) => c.lastContact && readAt - Date.parse(c.lastContact) <= RECENT_MS)) return [f.id, 0];
+          return [f.id, known.length ? 1 : 2];
         })
       ),
     [contacts, readAt]
@@ -186,9 +189,10 @@ export function OutreachView() {
       FIRMS.flatMap((f) => {
         if (!query || plain(f.name).includes(query)) return [f];
         const people = f.people.filter((p) => plain(`${p.name} ${p.title} ${p.city ?? ""}`).includes(query));
-        return people.length ? [{ ...f, people }] : [];
+        const inAttio = [...(contacts?.firms[f.id] ?? []), ...(contacts?.saved[f.id] ?? [])].some((c) => plain(`${c.name} ${c.title ?? ""}`).includes(query));
+        return people.length || inAttio ? [{ ...f, people }] : [];
       }),
-    [query]
+    [query, contacts]
   );
   const inGroup = (f: OutreachFirm, id: OutreachGroup | "all") => id === "all" || f.group === id;
   const inTier = (f: OutreachFirm, id: Tier | "all") => id === "all" || tiers.get(f.id) === id;
@@ -197,6 +201,7 @@ export function OutreachView() {
   const shown = new Set(firms.map((f) => f.id));
   const onMap = FIRMS.map((f) => ({ id: f.id, name: f.name, group: f.group, logo: !!f.logo, tier: tiers.get(f.id)!, known: contacts?.firms[f.id]?.length ?? 0, dimmed: !shown.has(f.id) }));
   const total = firms.reduce((n, f) => n + f.people.length, 0);
+  const weKnow = firms.reduce((n, f) => n + (contacts?.firms[f.id]?.length ?? 0), 0);
   const pick = (id: string) => {
     if (id === openFirm) return setOpenFirm(null);
     if (!shown.has(id)) {
@@ -212,7 +217,7 @@ export function OutreachView() {
     <div className="px-6 py-8 sm:px-10 lg:px-16">
       <h1 className="font-heading text-3xl font-semibold tracking-tight text-foreground">Outreach</h1>
       <p className="mt-2 max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
-        {FIRMS.length} firms to get in touch with and who to contact there. Job titles come from LinkedIn search results on {formatDate(outreach.checked)}, so check the profile before you write.
+        {FIRMS.length} firms, who to contact there and who we already know. Job titles come from LinkedIn search results on {formatDate(outreach.checked)}, so check the profile before you write.
       </p>
       {contacts?.configured && (
         <div className="mt-5 inline-flex rounded-full border border-zinc-300 p-1 dark:border-zinc-700">
@@ -258,7 +263,7 @@ export function OutreachView() {
             </div>
           )}
           <p className="mt-4 text-sm text-zinc-600 dark:text-zinc-400" role="status">
-            {peopleText(total)} at {firms.length} {firms.length === 1 ? "firm" : "firms"}
+            {firms.length} {firms.length === 1 ? "firm" : "firms"} {total > 0 && ` · ${peopleText(total)} to contact`}{contacts?.configured && ` · we know ${weKnow}`}
             {tier !== "all" && `: ${TIERS[tier].why}`}
             {!contacts && !failed && ". Checking Attio for people we already know…"}
             {failed && ". Attio could not be read, so people we already know are not marked. Try again in a minute."}

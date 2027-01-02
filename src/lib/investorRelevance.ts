@@ -42,7 +42,7 @@ const INVESTOR_TITLE = /\b(investor|general partner|portfolio manager|chief inve
 const INVESTS = /\b(family office|angel investor|-based investor|buy interest|looking to buy|wants to buy|buyer|investor at)\b/i;
 const MIDDLEMAN = /\b(intermediary|broker|placement agent)\b/i;
 const PLACEHOLDER = /\b(form|LPs)$/; // "LP form": a note, not a person
-const MAILBOX = /\b(admin|info|team|support|no-?reply|newsletter|events?|invest|investors|investor relations|notifications?|hello|contact|office|opportunities|ops|project|services)\b/i;
+export const MAILBOX = /\b(admin|info|team|support|no-?reply|newsletter|events?|invest|investors|investor relations|notifications?|hello|contact|office|opportunities|ops|project|services)\b/i;
 
 // An unsorted firm that invests, going by its name or its email domain
 const FUND_NAME = /\b(capital|ventures?|vc|family office|private equity|equity partners|asset management|investments?|investment (management|group|ag)|wealth management)\b/i;

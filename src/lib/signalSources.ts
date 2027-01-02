@@ -1,14 +1,11 @@
-// The Market Signals sources that are not news: our own Attio, company job pages, US government
-// contracts, bankruptcy courts and merger authorities. All free and public (except Attio). Each one
+// The Market Signals sources that are not news: company job pages, US government
+// contracts, bankruptcy courts and merger authorities. All free and public. Each one
 // fails on its own: a source that is down is logged and left out, the rest still show.
 
 import { unstable_cache } from "next/cache";
 import { companies } from "@/lib/companies";
 import { AMBIGUOUS, newsNameFor, parser } from "@/lib/liveCompanyNews";
 import { toArticle } from "@/lib/newsFetcher";
-import { isAttioConfigured, namesFor, queryAll, refs } from "@/lib/attio";
-import { getAllBlocks, OFF_SITE, siteIdFor } from "@/lib/attioBlocks";
-import { isInvestorsEnabled } from "@/lib/attioInvestors";
 import { formatCompactUsd } from "@/lib/pricing";
 import { runAll } from "@/lib/wideSignals";
 import boards from "../../data/company-job-boards.json";
@@ -45,52 +42,6 @@ async function orEmpty<T>(label: string, run: () => Promise<T[]>): Promise<T[]> 
     return [];
   }
 }
-
-// ---- Attio: what changed on our own desk ----
-
-const DESK_DAYS = 14;
-const median = (list: number[]) => [...list].sort((a, b) => a - b)[Math.floor((list.length - 1) / 2)];
-
-export const deskSignals = () =>
-  orEmpty("Attio desk", async () => {
-    if (!isAttioConfigured()) return [];
-    const [blocks, interests] = await Promise.all([getAllBlocks(), isInvestorsEnabled() ? queryAll("interests") : []]);
-    const since = Date.now() - DESK_DAYS * DAY_MS;
-    const out: Signal[] = [];
-    const nameOf = (id: string) => byId.get(id)?.name ?? id.slice(OFF_SITE.length);
-    const add = (id: string, key: string, title: string, dates: string[], attioUrl: string | null | undefined) => {
-      const c = byId.get(id);
-      const s = { type: "desk" as const, title, url: c ? `/companies/${id}` : (attioUrl ?? "https://app.attio.com"), sourceName: "Attio", source: "attio" as const, publishedAt: new Date(Math.max(...dates.map((d) => Date.parse(d)))).toISOString() };
-      out.push(c ? signal(c, s, key) : { ...s, id: `x:${id}:${key}`, companyId: null, companyName: nameOf(id), stage: null, others: [] });
-    };
-
-    for (const [id, all] of blocks) {
-      const fresh = all.filter((b) => Date.parse(b.date) >= since);
-      const name = nameOf(id);
-      // Stated prices only: no estimates, and none where the terms held more than one.
-      const prices = (list: typeof all) => list.flatMap((b) => (b.pps !== null && b.ppsBasis === null && !b.priceNeedsCheck ? [b.pps] : []));
-      const now = prices(fresh);
-      const before = prices(all.filter((b) => Date.parse(b.date) < since && Date.parse(b.date) >= since - 60 * DAY_MS));
-      const change = now.length > 0 && before.length >= 2 ? median(now) / median(before) - 1 : 0;
-      // A jump past half or double is a typo or another share class, not a price move.
-      const moved = Math.abs(change) >= 0.05 && change > -0.5 && change < 1;
-      if (fresh.length < 2 && !moved) continue;
-      const price = moved ? `, typical price ${change < 0 ? "down" : "up"} ${Math.round(Math.abs(change) * 100)}% to $${median(now).toFixed(2)} a share` : "";
-      add(id, "blocks", `${plural(fresh.length, "new block")} of ${name} in the last ${DESK_DAYS} days${price}`, fresh.map((b) => b.date), fresh[0]?.attioUrl);
-    }
-
-    const assets = await namesFor("companies", new Set(interests.flatMap((i) => refs(i, "asset"))));
-    const wanted = new Map<string, { dates: string[]; url?: string }>();
-    for (const i of interests) {
-      if (Date.parse(i.created_at) < since) continue;
-      const asset = assets.get(refs(i, "asset")[0] ?? "");
-      if (!asset) continue;
-      const id = siteIdFor(asset) ?? `${OFF_SITE}${asset}`;
-      wanted.set(id, { dates: [...(wanted.get(id)?.dates ?? []), i.created_at], url: i.web_url });
-    }
-    for (const [id, { dates, url }] of wanted) if (dates.length >= 2) add(id, "interests", `${dates.length} new investor interests in ${nameOf(id)} in the last ${DESK_DAYS} days`, dates, url);
-    return out;
-  });
 
 // ---- Job pages: roles a company fills when it gets ready to list ----
 

@@ -16,7 +16,13 @@ export type OutreachFirm = {
 };
 
 /** Someone who is already in our Attio. */
-export type KnownContact = { name: string; title: string | null; lastContact: string | null; attioUrl: string | null };
+export type KnownContact = {
+  name: string;
+  title: string | null;
+  lastContact: string | null; // emails, calls and meetings, or their LinkedIn reply
+  linkedinSince?: string; // accepted our LinkedIn request, or wrote back, on this date
+  attioUrl: string | null;
+};
 
 /** Someone named on a company page (SEC filings of its SPVs, or a fund that holds it), as on the Investors tab. */
 export type AccessContact = Pick<AccessPerson, "id" | "name" | "groups" | "companies" | "linkedin" | "linkedinSearch"> & {
@@ -26,7 +32,8 @@ export type AccessContact = Pick<AccessPerson, "id" | "name" | "groups" | "compa
 
 export type OutreachContacts = {
   configured: boolean;
-  firms: Record<string, KnownContact[]>; // firm id -> people there the team has been in touch with, newest first
+  firms: Record<string, KnownContact[]>; // firm id -> people there we know: in touch, or connected on LinkedIn. Last contact first
+  saved: Record<string, KnownContact[]>; // firm id -> people there who are only saved in Attio: no contact yet
   people: Record<string, KnownContact>; // LinkedIn URL of someone on this tab -> the same person in Attio
   access: AccessContact[];
 };

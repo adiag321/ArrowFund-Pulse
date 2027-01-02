@@ -1,5 +1,5 @@
-export type SignalType = "tender" | "spv" | "funding" | "ipo" | "desk" | "hiring" | "leadership" | "sale" | "bankruptcy" | "ma" | "deal" | "trouble" | "pivot";
-export type SignalSource = "news" | "company" | "sec" | "attio" | "jobs" | "gov" | "court" | "social";
+export type SignalType = "tender" | "spv" | "funding" | "ipo" | "hiring" | "leadership" | "sale" | "bankruptcy" | "ma" | "deal" | "trouble" | "pivot";
+export type SignalSource = "news" | "company" | "sec" | "jobs" | "gov" | "court" | "social";
 
 export type SignalStage = "early" | "growth" | "late";
 
@@ -17,6 +17,4 @@ export type Signal = {
   publishedAt: string; // ISO
   others: { sourceName: string; url: string }[]; // the same story elsewhere
 };
-/** What Arrow already has on a company, from Attio */
-export type SignalTeam = { interests: number; openBlocks: number };
-export type SignalData = { signals: Signal[]; team: Record<string, SignalTeam>; checkedAt: string };
+export type SignalData = { signals: Signal[]; checkedAt: string };

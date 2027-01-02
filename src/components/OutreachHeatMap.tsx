@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 import { initials } from "@/components/OutreachParts";
 import type { OutreachGroup } from "@/types/outreach";
 
-/** How well we know a firm: 0 = in touch lately, 1 = known, 2 = new. */
+/** How well we know a firm: 0 = in touch lately, 1 = known, 2 = no contact yet. */
 export type Tier = 0 | 1 | 2;
 export type HeatFirm = { id: string; name: string; group: OutreachGroup; logo: boolean; tier: Tier; known: number; dimmed: boolean };
 export type HeatGroup = { id: OutreachGroup; label: string; short: string; color: string };
@@ -22,6 +22,8 @@ const SHORT: Record<string, string> = {
   amazon: "Amazon", "bank-of-america": "BofA", "founders-circle": "Founders Circle", "founders-fund": "Founders Fund", "lead-edge": "Lead Edge", lockheed: "Lockheed Martin", "dell-capital": "Dell", premji: "Premji Invest",
   "partners-group": "Partners Group", "137-ventures": "137 Ventures", "industry-ventures": "Industry Ventures", "leonard-green": "Leonard Green", softbank: "SoftBank", d1: "D1 Capital", "g2-venture": "G2 Venture", "bmw-i-ventures": "BMW",
   "tao-capital": "Tao Capital", slow: "Slow Ventures", craft: "Craft Ventures", pear: "Pear VC", summit: "Summit Partners", foundation: "Foundation Capital", "index-ventures": "Index Ventures",
+  "partners-capital": "Partners Capital", "blockchain-capital": "Blockchain Capital", "alumni-ventures": "Alumni Ventures", tribe: "Tribe Capital", molten: "Molten Ventures", mucker: "Mucker Capital", portage: "Portage Ventures", "1789-capital": "1789 Capital",
+  alliancebernstein: "Alliance Bernstein", alti: "AlTi Tiedemann", setter: "Setter Capital", rothschild: "Rothschild", citizens: "Citizens", wedbush: "Wedbush", galaxy: "Galaxy Ventures", "ap-moller": "A.P. Moller",
 };
 /** Without "Capital Partners" and the like, so it fits on a tile. */
 const shortName = (f: HeatFirm) => {
@@ -44,7 +46,7 @@ export function FirmLogo({ firm, color, size }: { firm: { id: string; name: stri
 
 function Tile({ firm: f, color, selected, onSelect }: { firm: HeatFirm; color: string; selected: boolean; onSelect: () => void }) {
   const hot = f.tier === 0;
-  const status = hot ? "in touch" : f.tier === 1 ? "known" : "new to us";
+  const status = hot ? "in touch" : f.tier === 1 ? "known" : "no contact yet";
   return (
     <button
       onClick={onSelect}
@@ -53,13 +55,13 @@ function Tile({ firm: f, color, selected, onSelect }: { firm: HeatFirm; color: s
       title={f.name}
       style={{ ...heat(color, HEAT[f.tier]), ...(selected && { outline: "3px solid var(--foreground)", outlineOffset: 2 }) }}
       className={`${HEAT_CLASS} flex h-[5.25rem] min-w-0 cursor-pointer rounded-xl p-2 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg motion-reduce:transform-none ${
-        hot ? "col-span-2 items-center gap-2.5 text-left text-white" : "flex-col items-center justify-center gap-1.5 text-center text-foreground"
+        hot ? "col-span-2 items-center gap-2.5 text-left text-white" : "flex-col items-center justify-center gap-1 text-center text-foreground"
       } ${f.dimmed ? "opacity-20" : ""}`}
     >
-      <FirmLogo firm={f} color={color} size={hot ? 44 : 32} />
+      <FirmLogo firm={f} color={color} size={hot ? 44 : f.known ? 26 : 32} />
       <span className="min-w-0 max-w-full">
         <span className={`line-clamp-2 break-words font-semibold leading-tight ${hot ? "text-sm" : "text-[11px]"}`}>{shortName(f)}</span>
-        {hot && <span className="mt-0.5 block text-xs">{f.known} known</span>}
+        {f.known > 0 && <span className={`mt-0.5 block ${hot ? "text-xs" : "text-[10px] leading-none"}`}>{f.known} known</span>}
       </span>
     </button>
   );
@@ -96,7 +98,7 @@ export function HeatLegend() {
   const color = "#2563eb";
   return (
     <ul className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-zinc-600 dark:text-zinc-400">
-      {([[0, "In touch (last 90 days)"], [1, "Known"], [2, "New to us"]] as [Tier, string][]).map(([tier, text]) => (
+      {([[0, "In touch (last 90 days)"], [1, "Known, or connected on LinkedIn"], [2, "No contact yet"]] as [Tier, string][]).map(([tier, text]) => (
         <li key={tier} className="flex items-center gap-1.5">
           <span aria-hidden className={`h-3 w-6 rounded ${HEAT_CLASS}`} style={heat(color, HEAT[tier])} />
           {text}

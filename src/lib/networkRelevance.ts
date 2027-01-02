@@ -16,7 +16,7 @@ export const ADVISER = "Lawyer or adviser";
 export const FRIEND = "Friend or introduction";
 
 // Names that are also everyday words only count in full, so they are left to the other rules.
-const EVERYDAY = new Set(["Accel", "Addition", "Benchmark", "Apollo", "Citi", "Pantheon", "Permira", "Invesco", "Redpoint", "Felicis"]);
+const EVERYDAY = new Set(["Accel", "Addition", "Benchmark", "Apollo", "Citi", "Pantheon", "Permira", "Invesco", "Redpoint", "Felicis", "Antler", "Flybridge"]);
 const FIRMS = outreach.firms.map((f) => f.name.replace(/\s*[(/].*$/, "")).filter((n) => n.length > 3 && !EVERYDAY.has(n));
 const KNOWN_FUND = new RegExp(`\\b(?:${FIRMS.map(escape).join("|")}|Neuberger|HarbourVest|StepStone|Coller|AlpInvest|Accel(?= |$)|Pantheon Ventures|a16z)\\b`);
 const BANK = /\b(investment bank\w*|private bank\w*|broker-?dealer|placement agent|capital markets|brokerage|broker)\b/i;

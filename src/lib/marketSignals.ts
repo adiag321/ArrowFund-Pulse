@@ -4,20 +4,22 @@
 // - Google News: press, plus the X and LinkedIn posts it indexes (neither site offers free access)
 // - the companies' own sites and press-release wires, also through Google News
 // - SEC full-text search: IPO filings, and Form D filings of SPVs named after a company
-// - signalSources.ts: our own Attio, job pages, government contracts, bankruptcy courts, merger authorities
+// - signalSources.ts: job pages, government contracts, bankruptcy courts, merger authorities
 
 import { companies } from "@/lib/companies";
+import { lookUp } from "@/lib/companyLookup";
 import { AMBIGUOUS, isAboutCompany, newsNameFor, search, SOCIAL_LEAD, SOCIAL_SOURCE } from "@/lib/liveCompanyNews";
 import { classifySignal, groupStories, subjectsOf } from "@/lib/signalRules";
 import { isAttioConfigured, queryAll, refs, namesFor } from "@/lib/attio";
 import { getAllBlocks, OFF_SITE, siteIdFor } from "@/lib/attioBlocks";
 import { isInvestorsEnabled } from "@/lib/attioInvestors";
 import { unstable_cache } from "next/cache";
-import { contractSignals, courtSignals, lawsuitSignals, deskSignals, isCompanyItself, jobSignals, regulatorArticles } from "@/lib/signalSources";
-import { isKorean, runAll, SEC_PAUSE, trackedSignals, wideArticles, wideCourts, wideFilings, wideSignal } from "@/lib/wideSignals";
+import { contractSignals, courtSignals, lawsuitSignals, isCompanyItself, jobSignals, regulatorArticles } from "@/lib/signalSources";
+import { isNoise, onlyRelevant } from "@/lib/signalImportance";
+import { BAD_SOURCES, isKorean, runAll, SEC_PAUSE, trackedSignals, wideArticles, wideCourts, wideFilings, wideSignal } from "@/lib/wideSignals";
 import sites from "../../data/company-sites.json";
 import type { Company } from "@/types/company";
-import type { Signal, SignalData, SignalTeam } from "@/types/signal";
+import type { Signal, SignalData } from "@/types/signal";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const MAX_AGE_DAYS = 30;
@@ -52,6 +54,27 @@ function newsQueries(): { q: string; keep: number }[] {
   ];
 }
 
+// Early-stage companies the team asked for that are neither here nor in Attio. This repo is public.
+const EARLY_STAGE = ["Napster", "Spine", "RouterSpace", "Automarine"];
+const SPINE = /joinspine|Y Combinator|\bYC\b|\bPEO\b|\bpayroll\b/i; // joinspine.ai: most other headlines with the word are about backs
+
+/** Each gets the full search of the search box: in a search shared by ten names their few stories are missed. One after the other, for Google. */
+async function earlyStageSignals(): Promise<{ results: Signal[]; failed: number }> {
+  const results: Signal[] = [];
+  let failed = 0;
+  for (const name of EARLY_STAGE) {
+    try {
+      const { signals, complete } = await lookUp(name);
+      results.push(...signals.filter((s) => Date.parse(s.publishedAt) > Date.now() - MAX_AGE_DAYS * DAY_MS && (name !== "Spine" || SPINE.test(s.title))));
+      if (!complete) failed = 1;
+    } catch (err) {
+      console.warn(`[signals] ${name}:`, (err as Error).message);
+      failed = 1;
+    }
+  }
+  return { results, failed };
+}
+
 /** Names of the companies with blocks or interests in Attio but no page here. */
 async function trackedNames(): Promise<string[]> {
   if (!isAttioConfigured()) return [];
@@ -69,7 +92,9 @@ async function trackedNames(): Promise<string[]> {
 async function newsSignals(): Promise<{ results: Signal[]; failed: number }> {
   const [wide, official] = await Promise.all([wideArticles(), regulatorArticles()]); // the wide ones first, not at the same time: Google refuses bursts
   const { results: found, failed } = await runAll(newsQueries().map(({ q, keep }) => () => search(q, keep)), "news search");
-  const tracked = await trackedSignals(await trackedNames());
+  const attio = await trackedSignals(await trackedNames());
+  const early = await earlyStageSignals();
+  const tracked = { results: [...early.results, ...attio.results], failed: early.failed + attio.failed };
   const officialIds = new Set(official.map((a) => a.id));
   const wideIds = new Set([...official, ...wide.results].map((a) => a.id));
   const articles = [...official, ...wide.results, ...found];
@@ -78,13 +103,13 @@ async function newsSignals(): Promise<{ results: Signal[]; failed: number }> {
   const signals: Signal[] = [];
   for (const a of articles) {
     const at = Date.parse(a.publishedAt);
-    if (at < oldest || at > Date.now() + DAY_MS) continue;
+    if (at < oldest || at > Date.now() + DAY_MS || BAD_SOURCES.test(a.sourceName) || isNoise(a.title)) continue;
     const social = SOCIAL_SOURCE.test(a.sourceName);
     const headline = social ? a.title.slice(0, SOCIAL_LEAD) : a.title;
     const event = classifySignal(headline);
     if (!event || (social && (event.type === "deal" || event.type === "pivot"))) continue; // posts call everything a partnership
-    // On its own site a company often leaves its name out of the headline.
-    const own = companies.find((c) => [c.name, newsNameFor(c.id, c.name)].some((n) => a.sourceName === n || a.sourceName === `${n} Newsroom`));
+    // On its own site a company often leaves its name out of the headline. (TradingView publishes news about everyone.)
+    const own = companies.find((c) => c.id !== "tradingview" && [c.name, newsNameFor(c.id, c.name)].some((n) => a.sourceName === n || a.sourceName === `${n} Newsroom`));
     if (own && event.type === "trouble") continue; // help pages ("Investigating performance...")
     const named = companies
       .filter((c) => isAboutCompany(headline, c.id, c.name))
@@ -107,7 +132,8 @@ async function newsSignals(): Promise<{ results: Signal[]; failed: number }> {
     }
   }
   const have = new Set(signals.map((s) => s.url));
-  return { results: [...signals, ...tracked.results.filter((s) => !have.has(s.url))], failed: failed + wide.failed + tracked.failed };
+  const all = [...signals, ...tracked.results.filter((s) => !have.has(s.url))];
+  return { results: onlyRelevant(all, new Set(tracked.results.map((s) => s.id))), failed: failed + wide.failed + tracked.failed };
 }
 
 type SecHit = { _id: string; _source: { file_date: string; form: string; display_names: string[]; ciks: string[] } };
@@ -145,27 +171,6 @@ async function secFilings(company: Company): Promise<Signal[]> {
   return [...filings.values()];
 }
 
-/** Interests logged (many have no contact linked, so they are counted, not people) and blocks open, per company, from Attio. Empty without the key. */
-async function loadTeam(): Promise<Record<string, SignalTeam>> {
-  if (!isAttioConfigured()) return {};
-  try {
-    const [blocks, interests] = await Promise.all([getAllBlocks(), isInvestorsEnabled() ? queryAll("interests") : []]);
-    const assets = await namesFor("companies", new Set(interests.flatMap((i) => refs(i, "asset"))));
-    const wanted = new Map<string, number>();
-    for (const i of interests) {
-      const id = siteIdFor(assets.get(refs(i, "asset")[0] ?? "") ?? "");
-      if (!id || i.values.status?.[0]?.status?.title === "Closed Passed") continue;
-      wanted.set(id, (wanted.get(id) ?? 0) + 1);
-    }
-    return Object.fromEntries(
-      companies.map((c) => [c.id, { interests: wanted.get(c.id) ?? 0, openBlocks: (blocks.get(c.id) ?? []).filter((b) => b.status === "Available").length }])
-    );
-  } catch (err) {
-    console.warn("[signals] Attio:", (err as Error).message);
-    return {};
-  }
-}
-
 // All of SEC as one saved result, six hours: few enough requests, slow enough, that SEC doesn't refuse them. When it does
 // refuse, this throws, and Next keeps the last good result.
 const secFresh = unstable_cache(
@@ -183,7 +188,7 @@ const secFresh = unstable_cache(
     });
     return [...own.results, ...rest];
   },
-  ["signals-sec-1"],
+  ["signals-sec-3"],
   { revalidate: 6 * HOUR }
 );
 async function secSignals(): Promise<{ results: Signal[]; failed: number }> {
@@ -196,13 +201,12 @@ async function secSignals(): Promise<{ results: Signal[]; failed: number }> {
 }
 
 async function load(): Promise<SignalData & { complete: boolean }> {
-  const [news, sec, team, courts, ...others] = await Promise.all([newsSignals(), secSignals(), loadTeam(), wideCourts(), deskSignals(), jobSignals(), contractSignals(), courtSignals(), lawsuitSignals()]);
+  const [news, sec, courts, ...others] = await Promise.all([newsSignals(), secSignals(), wideCourts(), jobSignals(), contractSignals(), courtSignals(), lawsuitSignals()]);
   const ours = others.flat();
   const known = new Set(ours.map((s) => s.url)); // already listed under a directory company
   const wide = [...sec.results, ...courts.results].filter((s) => !known.has(s.url));
   return {
     signals: [...groupStories([...news.results, ...ours, ...wide.filter((s) => !s.bulk)]), ...wide.filter((s) => s.bulk)].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
-    team,
     checkedAt: new Date().toISOString(),
     complete: news.failed + sec.failed <= 3,
   };

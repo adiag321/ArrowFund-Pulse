@@ -34,7 +34,7 @@ export function Person({ name, href, verified = true, lines, known }: { name: st
         ))}
         {known && (
           <a href={known.attioUrl ?? undefined} target="_blank" rel="noopener noreferrer" className="mt-0.5 block text-xs text-foreground hover:underline">
-            {known.lastContact ? `In Attio, last contact ${formatDate(known.lastContact)}` : "In Attio, no contact yet"}
+            {known.lastContact ? `In Attio, last contact ${formatDate(known.lastContact)}` : known.linkedinSince ? `In Attio, connected on LinkedIn since ${formatDate(known.linkedinSince)}` : "In Attio, no contact yet"}
           </a>
         )}
       </div>

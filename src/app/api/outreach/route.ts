@@ -10,7 +10,7 @@ const headers = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex
 
 // Shares the Investors tab's switch: both show names from Attio.
 export async function GET() {
-  if (!isInvestorsEnabled()) return NextResponse.json({ configured: false, firms: {}, people: {}, access: [] } satisfies OutreachContacts, { headers });
+  if (!isInvestorsEnabled()) return NextResponse.json({ configured: false, firms: {}, saved: {}, people: {}, access: [] } satisfies OutreachContacts, { headers });
   try {
     return NextResponse.json(await getOutreachContacts(), { headers: cached });
   } catch (err) {

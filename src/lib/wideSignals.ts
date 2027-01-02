@@ -4,6 +4,7 @@
 
 import { getArticles } from "@/lib/articles";
 import { NOT_AN_ARTICLE, parser, search, SOCIAL_SOURCE } from "@/lib/liveCompanyNews";
+import { isElsewhereAddress } from "@/lib/signalImportance";
 import { classifySignal } from "@/lib/signalRules";
 import type { Article } from "@/types/article";
 import type { Signal, SignalStage, SignalType } from "@/types/signal";
@@ -82,7 +83,7 @@ const WIDE_QUERIES = [
   `("wins contract" OR "awarded contract" OR "FDA approval" OR "FDA clearance") ${STARTUP} when:14d`,
   `("raises" OR "seed" OR "Series A" OR "Series B") (site:x.com OR site:linkedin.com) startup when:7d`,
   "(raises OR funding OR acquires OR IPO) (site:techcrunch.com OR site:news.crunchbase.com OR site:pitchbook.com OR site:axios.com) when:7d",
-  "(raises OR funding OR acquires OR IPO) (site:tech.eu OR site:sifted.eu OR site:eu-startups.com OR site:techinasia.com OR site:inc42.com OR site:entrackr.com) when:7d",
+  "(raises OR funding OR acquires OR IPO) (site:tech.eu OR site:sifted.eu OR site:eu-startups.com) when:7d",
   '("Series A" OR "Series B" OR "seed funding" OR "Series C") (site:businesswire.com OR site:prnewswire.com OR site:globenewswire.com) when:7d',
 ];
 
@@ -161,7 +162,7 @@ export function wideSignal(a: Article, source: Signal["source"]): Signal | null 
   if (event.type === "pivot" && /\b(grants?|ministry|minister|MeitY|PM|government|govt|incentives?|scheme|pradesh|programme?|challenge)\b/i.test(a.title)) return null; // public programmes
   const person = event.type === "leadership" && /^(appointed|named|hired|promoted)/i.test(a.title.slice(event.start)); // "Jane Doe appointed CEO of..."
   const inquiry = /^(.{3,90}?) merger inquiry$/i.exec(a.title);
-  const name = inquiry ? inquiry[1] : person ? "" : nameIn(a.title, event.start);
+  const name = (inquiry ? inquiry[1] : person ? "" : nameIn(a.title, event.start)).replace(/^[\p{L} ]+['’]s (?=\p{Lu})/u, ""); // "Ant’s Robbyant"
   // Without a company in it, a headline about a lawsuit, a new boss or a contract is about someone else; so is one about a public body.
   if ((!name && ["trouble", "leadership", "deal", "pivot"].includes(event.type) && !person) || PUBLIC_BODY.test(name)) return null;
   return outside(name, { type: event.type, title: a.title, url: a.url, sourceName: a.sourceName, source, publishedAt: a.publishedAt, stage: stageOf(a.title, event.type) }, a.id);
@@ -192,7 +193,8 @@ export async function wideFilings(): Promise<{ results: Signal[]; failed: number
     const accession = _id.split(":")[0];
     const filer = (s.display_names[0] ?? "").replace(/\s*\((CIK|[A-Z0-9., -]+\)).*$/, "").trim();
     const key = `${filer}:${s.form}`;
-    if (/\bSeoul\b/i.test(s.biz_locations?.join() ?? "")) return [];
+    const address = s.biz_locations?.join() ?? "";
+    if (/\bSeoul\b/i.test(address) || isElsewhereAddress(address)) return [];
     if (!filer || seen.has(key) || seen.has(accession)) return [];
     const url = `https://www.sec.gov/Archives/edgar/data/${Number(s.ciks[0])}/${accession.replace(/-/g, "")}/${accession}-index.htm`;
     const common = { url, sourceName: "SEC filing", source: "sec" as const, publishedAt: `${s.file_date}T12:00:00.000Z` };
@@ -202,8 +204,8 @@ export async function wideFilings(): Promise<{ results: Signal[]; failed: number
       return [outside(filer, { ...common, ...x }, accession)];
     };
     if (s.form !== "D") {
-      if (!/^[SF]-1$/.test(s.form)) return [];
-      return add({ type: "ipo", title: `${filer} filed to sell shares to the public (${s.form}${s.sics?.includes("6770") ? ", blank-check company" : ""})`, stage: "late" });
+      if (!/^[SF]-1$/.test(s.form) || s.sics?.includes("6770")) return []; // 6770 = blank-check company
+      return add({ type: "ipo", title: `${filer}${place}`, stage: "late", bulk: true });
     }
     const isFund = s.items?.some((i) => i.startsWith("3C")) ?? false; // claims an investment-company exemption
     if (/\bSPV\b|\ba series of\b|\bco-?invest/i.test(filer) && !PROPERTY.test(filer)) return add({ type: "spv", title: `${filer}${place}`, bulk: true });

@@ -57,6 +57,10 @@ export type DeskBlock = {
 
 export type DeskRound = { label: string; date: string | null; valuationUsd: number | null; pps: number | null; estimated: boolean; reported: boolean; url: string | null }; // reported: in the press, not closed; estimated: valuation ÷ share count
 
+/** Blocks still open to us (not closed) and the buyers logged for a company. */
+export type DeskCount = { blocks: number; buyers: number };
+export type DeskCounts = Record<string, DeskCount>; // by companyKey, only companies with at least one of them
+
 export type DealDeskData = {
   configured: boolean;
   blocks: DeskBlock[]; // best score first
@@ -64,4 +68,5 @@ export type DealDeskData = {
   rounds: Record<string, DeskRound>; // the newest round with a price, by companyKey
   sectors: Record<string, string>; // by companyKey
   buyers: Record<string, DeskBuyer[]>; // by companyKey, recent ones first
+  counts: DeskCounts; // also companies with buyers but no block
 };

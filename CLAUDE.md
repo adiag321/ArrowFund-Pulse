@@ -131,16 +131,17 @@ blocks stating both, else the market price and its implied valuation. "Discount 
 `/api/signals` → `src/lib/marketSignals.ts`: grouped Google News searches (press, company sites from `data/company-sites.json`,
 X/LinkedIn posts it indexes) plus SEC search (Form D filings named after a company = "New SPV"; S-1s), cached for an hour.
 `src/lib/signalRules.ts` decides from the headline alone whether it is a signal, which type, and which company it is about, and
-merges the same story from several outlets; tune the rules there. Display-only: never written to Blob. "Your team" counts come from
-Attio (interests + Available blocks). Google answers 429 to bursts: keep `PARALLEL` low. (`market-signal` is the Companies tab's id.)
+merges the same story from several outlets; tune the rules there. Display-only: never written to Blob. "Affects our deals" on top = signals about companies with blocks or buyers in Attio (`/api/deal-desk/counts`); the numbers themselves are not shown here or on the company cards, on request. Google answers 429 to bursts: keep `PARALLEL` low. (`market-signal` is the Companies tab's id.)
 Typing a name in the tab's search box also calls `/api/signals/company?name=` → `src/lib/companyLookup.ts`: 12 months of news, X/LinkedIn, SEC, courts and
 contracts for that one company, followed or not. Only signals are shown: general news, plain launches and routine SEC reports are left out on purpose. Companies in Attio without a page here are searched by name too (`trackedSignals`; names never go in the repo).
-`src/lib/signalSources.ts` adds the free sources that are not news, each failing on its own: our Attio (new blocks, price moves, interests, last 14 days),
-job pages (investor relations / SOX / public-company roles; boards in `data/company-job-boards.json`, read once a day), US contracts of $1M+
+`src/lib/signalSources.ts` adds the free sources that are not news, each failing on its own: job pages (investor relations / SOX / public-company roles; boards in `data/company-job-boards.json`, read once a day), US contracts of $1M+
 (usaspending.gov, companies in `CONTRACTORS`), bankruptcy courts (courtlistener.com) and the UK/EU merger and US Justice Department feeds.
 `src/lib/wideSignals.ts` covers **every other company**, seed to IPO: wide Google News searches plus the News tab's articles (company name read from the
 headline, `companyId: null`), all new Form D filings (fundraises and SPVs), S-1/F-1s, and chapter 11 cases. Filings marked `bulk` are
 folded into one row per day. The stage (early/growth/late) is only what the headline states; directory companies count as late.
+Early-stage companies the team asked for by name are in `EARLY_STAGE` in `marketSignals.ts`: each gets the search-box search (`lookUp`) and its news of the last 30 days simply joins the list (no separate section, on request).
+**Left out** (`src/lib/signalImportance.ts`): companies in places the team does not work with (South Asia, Africa, Cambodia and its neighbours; the lists are there), local businesses, blank-check companies and headlines that are no
+news. **Never leave a company out because it is small or not followed:** early-stage ones matter most to the team. Companies we follow are never dropped by place.
 `.github/workflows/refresh-signals.yml` loads the API every 3 hours so the tab stays current without visitors.
 Companies already listed must not be in the job boards file. Mutual fund reports (SEC NPORT) are left out: the SEC wants a contact email in each request.
 
@@ -202,12 +203,15 @@ Internal data, no sign-in: `INVESTORS_ENABLED=0` switches this tab off too.
 
 ### Outreach tab (`?section=outreach`)
 
-`data/outreach.json`: 185 firms in 7 groups (`bank`, `early`, `growth`, `sec`, `buyout`, `fof`, `corp`), each firm in one group only, with their people most relevant first. `OutreachView.tsx` lists them next to
-`OutreachHeatMap.tsx`: one tile per firm in its group's colour, full colour = contact in the last 90 days, medium = known, light = new. Short tile names are in `SHORT` there;
+`data/outreach.json`: 245 firms in 7 groups (`bank`, `early`, `growth`, `sec`, `buyout`, `fof`, `corp`), each firm in one group only, with their people most relevant first. `OutreachView.tsx` lists them next to
+`OutreachHeatMap.tsx`: one tile per firm in its group's colour, full colour = contact in the last 90 days, medium = known (older contact, or connected on LinkedIn), light = no contact yet. Short tile names are in `SHORT` there;
 `logo: true` means `public/logos/<id>.png` exists, other firms show their initials.
 Static and picked by hand from LinkedIn search results: only people whose current job is at the firm, obvious fakes left out. Add or remove people there and change `checked`; money managed is as of `aumAsOf`.
 Kept apart from `data/linkedin-profiles.json` on purpose, so these people are not sent to the Notion outreach database.
 `/api/outreach` → `src/lib/outreach.ts` adds who we already know at each firm, live from Attio (renewed hourly). "Company access" = the people named on the company pages (`accessPeople.ts`), by company in `OutreachAccess.tsx`, and inside a firm when its funds hold our companies (`FUND_NAMES`). `ATTIO_NAMES` there holds firm names that Attio writes differently.
+Where someone works = their company in Attio, else the employer in the LinkedIn campaign list "HeyReach Events", else "Partner at X" in their title or bio, else the work email ending (`EMAIL_ENDINGS`). On that list only people with an
+event (accepted our request, or replied) count as known; the other ~660 are just targets and are shown as "saved in Attio, no contact yet". Bank mailboxes are left out.
+60 firms have an empty `people` list: added because we know someone there, and those people come live from Attio, never written in the file (this repo is public). Add a firm only when it is large and someone there is a real contact.
 Internal data, no sign-in: `INVESTORS_ENABLED=0` switches this tab off too.
 
 ### Valuation + revenue auto-update (no new API calls)

@@ -234,5 +234,8 @@ export async function getDealDesk(): Promise<DealDeskData> {
     const best = rivals.find((b) => b.group === "priority") ?? rivals.find((b) => b.group === "consider");
     for (const b of rivals) b.offer = { rank: 1 + rivals.filter((o) => o.costPps! < b.costPps! - 0.005).length, of: rivals.length, overCheapest: b.costPps! / lowest - 1, best: b === best };
   }
-  return { configured: true, blocks, market: markets, rounds, sectors, buyers: used };
+  const counts: DealDeskData["counts"] = {};
+  for (const [key, list] of buyers) counts[key] = { blocks: 0, buyers: list.length };
+  for (const b of blocks) if (b.group !== "closed") (counts[b.companyKey] ??= { blocks: 0, buyers: 0 }).blocks++;
+  return { configured: true, blocks, market: markets, rounds, sectors, buyers: used, counts };
 }

@@ -11,7 +11,7 @@ const headers = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex
 
 // Shares the Investors tab's switch: both show names from Attio.
 export async function GET() {
-  if (!isInvestorsEnabled()) return NextResponse.json({ configured: false, blocks: [], market: {}, rounds: {}, sectors: {}, buyers: {} } satisfies DealDeskData, { headers });
+  if (!isInvestorsEnabled()) return NextResponse.json({ configured: false, blocks: [], market: {}, rounds: {}, sectors: {}, buyers: {}, counts: {} } satisfies DealDeskData, { headers });
   try {
     return NextResponse.json(await getDealDesk(), { headers: cached });
   } catch (err) {

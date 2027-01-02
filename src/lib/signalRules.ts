@@ -85,7 +85,7 @@ const amounts = (title: string) => (title.match(/[$€£][\d.,]*\d/g) ?? []).map
 const DAY_MS = 24 * 60 * 60 * 1000;
 // A company has one of these at a time, so reports days apart are the same one.
 const ONE_AT_A_TIME = new Set<SignalType>(["tender", "sale", "bankruptcy", "funding", "leadership", "ipo"]);
-const WEIGHT: Record<Signal["source"], number> = { sec: 3, court: 3, gov: 3, attio: 3, jobs: 3, company: 2, news: 1, social: 0 };
+const WEIGHT: Record<Signal["source"], number> = { sec: 3, court: 3, gov: 3, jobs: 3, company: 2, news: 1, social: 0 };
 
 // Same company: by id, else by the name read from the headline ("" when none was found, so only the wording can match).
 const keyOf = (s: Signal) => s.companyId ?? s.companyName.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");

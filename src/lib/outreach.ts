@@ -4,7 +4,8 @@
 import { unstable_cache } from "next/cache";
 import outreach from "../../data/outreach.json";
 import { getAccessPeople } from "@/lib/accessPeople";
-import { queryAll, refs, text, type AttioRecord } from "@/lib/attio";
+import { listEntries, queryAll, refs, text, type AttioRecord } from "@/lib/attio";
+import { MAILBOX } from "@/lib/investorRelevance";
 import type { KnownContact, OutreachContacts, OutreachFirm } from "@/types/outreach";
 
 // How a firm's name can start in Attio, when that is not simply its name here.
@@ -35,7 +36,7 @@ const ATTIO_NAMES: Record<string, RegExp> = {
   ares: /^ares( management| capital)?\b(?!.*(wealth|venture))/,
   apollo: /^apollo( global.*)?$/,
   pantheon: /^pantheon( ventures)?$/,
-  carlyle: /^(the )?carlyle/,
+  carlyle: /^((the )?carlyle|alpinvest)/,
   "capital-group": /^(the )?capital group\b/,
   yc: /^(y combinator|yc)\b/,
   pear: /^pear (vc|ventures)\b/,
@@ -50,9 +51,28 @@ const ATTIO_NAMES: Record<string, RegExp> = {
   mvp: /^(mvp|manhattan venture)\b/,
   "portfolio-advisors": /^(portfolio advisors|fs investments|future standard)\b/,
   dawson: /^(dawson partners|whitehorse liquidity)/,
+  neuberger: /^(neuberger|nb (alternatives|capital|private))\b/,
+  "founders-fund": /^(the )?founders fund\b/,
+  sequoia: /^sequoia\b(?! heritage)/,
+  "franklin-templeton": /^(franklin templeton|fiduciary trust international)\b/,
+  schroders: /^schroders?\b/,
+  alliancebernstein: /^(alliancebernstein|bernstein private)/,
+  "td-securities": /^td (securities|cowen)\b/,
+  wedbush: /^wedbush\b/,
+  citizens: /^citizens (private )?bank\b/,
+  alti: /^alti tiedemann\b/,
+  "ap-moller": /^a\.?p\.? m(o|ø)ller\b/,
+  hollyport: /^hollyport\b/,
+  hillhouse: /^hillhouse\b/,
+  "1789-capital": /^1789 capital/,
+  parafi: /^parafi\b/,
+  galaxy: /^galaxy( digital| ventures)?$/,
+  "500-global": /^500 (global|startups)\b/,
+  portage: /^portage( ventures)?$/,
+  genting: /^(genting|resorts world)\b/,
   kkr: /^(kkr|kohlberg kravis)\b/,
   eqt: /^eqt\b/,
-  cvc: /^cvc\b/,
+  cvc: /^(cvc|glendower)\b/,
   "sapphire-partners": /^sapphire (partners|ventures)/,
   "bdt-msd": /^(bdt|msd)\b/,
   cascade: /^cascade (asset|investment)/,
@@ -78,6 +98,15 @@ const ATTIO_NAMES: Record<string, RegExp> = {
   bosch: /^(robert )?bosch\b/,
   qia: /^(qia|qatar investment)\b/,
 };
+// Work email endings, for people whose company is not filled in.
+const EMAIL_ENDINGS: Record<string, string> = {
+  "scotiawealth.com": "scotiabank", "citizensprivatebank.com": "citizens", "rwi.genting": "genting", "nb.com": "neuberger", "gs.com": "goldman-sachs",
+  "jpmorgan.com": "jpmorgan", "morganstanley.com": "morgan-stanley", "ubs.com": "ubs", "wellsfargo.com": "wells-fargo", "barclays.com": "barclays",
+};
+// The team's LinkedIn campaign: every entry has the employer, and an event once someone accepted or wrote back.
+const LINKEDIN_LIST = "13bfe4a2-f2b6-4a27-bdea-77906a73ec06";
+const ACCEPTED = "CONNECTION_REQUEST_ACCEPTED";
+const PAST = /\b(ex|former|formerly|previously|past|alum\w*)\b/i;
 // The same for the fund managers named on the company pages.
 const FUND_NAMES: Record<string, RegExp> = { "capital-group": /^capital (research|international|world)/, ameriprise: /^columbia management/, tiaa: /^(teachers advisors|nuveen|tiaa)/, "franklin-templeton": /^franklin (advisers|templeton)/ };
 const IGNORED_TAGS = new Set(["Blacklist", "Unethical", "Sociopath"]);
@@ -98,48 +127,109 @@ const slugOf = (url: string | null) => {
   }
 };
 
+/** "Partner at Sequoia Capital | Board member" -> "sequoia capital". Nothing for a job they have left. */
+function employerIn(line: string | null): string | null {
+  const [, before, after] = line?.split("\n")[0].match(/^(.{0,80}?)(?:\bat |@ ?)(.+)$/) ?? [];
+  return !after || PAST.test(before) ? null : after.split(/[|,;·(–—]| - |(?<=\w{3})\.(?:\s|$)/)[0].trim().toLowerCase();
+}
+
+const isKnown = (k: KnownContact) => !!(k.lastContact || k.linkedinSince);
+/** Of two records of one person the one with the latest contact, with the LinkedIn date of either. */
+function closer(a: KnownContact, b: KnownContact | undefined): KnownContact {
+  if (!b) return a;
+  const [first, second] = (a.lastContact ?? "") >= (b.lastContact ?? "") ? [a, b] : [b, a];
+  return { ...first, title: first.title ?? second.title, linkedinSince: first.linkedinSince ?? second.linkedinSince };
+}
+
 async function load(): Promise<OutreachContacts> {
   const firms = outreach.firms as OutreachFirm[];
-  const [people, companies, named] = await Promise.all([queryAll("people", undefined, 12), queryAll("companies", undefined, 7), getAccessPeople([])]);
+  const [people, companies, named, campaign] = await Promise.all([
+    queryAll("people", undefined, 12),
+    queryAll("companies", undefined, 7),
+    getAccessPeople([]),
+    listEntries(LINKEDIN_LIST),
+  ]);
 
   const patterns = firms.map((f) => ({ id: f.id, re: ATTIO_NAMES[f.id] ?? new RegExp(`^${escape(f.name.toLowerCase().replace(/ [(/].*/, ""))}\\b`) }));
+  const firmNamed = (name: string | null | undefined) => (name ? patterns.find((p) => p.re.test(name.toLowerCase().trim()))?.id : undefined);
   const firmOfCompany = new Map<string, string>();
+  const withName = new Set<string>();
   for (const c of companies) {
-    const name = text(c, "name")?.toLowerCase();
-    const firm = name && patterns.find((p) => p.re.test(name));
-    if (firm) firmOfCompany.set(c.id.record_id, firm.id);
+    const firm = firmNamed(text(c, "name"));
+    if (text(c, "name")) withName.add(c.id.record_id);
+    if (firm) firmOfCompany.set(c.id.record_id, firm);
   }
 
+  // What the LinkedIn campaign says about a person: where they work, and since when we are connected.
+  const onLinkedin = new Map<string, { firm?: string; title?: string; since?: string; reply?: string }>();
+  for (const { parent_record_id: id, entry_values: v } of campaign) {
+    const read = (field: string) => {
+      const x = v[`n_d_d_l_heyreach_${field}`]?.[0];
+      const value = x?.value ?? x?.option?.title;
+      return typeof value === "string" ? value : undefined;
+    };
+    const seen = onLinkedin.get(id) ?? {};
+    const [event, at] = [read("event_type"), read("timestamp")];
+    const reply = event?.includes("REPLY_RECEIVED") ? at : undefined;
+    const since = event === ACCEPTED || reply ? at : undefined;
+    onLinkedin.set(id, {
+      firm: seen.firm ?? firmNamed(read("company_name")),
+      title: seen.title ?? read("position"),
+      since: [seen.since, since].filter((d) => d !== undefined).sort()[0],
+      reply: [seen.reply, reply].filter((d) => d !== undefined).sort().at(-1),
+    });
+  }
+  const firmOf = (p: AttioRecord) => {
+    const company = refs(p, "company")[0] ?? "";
+    const sure = firmOfCompany.get(company) ?? onLinkedin.get(p.id.record_id)?.firm;
+    if (sure || withName.has(company)) return sure;
+    return (
+      firmNamed(employerIn(text(p, "job_title"))) ??
+      firmNamed(employerIn(text(p, "description"))) ??
+      p.values.email_addresses?.map((e) => EMAIL_ENDINGS[e.email_domain ?? ""]).find(Boolean)
+    );
+  };
+
   const contact = (p: AttioRecord): KnownContact => {
-    const last = [p.values.last_contacted?.[0]?.value, p.values.last_interaction?.[0]?.interacted_at].filter((v) => typeof v === "string");
+    const linkedin = onLinkedin.get(p.id.record_id);
+    const last = [p.values.last_contacted?.[0]?.value, p.values.last_interaction?.[0]?.interacted_at, linkedin?.reply].filter((v) => typeof v === "string");
     return {
-      name: p.values.name?.[0]?.full_name?.replace(/\s+/g, " ").trim() ?? "",
-      title: text(p, "job_title"),
+      name: p.values.name?.[0]?.full_name?.replace(/\s+/g, " ").replace(/ [-|] .*$/, "").replace(/^'|'$/g, "").trim() ?? "",
+      title: text(p, "job_title") ?? linkedin?.title ?? null,
       lastContact: last.sort().at(-1) ?? null,
+      linkedinSince: linkedin?.since,
       attioUrl: p.web_url ?? null,
     };
   };
   const bySlug = new Map<string, KnownContact>();
-  const byFirm = new Map<string, KnownContact[]>();
+  const byFirm = new Map<string, Map<string, KnownContact>>();
   for (const p of people) {
     if ((p.values.tags ?? []).some((t) => IGNORED_TAGS.has(t.option?.title ?? ""))) continue;
     const known = contact(p);
-    if (!known.name) continue;
+    if (/^\w{0,2}$/.test(known.name) || MAILBOX.test(known.name)) continue;
     const slug = slugOf(text(p, "linkedin"));
-    if (slug) bySlug.set(slug, known);
-    const firm = firmOfCompany.get(refs(p, "company")[0] ?? "");
-    if (firm) byFirm.set(firm, [...(byFirm.get(firm) ?? []), known]);
+    if (slug) bySlug.set(slug, closer(known, bySlug.get(slug)));
+    const firm = firmOf(p);
+    if (!firm || firmNamed(known.name) === firm) continue; // the second: the firm's own mailbox
+    // Some people are in Attio twice: once from the campaign, once from our emails.
+    const here = byFirm.get(firm) ?? new Map<string, KnownContact>();
+    // "Jane CFA": the surname is missing, so the profile tells people apart.
+    const who = / (CFA|CFP|CAIA|CPA|MSF|MBA|FRM)\W*$/.test(known.name) ? (slug ?? p.id.record_id) : firstLast(known.name);
+    byFirm.set(firm, here.set(who, closer(known, here.get(who))));
   }
 
-  const result: OutreachContacts = { configured: true, firms: {}, people: {}, access: [] };
+  const result: OutreachContacts = { configured: true, firms: {}, saved: {}, people: {}, access: [] };
   for (const f of firms) {
-    const here = byFirm.get(f.id) ?? [];
+    const here = [...(byFirm.get(f.id)?.values() ?? [])];
     for (const p of f.people) {
       const known = bySlug.get(slugOf(p.linkedin)!) ?? here.find((k) => firstLast(k.name) === firstLast(p.name));
       if (known) result.people[p.linkedin] = known;
     }
-    const contacted = here.filter((k) => k.lastContact).sort((a, b) => b.lastContact!.localeCompare(a.lastContact!));
-    if (contacted.length) result.firms[f.id] = contacted;
+    const date = (k: KnownContact) => k.lastContact ?? k.linkedinSince ?? "";
+    const known = here.filter(isKnown).sort((a, b) => date(b).localeCompare(date(a)));
+    const saved = here.filter((k) => !isKnown(k)).sort((a, b) => a.name.localeCompare(b.name));
+    if (known.length) result.firms[f.id] = known;
+    if (saved.length) result.saved[f.id] = saved;
   }
   const cities = new Map(named.places.map((p) => [p.id, p.city]));
   for (const { id, name, groups, companies: held, linkedin, linkedinSearch, place } of named.access) {
@@ -153,4 +243,4 @@ async function load(): Promise<OutreachContacts> {
 }
 
 // Reading everyone takes 5 to 15 seconds, so visitors get a ready copy that is renewed in the background once an hour.
-export const getOutreachContacts = unstable_cache(load, ["outreach-3"], { revalidate: 3600 });
+export const getOutreachContacts = unstable_cache(load, ["outreach-5"], { revalidate: 3600 });
