@@ -79,6 +79,9 @@ export function CompanyBlocks({ companyKey, data, onClose }: { companyKey: strin
                     <span className="block text-sm text-zinc-600 dark:text-zinc-400">
                       {b.pps === null && b.valuationUsd === null ? "No price given" : `${costText(b)} · ${CALLS[b.call]}`}
                     </span>
+                    <span className="block text-sm text-zinc-600 dark:text-zinc-400">
+                      {[b.structure ?? "Structure: ask", b.fees ? `Fees ${b.fees}` : "Fees: ask", b.sizeUsd === null ? "Size: ask" : formatCompactUsd(b.sizeUsd)].join(" · ")}
+                    </span>
                     {b === best && list.length > 1 && <span className="block text-sm font-semibold text-accent">Best one: {whyBest(b, list.filter((o) => o !== b && o.costPps !== null))}</span>}
                   </span>
                   <span className="font-heading text-lg font-semibold tabular-nums text-foreground" title="Score out of 100">
